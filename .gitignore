@@ -1,0 +1,8 @@
+# Dados (brutos, processados e finais): grandes demais para o GitHub
+/data/
+
+# Modelos estimados
+/output/03_regressions/rds/
+
+# Arquivos locais do R
+.Rhistory
