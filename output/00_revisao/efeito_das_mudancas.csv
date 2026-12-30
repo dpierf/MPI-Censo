@@ -1,0 +1,41 @@
+"ano","etapa","indicador","privados_antes","privados_depois","H_k25","H_k33"
+1980,"Versão anterior","",,,74.42,65.84
+1980,"Atraso escolar: mais de 2 anos","d42",31.19,29.6,74.37,65.68
+1980,"Proteção: contribuição, aposentadoria ou pensão","d52",32.02,29.16,74.18,65.5
+1980,"Escolaridade: ninguém atingiu","d43",88.39,69.19,71.16,63.14
+1980,"Emprego: igual ao MPI-PNAD","d51",85.48,78.26,70.53,62.55
+1980,"Moradia: taipa revestida","d11",13.48,13.48,70.53,62.55
+1980,"Renda: linha 2012-2019 e divisão por pessoa","d31",57.66,56.5,70.14,62.04
+1980,"Bens: no máximo um de quatro","d32",87.73,51.95,65.03,57.35
+1980,"Água: poço canalizado","d21",41.03,41.03,65.03,57.35
+1980,"Saneamento: Quadro 3","d22",52.18,60.4,65.34,57.8
+1991,"Versão anterior","",,,74.54,66.14
+1991,"Atraso escolar: mais de 2 anos","d42",30.3,23.35,74,65.53
+1991,"Proteção: contribuição, aposentadoria ou pensão","d52",28.89,27.54,73.94,65.54
+1991,"Escolaridade: ninguém atingiu","d43",79.2,54.63,71.13,60.4
+1991,"Emprego: igual ao MPI-PNAD","d51",81.53,71.9,70.17,59.23
+1991,"Moradia: taipa revestida","d11",7.5,7.5,70.17,59.23
+1991,"Renda: linha 2012-2019 e divisão por pessoa","d31",68.37,67.14,69.49,58.71
+1991,"Bens: no máximo um de quatro","d32",87.09,35.33,61.47,49.44
+1991,"Água: poço canalizado","d21",23.87,23.87,61.47,49.44
+1991,"Saneamento: Quadro 3","d22",42.66,50.27,61.89,50.16
+2000,"Versão anterior","",,,61.61,51.47
+2000,"Atraso escolar: mais de 2 anos","d42",19.53,13.8,61.05,50.93
+2000,"Proteção: contribuição, aposentadoria ou pensão","d52",54.49,27.41,58.31,48.59
+2000,"Escolaridade: ninguém atingiu","d43",71.56,43.61,54.87,43.8
+2000,"Emprego: igual ao MPI-PNAD","d51",76.48,69.43,54.02,42.98
+2000,"Moradia: taipa revestida","d11",1.77,1.77,54.02,42.98
+2000,"Renda: linha 2012-2019 e divisão por pessoa","d31",50.88,50.12,53.58,42.66
+2000,"Bens: no máximo um de quatro","d32",75.95,19.29,45.71,33.69
+2000,"Água: poço canalizado","d21",12.89,17.5,45.86,33.99
+2000,"Saneamento: Quadro 3","d22",30.6,39.43,46.74,35.27
+2010,"Versão anterior","",,,45.1,32.7
+2010,"Atraso escolar: mais de 2 anos","d42",22.98,8.01,42.42,30.62
+2010,"Proteção: contribuição, aposentadoria ou pensão","d52",45.34,23.67,39.74,29.25
+2010,"Escolaridade: ninguém atingiu","d43",48.17,29.51,37.16,26.29
+2010,"Emprego: igual ao MPI-PNAD","d51",78.66,57.66,34.81,24.65
+2010,"Moradia: taipa revestida","d11",3.07,2.34,34.75,24.58
+2010,"Renda: linha 2012-2019 e divisão por pessoa","d31",31.79,31.2,34.43,24.33
+2010,"Bens: no máximo um de quatro","d32",54.09,4.81,28.58,18.33
+2010,"Água: poço canalizado","d21",9.69,12.16,28.8,18.63
+2010,"Saneamento: Quadro 3","d22",26.78,33.42,29.7,19.71

@@ -1,0 +1,46 @@
+# ==============================================================================
+# MPI-Censo: base por região imediata (RIM) e amostra para os modelos
+# ==============================================================================
+
+.CORRESPONDENCIA <- 'config/municipio_rim.parquet'   # município x RIM em cada censo, gerado por 02_crosswalk.R
+
+# Todos os censos com a RIM e o estrato: área de ponderação em 2000 e 2010; em 1980 e
+# 1991, que não a trazem, município x situação urbana ou rural, como aproximação
+.com_rim <- function(anos = ANOS) {
+  arquivos <- paste(sprintf("'%s'", arquivo_indice(anos)), collapse = ', ')
+  sprintf("(SELECT m.*, c.rim, coalesce(area, code_muni || '-' || urbano) AS estrato
+            FROM read_parquet([%s]) m LEFT JOIN '%s' c USING (code_muni, ano))", arquivos, .CORRESPONDENCIA)
+}
+
+base_rim <- function(con, anos = ANOS, minimo = 100) {
+  media <- function(x, nome = x) sprintf('sum(peso * (%1$s)) / sum(CASE WHEN (%1$s) IS NOT NULL THEN peso END) AS %2$s', x, nome)
+  pobre <- paste0('pobre_', CORTE)
+  indicadores <- c(names(DIMENSOES), names(PESOS))
+  sql <- sprintf("COPY (SELECT *, MPI / nullif(H, 0) AS A FROM (
+      SELECT rim, ano, %s, count(*) AS n, sum(peso) AS n_exp
+      FROM %s WHERE rim IS NOT NULL GROUP BY rim, ano) WHERE MPI IS NOT NULL AND n >= %d ORDER BY ano, rim)
+    TO '%s/mpi_rims.parquet' (FORMAT parquet)",
+    paste(c(media('score_c', 'MPI'), media(pobre, 'H'), media('score', 'score_med'),
+            sub('^(.*) AS (.*)$', 'exp(\\1) - 1 AS \\2', media('log_rpcr', 'rpcr_medG')), media('rpcr', 'rpcr_medA'),
+            media(indicadores, paste0(indicadores, '_med')),
+            media('(urbano = 1)::int', 'pct_urb'), media('(sexo = 1)::int', 'pct_homem'),
+            media('(raca = 1)::int', 'pct_branca'), media('(raca IN (2, 4))::int', 'pct_negra'),
+            media("(arranjo2 = 'NS')::int", 'pct_mono'), media("(arranjo2 = 'SS')::int", 'pct_casal_com'), media("(arranjo2 = 'OU')::int", 'pct_outros')), collapse = ',\n'),
+    .com_rim(anos), as.integer(minimo), PASTA_INDICE)
+  invisible(DBI::dbExecute(con, sql))
+}
+
+# Até 'n' domicílios por grupo (ano x UF x situação x sexo x cor x arranjo), sorteados com
+# a mesma chance dentro do grupo. O peso é corrigido: em cada grupo, os sorteados passam a
+# representar todos, e médias e modelos ponderados voltam a valer para o Brasil.
+amostra_modelos <- function(con, anos = ANOS, n = 250, semente = 20180101) {
+  grupo <- 'ano, uf, urbano, sexo, raca, arranjo2'
+  sql <- sprintf("COPY (
+      SELECT * EXCLUDE (ordem, peso, total), peso AS peso_original, peso * total / sum(peso) OVER (PARTITION BY %1$s) AS peso
+      FROM (SELECT *, row_number() OVER (PARTITION BY %1$s ORDER BY md5(V0300 || '-%2$d'), V0300) AS ordem, sum(peso) OVER (PARTITION BY %1$s) AS total
+            FROM %3$s WHERE score IS NOT NULL AND sexo IS NOT NULL AND raca IS NOT NULL AND arranjo2 IS NOT NULL AND peso > 0)
+      WHERE ordem <= %4$d)
+    TO '%5$s/mpi_amostra_%6$s.parquet' (FORMAT parquet)", grupo, as.integer(semente), '%s', as.integer(n), PASTA_INDICE, '%s')
+  for (a in anos) DBI::dbExecute(con, sprintf(sql, .com_rim(a), a))   # um censo por vez, para poupar memória
+  invisible(TRUE)
+}

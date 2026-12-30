@@ -21,33 +21,43 @@ adaptado para os microdados do Censo Demográfico Brasileiro (1980-2010), se bas
 ## Estrutura do repositório
 
 ```
-mpiCenso/
-├── output/                 # Resultados gráficos esperados
-│   ├── 01_descriptive/     # Gráficos do código `04_graficos.R`
-│   ├── 02_ml/              # Gráficos do código `05_modelagem1.R`
-│   ├── 03_regressions/     # Gráficos do código `06_modelagem2.R`
-│   ├── 04_decomposition/   # Gráficos do código `07_decomposicao.R`
-│   └── 05_spatial/         # Gráficos do código `08_especial.R`
-├── R/                      # Arquivos das etapas
-│   ├── 00_packages.R       # Insalação e importação de pacotes
-│   ├── 01_tratamento.R     # Tratamento de bases de dados e criação do MPI-LA
-│   ├── 02_crosswalk.R      # Cruzamento de ID municipal com Regiões Imediatas
-│   ├── 03_bases.R          # Bases agregadas por RIM e bases amostradas
-│   ├── 04_graficos.R       # Análises descritivas
-│   ├── 05_modelagem1.R     # Machine Learning
-│   ├── 06_modelagem2.R     # Modelos Econométricos
-│   ├── 07_decomposicao.R   # Decomposições de impacto
-│   └── 08_espacial.R       # Métricas de rede e modelos gravitacionais
+MPI-Censo/
+├── config/                      # Inflação mensal (IPCA) e tabela município x Região Imediata
+├── output/                      # Resultados gráficos esperados
+│   ├── 00_revisao/              # Efeito das mudanças e sensibilidade da regra de bens
+│   ├── 01_descriptive/          # Gráficos do código `04_graficos.R`
+│   ├── 02_ml/                   # Gráficos do código `05_modelagem1.R`
+│   ├── 03_regressions/          # Gráficos do código `06_modelagem2.R`
+│   ├── 04_decomposition/        # Gráficos do código `07_decomposicao.R`
+│   └── 05_spatial/              # Gráficos do código `08_espacial.R`
+├── R/
+│   ├── rodar_pipeline.R         # Roda tudo, do download às bases finais
+│   ├── carregar.R               # Carrega as funções
+│   ├── comum/comum.R            # Pesos, cortes, linha de renda e regras dos indicadores
+│   ├── comum/dicionario.R       # Variáveis e códigos de cada censo
+│   ├── coleta/01_censo.R        # Download dos microdados
+│   ├── processamento/02_indice.R  # Índice por domicílio
+│   ├── processamento/03_bases.R   # Base por Região Imediata e amostra para modelos
+│   ├── 01_tratamento.R          # Versão anterior do cálculo
+│   ├── 02_crosswalk.R           # Município x Região Imediata
+│   ├── 03_bases.R               # Versão anterior das bases
+│   └── 04 a 08                  # Gráficos e modelos, ainda com a versão anterior do índice
+├── tests/                       # Testes
+├── METODOLOGIA.md               # Regras, adaptações e pontos em aberto
 ├── LICENSE
-└── README
+└── README.md
 ```
+
+Para calcular o índice, abra o R na pasta principal e rode `source('R/rodar_pipeline.R', encoding = 'UTF-8')`. As regras estão no [documento metodológico](METODOLOGIA.md).
+
+> **Em revisão.** O índice já foi refeito. Os gráficos e modelos da pasta `output` (01 a 05) ainda são da versão anterior e serão atualizados.
 
 ---
 
 ## Dados necessários
 
 Os microdados do Censo não estão incluídos no repositório, devendo ser baixados por meio das funções disponíveis no pacote `censobr`.
-O fluxo de download, join e tratamento está no código `01_tratamento.R`.
+O download está em `R/coleta/01_censo.R` e só busca o que ainda falta.
 
 A pasta `output` contém os resultados gráficos que se espera obter a partir da execução do código no estado atual. Arquivos RDS não foram incluídos.
 
@@ -78,10 +88,21 @@ O desenvolvimento e a implementação do MPI-LA a nível Brasil seguiu, como ref
 
 ---
 
+## Histórico de correções
+
+**30/12/2026: revisão do índice**
+
+- Cálculo reorganizado: um só conjunto de regras para todos os censos e um dicionário por ano. Com as regras antigas, o código novo repete a versão anterior em todos os domicílios.
+- **Erros corrigidos:** atraso escolar em 2010 (ensino médio regular não era reconhecido); escolaridade de idosos em 2010; proteção social em 2000 e 2010 (quem tinha carteira assinada, era militar ou servidor contava como não contribuinte) e em 1991 (quem não trabalhava ficava sem resposta); idade ignorada em 1980; enteados em 1991; renda por pessoa dividida também por empregados domésticos e pensionistas; peso da amostra dos modelos.
+- **Regras revistas:** corte oficial de 25%; escolaridade, atraso escolar, emprego, proteção social, bens, água, saneamento, taipa revestida, linha de renda e arranjo "Outros".
+- **Efeito em H** (k = 25%): de 74,4% para 65,3% em 1980; de 74,5% para 61,9% em 1991; de 61,6% para 46,7% em 2000; de 45,1% para 29,7% em 2010. O efeito de cada mudança está em [efeito_das_mudancas.csv](output/00_revisao/efeito_das_mudancas.csv).
+
+---
+
 ## Uso de inteligência artificial generativa
 
 O desenvolvimento deste pacote contou com o auxílio extensivo de inteligência artificial generativa ao longo de todo o processo — incluindo arquitetura do pipeline, escrita e revisão de código, decisões metodológicas e documentação. A ferramenta utilizada foi:
 
-> ANTHROPIC. **Claude Sonnet 4.6**. San Francisco: Anthropic, 2025. Disponível em: https://claude.ai. Acesso em: 25 jun. 2026.
+> ANTHROPIC. **Claude Sonnet 4.6**. San Francisco: Anthropic, 2025. Disponível em: https://claude.ai. Acesso em: 30 dez. 2026.
 
 O uso de IA não substitui a responsabilidade intelectual do autor sobre as escolhas metodológicas, interpretações e resultados apresentados.
