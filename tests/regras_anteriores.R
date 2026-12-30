@@ -5,6 +5,19 @@
 # resultados antigos. É a prova de que a reorganização, sozinha, não mudou nenhum número.
 # ==============================================================================
 
+# Anos de estudo em 1980 como o script antigo contava: a série em curso valia como concluída
+.estudo_1980_anterior <- local({
+  s <- "CASE WHEN V520 BETWEEN '1' AND '8' THEN V520::int ELSE 0 END"
+  u <- "CASE WHEN V523 BETWEEN '1' AND '8' THEN V523::int ELSE 0 END"
+  gsub('#s', s, gsub('#u', u, "(CASE
+    WHEN V521 = '1' THEN least(#s, 4) WHEN V521 = '2' THEN least(4 + #s, 8) WHEN V521 = '3' THEN least(#s, 8)
+    WHEN V521 IN ('4', '5') THEN least(8 + #s, 11) WHEN V521 IN ('6', '7') THEN 8 WHEN V521 = '8' THEN least(11 + #s, 15)
+    WHEN V522 = '1' THEN 0 WHEN V522 = '2' THEN 1 WHEN V522 IN ('3', '5') THEN 8 WHEN V522 IN ('4', '6', '7') THEN 11 WHEN V522 = '8' THEN 15
+    WHEN V524 IS NULL OR V524 IN ('0', '9') THEN 0 WHEN V524 = '1' THEN 1
+    WHEN V524 = '2' THEN least(#u, 4) WHEN V524 = '3' THEN least(4 + #u, 8) WHEN V524 = '4' THEN least(#u, 8)
+    WHEN V524 IN ('5', '6') THEN least(8 + #u, 11) WHEN V524 = '7' THEN least(11 + #u, 15) WHEN V524 = '8' THEN 15 END)"))
+}) |> gsub(pattern = '(least\\(|\\+ )(CASE WHEN V52[03][^#]*?END)', replacement = '\\1(\\2)', perl = TRUE)
+
 # O que era diferente: conceitos trocados no dicionário e regras trocadas no cálculo
 anterior <- function(ano) {
   dic <- dicionario(ano)
@@ -28,8 +41,8 @@ anterior <- function(ano) {
 
   dic$pes <- switch(as.character(ano),
     '1980' = trocar(dic$pes, c(
-      idade = 'V606', baixa_escolaridade = .abaixo_do_minimo('anos_estudo', 'V606'),
-      atrasado = "NOT (V606 - anos_estudo < 9 AND V524 NOT IN ('1', '9') AND V522 NOT IN ('2', '9'))",
+      idade = 'V606', baixa_escolaridade = .abaixo_do_minimo(.estudo_1980_anterior, 'V606'),
+      atrasado = sprintf("NOT (V606 - %s < 9 AND V524 NOT IN ('1', '9') AND V522 NOT IN ('2', '9'))", .estudo_1980_anterior),
       protegido = "coalesce(V534 IN ('2', '4', '6'), false) OR coalesce(V529 = '3', false)",
       sem_trabalho = "coalesce(V528 NOT IN ('1','5'), true) OR coalesce(V533 IN ('0','1','2','5','8','9'), true)")),
     '1991' = trocar(dic$pes, c(

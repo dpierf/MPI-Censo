@@ -3,7 +3,8 @@
 #
 #   1. Refaz os indicadores em R, com os códigos digitados aqui a partir dos dicionários
 #      do IBGE, sem consultar dicionario.R: se alguém errar um código lá, o teste acusa
-#   2. Repete o cálculo com os códigos em número (1) no lugar de texto ('01')
+#   2. Repete o cálculo com os códigos em texto ('01') no lugar de número (1), como vinham antes
+#      da versão 1.0.0 do censobr
 #   3. Confere que coluna ausente e código desconhecido interrompem a execução
 #   Rscript tests/03_regras.R [ano]
 # ==============================================================================
@@ -102,7 +103,17 @@ for (a in anos) {
   testar('número de bens', all(g$bens == x$n_bens))
   testar('score', all(abs(x$score - as.matrix(x[names(PESOS)]) %*% PESOS / 27) < 1e-12, na.rm = TRUE))
 
-  gravar(dn, pn)
+  # Só as variáveis de código; as de dois dígitos ganham o zero à esquerda
+  texto <- function(t, codigos) {
+    for (v in names(codigos)) t[[v]] <- ifelse(is.na(t[[v]]), NA, if (is.character(codigos[[v]])) sprintf('%02d', as.integer(t[[v]])) else as.character(t[[v]]))
+    t
+  }
+  # Em pessoas, 1991 e 2000 sempre vieram em número
+  dt <- texto(dn, dicionario(a)$codigos$dom)
+  pt <- if (a %in% c(1980, 2010)) texto(pn, dicionario(a)$codigos$pes) else pn
+  stopifnot(is.character(dt[[names(dicionario(a)$codigos$dom)[1]]]))
+  gravar(dt, pt)
+  conferir_codigos(con, a)
   y <- DBI::dbGetQuery(con, paste(sql_indice(a), 'ORDER BY V0300'))
   testar('códigos em número ou em texto dão o mesmo resultado', isTRUE(all.equal(x[c(names(PESOS), 'arranjo', 'raca', 'score')], y[c(names(PESOS), 'arranjo', 'raca', 'score')])))
 

@@ -147,21 +147,15 @@ O nível muda, mas a queda de 1980 a 2010 aparece com qualquer regra. Tabela com
 | `tests/02_efeito_das_mudancas.R` | Efeito de cada mudança, uma a uma, e sensibilidade dos bens |
 | `tests/03_regras.R` | Regras refeitas de forma independente em 2% dos domicílios; código desconhecido ou coluna ausente interrompe |
 
-O primeiro e o segundo dependem de `data/04_output/mpi.parquet`, gerado pelo script antigo.
+O primeiro e o segundo dependem de `data/04_output/mpi.parquet`, gerado pelo script antigo, que não roda com a versão 1.0.0 dos dados e ficou só como registro.
 
 ---
 
 ## 9. Dados, versões e validação
 
-Os microdados vêm do IBGE, pelo pacote `censobr`, do Ipea. Tudo o que está neste documento foi validado com a **versão 1.0.0** do pacote e dos dados. Outras versões podem funcionar, mas não foram testadas.
+Os microdados vêm do IBGE, pelo pacote `censobr`, do Ipea. Todos os arquivos são da **versão 1.0.0** do pacote e dos dados, publicada em 16/09/2026 e **baixada em 30/12/2026**. Outras versões podem funcionar, mas não foram testadas.
 
-| Etapa | Data |
-|---|---|
-| Primeiro download, com uma versão do `censobr` anterior à 1.0.0 | 07/06/2026 |
-| Variáveis complementares: água canalizada em 2000 e 2010 e renda de 1980 (1.0.0) | 29/12/2026 |
-| Novo download completo com a 1.0.0, que repetiu o índice em todos os domicílios | 30/12/2026 |
-
-Entre as duas versões, mudaram o formato dos códigos (de texto para número) e o código de renda sem declaração em 1991. O cálculo aceita os dois formatos.
+O índice anterior a esta revisão usou uma versão mais antiga dos dados, baixada em 07/06/2026. As duas foram comparadas e dão o mesmo índice em todos os domicílios. Entre elas, mudaram o formato dos códigos (de texto para número), o código de renda sem declaração em 1991 e uma pessoa a menos em 2000. O cálculo aceita os dois formatos.
 
 O registro fica em arquivos que o próprio código usa:
 

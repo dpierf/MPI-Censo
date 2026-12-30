@@ -6,6 +6,10 @@
 
 # ==================== FASE 1 - Criação das bases de dados ==================== #
 
+# Este script é a versão anterior do cálculo, mantida como registro. Ele não funciona com os
+# dados da versão 1.0.0 do censobr e gravaria por cima de data/01_raw. Use R/rodar_pipeline.R.
+stop('Versão anterior, mantida só como registro. Use R/rodar_pipeline.R.')
+
 source('R/00_packages.R')
 
 # -- Etapa 1: criação das bases do MPI por ano ----------------------------------
