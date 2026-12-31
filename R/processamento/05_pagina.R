@@ -59,20 +59,21 @@ gerar_mapas <- function(largura = 900) {
   u <- stats::aggregate(g['rim'], list(uf = NOMES$uf[as.character(g$rim %/% 10000)]), function(x) x[1])
   b <- sf::st_bbox(g); escala <- largura / (b[['xmax']] - b[['xmin']]); altura <- ceiling((b[['ymax']] - b[['ymin']]) * escala)
 
-  caminho <- function(geometria, passo) {
+  # minimo: área abaixo da qual um anel é sobra da união das regiões, e não uma ilha
+  caminho <- function(geometria, passo, minimo = 0) {
     aneis <- sf::st_coordinates(sf::st_cast(sf::st_geometry(geometria), 'MULTIPOLYGON'))
     aneis <- split(as.data.frame(aneis[, 1:2, drop = FALSE]), interaction(as.data.frame(aneis[, -(1:2), drop = FALSE]), drop = TRUE))
     partes <- vapply(aneis, function(a) {
       x <- round((a$X - b[['xmin']]) * escala / passo) * passo; y <- round((b[['ymax']] - a$Y) * escala / passo) * passo
       fica <- c(TRUE, diff(x) != 0 | diff(y) != 0); x <- x[fica]; y <- y[fica]
-      if (length(x) < 4) return('')
+      if (length(x) < 4 || abs(sum(x * c(y[-1], y[1]) - c(x[-1], x[1]) * y)) / 2 < minimo) return('')
       paste0('M', x[1], ' ', y[1], 'l', paste(diff(x), diff(y), collapse = ' '), 'z')
     }, '')
     gsub(' -', '-', paste(partes, collapse = ''), fixed = TRUE)
   }
   g <- g[!g$rim %in% c(437777, 438888), ]     # Lagoa Mirim e Lagoa dos Patos: água, e não regiões
-  todos <- function(s, nomes, passo) stats::setNames(lapply(seq_len(nrow(s)), function(j) caminho(s[j, ], passo)), nomes)
-  mapas <- list(largura = largura, altura = altura, rim = todos(g, g$rim, 1), uf = todos(u, u$uf, 1), uf_leve = todos(u, u$uf, 3))
+  todos <- function(s, nomes, passo, minimo = 0) stats::setNames(lapply(seq_len(nrow(s)), function(j) caminho(s[j, ], passo, minimo)), nomes)
+  mapas <- list(largura = largura, altura = altura, rim = todos(g, g$rim, 1), uf = todos(u, u$uf, 1, 15), uf_leve = todos(u, u$uf, 3, 30))
   if (any(!nzchar(unlist(mapas$rim)))) stop('Região sem contorno no mapa')
   .escrever_js('docs/mapas.js', 'MAPAS', jsonlite::toJSON(mapas, auto_unbox = TRUE))
   invisible(TRUE)

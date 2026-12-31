@@ -207,6 +207,8 @@ A tese usava os limites 20%, 33% e 50%, com corte de 1/3. Como o score anda em p
 
 A página (`docs/index.html`) lê dois arquivos gerados por `R/processamento/05_pagina.R`: `docs/dados.js`, com essas mesmas tabelas, e `docs/mapas.js`, com os contornos simplificados das regiões imediatas e das UFs. A comparação com a PNAD usa a série publicada do MPI-PNAD, na edição de 23/12/2026 (`config/mpi_pnad.csv`).
 
+As figuras em PNG saem das mesmas tabelas: `R/04_graficos.R` grava 18 figuras e 4 anexos em `output/figuras`, sem precisar dos microdados. As curvas de privação acumulada mostram que a pobreza caiu de cada Censo para o seguinte **em qualquer corte**, e não só no de 25%.
+
 A versão `sem_energia_e_bens` retira esses dois indicadores de todos os anos. Serve para comparar com 2022, que não os mede.
 
 ---

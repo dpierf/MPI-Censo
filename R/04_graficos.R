@@ -1,970 +1,225 @@
-#-------------------------------------------------------------------------------#
-#                                                                               #
-#                  REVISITANDO A TESE DE DOUTORADO - PROJETO T                  #
-#                                                                               #
-#-------------------------------------------------------------------------------#
+# ==============================================================================
+# MPI-Censo: figuras em PNG
+#
+# Lê as mesmas tabelas da página (docs/dados), que já vêm com o projeto: não é preciso baixar
+# os Censos nem ter os dados controlados de 2022. Rode na pasta principal do projeto:
+#   source('R/04_graficos.R', encoding = 'UTF-8')
+#
+# Grava em output/figuras, que fica fora do GitHub. As figuras 'anexo' são mais técnicas.
+# ==============================================================================
+
+.faltam <- Filter(function(p) !requireNamespace(p, quietly = TRUE), c('ggplot2', 'data.table', 'jsonlite'))
+if (length(.faltam) > 0) stop('Instale antes: ', paste(.faltam, collapse = ', '))
+if (!file.exists('docs/dados/medidas.csv')) stop('Abra o R na pasta principal do projeto.')
+suppressPackageStartupMessages({ library(ggplot2); library(data.table) })
+
+PASTA_FIGURAS <- 'output/figuras'
+dir.create(PASTA_FIGURAS, recursive = TRUE, showWarnings = FALSE)
 
 
-# ================ FASE 4 - Análise descritiva/gráfica de bases ================ #
+# 1. DADOS, CORES E TEMA -------------------------------------------------------
 
-source('R/00_packages.R')
-mpi  <- read_parquet('data/04_output/mpi_simplificado.parquet')
-dict <- readRDS('data/04_output/dict.rds')
+ler <- function(nome) fread(file.path('docs/dados', paste0(nome, '.csv')), encoding = 'UTF-8', na.strings = '')
+medidas <- ler('medidas')
+oficial <- medidas[versao == 'oficial']
+ANOS    <- sort(unique(medidas$ano))
 
+DIMENSOES <- c('Moradia', 'Serviços básicos', 'Padrão de vida', 'Educação', 'Emprego e proteção')
+REGIOES   <- c('Norte', 'Nordeste', 'Sudeste', 'Sul', 'Centro-Oeste')
+ARRANJOS  <- c('Casal com filhos', 'Casal sem filhos', 'Monoparental', 'Unipessoal', 'Outros')
+FAIXAS    <- c('Não pobre', 'Vulnerável', 'Pobre', 'Extremamente pobre')
 
-# -- Etapa 0: Helpers e Funções -------------------------------------------------
+# As cores da página, no modo claro
+CORES  <- c('#257de0', '#f47230', '#00b894', '#f2a600', '#ee7fac')
+AZUIS  <- c('#84b9f3', '#519ced', '#257de0', '#1b64be', '#0e3d7e')
+CINZA  <- '#a3a3a3'
+FONTE  <- 'Fonte: Censos Demográficos, IBGE. Elaboração própria (MPI-Censo).'
 
-# Pesos normalizados para densidades
-norm_peso <- function(df, ...) {
-  df |>
-    group_by(...) |>
-    mutate(w = peso / sum(peso)) |>
-    ungroup()
+pct     <- function(casas = 0) function(x) ifelse(is.na(x), '', paste0(formatC(100 * x, format = 'f', digits = casas, decimal.mark = ','), '%'))
+decimal <- function(casas) function(x) ifelse(is.na(x), '', sub('-', '\u2212', formatC(x, format = 'f', digits = casas, decimal.mark = ',')))
+cores   <- function(nomes, valores = CORES) setNames(valores[seq_along(nomes)], nomes)
+
+theme_set(theme_minimal(base_size = 12) + theme(
+  plot.title = element_text(face = 'bold', size = 15), plot.subtitle = element_text(colour = 'grey40', size = 11, margin = margin(b = 10)),
+  plot.caption = element_text(colour = 'grey40', size = 9, hjust = 0, margin = margin(t = 10)),
+  plot.title.position = 'plot', plot.caption.position = 'plot', plot.background = element_rect(fill = 'white', colour = NA),
+  legend.position = 'bottom', legend.title = element_blank(), strip.text = element_text(face = 'bold', hjust = 0),
+  panel.grid.minor = element_blank(), panel.grid.major.x = element_blank(), panel.spacing = unit(16, 'pt')))
+
+textos <- function(titulo, subtitulo = NULL, nota = NULL) labs(title = titulo, subtitle = subtitulo, x = NULL, y = NULL,
+                                                              caption = paste(c(nota, FONTE), collapse = '\n'))
+# Eixo proporcional: o intervalo entre os Censos vai de 9 a 12 anos
+eixo_anos <- function(...) scale_x_continuous(breaks = ANOS, ...)
+
+FIGURAS <- list()
+figura  <- function(nome, grafico, largura = 9, altura = 6) FIGURAS[[nome]] <<- list(grafico = grafico, largura = largura, altura = altura)
+
+# H, A e MPI lado a lado, no mesmo formato para todos os recortes
+tres_medidas <- function(rec, ordem, titulo, subtitulo, paleta = cores(ordem), nota = NULL) {
+  x <- melt(oficial[recorte == rec & grupo %in% ordem], id.vars = c('grupo', 'ano'), measure.vars = c('H', 'A', 'MPI'))
+  x[, `:=`(grupo = factor(grupo, ordem), variable = factor(variable, c('H', 'A', 'MPI'), c('Domicílios pobres (H)', 'Intensidade (A)', 'Índice (MPI = H × A)')))]
+  ggplot(x, aes(ano, value, colour = grupo)) + geom_line(linewidth = .8) + geom_point(size = 2.2) +
+    facet_wrap(~variable, scales = 'free_y') + scale_colour_manual(values = paleta) + expand_limits(y = 0) +
+    scale_y_continuous(labels = pct(), expand = expansion(mult = c(0, .06))) + eixo_anos() +
+    theme(axis.text.x = element_text(angle = 45, hjust = 1)) + textos(titulo, subtitulo, nota)
 }
 
-# Médias ponderadas das dimensões
-calc_dim <- function(df, var, nome) {
-  df |>
-    group_by(ano) |>
-    summarise(media = weighted.mean({{ var }}, w = peso, na.rm = TRUE)) |>
-    mutate(dim = nome)
+
+# 2. EVOLUÇÃO ------------------------------------------------------------------
+
+x <- melt(oficial[recorte == 'brasil'], id.vars = 'ano', measure.vars = c('H', 'A', 'MPI'))
+x[, variable := factor(variable, c('H', 'A', 'MPI'), c('Domicílios pobres (H)', 'Intensidade (A)', 'Índice (MPI = H × A)'))]
+x[, rotulo := ifelse(variable == 'Índice (MPI = H × A)', decimal(3)(value), pct(1)(value))]
+figura('01_brasil', ggplot(x, aes(ano, value, colour = variable)) + geom_line(linewidth = 1) + geom_point(size = 2.8) +
+  geom_text(aes(label = rotulo, vjust = fifelse(variable == 'Intensidade (A)' & ano <= 2000, 2, -1)), size = 3.4, show.legend = FALSE, colour = 'grey20') +
+  scale_colour_manual(values = cores(levels(x$variable))) + eixo_anos() + scale_y_continuous(labels = pct(), limits = c(0, .75), expand = c(0, 0)) +
+  textos('Pobreza multidimensional no Brasil', 'Corte de 25% das privações. No eixo, o MPI aparece multiplicado por 100'))
+
+figura('02_regioes', tres_medidas('regiao', REGIOES, 'Pobreza multidimensional por região', '% dos domicílios (H), % das privações (A) e MPI × 100',
+  nota = 'Em 1980, o território do Tocantins, então em Goiás, já está no Norte.'), 11, 5.5)
+
+d <- ler('decomposicao')[recorte == 'brasil' & versao == 'oficial']
+d <- melt(d, id.vars = c('periodo', 'variacao_MPI'), measure.vars = c('efeito_H', 'efeito_A'))
+d[, `:=`(variable = factor(variable, c('efeito_A', 'efeito_H'), c('Pobres com menos privações (A)', 'Menos domicílios pobres (H)')), periodo = gsub('-', '–', periodo))]
+figura('03_decomposicao', ggplot(d, aes(periodo, 100 * value, fill = variable)) + geom_col(width = .6, colour = 'white') +
+  geom_text(aes(label = decimal(1)(100 * value)), position = position_stack(vjust = .5), size = 3.6, colour = 'grey10') +
+  geom_text(data = unique(d[, .(periodo, variacao_MPI)]), aes(periodo, 100 * variacao_MPI, label = paste('total', decimal(1)(100 * variacao_MPI))), inherit.aes = FALSE, vjust = 1.6, fontface = 'bold', size = 3.6) +
+  scale_fill_manual(values = cores(c('Menos domicílios pobres (H)', 'Pobres com menos privações (A)'))) + guides(fill = guide_legend(reverse = TRUE)) +
+  scale_y_continuous(labels = decimal(0), breaks = seq(0, -10, -2), expand = expansion(mult = c(.1, 0))) +
+  textos('Por que o MPI caiu', 'Variação do MPI × 100 entre os Censos, em pontos', 'A parte em que H e A mudam juntos é dividida ao meio entre os dois (Shapley).'))
+
+
+# 3. MAPAS ---------------------------------------------------------------------
+# Os contornos são os da página: "Mx yl dx dy dx dy ... z", em pontos inteiros
+
+mapas <- jsonlite::fromJSON(sub(';$', '', sub('^window.MAPAS = ', '', paste(readLines('docs/mapas.js', encoding = 'UTF-8', warn = FALSE), collapse = ''))))
+contornos <- function(lista) rbindlist(lapply(names(lista), function(id) rbindlist(lapply(
+  Filter(nzchar, strsplit(lista[[id]], 'z', fixed = TRUE)[[1]]), function(anel) {
+    n <- as.numeric(regmatches(anel, gregexpr('-?[0-9]+', anel))[[1]])
+    data.table(id = id, x = cumsum(n[c(TRUE, FALSE)]), y = -cumsum(n[c(FALSE, TRUE)]))
+  }), idcol = 'anel')))
+
+CLASSES <- c('menos de 20%', '20% a 40%', '40% a 60%', '60% a 80%', '80% ou mais', 'sem dado')
+classe  <- function(h) factor(fifelse(is.na(h), 'sem dado', CLASSES[findInterval(h, c(0, .2, .4, .6, .8))]), CLASSES)
+mapa <- function(formas, valores, titulo, subtitulo, nota, borda, limites = NULL) {
+  v <- valores[CJ(id = unique(formas$id), ano = ANOS), on = .(id, ano)][, classe := classe(H)]
+  z <- merge(formas[, ordem := .I], v[, .(id, ano, classe)], by = 'id', allow.cartesian = TRUE)[order(ano, ordem)]
+  g <- ggplot(z, aes(x, y)) + geom_polygon(aes(group = id, subgroup = anel, fill = classe), colour = 'white', linewidth = borda)
+  if (!is.null(limites)) g <- g + geom_polygon(data = limites, aes(group = id, subgroup = anel), fill = NA, colour = 'white', linewidth = .35)
+  g + facet_wrap(~ano, ncol = 3) + coord_equal() + scale_fill_manual(values = cores(CLASSES, c(AZUIS, '#dedede')), drop = TRUE) +
+    guides(fill = guide_legend(nrow = 1)) + textos(titulo, subtitulo, nota) + theme(axis.text = element_blank(), panel.grid = element_blank())
 }
+ufs <- contornos(mapas$uf)
+figura('04_mapa_uf', mapa(ufs, oficial[recorte == 'uf', .(id = grupo, ano, H)], 'Domicílios pobres por estado', '% dos domicílios com pelo menos 25% das privações',
+  'Em 1980, o território do Tocantins, então em Goiás, aparece separado.', .25), 11, 8.5)
+figura('05_mapa_regioes_imediatas', mapa(contornos(mapas$rim), ler('regioes_imediatas')[, .(id = as.character(rim), ano, H)], 'Domicílios pobres nas 510 regiões imediatas',
+  '% dos domicílios com pelo menos 25% das privações', 'Cinco regiões não têm dado em 1980.', .08, ufs), 11, 8.5)
 
-# Contribuição por atributo
-calc_contrib <- function(df, var, nome) {
-  df |>
-    group_by(regiao, ano) |>
-    summarise(valor   = weighted.mean({{ var }} * pobre_33, w = peso, na.rm = TRUE),
-              .groups = 'drop') |>
-    mutate(dim = nome)
+m <- oficial[recorte == 'rm']
+ordem <- m[ano == max(ANOS) & grupo != 'Nove RMs'][order(-H), grupo]
+figura('06_metropoles', ggplot(m[grupo != 'Nove RMs'][, grupo := factor(grupo, ordem)], aes(ano, H)) +
+  geom_line(data = m[grupo == 'Nove RMs', .(ano, H)], colour = CINZA, linewidth = .7) + geom_line(colour = CORES[1], linewidth = .9) + geom_point(colour = CORES[1], size = 2) +
+  geom_text(data = m[grupo != 'Nove RMs' & ano %in% range(ANOS)][m[grupo == 'Nove RMs'], on = 'ano', juntas := i.H][, grupo := factor(grupo, ordem)],
+            aes(label = pct()(H), vjust = fifelse(H < juntas, 2, -1)), size = 3.2) +
+  facet_wrap(~grupo) + eixo_anos(expand = expansion(add = 3)) + scale_y_continuous(labels = pct(), limits = c(0, .85), expand = expansion(add = c(.04, 0))) +
+  textos('Domicílios pobres nas nove metrópoles', 'Em cinza, as nove juntas', 'RMs criadas em 1973 e 1974, com os municípios de 2022 em todos os anos.'), 10, 8)
+
+
+# 4. COMPOSIÇÃO DA POBREZA -----------------------------------------------------
+
+d <- ler('dimensoes'); d[, dimensao := factor(dimensao, DIMENSOES)]
+b <- d[recorte == 'brasil' & versao == 'oficial']
+afetadas <- c('Serviços básicos', 'Padrão de vida')
+sem <- d[recorte == 'brasil' & versao == 'sem_energia_e_bens' & dimensao %in% afetadas & ano >= 2010]
+figura('07_dimensoes', ggplot(b, aes(ano, privacao_media, colour = dimensao)) +
+  geom_line(data = b[!(dimensao %in% afetadas & ano == 2022)], linewidth = .9) + geom_line(data = sem, linewidth = .9, linetype = '22') +
+  geom_point(size = 2.4) + geom_point(data = sem[ano == 2010], shape = 21, fill = 'white', size = 2.6, stroke = 1) +
+  facet_wrap(~dimensao) + scale_colour_manual(values = cores(DIMENSOES), guide = 'none') + eixo_anos() + scale_y_continuous(labels = pct(), limits = c(0, .7), expand = c(0, 0)) +
+  textos('Privação média em cada dimensão', '% do máximo possível, em todos os domicílios',
+         'Círculo vazio: 2010 sem energia e bens, que o Censo de 2022 não mediu. A comparação com 2022 é a da linha tracejada.'), 10, 6.5)
+
+c1 <- d[recorte %in% c('brasil', 'regiao') & versao == 'oficial'][, grupo := factor(grupo, c('Brasil', REGIOES))]
+figura('08_contribuicao', ggplot(c1, aes(factor(ano), parcela, fill = factor(dimensao, rev(DIMENSOES)))) + geom_col(width = .75, colour = 'white', linewidth = .4) +
+  geom_text(aes(label = fifelse(parcela > .07, pct()(parcela), '')), position = position_stack(vjust = .5), size = 2.9, colour = 'grey10') +
+  facet_wrap(~grupo) + scale_fill_manual(values = cores(DIMENSOES), breaks = DIMENSOES) + scale_y_continuous(labels = pct(), expand = c(0, 0)) +
+  textos('Contribuição de cada dimensão ao MPI', '% do índice', 'Em 2022, energia e bens não foram medidos: serviços básicos e padrão de vida ficam um pouco menores.'), 10, 7.5)
+
+f <- ler('faixas')[esquema == '15-25-50'][, faixa := factor(faixa, FAIXAS)]
+COR_FAIXAS <- cores(FAIXAS, c('#dedede', AZUIS[c(1, 3, 5)]))
+figura('09_faixas', ggplot(f, aes(factor(ano), parcela, fill = factor(faixa, rev(FAIXAS)))) + geom_col(width = .7, colour = 'white', linewidth = .5) +
+  geom_text(aes(group = factor(faixa, rev(FAIXAS)), label = fifelse(parcela > .03, pct()(parcela), ''), colour = faixa %in% c('Pobre', 'Extremamente pobre')), position = position_stack(vjust = .5), size = 3.6) +
+  scale_colour_manual(values = c('FALSE' = 'grey10', 'TRUE' = 'white'), guide = 'none') + scale_fill_manual(values = COR_FAIXAS, breaks = FAIXAS) +
+  scale_y_continuous(labels = pct(), expand = c(0, 0)) +
+  textos('Domicílios em cada faixa de pobreza', 'Vulnerável: 15% a menos de 25% das privações. Pobre: 25% a menos de 50%. Extremamente pobre: 50% ou mais'))
+
+p <- melt(f, id.vars = c('ano', 'faixa'), measure.vars = DIMENSOES, variable.name = 'dimensao')[ano %in% c(1980, 2010, 2022)]
+figura('10_perfil_das_faixas', ggplot(p, aes(value, factor(dimensao, rev(DIMENSOES)), fill = factor(faixa, rev(FAIXAS)))) + geom_col(position = position_dodge(.8), width = .72) +
+  facet_wrap(~ano) + scale_fill_manual(values = COR_FAIXAS, breaks = FAIXAS) + scale_x_continuous(labels = pct(), limits = c(0, 1), breaks = c(0, .5, 1), expand = expansion(add = c(0, .06))) +
+  theme(panel.grid.major.y = element_blank(), panel.grid.major.x = element_line(colour = 'grey92')) +
+  textos('O que falta em cada faixa de pobreza', 'Privação média por dimensão, em % do máximo possível', 'Em 2022, energia e bens não foram medidos.'), 11, 6)
+
+
+# 5. QUEM É MAIS POBRE ---------------------------------------------------------
+
+sub <- '% dos domicílios (H), % das privações (A) e MPI × 100'
+figura('11_urbano_rural', tres_medidas('situacao', c('Urbano', 'Rural'), 'Pobreza multidimensional nas áreas urbana e rural', sub), 11, 5)
+figura('12_sexo', tres_medidas('sexo', c('Homem', 'Mulher'), 'Pobreza multidimensional por sexo do responsável', sub,
+  nota = 'As mulheres eram 14% dos responsáveis em 1980 e são 49% em 2022: mais casais passaram a declarar a mulher.'), 11, 5)
+figura('13_cor', tres_medidas('cor', c('Branca', 'Preta', 'Parda'), 'Pobreza multidimensional por cor ou raça do responsável', sub,
+  nota = 'Amarelos e indígenas são grupos pequenos e estão em docs/dados/medidas.csv.'), 11, 5)
+figura('14_arranjo', tres_medidas('arranjo', ARRANJOS, 'Pobreza multidimensional por arranjo domiciliar', sub), 11, 5.5)
+
+s <- oficial[recorte == 'sexo_arranjo']; s[, c('sexo', 'arranjo') := tstrsplit(grupo, ' | ', fixed = TRUE)]
+figura('15_sexo_arranjo', ggplot(s, aes(factor(ano), factor(sexo, c('Mulher', 'Homem')), fill = MPI)) + geom_tile(colour = 'white', linewidth = 1) +
+  geom_text(aes(label = decimal(3)(MPI), colour = MPI > .2), size = 3.4) + facet_wrap(~factor(arranjo, ARRANJOS), ncol = 2) +
+  scale_fill_gradient(low = '#eaf3fd', high = AZUIS[5], labels = decimal(1)) + scale_colour_manual(values = c('FALSE' = 'grey10', 'TRUE' = 'white'), guide = 'none') +
+  theme(panel.grid = element_blank(), legend.title = element_text()) + textos('MPI por sexo do responsável e arranjo', 'Quanto mais perto de zero, menos pobreza'), 10, 6.5)
+
+
+# 6. DISTRIBUIÇÃO DO SCORE E ROBUSTEZ ------------------------------------------
+
+score <- ler('score')
+# O score só tem 28 valores. A curva os suaviza com um passo (1/27) de cada lado
+suavizar <- function(x) { k <- density(x$score, weights = x$parcela / sum(x$parcela), bw = 1 / 27, from = 0, to = 1, n = 400); list(score = k$x, densidade = k$y) }
+z <- score[recorte == 'brasil', suavizar(.SD), by = ano]
+figura('16_score', ggplot(z, aes(score, densidade, colour = factor(ano))) + geom_vline(xintercept = .25, colour = 'grey50', linewidth = .4) + geom_line(linewidth = 1) +
+  annotate('text', x = .26, y = Inf, label = 'corte de 25%', hjust = 0, vjust = 1.5, size = 3.4, colour = 'grey40') +
+  scale_colour_manual(values = cores(ANOS, AZUIS)) + scale_x_continuous(labels = pct()) + scale_y_continuous(labels = NULL, expand = expansion(mult = c(0, .05))) +
+  textos('Distribuição das privações entre os domicílios', '% das privações que cada domicílio acumula. Curvas suavizadas, com a mesma área', 'Em 2022, sem energia e bens, o máximo possível é 85%.'))
+
+k <- ler('cortes'); k[, oficial := k == 25]
+figura('17_cortes', ggplot(k, aes(ano, H, group = k, colour = oficial)) + geom_line(aes(linewidth = oficial)) +
+  geom_text(data = k[ano == min(ANOS)], aes(label = paste0(k, '%')), hjust = 1.3, size = 3.5) + scale_colour_manual(values = c('FALSE' = CINZA, 'TRUE' = CORES[1]), guide = 'none') +
+  scale_linewidth_manual(values = c('FALSE' = .6, 'TRUE' = 1.1), guide = 'none') + eixo_anos(expand = expansion(add = c(4, 1))) + scale_y_continuous(labels = pct(), limits = c(0, .9), expand = c(0, 0)) +
+  textos('E se o corte fosse outro?', '% de domicílios pobres conforme o mínimo de privações. Em azul, o corte oficial'))
+
+# Curva mais alta = menos privação em qualquer corte
+acumulada <- function(x, cor, paleta, titulo, ...) ggplot(x, aes(score, acumulada, colour = .data[[cor]])) + geom_step(linewidth = .8) + scale_colour_manual(values = paleta) +
+  scale_x_continuous(labels = pct()) + scale_y_continuous(labels = pct()) + textos(titulo, '% de domicílios com até tantas % das privações. Curva mais alta: menos pobreza em qualquer corte', ...)
+figura('18_dominancia', acumulada(score[recorte == 'brasil'][, ano := factor(ano)], 'ano', cores(ANOS, AZUIS), 'Privações acumuladas em cada Censo'))
+
+z <- score[recorte == 'regiao', suavizar(.SD), by = .(ano, grupo)][, grupo := factor(grupo, REGIOES)]
+figura('anexo_a_score_regioes', ggplot(z, aes(score, densidade, colour = grupo)) + geom_line(linewidth = .8) + facet_wrap(~ano) + scale_colour_manual(values = cores(REGIOES)) +
+  scale_x_continuous(labels = pct()) + scale_y_continuous(labels = NULL, expand = expansion(mult = c(0, .05))) +
+  textos('Distribuição das privações por região', '% das privações que cada domicílio acumula. Curvas suavizadas, com a mesma área'), 11, 7)
+figura('anexo_b_dominancia_regioes', acumulada(score[recorte == 'regiao'][, grupo := factor(grupo, REGIOES)], 'grupo', cores(REGIOES), 'Privações acumuladas por região') + facet_wrap(~ano), 11, 7)
+figura('anexo_c_dominancia_arranjos', acumulada(score[recorte == 'arranjo'][, grupo := factor(grupo, ARRANJOS)], 'grupo', cores(ARRANJOS), 'Privações acumuladas por arranjo domiciliar') + facet_wrap(~ano), 11, 7)
+
+gini <- function(v, w) { w <- w / sum(w); 1 - sum(w * (2 * cumsum(w * v) - w * v)) / sum(w * v) }   # v em ordem crescente
+b <- score[recorte == 'brasil'][order(ano, pontos)]
+g <- rbind(b[, .(grupo = 'Todos os domicílios', gini = gini(score, parcela)), by = ano], b[pontos >= 7, .(grupo = 'Só os pobres', gini = gini(score, parcela)), by = ano])
+g[, grupo := factor(grupo, c('Todos os domicílios', 'Só os pobres'))]
+figura('anexo_d_gini', ggplot(g, aes(ano, gini, colour = grupo)) + geom_line(linewidth = .9) + geom_point(size = 2.6) +
+  geom_text(aes(label = decimal(2)(gini)), vjust = -1, size = 3.4, show.legend = FALSE, colour = 'grey20') +
+  scale_colour_manual(values = cores(c('Todos os domicílios', 'Só os pobres'))) + eixo_anos() + scale_y_continuous(labels = decimal(1), limits = c(0, .6), expand = c(0, 0)) +
+  textos('Desigualdade na distribuição das privações', 'Índice de Gini do score',
+         'O índice de todos os domicílios sobe porque mais deles têm poucas ou nenhuma privação, e não porque a pobreza aumentou.'))
+
+
+# 7. GRAVAÇÃO ------------------------------------------------------------------
+
+for (n in names(FIGURAS)) {
+  i <- FIGURAS[[n]]
+  ggsave(file.path(PASTA_FIGURAS, paste0(n, '.png')), i$grafico, width = i$largura, height = i$altura, dpi = 200)
 }
-
-# Densidade do score por regiões
-make_dens_score_reg <- function(ano_sel, titulo) {
-  mpi |>
-    filter(ano == ano_sel) |>
-    norm_peso(ano, regiao) |>
-    mutate(regiao = factor(dict$regiao[regiao], levels = dict$regiao)) |>
-    ggplot(aes(x = score, weight = w,
-               color = regiao, fill = regiao)) +
-    geom_density(alpha = 0.15, linewidth = 0.7, bw = 1/27) +
-    scale_color_manual(values = pal_regioes) +
-    scale_fill_manual(values  = pal_regioes) +
-    scale_x_continuous(limits = c(0, 1),
-                       labels = percent_format(accuracy = 1)) +
-    labs(title = titulo, x = 'Score', y = 'Densidade',
-         color = NULL, fill = NULL)
-}
-
-# Densidade do MPI por regiões
-make_dens_mpi_reg <- function(ano_sel, titulo) {
-  mpi |>
-    filter(pobre_33 == 1, ano == ano_sel, !is.na(score)) |>
-    norm_peso(ano, regiao) |>
-    mutate(regiao = factor(dict$regiao[regiao], levels = dict$regiao)) |>
-    ggplot(aes(x = score, weight = w,
-               color = regiao, fill = regiao)) +
-    geom_density(alpha = 0.15, linewidth = 0.7, bw = 1/27) +
-    scale_color_manual(values = pal_regioes) +
-    scale_fill_manual(values  = pal_regioes) +
-    scale_x_continuous(limits = c(1/3, 1),
-                       labels = percent_format(accuracy = 1)) +
-    labs(title = titulo, x = 'Score', y = 'Densidade',
-         color = NULL, fill = NULL)
-}
-
-# ECDF ponderada em grade de n pontos
-wecdf_tbl <- function(df, x_col, w_col, group_cols, n = 500) {
-  df |>
-    group_by(across(all_of(group_cols))) |>
-    reframe(
-      # grade de probabilidades acumuladas
-      prob      = seq(0, 1, length.out = n),
-      # quantis correspondentes (interpolação linear sobre a ECDF ponderada)
-      score_val = {
-        xv  <- .data[[x_col]]
-        wv  <- .data[[w_col]]
-        ord <- order(xv)
-        xs  <- xv[ord]
-        wc  <- cumsum(wv[ord]) / sum(wv)
-        approx(wc, xs, xout = seq(0, 1, length.out = n), rule = 2)$y
-      }
-    )
-}
-
-# Dominância por Regiões
-make_dom_reg <- function(ano_sel, titulo) {
-  ecdf_reg <- wecdf_tbl(mpi, 'score', 'peso', c('ano', 'regiao')) |>
-    mutate(
-      ano    = factor(ano),
-      regiao = factor(dict$regiao[regiao], levels = dict$regiao)
-    )
-  
-  ecdf_reg |>
-    filter(ano == ano_sel) |>
-    ggplot(aes(x = score_val, y = prob, color = regiao)) +
-    geom_line(linewidth = 0.85) +
-    scale_color_manual(values = pal_regioes) +
-    scale_x_continuous(limits = c(0, 1),
-                       labels = percent_format(accuracy = 1)) +
-    scale_y_continuous(labels = percent_format(accuracy = 1)) +
-    labs(title = titulo, x = 'Score', y = 'F(score)', color = NULL)
-}
-
-# Dominância por Arranjo
-make_dom_arr <- function(ano_sel, titulo) {
-  ecdf_arr <- wecdf_tbl(mpi, 'score', 'peso', c('ano', 'arranjo')) |>
-    mutate(
-      ano     = factor(ano),
-      arranjo = factor(dict$arranjo2[arranjo],
-                       levels = unname(dict$arranjo2[c('NN', 'SN', 'SS', 'NS')]))
-    )
-  
-  ecdf_arr |>
-    filter(ano == ano_sel) |>
-    ggplot(aes(x = score_val, y = prob, color = arranjo)) +
-    geom_line(linewidth = 0.85) +
-    scale_color_brewer(palette = 'Set2') +
-    scale_x_continuous(limits = c(0, 1),
-                       labels = percent_format(accuracy = 1)) +
-    scale_y_continuous(labels = percent_format(accuracy = 1)) +
-    labs(title = titulo, x = 'Score', y = 'F(score)', color = NULL)
-}
-
-#Gini ponderado (sem dependência de pacote externo)
-gini_pond <- function(x, w) {
-  ord <- order(x)
-  x   <- x[ord]; w <- w[ord]
-  w   <- w / sum(w)
-  cw  <- cumsum(w)
-  2 * sum(w * x * (cw - w / 2)) / sum(w * x) - 1
-}
-
-# Paletas, tema e dimensões
-dim_nomes <- c(
-  d1 = 'Moradia',
-  d2 = 'Serviços Básicos',
-  d3 = 'Padrão de Vida',
-  d4 = 'Educação',
-  d5 = 'Trabalho e Proteção'
-)
-
-pal_anos <- c(
-  '1980' = '#2166AC', '1991' = '#4DAF4A',
-  '2000' = '#FF7F00', '2010' = '#E41A1C'
-)
-
-pal_regioes <- c(
-  'Norte'        = '#2166AC',
-  'Nordeste'     = '#FF7F00',
-  'Sudeste'      = '#7570B3',
-  'Sul'          = '#E7298A',
-  'Centro-Oeste' = '#4DAF4A'
-)
-
-pal_urbano <- c('Urbano' = '#1F78B4', 'Rural'  = '#33A02C')
-pal_sexo   <- c('Homem'  = '#1F78B4', 'Mulher' = '#E7298A')
-
-pal_arranjo <- c(
-  'Unipessoal'   = '#1B7837', 'Casal Sem'    = '#4393C3',
-  'Casal Com'    = '#D6604D', 'Monoparental' = '#8073AC'
-)
-
-theme_set(
-  theme_minimal(base_size = 11) +
-    theme(
-      legend.position  = 'bottom',
-      plot.title       = element_text(face = 'bold'),
-      plot.subtitle    = element_text(color = 'grey40', size = 9),
-      strip.text       = element_text(face = 'bold'),
-      legend.key.width = unit(1.2, 'cm')
-    )
-)
-
-
-# -- Etapa 1: Análise gráfica ---------------------------------------------------
-
-mpi <- mpi |>
-  dplyr::mutate( #Criando atributos que não estão nativamente no objeto
-    pobre_33 = fifelse(score > 0.33, 1, 0),
-    score_c  = fifelse(score > 0.33, score, 0),
-    arranjo  = fcase(
-      arranjo2 == 'NN', 1,
-      arranjo2 == 'SN', 2,
-      arranjo2 == 'SS', 3,
-      arranjo2 == 'NS', 4,
-      default = NA_real_
-    ),
-    grupo_sc = fcase(
-      score < 0.20, 1,
-      score < 0.33, 2,
-      score < 0.50, 3,
-      score < 1.01, 4,
-      default = NA_real_
-    ),
-    regiao   = as.integer(substr(uf,1,1))
-  )
-  
-## 1A: MPI e decomposição ----
-mpi_br <- mpi |>
-  dplyr::group_by(ano) |>
-  dplyr::summarise(
-    H   = weighted.mean(pobre_33, w = peso, na.rm = TRUE),
-    MPI = weighted.mean(score_c,  w = peso, na.rm = TRUE)
-  ) |>
-  dplyr::mutate(A = MPI / H)
-
-mpi_br_long <- mpi_br |>
-  dplyr::select(ano, H, A, MPI) |>
-  pivot_longer(-ano, names_to = 'indicador', values_to = 'valor') |>
-  dplyr::mutate(
-    indicador = factor(indicador,
-                       levels = c('H','A','MPI'),
-                       labels = c('H (Incidência)','A (Intensidade)','MPI = H × A'))
-  )
-
-p1_ham <- ggplot(mpi_br_long,
-                  aes(x = ano, y = valor,
-                      color = indicador, group = indicador)) +
-  geom_line(linewidth = 1.1) +
-  geom_point(size = 4) +
-  scale_color_manual(
-    values = c('H (Incidência)'  = '#E41A1C',
-               'A (Intensidade)' = '#377EB8',
-               'MPI = H × A'     = '#4DAF4A')
-  ) +
-  scale_y_continuous(limits = c(0, 1), labels = percent_format(accuracy = 1)) +
-  labs(
-    title    = 'Evolução de MPI e componentes, Brasil (1980-2010)',
-    subtitle = 'k = 1/3 | pesos amostrais aplicados',
-    x = NULL, y = NULL, color = NULL
-  )
-
-p1_ham
-
-
-## 1B: H e A por Região ----
-mpi_reg <- mpi |>
-  dplyr::group_by(regiao, ano) |>
-  dplyr::summarise(
-    H       = weighted.mean(pobre_33, w = peso, na.rm = TRUE),
-    MPI     = weighted.mean(score_c,  w = peso, na.rm = TRUE),
-    .groups = 'drop'
-  ) |>
-  dplyr::mutate(
-    A      = MPI / H,
-    regiao = factor(dict$regiao[regiao], levels = dict$regiao),
-    ano    = factor(as.character(ano),   levels = names(pal_anos))
-    
-  )
-
-p2_h <- ggplot(mpi_reg, aes(x = ano, y = H,
-                            color = regiao, group = regiao)) +
-  geom_line(linewidth = 0.9) +
-  geom_point(size = 3) +
-  scale_color_manual(values = pal_regioes) +
-  scale_y_continuous(labels = percent_format(accuracy = 1)) +
-  labs(title = 'Incidência (H) por Região',
-       x = NULL, y = NULL, color = NULL, fill = NULL)
-
-p2_a <- ggplot(mpi_reg, aes(x = ano, y = A,
-                            color = regiao, group = regiao)) +
-  geom_line(linewidth = 0.9) +
-  geom_point(size = 3) +
-  scale_color_manual(values = pal_regioes) +
-  scale_y_continuous(labels = percent_format(accuracy = 1)) +
-  labs(title = 'Intensidade (A) por Região',
-       x = NULL, y = NULL, color = NULL, fill = NULL)
-
-p2_ha_reg <- (p2_h / p2_a) +
-  plot_layout(guides = 'collect') &
-  theme(legend.position = 'bottom')
-
-p2_ha_reg
-
-
-## 1C: Mapas de MPI por UF ----
-
-# Fronteiras de 2010 para todos os anos (consistência visual).
-shp_br <- geobr::read_state(year = 2010, showProgress = FALSE)
-
-mpi_uf <- mpi |>
-  dplyr::group_by(uf, ano) |>
-  dplyr::summarise(MPI     = weighted.mean(score_c, w = peso, na.rm = TRUE),
-            .groups = 'drop') |>
-  dplyr::rename(code_state = uf)
-
-mpi_uf_geo <- shp_br |>
-  dplyr::left_join(mpi_uf, by = 'code_state')
-
-lim_mpi <- range(mpi_uf_geo$MPI, na.rm = TRUE)
-
-p3_mapas <- ggplot(mpi_uf_geo) +
-  geom_sf(aes(fill = MPI), color = 'white', linewidth = 0.15) +
-  scale_fill_gradientn(
-    colours  = RColorBrewer::brewer.pal(9, 'YlOrRd'),
-    values   = c(0, 0.04, 0.10, 0.20, 0.50, 0.80, 0.90, 0.96, 1),
-    limits   = lim_mpi,   # piso determinado pelos limites reais da base
-    na.value = 'grey85',
-    labels   = percent_format(accuracy = 1),
-    name     = 'MPI',
-    guide    = guide_colorbar(
-      barwidth = 10, barheight = 0.5,
-      title.position = 'top', title.hjust = 0.5
-    )
-  ) +
-  facet_wrap(~ano, ncol = 2) +
-  labs(
-    title    = 'MPI por Unidade da Federação',
-    subtitle = 'k = 1/3 | NA = estado não existia ou sem dado'
-  ) +
-  theme_void(base_size = 10) +
-  theme(
-    plot.title      = element_text(face = 'bold', size = 12),
-    plot.subtitle   = element_text(color = 'grey40', size = 8),
-    legend.position = 'bottom',
-    strip.text      = element_text(face = 'bold', size = 11)
-  )
-
-p3_mapas
-
-
-## 1D: Privação média por dimensão ----
-priv_dim <- bind_rows(
-  calc_dim(mpi, d1, dim_nomes['d1']),
-  calc_dim(mpi, d2, dim_nomes['d2']),
-  calc_dim(mpi, d3, dim_nomes['d3']),
-  calc_dim(mpi, d4, dim_nomes['d4']),
-  calc_dim(mpi, d5, dim_nomes['d5'])
-) |>
-  dplyr::mutate(dim = factor(dim, levels = unname(dim_nomes)))
-
-p4_priv <- ggplot(priv_dim,
-                  aes(x = ano, y = media, color = dim, group = dim)) +
-  geom_line(linewidth = 1) +
-  geom_point(size = 3) +
-  scale_color_brewer(palette = 'Set1') +
-  scale_y_continuous(labels = percent_format(accuracy = 1)) +
-  labs(
-    title    = 'Privação média por dimensão: Brasil (1980-2010)',
-    subtitle = 'Média ponderada do score dimensional (0 = sem privação, 1 = privação máxima)',
-    x = NULL, y = 'Score médio', color = NULL, fill = NULL
-  )
-
-p4_priv
-
-
-## 1E: Contribuição dimensional por Região e Ano ----
-contrib_reg <- bind_rows(
-  calc_contrib(mpi, d1, dim_nomes['d1']),
-  calc_contrib(mpi, d2, dim_nomes['d2']),
-  calc_contrib(mpi, d3, dim_nomes['d3']),
-  calc_contrib(mpi, d4, dim_nomes['d4']),
-  calc_contrib(mpi, d5, dim_nomes['d5'])
-) |>
-  dplyr::group_by(regiao, ano) |>
-  dplyr::mutate(contrib_pct = round(valor / sum(valor) * 100, 1)) |>
-  dplyr::ungroup()
-
-tab5_wide <- contrib_reg |>
-  dplyr::select(regiao, ano, dim, contrib_pct) |>
-  pivot_wider(names_from = dim, values_from = contrib_pct) |>
-  dplyr::arrange(ano, regiao)
-
-tab5_gt <- tab5_wide |>
-  dplyr::mutate(regiao = dict$regiao[regiao]) |>
-  gt(groupname_col = 'ano', rowname_col = 'regiao') |>
-  tab_header(
-    title    = 'Contribuição (%) de cada dimensão ao MPI',
-    subtitle = 'Por Região e Ano Censitário | k = 1/3'
-  ) |>
-  tab_stubhead(label = 'Região') |>
-  fmt_number(columns = where(is.numeric), decimals = 1) |>
-  tab_options(
-    row_group.font.weight    = 'bold',
-    column_labels.font.weight = 'bold'
-  )
-
-tab5_gt
-
-
-## 1F: Densidades do score contínuo ----
-
-# Score: todos os domicílios, por ano
-p6a_score_ano <- mpi |>
-  dplyr::filter(!is.na(score)) |>
-  norm_peso(ano) |>
-  dplyr::mutate(ano = factor(ano)) |>
-  ggplot(aes(x = score, weight = w,
-             color = ano, fill = ano)) +
-  geom_density(alpha = 0.15, linewidth = 0.9, bw = 1/27) +
-  scale_color_manual(values = pal_anos) +
-  scale_fill_manual(values  = pal_anos) +
-  scale_x_continuous(limits = c(0, 1),
-                     labels = percent_format(accuracy = 1)) +
-  labs(
-    title    = 'Distribuição do score contínuo de pobreza multidimensional, Brasil (1980-2010)',
-    subtitle = 'Densidade ponderada | todos os domicílios',
-    x = 'Score de privação', y = 'Densidade',
-    color = NULL, fill = NULL
-  )
-
-p6a_score_ano
-
-# Score: por região (malha 2×2)
-p6b_score_reg <- wrap_plots(
-  make_dens_score_reg('1980', '1980'),
-  make_dens_score_reg('1991', '1991'),
-  make_dens_score_reg('2000', '2000'),
-  make_dens_score_reg('2010', '2010'),
-  ncol = 2
-) +
-  plot_annotation(
-    title    = 'Distribuição do score de pobreza multidimensional por Região e Ano',
-    subtitle = 'Densidade ponderada | todos os domicílios',
-    theme    = theme(plot.title    = element_text(face = 'bold'),
-                     plot.subtitle = element_text(color = 'grey40', size = 9))
-  ) +
-  plot_layout(guides = 'collect') &
-  theme(legend.position = 'bottom')
-
-p6b_score_reg
-
-
-## 1G: Densidades do score entre os pobres ----
-
-# Score entre pobres, por ano
-p7a_mpi_ano <- mpi |>
-  dplyr::filter(pobre_33 == 1, !is.na(score)) |>
-  norm_peso(ano) |>
-  dplyr::mutate(ano = factor(ano)) |>
-  ggplot(aes(x = score, weight = w,
-             color = ano, fill = ano)) +
-  geom_density(alpha = 0.15, linewidth = 0.9, bw = 1/27) +
-  scale_color_manual(values = pal_anos) +
-  scale_fill_manual(values  = pal_anos) +
-  scale_x_continuous(limits = c(1/3, 1),
-                     labels = percent_format(accuracy = 1)) +
-  labs(
-    title    = 'Distribuição do score multidimensional entre pobres, Brasil (1980-2010)',
-    subtitle = 'Domicílios com score ≥ 1/3 (pobre_33 = 1) | densidade ponderada',
-    x = 'Score de privação', y = 'Densidade',
-    color = NULL, fill = NULL
-  )
-
-p7a_mpi_ano
-
-# Score entre pobres, por região (malha 2×2)
-p7b_mpi_reg <- wrap_plots(
-  make_dens_mpi_reg('1980', '1980'),
-  make_dens_mpi_reg('1991', '1991'),
-  make_dens_mpi_reg('2000', '2000'),
-  make_dens_mpi_reg('2010', '2010'),
-  ncol = 2
-) +
-  plot_annotation(
-    title    = 'Distribuição do score multidimensional entre pobres por Região e Ano',
-    subtitle = 'Domicílios com score ≥ 1/3 | densidade ponderada',
-    theme    = theme(plot.title    = element_text(face = 'bold'),
-                     plot.subtitle = element_text(color = 'grey40', size = 9))
-  ) +
-  plot_layout(guides = 'collect') &
-  theme(legend.position = 'bottom')
-
-p7b_mpi_reg
-
-
-## 1H: Distribuição do score por grupos: gráfico de barras ----
-grupos_ano <- mpi |>
-  dplyr::filter(!is.na(grupo_sc)) |>
-  norm_peso(ano) |>
-  dplyr::group_by(ano, grupo_sc) |>
-  dplyr::summarise(prop = sum(w), .groups = 'drop') |>
-  dplyr::mutate(
-    grupo_sc = factor(dict$grupo_sc[grupo_sc], levels = dict$grupo_sc),
-    ano      = factor(ano)
-  )
-
-p8_grupos <- ggplot(grupos_ano,
-                    aes(x = ano, y = prop,
-                        fill = grupo_sc, group = grupo_sc)) +
-  geom_col(position = position_dodge(0.78), width = 0.68) +
-  scale_fill_manual(
-    values = c(
-      'Não Pobre'  = '#1A9641',
-      'Vulnerável' = '#A6D96A',
-      'Pobre'      = '#FDAE61',
-      'Ext. Pobre' = '#D7191C'
-    )
-  ) +
-  scale_y_continuous(labels = percent_format(accuracy = 1)) +
-  labs(
-    title    = 'Distribuição do score por grupos, Brasil (1980-2010)',
-    subtitle = 'Proporção de domicílios em cada faixa',
-    x = NULL, y = 'Proporção de domicílios', fill = 'Faixa de score'
-  )
-
-p8_grupos
-
-
-## 1I: Dominância estocástica (ECDFs ponderadas) ----
-
-# Dominância por ano
-ecdf_anos <- wecdf_tbl(mpi, 'score', 'peso', 'ano') |>
-  dplyr::mutate(ano = factor(ano))
-
-p9a_dom_ano <- ggplot(ecdf_anos,
-                       aes(x = score_val, y = prob, color = ano)) +
-  geom_line(linewidth = 1) +
-  scale_color_manual(values = pal_anos) +
-  scale_x_continuous(limits = c(0, 1),
-                     labels = percent_format(accuracy = 1)) +
-  scale_y_continuous(labels = percent_format(accuracy = 1)) +
-  labs(
-    title    = 'Dominância estocástica por Ano, Brasil (1980-2010)',
-    subtitle = 'ECDF ponderada do score | curva mais alta = menos privação (1ª ordem)',
-    x = 'Score de privação', y = 'F(score)', color = NULL
-  )
-
-p9a_dom_ano
-
-# Dominância por região (malha 2×2)
-p9b_dom_reg <- wrap_plots(
-  make_dom_reg('1980', '1980'), make_dom_reg('1991', '1991'),
-  make_dom_reg('2000', '2000'), make_dom_reg('2010', '2010'),
-  ncol = 2
-) +
-  plot_annotation(
-    title    = 'Dominância estocástica por Região, Brasil (1980-2010)',
-    subtitle = 'ECDF ponderada | um painel por ano',
-    theme    = theme(plot.title    = element_text(face = 'bold'),
-                     plot.subtitle = element_text(color = 'grey40', size = 9))
-  ) +
-  plot_layout(guides = 'collect') &
-  theme(legend.position = 'bottom')
-
-p9b_dom_reg
-
-# Dominância por arranjo familiar (malha 2×2)
-p9c_dom_arr <- wrap_plots(
-  make_dom_arr('1980', '1980'), make_dom_arr('1991', '1991'),
-  make_dom_arr('2000', '2000'), make_dom_arr('2010', '2010'),
-  ncol = 2
-) +
-  plot_annotation(
-    title    = 'Dominância estocástica por Arranjo Familiar, Brasil (1980-2010)',
-    subtitle = 'ECDF ponderada | um painel por ano | categoria \'Outros\' excluída',
-    theme    = theme(plot.title    = element_text(face = 'bold'),
-                     plot.subtitle = element_text(color = 'grey40', size = 9))
-  ) +
-  plot_layout(guides = 'collect') &
-  theme(legend.position = 'bottom')
-
-p9c_dom_arr
-
-
-## 1J: H, A, MPI por atributos sociodemográficos ----
-
-# Localização (urbano / rural)
-mpi_urb <- mpi |>
-  dplyr::group_by(urbano, ano) |>
-  dplyr::summarise(
-    H   = weighted.mean(pobre_33, w = peso, na.rm = TRUE),
-    MPI = weighted.mean(score_c,  w = peso, na.rm = TRUE),
-    .groups = 'drop'
-  ) |>
-  dplyr::mutate(
-    A      = MPI / H,
-    urbano = factor(dict$urbano[urbano], levels = dict$urbano),
-    ano    = factor(ano)
-  )
-
-p_urb_h <- ggplot(mpi_urb, aes(x = ano, y = H,
-                               color = urbano, group = urbano)) +
-  geom_line(linewidth = 0.9) + geom_point(size = 3) +
-  scale_color_manual(values = pal_urbano) +
-  scale_y_continuous(labels = percent_format(accuracy = 1)) +
-  labs(title = 'Incidência (H)', x = NULL, y = NULL, color = NULL)
-
-p_urb_a <- ggplot(mpi_urb, aes(x = ano, y = A,
-                               color = urbano, group = urbano)) +
-  geom_line(linewidth = 0.9) + geom_point(size = 3) +
-  scale_color_manual(values = pal_urbano) +
-  scale_y_continuous(labels = percent_format(accuracy = 1)) +
-  labs(title = 'Intensidade (A)', x = NULL, y = NULL, color = NULL)
-
-p_urb_mpi <- ggplot(mpi_urb, aes(x = ano, y = MPI,
-                                 color = urbano, group = urbano)) +
-  geom_line(linewidth = 0.9) + geom_point(size = 3) +
-  scale_color_manual(values = pal_urbano) +
-  scale_y_continuous(labels = percent_format(accuracy = 1)) +
-  labs(title = 'MPI', x = NULL, y = NULL, color = NULL)
-
-p10a_urb <- (p_urb_h | p_urb_a) / p_urb_mpi +
-  plot_layout(guides = 'collect') +
-  plot_annotation(
-    title    = 'Evolução do MPI por situação de domicílio',
-    subtitle = 'k = 1/3 | pesos amostrais aplicados'
-  ) &
-  theme(legend.position = 'bottom')
-
-p10a_urb
-
-#Sexo do responsável
-mpi_sexo <- mpi |>
-  dplyr::group_by(sexo, ano) |>
-  dplyr::summarise(
-    H   = weighted.mean(pobre_33, w = peso, na.rm = TRUE),
-    MPI = weighted.mean(score_c,  w = peso, na.rm = TRUE),
-    .groups = 'drop'
-  ) |>
-  dplyr::mutate(
-    A    = MPI / H,
-    sexo = factor(dict$sexo[sexo], levels = dict$sexo),
-    ano  = factor(ano)
-  )
-
-p10b_sexo <- mpi_sexo |>
-  pivot_longer(c(H, A, MPI), names_to = 'indicador', values_to = 'valor') |>
-  dplyr::mutate(indicador = factor(indicador,
-                                   levels = c('H', 'A', 'MPI'),
-                                   labels = c('H (Incidência)', 'A (Intensidade)', 'MPI'))) |>
-  ggplot(aes(x = ano, y = valor, color = sexo, group = sexo)) +
-  geom_line(linewidth = 0.9) + geom_point(size = 3) +
-  scale_color_manual(values = pal_sexo) +
-  scale_y_continuous(labels = percent_format(accuracy = 1)) +
-  facet_wrap(~indicador, scales = 'free_y') +
-  labs(
-    title    = 'MPI por Sexo do Responsável',
-    subtitle = 'k = 1/3 | pesos amostrais aplicados',
-    x = NULL, y = NULL, color = NULL
-  )
-
-p10b_sexo
-
-#Raça-cor do responsável
-mpi_raca <- mpi |>
-  dplyr::filter(!is.na(raca)) |>
-  dplyr::group_by(raca, ano) |>
-  dplyr::summarise(
-    H   = weighted.mean(pobre_33, w = peso, na.rm = TRUE),
-    MPI = weighted.mean(score_c,  w = peso, na.rm = TRUE),
-    .groups = 'drop'
-  ) |>
-  dplyr::mutate(
-    A    = MPI / H,
-    raca = factor(dict$raca[raca], levels = dict$raca),
-    ano  = factor(ano)
-  )
-
-p10c_raca <- mpi_raca |>
-  pivot_longer(c(H, A, MPI), names_to = 'indicador', values_to = 'valor') |>
-  dplyr::mutate(indicador = factor(indicador,
-                                   levels = c('H', 'A', 'MPI'),
-                                   labels = c('H (Incidência)', 'A (Intensidade)', 'MPI'))) |>
-  ggplot(aes(x = ano, y = valor, color = raca, group = raca)) +
-  geom_line(linewidth = 0.9) + geom_point(size = 3) +
-  scale_color_brewer(palette = 'Set1') +
-  scale_y_continuous(labels = percent_format(accuracy = 1)) +
-  facet_wrap(~indicador, scales = 'free_y') +
-  labs(
-    title    = 'MPI por Raça/Cor',
-    subtitle = 'k = 1/3 | domicílios com raça NA excluídos',
-    x = NULL, y = NULL, color = NULL
-  )
-
-p10c_raca
-
-#Arranjo domiciliar
-mpi_arr <- mpi |>
-  dplyr::filter(!is.na(arranjo)) |>
-  dplyr::mutate(arranjo = dict$arranjo[arranjo]) |>
-  dplyr::group_by(arranjo, ano) |>
-  dplyr::summarise(
-    H   = weighted.mean(pobre_33, w = peso, na.rm = TRUE),
-    MPI = weighted.mean(score_c,  w = peso, na.rm = TRUE),
-    .groups = 'drop'
-  ) |>
-  dplyr::mutate(
-    A       = MPI / H,
-    arranjo = factor(arranjo, levels = c('Unipessoal','Casal Sem','Casal Com','Monoparental')),
-    ano     = factor(ano)
-  )
-
-p10d_arr <- mpi_arr |>
-  pivot_longer(c(H, A, MPI), names_to = 'indicador', values_to = 'valor') |>
-  dplyr::mutate(indicador = factor(indicador,
-                                   levels = c('H', 'A', 'MPI'),
-                                   labels = c('H (Incidência)', 'A (Intensidade)', 'MPI'))) |>
-  ggplot(aes(x = ano, y = valor, color = arranjo, group = arranjo)) +
-  geom_line(linewidth = 0.9) + geom_point(size = 3) +
-  scale_color_manual(values = pal_arranjo) +
-  scale_y_continuous(labels = percent_format(accuracy = 1)) +
-  facet_wrap(~indicador, scales = 'free_y') +
-  labs(
-    title    = 'MPI por Arranjo Domiciliar',
-    subtitle = 'k = 1/3 | pesos amostrais aplicados',
-    x = NULL, y = NULL, color = NULL
-  )
-
-p10d_arr
-
-
-## 1K: Interseccionalidade - MPI por arranjo e sexo do responsável ----
-mpi_intersec <- mpi |>
-  dplyr::filter(!is.na(arranjo2)) |>
-  dplyr::group_by(sexo, arranjo2, ano) |>
-  dplyr::summarise(
-    MPI = weighted.mean(score_c, w = peso, na.rm = TRUE),
-    .groups = 'drop'
-  ) |>
-  dplyr::mutate(
-    sexo     = factor(dict$sexo[sexo],         levels = dict$sexo),
-    arranjo2 = factor(dict$arranjo2[arranjo2], levels = dict$arranjo2),
-    ano      = factor(ano)
-  )
-
-lim_intersec <- range(mpi_intersec$MPI, na.rm = TRUE)
-mid_intersec <- mean(lim_intersec)
-
-p11_intersec <- ggplot(mpi_intersec,
-                       aes(x = ano, y = sexo, fill = MPI)) +
-  geom_tile(color = 'white', linewidth = 0.5) +
-  geom_text(aes(label = percent(MPI, accuracy = 0.1),
-                color = MPI > mid_intersec),
-            size = 3.2, fontface = 'bold') +
-  scale_fill_distiller(palette   = 'YlOrRd',
-                       direction = 1,
-                       limits    = lim_intersec,
-                       labels    = percent_format(accuracy = 1),
-                       name      = 'MPI') +
-  scale_color_manual(values = c('TRUE' = 'white', 'FALSE' = 'grey20'),
-                     guide  = 'none') +
-  facet_wrap(~arranjo2) +
-  labs(
-    title    = 'Interseccionalidade: MPI por Sexo do responsável e Arranjo Domiciliar',
-    subtitle = 'k = 1/3 | pesos amostrais aplicados',
-    x = NULL, y = NULL
-  )
-
-p11_intersec
-
-
-## 1L: Decomposição da variação do MPI (ΔH e ΔA) ----
-
-# ΔMPI = MPI_t − MPI_{t−1}; decomposto em:
-#   contribuição de H: ΔH × A_{t−1}          (efeito incidência)
-#   contribuição de A: H_t × ΔA              (efeito intensidade)
-#   resíduo:           ΔH × ΔA
-
-decomp_mpi <- mpi_br |>
-  dplyr::arrange(ano) |>
-  dplyr::mutate(ano = as.integer(as.character(ano))) |>
-  dplyr::mutate(
-    delta_MPI = MPI - dplyr::lag(MPI),
-    contrib_H = (H - dplyr::lag(H)) * dplyr::lag(A),
-    contrib_A = H * (A - dplyr::lag(A)),
-    residuo   = (H - dplyr::lag(H)) * (A - dplyr::lag(A)),
-    periodo   = if_else(!is.na(dplyr::lag(ano)),
-                        paste0(dplyr::lag(ano), '\u2013', ano), NA_character_)
-  ) |>
-  dplyr::filter(!is.na(periodo)) |>
-  dplyr::select(periodo, delta_MPI, contrib_H, contrib_A, residuo) |>
-  pivot_longer(-periodo,
-               names_to  = 'componente',
-               values_to = 'valor') |>
-  dplyr::mutate(componente = factor(componente,
-                                    levels = c('contrib_H', 'contrib_A', 'residuo', 'delta_MPI'),
-                                    labels = c('\u0394H \u00d7 A\u2080', 'H\u2081 \u00d7 \u0394A',
-                                               '\u0394H \u00d7 \u0394A', '\u0394MPI total')))
-
-p12_decomp <- ggplot(
-  decomp_mpi |> filter(componente != '\u0394MPI total'),
-  aes(x = periodo, y = valor, fill = componente)
-) +
-  geom_col(position = 'stack') +
-  geom_point(
-    data  = decomp_mpi |> filter(componente == '\u0394MPI total'),
-    aes(y = valor),
-    shape = 18, size = 5, color = 'black', inherit.aes = TRUE
-  ) +
-  scale_fill_manual(values = c(
-    '\u0394H \u00d7 A\u2080' = '#D6604D',
-    'H\u2081 \u00d7 \u0394A' = '#4393C3',
-    '\u0394H \u00d7 \u0394A' = '#878787'
-  )) +
-  scale_y_continuous(labels = percent_format(accuracy = 0.1)) +
-  labs(
-    title    = 'Decomposição da variação do MPI',
-    subtitle = 'Contribuição de \u0394H e \u0394A ao \u0394MPI entre períodos | losango = ΔMPI total',
-    x = NULL, y = 'Contribuição', fill = NULL
-  )
-
-p12_decomp
-
-
-## 1M: Perfil dimensional por grupo de score ----
-
-# Para cada grupo_sc: privação média por dimensão (d1–d5).
-perfil_dim <- mpi |>
-  dplyr::filter(!is.na(grupo_sc)) |>
-  dplyr::group_by(ano, grupo_sc) |>
-  dplyr::summarise(across(d1:d5,
-                          ~ weighted.mean(.x, w = peso, na.rm = TRUE)),
-                   .groups = 'drop') |>
-  dplyr::mutate(ano      = factor(ano),
-                grupo_sc = factor(dict$grupo_sc[grupo_sc],
-                                  levels = dict$grupo_sc)) |>
-  pivot_longer(d1:d5, names_to = 'dim', values_to = 'media') |>
-  dplyr::mutate(dim = factor(dim_nomes[dim], levels = unname(dim_nomes)))
-
-p13_perfil <- ggplot(perfil_dim,
-                     aes(x = dim, y = media, fill = grupo_sc)) +
-  geom_col(position = position_dodge(0.8), width = 0.72) +
-  scale_fill_manual(values = c(
-    'Não Pobre'  = '#1A9641',
-    'Vulnerável' = '#A6D96A',
-    'Pobre'      = '#FDAE61',
-    'Ext. Pobre' = '#D7191C'
-  )) +
-  scale_y_continuous(labels = percent_format(accuracy = 1)) +
-  facet_wrap(~ano) +
-  labs(
-    title    = 'Perfil dimensional por grupo de score, Brasil (1980-2010)',
-    subtitle = 'Privação média por dimensão dentro de cada grupo, por ano',
-    x = NULL, y = 'Privação média', fill = NULL
-  ) +
-  theme(axis.text.x = element_text(angle = 25, hjust = 1))
-
-p13_perfil
-
-
-## 1N: Gini e Lorenz do score (geral e entre pobres) ----
-
-# Índice de Gini
-mpi <- mpi |>
-  dplyr::mutate(pobre_50 = as.integer(score > 0.5))
-
-gini_geral <- mpi |>
-  dplyr::filter(!is.na(score)) |>
-  dplyr::group_by(ano) |>
-  dplyr::summarise(gini = gini_pond(score, peso), .groups = 'drop') |>
-  dplyr::mutate(grupo = 'Geral (todos)')
-
-gini_pobres <- mpi |>
-  dplyr::filter(pobre_33 == 1, !is.na(score)) |>
-  dplyr::group_by(ano) |>
-  dplyr::summarise(gini = gini_pond(score, peso), .groups = 'drop') |>
-  dplyr::mutate(grupo = 'Pobres (k > 1/3)')
-
-gini_so_pobres <- mpi |>
-  dplyr::filter(pobre_33 == 1, pobre_50 == 0, !is.na(score)) |>
-  dplyr::group_by(ano) |>
-  dplyr::summarise(gini = gini_pond(score, peso), .groups = 'drop') |>
-  dplyr::mutate(grupo = 'Só Pobres (1/3 < k \u2264 1/2)')
-
-gini_ext_pobres <- mpi |>
-  dplyr::filter(pobre_50 == 1, !is.na(score)) |>
-  dplyr::group_by(ano) |>
-  dplyr::summarise(gini = gini_pond(score, peso), .groups = 'drop') |>
-  dplyr::mutate(grupo = 'Ext. Pobres (k > 1/2)')
-
-gini_comb <- dplyr::bind_rows(gini_geral, gini_pobres, gini_so_pobres, gini_ext_pobres) |>
-  dplyr::mutate(grupo = factor(grupo,
-                               levels = c('Geral (todos)', 'Pobres (k > 1/3)',
-                                          'Só Pobres (1/3 < k \u2264 1/2)', 'Ext. Pobres (k > 1/2)')))
-
-p14a_gini <- ggplot(gini_comb,
-                    aes(x = factor(ano), y = gini, color = grupo, group = grupo)) +
-  geom_line(linewidth = 0.9) +
-  geom_point(size = 2.2) +
-  scale_color_manual(values = c(
-    'Geral (todos)'                    = 'grey40',
-    'Pobres (k > 1/3)'                 = '#FDAE61',
-    'Só Pobres (1/3 < k \u2264 1/2)'   = '#74ADD1',
-    'Ext. Pobres (k > 1/2)'            = '#D7191C'
-  )) +
-  labs(
-    title    = 'Gini do score, Brasil (1980-2010)',
-    subtitle = 'Desigualdade geral vs. desigualdade interna da pobreza, por subgrupo',
-    x = NULL, y = 'Índice de Gini', color = NULL
-  )
-
-p14a_gini
-
-
-# Curva de Lorenz: pobres
-lorenz_pobres <- mpi |>
-  filter(pobre_33 == 1, !is.na(score)) |>
-  group_by(ano) |>
-  arrange(score, .by_group = TRUE) |>
-  mutate(
-    w_norm = peso / sum(peso),
-    cumpop = cumsum(w_norm),
-    cumscr = cumsum(score * w_norm) / sum(score * w_norm)
-  ) |>
-  ungroup() |>
-  mutate(ano = factor(ano))
-
-p14b_lorenz <- ggplot(lorenz_pobres,
-                   aes(x = cumpop, y = cumscr, color = ano)) +
-  geom_line(linewidth = 0.9) +
-  geom_abline(slope = 1, intercept = 0,
-              linetype = 'dashed', color = 'grey50') +
-  scale_color_manual(values = pal_anos) +
-  scale_x_continuous(labels = percent_format(accuracy = 1)) +
-  scale_y_continuous(labels = percent_format(accuracy = 1)) +
-  labs(
-    title    = 'Curva de Lorenz do score: pobres',
-    subtitle = 'Desigualdade interna da intensidade de privação | k = 1/3',
-    x = 'Proporção acumulada de domicílios',
-    y = 'Proporção acumulada do score',
-    color = NULL
-  )
-
-p14b_lorenz
-
-
-# -- Etapa 2: Exportação de objetos ---------------------------------------------
-
-dir_out <- 'output/01_descriptive'
-dir.create(dir_out, recursive = TRUE, showWarnings = FALSE)
-
-## Gráficos
-fig_list <- list(
-  fig01_ham_brasil         = list(p = p1_ham,          w = 16,   h = 12),
-  fig02_ha_regiao          = list(p = p2_ha_reg,       w = 16,   h = 12),
-  fig03_mapas_uf           = list(p = p3_mapas,        w = 16,   h = 12),
-  fig04_priv_dim           = list(p = p4_priv,         w = 16,   h = 12),
-  fig05_dens_score_ano     = list(p = p6a_score_ano,   w = 16,   h = 12),
-  fig06_dens_score_reg     = list(p = p6b_score_reg,   w = 16,   h = 12),
-  fig07_dens_mpi_ano       = list(p = p7a_mpi_ano,     w = 16,   h = 12),
-  fig08_dens_mpi_reg       = list(p = p7b_mpi_reg,     w = 16,   h = 12),
-  fig09_grupos_score       = list(p = p8_grupos,       w = 16,   h = 12),
-  fig10_dom_ano            = list(p = p9a_dom_ano,     w = 16,   h = 12),
-  fig11_dom_regiao         = list(p = p9b_dom_reg,     w = 16,   h = 12),
-  fig12_dom_arranjo        = list(p = p9c_dom_arr,     w = 16,   h = 12),
-  fig13_mpi_urbano         = list(p = p10a_urb,        w = 16,   h = 12),
-  fig14_mpi_sexo           = list(p = p10b_sexo,       w = 16,   h = 12),
-  fig15_mpi_raca           = list(p = p10c_raca,       w = 16,   h = 12),
-  fig16_mpi_arranjo        = list(p = p10d_arr,        w = 16,   h = 12),
-  fig17_intersec           = list(p = p11_intersec,    w = 16,   h = 12),
-  fig18_decomp_delta_mpi   = list(p = p12_decomp,      w = 16,   h = 12),
-  fig19_perfil_dim         = list(p = p13_perfil,      w = 16,   h = 12),
-  fig20_gini_pobres        = list(p = p14a_gini,       w = 16,   h = 12),
-  fig21_lorenz_pobres      = list(p = p14b_lorenz,     w = 16,   h = 12)
-)
-
-walk2(names(fig_list), fig_list, function(nome, cfg) {
-  ggsave(
-    filename = file.path(dir_out, paste0(nome, '.png')),
-    plot     = cfg$p,
-    width    = cfg$w,
-    height   = cfg$h,
-    dpi      = 300
-  )
-  message('Salvo: ', nome)
-})
-
-## Tabela dimensional
-gtsave(tab5_gt, file.path(dir_out, 'tab01_contrib_dim.html'))
+message(length(FIGURAS), ' figuras em ', PASTA_FIGURAS)
