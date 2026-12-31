@@ -15,8 +15,13 @@ con <- conectar()
 for (ano in ANOS) calcular_indice(ano, con)
 base_rim(con)
 base_rm(con)
-gerar_resultados(con)      # tabelas de docs/dados, para as figuras e a página
-gerar_pagina()             # dados e mapas de docs/index.html
+if (TEM_2022) {
+  gerar_resultados(con)    # tabelas de docs/dados, para as figuras e a página
+  gerar_pagina()           # dados e mapas de docs/index.html
+} else {
+  # Sem 2022, as tabelas vão para outra pasta: as publicadas em docs, com 2022, ficam como estão
+  gerar_resultados(con, pasta = 'output/resultados')
+}
 amostra_modelos(con)
 print(medidas(con, sprintf("read_parquet([%s])", paste(sprintf("'%s'", arquivo_indice(ANOS)), collapse = ', '))))
 conferir_referencia(con)

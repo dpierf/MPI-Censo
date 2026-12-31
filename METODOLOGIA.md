@@ -107,7 +107,7 @@ Os scores acima usam as regras da versão anterior. O poço dentro ou fora da pr
 
 O corte de R$ 1.212 é o salário mínimo de 2022, piso da aposentadoria. Ele erra em alguns casos: conta como protegido quem recebe BPC ou aluguel desse valor, e deixa de fora quem divide uma pensão. Aplicada a 2010, a regra dá a mesma resposta da oficial em 97% dos domicílios.
 
-A queda não vem dessas lacunas. Com 2010 calculado do mesmo jeito (`tests/04_lacunas_2022.R`):
+A queda não vem dessas lacunas. Com 2010 calculado do mesmo jeito (`tests/03_lacunas_2022.R`):
 
 | | H (%) | A (%) | MPI |
 |---|---|---|---|
@@ -151,7 +151,7 @@ H (%) com k = 25%, conforme o número máximo de bens de quem é considerado pri
 | 3 bens | 71,0 | 70,1 | 55,1 | 35,8 |
 | 4 bens (todos privados) | 71,8 | 71,4 | 56,7 | 39,7 |
 
-O nível muda, mas a queda de 1980 a 2010 aparece com qualquer regra. Tabela completa em `output/00_revisao/sensibilidade_bens.csv`.
+O nível muda, mas a queda de 1980 a 2010 aparece com qualquer regra. Tabela completa em `output/00_revisao/sensibilidade_bens.csv`, gerada por `tests/02_sensibilidade_bens.R`.
 
 ---
 
@@ -176,7 +176,7 @@ O nível muda, mas a queda de 1980 a 2010 aparece com qualquer regra. Tabela com
 | **Lista de 2022** | 42,4 | 43,3 | 31,3 | 19,9 | 15,4 |
 | Território das leis | 41,3 | 42,4 | 30,4 | 19,3 | 15,0 |
 
-Resultados em `output/01_descriptive/mpi_rms.csv` e comparação dos recortes em `output/00_revisao/rms_recortes.csv`.
+Resultados em `docs/dados/medidas.csv` e comparação dos recortes em `output/00_revisao/rms_recortes.csv`.
 
 **Território em 1980.** Nas tabelas por UF e por região, vale o território atual. Os 53 municípios que hoje formam o Tocantins, criado em 1988, saem de Goiás e do Centro-Oeste e entram no Norte. Fernando de Noronha entra em Pernambuco.
 
@@ -217,16 +217,15 @@ A versão `sem_energia_e_bens` retira esses dois indicadores de todos os anos. S
 
 | Arquivo | O que comprova |
 |---|---|
-| `tests/01_equivalencia.R` | Com as regras antigas, o código novo repete a versão anterior, domicílio a domicílio |
-| `tests/02_efeito_das_mudancas.R` | Efeito de cada mudança, uma a uma, e sensibilidade dos bens |
-| `tests/03_regras.R` | Regras refeitas de forma independente em 2% dos domicílios; código desconhecido ou coluna ausente interrompe |
-| `tests/04_lacunas_2022.R` | 2010 calculado com as lacunas de 2022, para separar a queda real da mudança do questionário |
-| `tests/05_regioes_metropolitanas.R` | Composição das nove RMs, resultado refeito a partir dos municípios e sensibilidade ao recorte |
+| `tests/01_regras.R` | Regras refeitas de forma independente em 2% dos domicílios; código desconhecido ou coluna ausente interrompe |
+| `tests/02_sensibilidade_bens.R` | Efeito do número de bens exigido, de 1980 a 2010 |
+| `tests/03_lacunas_2022.R` | 2010 calculado com as lacunas de 2022, para separar a queda real da mudança do questionário |
+| `tests/04_regioes_metropolitanas.R` | Composição das nove RMs, resultado refeito a partir dos municípios e sensibilidade ao recorte |
+| `tests/05_territorio.R` | As tabelas de regiões, RMs e PNAD em `config` podem ser refeitas por `R/coleta/02_territorio.R` e saem iguais |
 | `tests/06_resultados.R` | Tabelas de `docs/dados` iguais aos índices, coerentes entre si e só com agregados |
-| `tests/07_pagina.R` | A página repete as tabelas, o mapa está completo e `docs` não traz dado por domicílio nem por município |
-| `tests/08_territorio.R` | As tabelas de regiões, RMs e PNAD em `config` podem ser refeitas por `R/coleta/02_territorio.R` e saem iguais |
+| `tests/07_pagina.R` | A página e o README repetem as tabelas, o mapa está completo e `docs` não traz dado por domicílio nem por município |
 
-O primeiro e o segundo vão até 2010 e dependem de `data/04_output/mpi.parquet`, gerado pelo script antigo, que não roda com a versão 1.0.0 dos dados e ficou só como registro.
+**Comparação com a versão anterior.** Na revisão de 30/12/2026, o cálculo novo foi rodado com as regras antigas e repetiu o índice anterior em todos os domicílios dos quatro censos. Depois, cada regra foi trocada, uma a uma. O efeito de cada troca está em `output/00_revisao/efeito_das_mudancas.csv`. Os testes que fizeram isso dependiam de arquivos da versão anterior e foram retirados; continuam no histórico do repositório.
 
 ---
 
@@ -255,6 +254,8 @@ Para reproduzir 2022:
 1. Peça os microdados na página de [acesso controlado do IBGE](https://microdados.ibge.gov.br/acesso/acesso-controlado) e baixe o arquivo em CSV.
 2. Ponha o zip, sem descompactar nem renomear, em `D:/Dados_Controlados/IBGE_Censo2022`. Para usar outra pasta, defina a variável de ambiente `MPI_CENSO_2022`.
 3. Rode `R/rodar_pipeline.R`.
+
+Quem já importou o arquivo com `censobr::import_microdata22()` pode deixar a pasta vazia: o código lê o que está no cache do pacote.
 
 Sem essa pasta, o projeto roda normalmente de 1980 a 2010.
 

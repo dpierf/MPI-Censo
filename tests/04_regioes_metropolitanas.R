@@ -5,7 +5,7 @@
 #   2. H, A e MPI refeitos em R, a partir dos totais de cada município, dão o mesmo resultado
 #   3. Compara a lista de 2022 com o território das leis e com a área inteira de 1980.
 #      Grava em output/00_revisao/rms_recortes.csv
-#   Rscript tests/05_regioes_metropolitanas.R
+#   Rscript tests/04_regioes_metropolitanas.R
 # ==============================================================================
 
 source('R/carregar.R', encoding = 'UTF-8')

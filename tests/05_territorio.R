@@ -1,7 +1,7 @@
 # ==============================================================================
 # Refaz as tabelas de R/coleta/02_territorio.R em uma pasta temporária e compara com as de
 # config. Usa a internet. Diferença na série da PNAD só avisa: pode haver uma edição nova.
-#   Rscript tests/08_territorio.R
+#   Rscript tests/05_territorio.R
 # ==============================================================================
 
 source('R/carregar.R', encoding = 'UTF-8')

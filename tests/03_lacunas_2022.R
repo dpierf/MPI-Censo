@@ -4,7 +4,7 @@
 # Refaz 2010 com as três lacunas de 2022: sem energia, sem bens e com a proteção medida pelo
 # valor somado dos benefícios (a partir de um salário mínimo da época). Testa também outras
 # leituras da proteção. Grava só totais do Brasil em output/00_revisao/lacunas_2022.csv.
-#   Rscript tests/04_lacunas_2022.R        exige os dados controlados de 2022
+#   Rscript tests/03_lacunas_2022.R        exige os dados controlados de 2022
 # ==============================================================================
 
 source('R/carregar.R', encoding = 'UTF-8')

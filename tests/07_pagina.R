@@ -3,7 +3,8 @@
 #
 #   1. docs/dados.js repete as tabelas de docs/dados
 #   2. O mapa tem as 510 regiões imediatas e as 27 UFs
-#   3. A página só chama arquivos que existem, e nada em docs traz dado por domicílio
+#   3. Os números e os links do README e da metodologia estão em dia
+#   4. A página só chama arquivos que existem, e nada em docs traz dado por domicílio
 #   Rscript tests/07_pagina.R
 # ==============================================================================
 
@@ -33,6 +34,17 @@ r <- ler('regioes_imediatas')
 v <- vapply(names(P$rim), function(g) { x <- r[rim == as.integer(g)]; p <- P$rim[[g]]; p[[1]] == x$nome[1] && p[[2]] == x$uf[1] && iguais(unlist(lapply(p[3:7], function(z) if (is.null(z)) NA else z)), x$H[match(P$anos, x$ano)], 6e-4) }, TRUE)
 testar(sprintf('regiões imediatas: %d', length(v)), length(v) == 510 && all(v))
 testar('mapa com as mesmas 510 regiões e 27 UFs', setequal(names(M$rim), names(P$rim)) && setequal(names(M$uf), names(P$uf)) && setequal(names(M$uf_leve), names(P$uf)) && all(nzchar(unlist(M[c('rim', 'uf', 'uf_leve')]))))
+
+leia  <- readLines('README.md', encoding = 'UTF-8', warn = FALSE)
+valores <- function(inicio) as.numeric(gsub(',', '.', gsub('%', '', trimws(strsplit(sub('^[|]', '', grep(inicio, leia, fixed = TRUE, value = TRUE)[1]), '|', fixed = TRUE)[[1]][-1]))))
+testar('tabela de resultados do README', identical(valores('| Domicílios pobres (H)'), round(100 * br$H, 1)) && identical(valores('| Intensidade (A)'), round(100 * br$A, 1)) && identical(valores('| Índice (MPI)'), round(br$MPI, 3)))
+citados <- function(arquivo) { t <- paste(readLines(arquivo, encoding = 'UTF-8', warn = FALSE), collapse = '\n')
+  links  <- regmatches(t, gregexpr('(?<=\\]\\()(?!http|#|mailto)[^)]+', t, perl = TRUE))[[1]]
+  codigo <- regmatches(t, gregexpr('(?<=`)(R|config|docs|tests|output/00_revisao)/[A-Za-z0-9_./-]+(?=`)', t, perl = TRUE))[[1]]
+  unique(c(links, codigo)) }
+faltam <- Filter(function(a) !file.exists(a), unique(c(citados('README.md'), citados('METODOLOGIA.md'))))
+testar(paste(c('arquivos citados no README e na metodologia existem', faltam), collapse = ' | '), length(faltam) == 0)
+testar('todos os testes aparecem no README', all(vapply(list.files('tests'), function(a) any(grepl(a, leia, fixed = TRUE)), TRUE)))
 
 pagina  <- paste(readLines('docs/index.html', encoding = 'UTF-8', warn = FALSE), collapse = '\n')
 locais  <- unique(regmatches(pagina, gregexpr('(?<=href="|src=")(?!http|#)[^"$]+', pagina, perl = TRUE))[[1]])

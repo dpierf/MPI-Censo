@@ -56,9 +56,6 @@ medias_rm <- function(con, anos = ANOS, recorte = 'lista_2022') {
 base_rm <- function(con, anos = ANOS) {
   x <- medias_rm(con, anos)
   arrow::write_parquet(x, file.path(PASTA_INDICE, 'mpi_rms.parquet'))
-  y <- x[c('rm', 'ano', 'H', 'A', 'MPI', 'n')]
-  y[c('H', 'A', 'MPI')] <- lapply(y[c('H', 'A', 'MPI')], round, 4)
-  utils::write.csv(y, 'output/01_descriptive/mpi_rms.csv', row.names = FALSE, fileEncoding = 'UTF-8')
   invisible(x)
 }
 

@@ -9,6 +9,10 @@ microdados_censo_amostra_2022*
 # Figuras: quem baixa o projeto as gera com R/figuras/graficos.R
 /output/figuras/
 
+# Tabelas de quem roda sem o Censo 2022, e figuras da versão anterior
+/output/resultados/
+/output/versao_anterior/
+
 # Modelos estimados
 /output/03_regressions/rds/
 

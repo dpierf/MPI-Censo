@@ -45,7 +45,16 @@
 }
 
 # 2022 não é baixado aqui: cada pessoa pede o seu arquivo ao IBGE e põe o zip em CSV, sem
-# descompactar, em PASTA_CONTROLADA. Daqui saem só as colunas do dicionário, para a mesma pasta
+# descompactar, em PASTA_CONTROLADA. Daqui saem só as colunas do dicionário, para a mesma pasta.
+# Não se usa censobr::import_microdata22(): ela descompacta tudo e guarda uma segunda cópia completa
+# dos dados controlados no cache do pacote. Mas quem já a rodou não precisa do zip: na falta dele,
+# o arquivo importado é aceito, e só lido
+.importado_2022 <- function() {
+  pasta <- censobr::get_censobr_cache_dir()
+  achar <- function(tabela) { x <- list.files(pasta, paste0('^2022_', tabela, '[.]controlado_.*[.]parquet$'), recursive = TRUE, full.names = TRUE); if (length(x)) normalizePath(x[which.max(file.mtime(x))], winslash = '/') else NA_character_ }
+  c(dom = achar('households'), pes = achar('population'))
+}
+
 .preparar_2022 <- function() {
   conferir_pasta_controlada()
   colunas  <- dicionario(2022)$colunas
@@ -55,22 +64,34 @@
   if (length(faltam) == 0) return(invisible(TRUE))
 
   zip <- list.files(PASTA_CONTROLADA, '^microdados_censo_amostra_2022_csv_.*[.]zip$', full.names = TRUE)
-  if (length(zip) != 1) stop('Deixe um (e só um) zip em CSV do Censo 2022 em ', PASTA_CONTROLADA, call. = FALSE)
-  dentro <- utils::unzip(zip, list = TRUE)$Name
+  if (length(zip) > 1) stop('Deixe só um zip em CSV do Censo 2022 em ', PASTA_CONTROLADA, call. = FALSE)
+  importado <- if (length(zip) == 0) .importado_2022()
+  if (length(zip) == 0 && anyNA(importado)) stop('Falta o Censo 2022: ponha o zip em CSV do IBGE em ', PASTA_CONTROLADA, ', ou importe-o com censobr::import_microdata22()', call. = FALSE)
+  dentro <- if (length(zip) == 1) utils::unzip(zip, list = TRUE)$Name
   partes <- file.path(PASTA_CONTROLADA, paste0('partes_', Sys.getpid())); dir.create(partes)
   con <- conectar(); on.exit({ desconectar(con); unlink(partes, recursive = TRUE) })
 
   for (tipo in faltam) {
-    arquivos <- grep(c(dom = '/Domicilios_', pes = '/Pessoas_')[[tipo]], dentro, value = TRUE)
-    if (length(arquivos) != 27) stop('O zip de 2022 não tem as 27 UFs em ', tipo, call. = FALSE)
-    message('Censo 2022: lendo ', zip, ' (', tipo, ')')
     v   <- colunas[[tipo]]
     id  <- if (tipo == 'dom') 'D0020::BIGINT * 100000000 + D0100::BIGINT' else 'P0020::BIGINT * 100000000 + P0100::BIGINT'
     lista <- paste(sprintf('%1$s::%2$s AS %1$s', v, ifelse(v == 'D0111', 'DOUBLE', ifelse(v %in% c('D0090', 'D0100', 'P0100', 'D0350'), 'BIGINT', 'INT'))), collapse = ', ')
+    so_particulares <- if (tipo == 'dom') 'WHERE D0130::INT IN (1, 5)' else ''   # particulares ocupados
+
+    if (length(zip) == 0) {
+      message('Censo 2022: lendo ', importado[[tipo]], ', importado pelo censobr')
+      ufs <- DBI::dbGetQuery(con, sprintf("SELECT count(DISTINCT %s::INT) n FROM '%s'", v[1], importado[[tipo]]))$n
+      if (ufs != 27) stop('O arquivo importado de 2022 não tem as 27 UFs em ', tipo, call. = FALSE)
+      DBI::dbExecute(con, sprintf("COPY (SELECT %s AS V0300, %s FROM '%s' %s) TO '%s' (FORMAT parquet, COMPRESSION zstd)", id, lista, importado[[tipo]], so_particulares, destinos[[tipo]]))
+      next
+    }
+
+    arquivos <- grep(c(dom = '/Domicilios_', pes = '/Pessoas_')[[tipo]], dentro, value = TRUE)
+    if (length(arquivos) != 27) stop('O zip de 2022 não tem as 27 UFs em ', tipo, call. = FALSE)
+    message('Censo 2022: lendo ', zip, ' (', tipo, ')')
     for (a in arquivos) {      # uma UF por vez, para ocupar pouco disco
       csv <- utils::unzip(zip, a, exdir = partes, junkpaths = TRUE)
       DBI::dbExecute(con, sprintf("COPY (SELECT %s AS V0300, %s FROM read_csv('%s', delim = ';', header = true, all_varchar = true, nullstr = '') %s) TO '%s/%s_%s.parquet' (FORMAT parquet)",
-        id, lista, csv, if (tipo == 'dom') 'WHERE D0130::INT IN (1, 5)' else '', partes, tipo, dirname(a)))   # particulares ocupados
+        id, lista, csv, so_particulares, partes, tipo, dirname(a)))
       unlink(csv)
     }
     DBI::dbExecute(con, sprintf("COPY (FROM read_parquet('%s/%s_*.parquet')) TO '%s' (FORMAT parquet, COMPRESSION zstd)", partes, tipo, destinos[[tipo]]))

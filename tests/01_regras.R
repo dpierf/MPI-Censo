@@ -7,7 +7,7 @@
 #      da versão 1.0.0 do censobr
 #      (2022 não passa por isso: o arquivo do IBGE é sempre convertido em número)
 #   3. Confere que coluna ausente e código desconhecido interrompem a execução
-#   Rscript tests/03_regras.R [ano]
+#   Rscript tests/01_regras.R [ano]
 # ==============================================================================
 
 source('R/carregar.R', encoding = 'UTF-8')

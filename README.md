@@ -1,109 +1,272 @@
-# MPI-LA Brasil: Censo Demográfico (1980-2010)
+# MPI-Censo: pobreza multidimensional no Brasil
 
-Pipeline reproduzível para cálculo, análise e visualização do **Índice de Pobreza Multidimensional para América Latina (MPI-LA)**, 
-adaptado para os microdados do Censo Demográfico Brasileiro (1980-2010), se baseando na metodologia de Santos et al. (2015).
+**[Resultados](https://dpierf.github.io/MPI-Censo/)** · **[Metodologia](METODOLOGIA.md)** · **[Como rodar](#como-rodar)** · **[Dados](#dados)** · **[Como citar](#como-citar)**
 
----
+Calcula a pobreza multidimensional nos domicílios brasileiros em 1980, 1991, 2000, 2010 e 2022, com os microdados da amostra dos Censos Demográficos, do IBGE. O índice é o **MPI-LA** (Santos *et al.*, 2015), adaptado para que os cinco Censos sejam comparáveis.
 
-## Funcionalidades
-
-- **Ingestão**: download e processamento dos microdados do Censo, a partir do pacote `censobr`
-- **Cálculo**: construção dos indicadores e do score MPI-LA a nível de domicílio
-- **Análise descritiva**: gráficos e tabelas de evolução, composição, decomposição, convergência, dominância e concentração
-- **Machine Learning**: aplicação de análise de componentes principais (PCA), random forest (RF) e clusterização fuzzy (C-Means)
-- **Modelagens Econométricas**: implementação de modelos de regressão logística, fracionária e quantílica
-- **Análises de Convergência**: estudos de convergência beta e sigma (absoluta e condicional)
-- **Econometria Espacial**: autocorrelação espacial (I de Moran, LISA), hotspots (Getis-Ord) e modelos SAR e SEM
-- **Análises Espaciais**: análises de redes migratórias, modelos gravitacionais para fluxos migratórios
+Enquanto a PNAD acompanha o país ano a ano, o Censo permite ver o território de perto: aqui, os resultados chegam às **510 regiões imediatas** e às nove metrópoles históricas. O projeto irmão, com a série anual, é o [MPI-PNAD](https://github.com/dpierf/MPI-PNAD).
 
 ---
 
-## Estrutura do repositório
+## Resultados
 
-```
-MPI-Censo/
-├── config/                      # Inflação mensal (IPCA) e tabela município x Região Imediata
-├── output/                      # Resultados gráficos esperados
-│   ├── 00_revisao/              # Efeito das mudanças e sensibilidade da regra de bens
-│   ├── 01_descriptive/          # Gráficos da versão anterior; os atuais saem de `R/figuras/graficos.R`
-│   ├── 02_ml/                   # Gráficos do código `05_modelagem1.R`
-│   ├── 03_regressions/          # Gráficos do código `06_modelagem2.R`
-│   ├── 04_decomposition/        # Gráficos do código `07_decomposicao.R`
-│   └── 05_spatial/              # Gráficos do código `08_espacial.R`
-├── R/
-│   ├── rodar_pipeline.R         # Roda tudo, do download às bases finais
-│   ├── carregar.R               # Carrega as funções
-│   ├── comum/comum.R            # Pesos, cortes, linha de renda e regras dos indicadores
-│   ├── comum/dicionario.R       # Variáveis e códigos de cada censo
-│   ├── coleta/01_censo.R        # Download dos microdados
-│   ├── coleta/02_territorio.R   # Regiões Imediatas, regiões metropolitanas e série do MPI-PNAD
-│   ├── processamento/02_indice.R  # Índice por domicílio
-│   ├── processamento/03_bases.R   # Base por Região Imediata e metropolitana e amostra para modelos
-│   ├── processamento/04_resultados.R  # Tabelas de resultados (docs/dados)
-│   ├── processamento/05_pagina.R  # Dados e mapas da página (docs)
-│   ├── figuras/graficos.R       # Figuras em PNG, a partir das tabelas de resultados
-│   └── 00 e 05 a 08             # Modelos da versão anterior do índice, a refazer
-├── tests/                       # Testes
-├── METODOLOGIA.md               # Regras, adaptações e pontos em aberto
-├── LICENSE
-└── README.md
-```
+**[dpierf.github.io/MPI-Censo](https://dpierf.github.io/MPI-Censo/)**: evolução, motivos da queda, faixas de pobreza, dimensões e indicadores, mapas por estado e por região imediata, metrópoles, urbano e rural, cor ou raça, sexo do responsável, arranjos, análise de sensibilidade, comparação com a PNAD e dados para baixar.
 
-Para calcular o índice, abra o R na pasta principal e rode `source('R/rodar_pipeline.R', encoding = 'UTF-8')`. As regras estão no [documento metodológico](METODOLOGIA.md).
+| | 1980 | 1991 | 2000 | 2010 | 2022 |
+|---|---|---|---|---|---|
+| Domicílios pobres (H) | 65,3% | 61,9% | 46,7% | 29,7% | 20,0% |
+| Intensidade (A) | 56,3% | 48,7% | 43,4% | 38,3% | 33,4% |
+| Índice (MPI) | 0,368 | 0,302 | 0,203 | 0,114 | 0,067 |
 
-> **Em revisão.** O índice já foi refeito. Os gráficos e modelos da pasta `output` (01 a 05) ainda são da versão anterior e serão atualizados.
+- **Quem é pobre:** o domicílio que soma 25% ou mais das privações.
+- **A queda não depende do corte:** de cada Censo para o seguinte, a pobreza caiu com qualquer mínimo de privações.
+- **2022 tem lacunas:** energia e bens não foram perguntados. Calculada do mesmo jeito, a pobreza de 2010 seria de 29,2%, e não de 29,7%: a queda não vem do questionário.
 
----
-
-## Dados necessários
-
-Os microdados do Censo não estão incluídos no repositório, devendo ser baixados por meio das funções disponíveis no pacote `censobr`.
-O download está em `R/coleta/01_censo.R` e só busca o que ainda falta.
-
-A pasta `output` contém os resultados gráficos que se espera obter a partir da execução do código no estado atual. Arquivos RDS não foram incluídos.
+As regras, as adaptações entre os Censos e as limitações estão em **[METODOLOGIA.md](METODOLOGIA.md)**. As tabelas completas, em CSV, estão em [docs/dados](docs/dados).
 
 ---
 
 ## Autoria
 
 **Pier Francesco De Maria**  
-[![Lattes](https://img.shields.io/badge/Lattes-CNPq-blue)](http://lattes.cnpq.br/8532403786219091)
+Doutor em Demografia (2018), pela Universidade Estadual de Campinas (Unicamp)
 
-[![ORCID](https://img.shields.io/badge/ORCID-0000--0003--1389--3082-green)](https://orcid.org/0000-0003-1389-3082)  
-
-[![Email](https://img.shields.io/badge/Email-dpierf%40gmail.com-red)](mailto:dpierf@gmail.com)
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Pier%20F.%20De%20Maria-blue?logo=linkedin)](https://www.linkedin.com/in/dpierf)
+[![Lattes](https://img.shields.io/badge/Lattes-CNPq-blue)](http://lattes.cnpq.br/8532403786219091)   [![ORCID](https://img.shields.io/badge/ORCID-0000--0003--1389--3082-green)](https://orcid.org/0000-0003-1389-3082)   [![Email](https://img.shields.io/badge/Email-dpierf%40gmail.com-red)](mailto:dpierf@gmail.com)   [![LinkedIn](https://img.shields.io/badge/LinkedIn-Pier%20F.%20De%20Maria-blue?logo=linkedin)](https://www.linkedin.com/in/dpierf)
 
 ---
 
-## Origem e referência teórica
+## Como rodar
 
-Estes códigos foram desenvolvidos no âmbito de pesquisa acadêmica em continuidade à dissertação de mestrado:
+Há três níveis, conforme o que você precisa. Abra o R sempre na pasta principal do projeto.
 
-> MARIA, Pier Francesco De. **Diferenciais sociodemográficos e espaciais da pobreza no Estado de São Paulo (1991-2015)**. 2018. Tese (Doutorado em Demografia) - Universidade Estadual de Campinas, Campinas, 2018.
+| Objetivo | O que é preciso | O que rodar |
+|---|---|---|
+| Só as figuras | Nada além do repositório | `R/figuras/graficos.R` |
+| O índice de 1980 a 2010 | Internet, para baixar os Censos | `R/rodar_pipeline.R` |
+| Tudo, com 2022 | O arquivo de acesso controlado do IBGE | `R/rodar_pipeline.R` |
 
-O desenvolvimento e a implementação do MPI-LA a nível Brasil seguiu, como referencial, o seguinte trabalho do Oxford Poverty and Human Development Initiative (OPHI):
+### 1. Pacotes
 
-> SANTOS, Maria Emma et al. **A multidimensional poverty index for Latin America**. Oxford: OPHI, 2015. (OPHI Working Paper, 79). Disponível em: https://ophi.org.uk/wp-content/uploads/OPHIWP079.pdf. Acesso em: 27 abr. 2026.
+```r
+# Para o índice, as tabelas e a página
+install.packages(c('arrow', 'censobr', 'data.table', 'DBI', 'dplyr', 'duckdb', 'jsonlite'))
+
+# Só para as figuras
+install.packages(c('data.table', 'ggplot2', 'jsonlite'))
+
+# Só para refazer as tabelas de território e os mapas da página
+install.packages(c('geobr', 'readxl', 'sf'))
+```
+
+O projeto foi validado com o R 4.6.2 e com as versões listadas em [config/pacotes.csv](config/pacotes.csv). Com outra versão, ele roda e avisa.
+
+### 2. Só as figuras
+
+```r
+source('R/figuras/graficos.R', encoding = 'UTF-8')
+```
+
+Gera 18 figuras e 4 anexos em `output/figuras`, a partir das tabelas que já vêm no repositório.
+
+### 3. O índice
+
+```r
+source('R/rodar_pipeline.R', encoding = 'UTF-8')
+```
+
+Na primeira vez, baixa cerca de 3 GB. O que já foi baixado não é baixado de novo. O cálculo foi testado no Windows, em um computador com 16 GB de memória.
+
+**Sem o Censo 2022**, o projeto calcula de 1980 a 2010 e grava as tabelas em `output/resultados`. As publicadas em `docs`, com 2022, não são alteradas.
+
+### 4. Com o Censo 2022
+
+A versão pública do Censo 2022 só identifica o estado e traz a idade em faixas. O índice usa a de **acesso controlado**, com município, área de ponderação e idade exata. O termo do IBGE proíbe repassar os arquivos e usá-los com fim comercial. Por isso, eles não estão aqui, e cada pessoa precisa pedir o seu.
+
+1. Peça os microdados da amostra na página de [acesso controlado do IBGE](https://microdados.ibge.gov.br/acesso/acesso-controlado) e baixe o arquivo em CSV.
+2. Ponha o zip, sem descompactar nem renomear, em `D:/Dados_Controlados/IBGE_Censo2022`. Para usar outra pasta, defina a variável de ambiente `MPI_CENSO_2022`.
+3. Rode o pipeline.
+
+**Já importou 2022 pelo `censobr`?** Se você rodou `censobr::import_microdata22()`, não precisa do zip de novo: crie a pasta do passo 2, vazia, e rode o pipeline. Ele encontra o arquivo no cache do pacote e só o lê.
+
+| | Zip na pasta (padrão) | Importado pelo `censobr` |
+|---|---|---|
+| O que é guardado | Só as variáveis usadas no índice | As quatro tabelas inteiras, no cache do pacote |
+| Espaço para importar | Uma UF por vez | Cerca de 10 GB, com tudo descompactado |
+| Quando preferir | Só para rodar este projeto | Para usar outras variáveis de 2022 em outros trabalhos |
+
+O projeto não importa pelo `censobr` por conta própria, para não criar uma segunda cópia completa dos dados controlados. Se você importar, essa cópia também está sujeita ao termo do IBGE.
+
+A pasta precisa ficar **fora do projeto e da nuvem**: o código recusa OneDrive, Google Drive, Dropbox e outros serviços. Tudo que tem uma linha por domicílio de 2022, inclusive o índice, fica só nela. Para o projeto, vão apenas resultados agregados.
 
 ---
 
-## Histórico de correções
+## Etapas do pipeline
+
+| Etapa | Função | O que faz |
+|---|---|---|
+| Coleta | `baixar_censo()` | Baixa os Censos de 1980 a 2010 pelo `censobr` e lê o zip de 2022, só com as variáveis usadas |
+| Índice | `calcular_indice()` | Calcula os 13 indicadores, o score e a pobreza, um domicílio por linha |
+| Bases | `base_rim()`, `base_rm()`, `amostra_modelos()` | Médias por região imediata e metropolitana e amostra para modelos |
+| Resultados | `gerar_resultados()` | Tabelas agregadas de `docs/dados` |
+| Página | `gerar_pagina()` | Dados e mapas da página |
+| Conferência | `conferir_referencia()` | Compara com o resultado esperado e avisa se algo mudou |
+
+Um código que não está no dicionário de um Censo **interrompe o cálculo**, em vez de virar privação sem ninguém perceber.
+
+### Para mudar alguma coisa
+
+| O que mudar | Onde |
+|---|---|
+| Pesos, cortes, linha de renda e regras dos indicadores | `R/comum/comum.R` |
+| Variáveis e códigos de cada Censo | `R/comum/dicionario.R` |
+| Faixas de pobreza e recortes das tabelas | `R/processamento/04_resultados.R` |
+| Regiões imediatas, metrópoles e série do MPI-PNAD | `R/coleta/02_territorio.R` |
+
+Depois de uma mudança proposital, rode `gravar_referencia(con)` e registre o motivo no histórico.
+
+---
+
+## Testes
+
+Cada arquivo roda sozinho, na pasta principal. Exemplo: `Rscript tests/01_regras.R 2010`.
+
+| Arquivo | O que confere | Precisa de |
+|---|---|---|
+| `01_regras.R` | Refaz os indicadores por outro caminho, em 2% dos domicílios de cada Censo | Censos |
+| `02_sensibilidade_bens.R` | Efeito do número de bens exigido | Índice |
+| `03_lacunas_2022.R` | 2010 calculado com as lacunas de 2022 | Índice e Censo 2022 |
+| `04_regioes_metropolitanas.R` | Composição e resultados das nove metrópoles | Índice |
+| `05_territorio.R` | Refaz as tabelas de território e compara | Internet |
+| `06_resultados.R` | Tabelas iguais ao índice, coerentes entre si e só com agregados | Índice |
+| `07_pagina.R` | Página e README iguais às tabelas; nenhum dado por domicílio em `docs` | Pacotes do pipeline |
+
+---
+
+## Dados
+
+| Dado | Fonte | Versão |
+|---|---|---|
+| Censos de 1980 a 2010 | IBGE, pelo pacote [censobr](https://github.com/ipeaGIT/censobr), do Ipea | 1.0.0, baixada em 30/12/2026 |
+| Censo 2022 | IBGE, acesso controlado | Arquivo recebido em 31/12/2026 |
+| Inflação (IPCA) | Banco Central, série 433 | `config/ipca.csv` |
+| Regiões imediatas e municípios | IBGE, pelo pacote `geobr` | Mapas de 1980 a 2020 |
+| Regiões metropolitanas | Leis Complementares [14/1973](https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp14.htm) e [20/1974](https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp20.htm); composição de 2022 | `config/municipio_rm.csv` |
+| Série da PNAD | [MPI-PNAD](https://dpierf.github.io/MPI-PNAD/) | Edição de 23/12/2026 |
+
+O endereço, o tamanho e o SHA-256 de cada arquivo de origem dos Censos estão em [config/dados.csv](config/dados.csv). O resultado esperado está em [config/referencia.csv](config/referencia.csv). Assim, se uma fonte mudar, a diferença aparece.
+
+---
+
+## Estrutura de pastas
+
+```
+MPI-Censo/
+├── R/
+│   ├── rodar_pipeline.R           # execução
+│   ├── carregar.R                 # carrega as funções e confere os pacotes
+│   ├── comum/                     # regras do índice, dicionário dos Censos, versões e referência
+│   ├── coleta/                    # 01 e 02: Censos e território
+│   ├── processamento/             # 02 a 05: índice, bases, tabelas e página
+│   ├── figuras/graficos.R         # figuras em PNG
+│   └── 00 e 05 a 08               # modelos da versão anterior, em revisão (ver abaixo)
+├── config/                        # inflação, território, versões e resultado de referência
+├── tests/                         # 01 a 07
+├── docs/                          # página de resultados e, em dados/, as tabelas em CSV
+├── output/00_revisao/             # análises de sensibilidade e efeito da revisão do índice
+├── METODOLOGIA.md
+└── data/, output/figuras/, output/resultados/   # criadas pelo código, fora do repositório
+```
+
+O repositório traz só código e resultados agregados.
+
+> **Modelos em revisão.** Os scripts `00_packages.R` e `05` a `08` (componentes principais, *random forest*, agrupamentos, regressões, convergência, decomposições e análise espacial) são da versão anterior do índice, com corte de 1/3 e sem 2022. Eles **não rodam** com as bases atuais e serão refeitos ou retirados.
+
+---
+
+## Histórico
+
+**31/12/2026: Censo 2022, território e página**
+
+- **Censo 2022 incluído**, com os microdados de acesso controlado. Energia e bens não são medidos, e a proteção social é aproximada.
+- **Nove regiões metropolitanas**, com a mesma composição em todos os anos. Em 1980, o território do Tocantins aparece separado do de Goiás.
+- **Novas faixas:** vulnerável (15% a menos de 25%), pobre (25% a menos de 50%) e extremamente pobre (50% ou mais).
+- **Página de resultados** e tabelas agregadas. As figuras passaram a ser geradas por quem roda o projeto.
+- **Erros corrigidos nas figuras:** a decomposição do MPI contava uma parte duas vezes; as curvas de dominância de 1991 incluíam domicílios sem renda informada; a escala de cores dos mapas era irregular.
+- **Versão anterior retirada:** scripts `01` a `04`, testes de comparação e figuras. Tudo continua no histórico do repositório.
 
 **30/12/2026: revisão do índice**
 
-- Cálculo reorganizado: um só conjunto de regras para todos os censos e um dicionário por ano. Com as regras antigas, o código novo repete a versão anterior em todos os domicílios.
+- Cálculo reorganizado: um só conjunto de regras para todos os Censos e um dicionário por ano. Com as regras antigas, o código novo repetiu a versão anterior em todos os domicílios.
 - **Erros corrigidos:** atraso escolar em 2010 (ensino médio regular não era reconhecido); escolaridade de idosos em 2010; proteção social em 2000 e 2010 (quem tinha carteira assinada, era militar ou servidor contava como não contribuinte) e em 1991 (quem não trabalhava ficava sem resposta); idade ignorada em 1980; enteados em 1991; renda por pessoa dividida também por empregados domésticos e pensionistas; peso da amostra dos modelos.
 - **Regras revistas:** corte oficial de 25%; escolaridade, atraso escolar, emprego, proteção social, bens, água, saneamento, taipa revestida, linha de renda e arranjo "Outros".
 - **Efeito em H** (k = 25%): de 74,4% para 65,3% em 1980; de 74,5% para 61,9% em 1991; de 61,6% para 46,7% em 2000; de 45,1% para 29,7% em 2010. O efeito de cada mudança está em [efeito_das_mudancas.csv](output/00_revisao/efeito_das_mudancas.csv).
 
 ---
 
-## Uso de inteligência artificial generativa
+## Como citar
 
-O desenvolvimento deste pacote contou com o auxílio extensivo de inteligência artificial generativa ao longo de todo o processo — incluindo arquitetura do pipeline, escrita e revisão de código, decisões metodológicas e documentação. A ferramenta utilizada foi:
+> MARIA, Pier Francesco De. **MPI-Censo**: pobreza multidimensional no Brasil. [S. l.]: GitHub, 2026. Disponível em: https://github.com/dpierf/MPI-Censo. Acesso em: dia mês ano.
 
-> ANTHROPIC. **Claude Sonnet 4.6**. San Francisco: Anthropic, 2025. Disponível em: https://claude.ai. Acesso em: 30 dez. 2026.
+Ao citar um número, informe também a data da edição, que aparece no fim da página.
 
-O uso de IA não substitui a responsabilidade intelectual do autor sobre as escolhas metodológicas, interpretações e resultados apresentados.
+O projeto dá continuidade à tese de doutorado do autor:
+
+> MARIA, Pier Francesco De. **Diferenciais sociodemográficos e espaciais da pobreza no Estado de São Paulo (1991-2015)**. 2018. Tese (Doutorado em Demografia) – Universidade Estadual de Campinas, Campinas, 2018.
+
+O índice segue:
+
+> SANTOS, Maria Emma; VILLATORO, Pablo; MANCERO, Xavier; GERSTENFELD, Pascual. **A multidimensional poverty index for Latin America**. Oxford: OPHI, 2015. (OPHI working paper, n. 79). Disponível em: https://www.ophi.org.uk/sites/default/files/2024-01/OPHIWP079_0.pdf. Acesso em: 23 dez. 2026.
+
+---
+
+## Uso de Inteligência Artificial Generativa (GenAI)
+
+Este projeto foi desenvolvido em colaboração extensiva com grandes modelos de linguagem (LLMs) da Anthropic. Ele atualiza e amplia, para todo o Brasil, uma tese de doutorado de 2018, feita sem essas ferramentas. Esta seção declara como elas foram usadas.
+
+### Normas seguidas
+
+| Norma | O que pede |
+|---|---|
+| [Portaria CNPq nº 3.004](https://ses.sp.bvs.br/wp-content/uploads/2026/11/U_PT-MCTI-CNPq-3004_161126.pdf), de 16/11/2026 | Declarar a ferramenta e a versão, a fase da pesquisa e a finalidade (art. 4º). O pesquisador responde por todo o conteúdo e pela validação final (art. 6º) |
+| [Portaria CNPq nº 2.664](https://ppgcs.ufba.br/sites/ppgcs.ufba.br/files/portaria_cnpq_no_2.664_de_6_de_marco_de_2026_-_portaria_cnpq_no_2.664_de_6_de_marco_de_2026_-_dou_-_imprensa_nacional.pdf), de 06/03/2026 | Declarar o uso em qualquer fase da pesquisa (art. 9º) |
+| [Portaria Capes nº 494](https://www.gov.br/capes/pt-br/assuntos/noticias/capes-publica-portaria-com-diretrizes-para-o-uso-da-inteligencia-artificial-na-pos-graduacao-e-em-pesquisas), de 10/12/2026 | Declarar, no próprio trabalho, os sistemas e a finalidade (art. 14). Manter supervisão humana e não substituir nem ocultar a participação intelectual do autor (arts. 29 e 30) |
+| [Deliberação CONSU-A-005/2026](https://www.pg.unicamp.br/norma/32327/0), da Unicamp | Declarar o uso de forma explícita, manter a autoria humana e verificar os resultados (art. 3º) |
+| Recomendações do ICMJE, do COPE e da WAME | Identificar a ferramenta, descrever o uso e não listar a IA como autora |
+
+O autor é usuário da Plataforma Lattes e, por isso, está entre os agentes a que se aplica a Política de Integridade do CNPq (Portaria nº 2.664, art. 4º, II). O projeto não é uma tese nem tem financiamento de agência; as demais normas são adotadas como referência.
+
+### Declaração de uso
+
+**Claude Sonnet 4.6** (até 30/06/2026)
+
+| Fase | Finalidade |
+|---|---|
+| Concepção | Arquitetura inicial do *pipeline* |
+| Coleta e tratamento | Primeiras versões dos códigos de *download* e tratamento dos Censos de 1980 a 2010 |
+| Análise | Primeiras versões do índice, dos gráficos, dos modelos e da análise espacial |
+| Redação | Documentação da primeira versão |
+
+**Claude Opus 5.6**, por meio do Claude Code (29/12/2026 a 31/12/2026)
+
+| Fase | Finalidade |
+|---|---|
+| Revisão | Comparação do código com a metodologia do MPI-LA, com a tese e com os dicionários do IBGE, e correção de erros |
+| Concepção | Medição de alternativas metodológicas, com decisão do autor |
+| Análise | Reescrita do cálculo, inclusão do Censo 2022, tabelas, figuras e testes automáticos |
+| Divulgação | Página de resultados e mapas |
+| Redação | *README* e metodologia |
+
+### Participação e responsabilidade do autor
+
+- **Escolhas metodológicas.** As decisões foram do autor: indicadores, regras de privação, cortes, linha de renda, tratamento das lacunas de 2022, faixas de pobreza, regiões e arranjos. Parte das alternativas foi proposta e medida pelos modelos de linguagem, e só foi implementada com a aprovação do autor.
+- **Validação.** O cálculo de cada Censo é refeito por um caminho independente em 2% dos domicílios, e as tabelas e a página são conferidas com o índice por testes automáticos. A trajetória nacional e a diferença entre domicílios com responsável homem e mulher foram comparadas com as do MPI-PNAD.
+- **Dados.** Os resultados usam microdados do IBGE. Nenhum resultado usa dados gerados ou simulados por IA. Os arquivos controlados de 2022 foram processados no computador do autor: o modelo de linguagem escreveu e executou o código, e recebeu de volta só contagens e resultados agregados.
+- **Referências.** O autor responde por todas as citações.
+
+O autor mantém responsabilidade integral pela exatidão, integridade e originalidade deste trabalho, incluindo código, resultados e interpretações. As ferramentas de IA não são autoras.
+
+---
+
+## Licença
+
+**GPL-3.0 © Pier Francesco De Maria.** Você pode usar, copiar e modificar o código, desde que atribua o trabalho ao autor, mantenha a mesma licença nas versões que distribuir e disponibilize o código-fonte delas. O texto completo está em [LICENSE](LICENSE).
