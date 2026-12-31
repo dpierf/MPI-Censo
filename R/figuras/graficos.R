@@ -216,7 +216,30 @@ figura('anexo_d_gini', ggplot(g, aes(ano, gini, colour = grupo)) + geom_line(lin
          'O índice de todos os domicílios sobe porque mais deles têm poucas ou nenhuma privação, e não porque a pobreza aumentou.'))
 
 
-# 7. GRAVAÇÃO ------------------------------------------------------------------
+# 7. MODELOS -------------------------------------------------------------------
+
+e <- ler('modelos_efeitos')[modelo == 'Ser pobre' & categoria != 'Amarela']
+e[, `:=`(painel = paste0(variavel, ' (referência: ', referencia, ')'), categoria = factor(categoria, unique(categoria)))]
+e[, painel := factor(painel, unique(painel))]
+rotulos <- e[ano == max(ano)]
+figura('19_modelo_quem_e_mais_pobre', ggplot(e, aes(ano, efeito, group = categoria)) + geom_hline(yintercept = 0, colour = 'grey50', linewidth = .4) +
+  geom_ribbon(aes(ymin = ic_inferior, ymax = ic_superior), fill = CORES[1], alpha = .13) + geom_line(colour = CORES[1], linewidth = .8) + geom_point(colour = CORES[1], size = 1.8) +
+  geom_text(data = rotulos, aes(label = decimal(0)(100 * efeito)), hjust = -.6, size = 3.2) + facet_wrap(~painel + categoria, ncol = 4, labeller = function(x) list(paste0(x$categoria, '\n', sub(' [(].*', '', x$painel)))) +
+  eixo_anos(expand = expansion(add = c(1, 7))) + scale_y_continuous(labels = function(x) decimal(0)(100 * x)) +
+  theme(axis.text.x = element_text(angle = 45, hjust = 1)) +
+  textos('Quem é mais pobre, com as demais características iguais', 'Diferença na % de domicílios pobres em relação à referência, em pontos percentuais',
+         'Referências: Sudeste, urbano, homem, branca e casal sem filhos. Faixa: intervalo de 95%. A renda não entra, porque faz parte do índice.'), 11, 10)
+
+o <- melt(ler('modelos_diferencas'), id.vars = c('ano', 'comparacao', 'diferenca'), measure.vars = c('composicao', 'nao_explicado'))
+o[, `:=`(comparacao = factor(comparacao, unique(comparacao)), variable = factor(variable, c('nao_explicado', 'composicao'), c('Entre domicílios parecidos', 'Características diferentes')))]
+figura('20_diferencas_entre_grupos', ggplot(o, aes(factor(ano), 100 * value, fill = variable)) + geom_col(width = .7, colour = 'white') + geom_hline(yintercept = 0, colour = 'grey50', linewidth = .4) +
+  geom_point(data = unique(o[, .(ano, comparacao, diferenca)]), aes(factor(ano), 100 * diferenca), inherit.aes = FALSE, size = 2.4) + facet_wrap(~comparacao, scales = 'free_y') +
+  scale_fill_manual(values = cores(c('Entre domicílios parecidos', 'Características diferentes'))) + scale_y_continuous(labels = decimal(0)) +
+  textos('De onde vem a diferença entre os grupos', 'Diferença na parte das privações, em pontos. Ponto preto: diferença total',
+         'Características: região, situação, sexo do responsável, cor e arranjo, menos a que define os grupos (Oaxaca-Blinder).'), 10, 7)
+
+
+# 8. GRAVAÇÃO ------------------------------------------------------------------
 
 for (n in names(FIGURAS)) {
   i <- FIGURAS[[n]]

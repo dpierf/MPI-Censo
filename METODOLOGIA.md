@@ -207,9 +207,22 @@ A tese usava os limites 20%, 33% e 50%, com corte de 1/3. Como o score anda em p
 
 A página (`docs/index.html`) lê dois arquivos gerados por `R/processamento/05_pagina.R`: `docs/dados.js`, com essas mesmas tabelas, e `docs/mapas.js`, com os contornos simplificados das regiões imediatas e das UFs. A comparação com a PNAD usa a série publicada do MPI-PNAD, na edição de 23/12/2026 (`config/mpi_pnad.csv`).
 
-As figuras em PNG saem das mesmas tabelas: `R/figuras/graficos.R` grava 18 figuras e 4 anexos em `output/figuras`, sem precisar dos microdados. As curvas de privação acumulada mostram que a pobreza caiu de cada Censo para o seguinte **em qualquer corte**, e não só no de 25%.
+As figuras em PNG saem das mesmas tabelas: `R/figuras/graficos.R` grava 20 figuras e 4 anexos em `output/figuras`, sem precisar dos microdados. As curvas de privação acumulada mostram que a pobreza caiu de cada Censo para o seguinte **em qualquer corte**, e não só no de 25%.
 
 A versão `sem_energia_e_bens` retira esses dois indicadores de todos os anos. Serve para comparar com 2022, que não os mede.
+
+### Modelos
+
+`R/modelagem/01_regressoes.R` responde a duas perguntas, em cada Censo. As tabelas estão em `docs/dados/modelos_efeitos.csv` e `modelos_diferencas.csv`.
+
+**Quem é mais pobre, com as demais características iguais?** Uma regressão logística (ser pobre) e uma fracionária (parte das privações) usam região, situação, sexo e cor do responsável e arranjo. O resultado é o efeito médio: quanto mudaria a % de domicílios pobres se todos passassem da referência para a categoria, com o resto como é. As referências são Sudeste, urbano, homem, branca e casal sem filhos.
+
+**De onde vem a diferença entre dois grupos?** A decomposição de Oaxaca-Blinder separa a diferença em duas partes: a das características (os grupos vivem em regiões ou arranjos diferentes, por exemplo) e a que permanece entre domicílios parecidos. A segunda parte não mede, sozinha, discriminação: ela reúne tudo o que não foi observado.
+
+- **A renda não entra.** Ela faz parte do índice e pesa mais que qualquer outro indicador. Em 2022, eram pobres 81% dos domicílios abaixo da linha e 3% dos demais. Com a renda no modelo, a desvantagem que passa por ela sumiria: famílias monoparentais apareceriam como *menos* pobres.
+- **O Censo inteiro é usado**, e não a amostra. Como todas as variáveis são categorias, somar os domicílios de cada combinação dá os mesmos coeficientes e erros-padrão.
+- **Os erros-padrão** são agrupados por região imediata. Domicílios com cor não declarada ficam de fora (até 0,5%).
+- **A idade do responsável** não entra. Incluí-la, em faixas de dez anos, mudaria os efeitos de 2022 em até 2,3 pontos (casal com filhos passaria de 10,2 para 7,9), sem inverter nenhuma conclusão.
 
 ---
 
@@ -224,6 +237,7 @@ A versão `sem_energia_e_bens` retira esses dois indicadores de todos os anos. S
 | `tests/05_territorio.R` | As tabelas de regiões, RMs e PNAD em `config` podem ser refeitas por `R/coleta/02_territorio.R` e saem iguais |
 | `tests/06_resultados.R` | Tabelas de `docs/dados` iguais aos índices, coerentes entre si e só com agregados |
 | `tests/07_pagina.R` | A página e o README repetem as tabelas, o mapa está completo e `docs` não traz dado por domicílio nem por município |
+| `tests/08_modelos.R` | Regressões e decomposição iguais às calculadas domicílio a domicílio e por outro caminho |
 
 **Comparação com a versão anterior.** Na revisão de 30/12/2026, o cálculo novo foi rodado com as regras antigas e repetiu o índice anterior em todos os domicílios dos quatro censos. Depois, cada regra foi trocada, uma a uma. O efeito de cada troca está em `output/00_revisao/efeito_das_mudancas.csv`. Os testes que fizeram isso dependiam de arquivos da versão anterior e foram retirados; continuam no histórico do repositório.
 
