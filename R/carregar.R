@@ -6,7 +6,7 @@ if (length(.faltam) > 0) stop('Instale antes: ', paste(.faltam, collapse = ', ')
 suppressPackageStartupMessages(library(data.table))
 
 for (.arquivo in c('R/comum/comum.R', 'R/comum/dicionario.R', 'R/comum/registro.R', 'R/coleta/01_censo.R',
-                   'R/processamento/02_indice.R', 'R/processamento/03_bases.R')) {
+                   'R/processamento/02_indice.R', 'R/processamento/03_bases.R', 'R/processamento/04_resultados.R')) {
   source(.arquivo, encoding = 'UTF-8')
 }
 rm(.faltam, .arquivo)

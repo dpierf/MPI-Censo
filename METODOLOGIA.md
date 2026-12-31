@@ -177,6 +177,35 @@ O nível muda, mas a queda de 1980 a 2010 aparece com qualquer regra. Tabela com
 
 Resultados em `output/01_descriptive/mpi_rms.csv` e comparação dos recortes em `output/00_revisao/rms_recortes.csv`.
 
+**Território em 1980.** Nas tabelas por UF e por região, vale o território atual. Os 53 municípios que hoje formam o Tocantins, criado em 1988, saem de Goiás e do Centro-Oeste e entram no Norte. Fernando de Noronha entra em Pernambuco.
+
+### Faixas de pobreza
+
+| Faixa | Score |
+|---|---|
+| Não pobre | Menos de 15% |
+| Vulnerável | De 15% a menos de 25% |
+| Pobre | De 25% a menos de 50% |
+| Extremamente pobre | 50% ou mais |
+
+A tese usava os limites 20%, 33% e 50%, com corte de 1/3. Como o score anda em passos de 1/27, entre 20% e 25% só cabe um valor. Com o limite em 15%, cabem dois. Em 2022, 20% dos domicílios entre 15% e 20% estavam abaixo da linha de renda, contra 0,6% dos que têm menos de 15%. As faixas da tese continuam em `faixas.csv`, como sensibilidade.
+
+### Tabelas de resultados
+
+`docs/dados` guarda os resultados que alimentam as figuras e a página do projeto. São só agregados, inclusive os de 2022, e nenhum grupo tem menos de 100 domicílios na amostra.
+
+| Arquivo | Conteúdo |
+|---|---|
+| `medidas.csv` | H, A e MPI do Brasil, regiões, UFs, nove RMs, situação, sexo, cor e arranjo |
+| `dimensoes.csv`, `indicadores.csv` | Privação média e contribuição ao MPI |
+| `score.csv` | Distribuição do score |
+| `faixas.csv` | Tamanho e perfil de cada faixa |
+| `cortes.csv` | Sensibilidade ao corte k |
+| `decomposicao.csv` | Variação do MPI entre censos, dividida nos efeitos de H e de A (Shapley) |
+| `regioes_imediatas.csv` | H, A e MPI das 510 regiões imediatas |
+
+A versão `sem_energia_e_bens` retira esses dois indicadores de todos os anos. Serve para comparar com 2022, que não os mede.
+
 ---
 
 ## 8. Testes
@@ -188,6 +217,7 @@ Resultados em `output/01_descriptive/mpi_rms.csv` e comparação dos recortes em
 | `tests/03_regras.R` | Regras refeitas de forma independente em 2% dos domicílios; código desconhecido ou coluna ausente interrompe |
 | `tests/04_lacunas_2022.R` | 2010 calculado com as lacunas de 2022, para separar a queda real da mudança do questionário |
 | `tests/05_regioes_metropolitanas.R` | Composição das nove RMs, resultado refeito a partir dos municípios e sensibilidade ao recorte |
+| `tests/06_resultados.R` | Tabelas de `docs/dados` iguais aos índices, coerentes entre si e só com agregados |
 
 O primeiro e o segundo vão até 2010 e dependem de `data/04_output/mpi.parquet`, gerado pelo script antigo, que não roda com a versão 1.0.0 dos dados e ficou só como registro.
 
