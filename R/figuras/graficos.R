@@ -239,7 +239,58 @@ figura('20_diferencas_entre_grupos', ggplot(o, aes(factor(ano), 100 * value, fil
          'Características: região, situação, sexo do responsável, cor e arranjo, menos a que define os grupos (Oaxaca-Blinder).'), 10, 7)
 
 
-# 8. GRAVAÇÃO ------------------------------------------------------------------
+# 8. REGIÕES NO TEMPO E NO ESPAÇO ----------------------------------------------
+
+# Queda do MPI por dimensão. De 2010 a 2022, os dois lados sem energia e bens
+q <- ler('dimensoes')[recorte == 'brasil'][order(ano)]
+q <- rbind(q[versao == 'oficial' & ano <= 2010], q[versao == 'sem_energia_e_bens' & ano >= 2010])
+q[, `:=`(queda = 100 * (shift(contribuicao) - contribuicao), periodo = paste0(shift(ano), '–', ano)), by = .(versao, dimensao)]
+q <- q[!is.na(queda)][, dimensao := factor(dimensao, rev(DIMENSOES))]
+figura('21_queda_por_dimensao', ggplot(q, aes(periodo, queda, fill = dimensao)) + geom_col(width = .65, colour = 'white') +
+  geom_text(aes(label = fifelse(abs(queda) > .35, decimal(1)(queda), '')), position = position_stack(vjust = .5), size = 3.4, colour = 'grey10') +
+  scale_fill_manual(values = cores(DIMENSOES), breaks = DIMENSOES) + scale_y_continuous(labels = decimal(0), breaks = seq(0, 10, 2), expand = expansion(mult = c(.02, .05))) + geom_hline(yintercept = 0, colour = 'grey50', linewidth = .4) +
+  textos('O que mais contribuiu para a queda do MPI', 'Queda do MPI × 100 em cada dimensão, em pontos', 'De 2010 a 2022, sem energia e bens nos dois anos.'))
+
+k <- ler('convergencia')[, `:=`(periodo = factor(gsub('-', '–', periodo), unique(gsub('-', '–', periodo))), modelo = factor(modelo, unique(modelo)))]
+figura('22_convergencia', ggplot(k, aes(periodo, beta, colour = modelo)) + geom_hline(yintercept = 0, colour = 'grey50', linewidth = .4) +
+  geom_pointrange(aes(ymin = ic_inferior, ymax = ic_superior), position = position_dodge(.5), linewidth = .8, size = .5) + scale_colour_manual(values = cores(levels(k$modelo))) + scale_y_continuous(labels = decimal(0)) +
+  textos('As regiões mais pobres se aproximam das demais?', 'Abaixo de zero: aproximação relativa. Acima: afastamento. Barras: intervalo de 95%',
+         'Variação anual do MPI (%) para cada 1% a mais de MPI no início do período, × 100. MPI sem energia e bens em todos os anos.'), 9.5, 6)
+
+NOMES_GRUPOS <- c('1. Pobreza generalizada e moradia precária', '2. Pobreza generalizada', '3. Pobreza alta', '4. Pobreza intermediária', '5. Pobreza baixa')
+COR_GRUPOS <- c('#7a1f5c', AZUIS[c(5, 4, 2)], '#cfe2fa')
+z <- ler('grupos_regioes')[, .(id = as.character(rim), ano, valor = factor(NOMES_GRUPOS[grupo], NOMES_GRUPOS))]
+rims <- contornos(mapas$rim)[, ordem := .I]
+juntar <- function(v) merge(rims, v[CJ(id = unique(rims$id), ano = ANOS), on = .(id, ano)], by = 'id', allow.cartesian = TRUE)[order(ano, ordem)]
+em_mapa <- list(geom_polygon(data = ufs, aes(x, y, group = id, subgroup = anel), inherit.aes = FALSE, fill = NA, colour = 'white', linewidth = .35), facet_wrap(~ano, ncol = 3), coord_equal(),
+                theme(axis.text = element_blank(), panel.grid = element_blank()))
+z <- juntar(z)[, valor := factor(fifelse(is.na(valor), 'sem dado', as.character(valor)), c(NOMES_GRUPOS, 'sem dado'))]
+figura('23_grupos_de_regioes', ggplot(z, aes(x, y, group = id, subgroup = anel, fill = valor)) + geom_polygon(colour = 'white', linewidth = .08) + em_mapa +
+  scale_fill_manual(values = cores(c(NOMES_GRUPOS, 'sem dado'), c(COR_GRUPOS, '#dedede'))) + guides(fill = guide_legend(nrow = 2)) +
+  textos('Cinco tipos de região', 'Regiões imediatas com privações parecidas. Os tipos são os mesmos em todos os anos', 'Agrupamento (k-means) por 11 indicadores, com os cinco Censos juntos. MPI sem energia e bens.'), 11, 8.8)
+
+z <- ler('grupos_perfil')[, `:=`(tipo = factor(sub('[.] ', '.\n', NOMES_GRUPOS)[grupo], sub('[.] ', '.\n', NOMES_GRUPOS)), indicador = factor(indicador, rev(unique(indicador))))]
+figura('24_perfil_dos_grupos', ggplot(z, aes(tipo, indicador, fill = privados)) + geom_tile(colour = 'white', linewidth = .8) + geom_text(aes(label = pct()(privados), colour = privados > .45), size = 3.4) +
+  scale_fill_gradient(low = '#eaf3fd', high = AZUIS[5], guide = 'none') + scale_colour_manual(values = c('FALSE' = 'grey10', 'TRUE' = 'white'), guide = 'none') + scale_x_discrete(position = 'top', labels = function(x) gsub(' e ', ' e\n', x)) + theme(panel.grid = element_blank()) +
+  textos('O que distingue cada tipo de região', '% dos domicílios com privação em cada indicador, com os cinco Censos juntos'), 9.5, 6.5)
+
+# Degradê: quanto mais forte a cor, mais distante do acaso está o bloco de vizinhas
+z <- ler('concentracao')[, .(id = as.character(rim), ano, tipo, forca = fifelse(tipo %in% c('Pobreza alta', 'Pobreza baixa'), forca, NA_real_))]
+z <- juntar(z)
+figura('25_concentracao', ggplot(z, aes(x, y, group = id, subgroup = anel)) + geom_polygon(aes(fill = forca), colour = 'white', linewidth = .08) +
+  geom_polygon(data = z[grepl('que as vizinhas', tipo)], fill = '#8a5cc4', colour = 'white', linewidth = .08) + em_mapa +
+  scale_fill_gradient2(low = '#1b64be', mid = '#f3f1ee', high = '#c8372d', limits = c(-6, 6), oob = function(x, ...) pmax(-6, pmin(6, x)), na.value = '#dcdcdc', breaks = c(-6, -3, 3, 6), labels = c('pobreza baixa,\nforte', 'moderada', 'moderada', 'pobreza alta,\nforte')) +
+  theme(legend.key.width = unit(2.2, 'cm')) +
+  textos('Onde a pobreza se concentra', 'Blocos de regiões vizinhas com pobreza alta (vermelho) ou baixa (azul). Roxo: menos pobre que as vizinhas. Cinza: sem concentração',
+         'Moran local (LISA), com 5% de falsas concentrações esperadas. A força é a distância do acaso, em desvios-padrão. MPI sem energia e bens.'), 11, 8.8)
+
+p <- ler('componentes')[componente <= 3][, componente := factor(paste0(componente, 'º'), paste0(1:3, 'º'))]
+figura('anexo_e_componentes', ggplot(p, aes(ano, parcela, colour = componente)) + geom_hline(yintercept = 1 / 11, colour = 'grey50', linewidth = .4) + geom_line(linewidth = .9) + geom_point(size = 2.6) +
+  geom_text(aes(label = pct()(parcela), vjust = fifelse(componente == '3º', 2, -1)), size = 3.4, colour = 'grey20', show.legend = FALSE) + scale_colour_manual(values = cores(levels(p$componente))) + eixo_anos() + scale_y_continuous(labels = pct(), limits = c(0, .36), expand = c(0, 0)) +
+  textos('As privações andam juntas?', '% da variação dos 11 indicadores resumida por cada um dos três primeiros componentes principais', 'Linha cinza: o que cada componente explicaria se as privações fossem independentes (9%).'))
+
+
+# 9. GRAVAÇÃO ------------------------------------------------------------------
 
 for (n in names(FIGURAS)) {
   i <- FIGURAS[[n]]

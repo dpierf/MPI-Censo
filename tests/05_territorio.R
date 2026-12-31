@@ -22,6 +22,7 @@ for (k in c('lista_2022', 'leis_1973_74', 'separado_fora')) {
   testar(sprintf('regiões metropolitanas, %s: %d municípios', k, length(x)), identical(x, y))
   if (!identical(x, y)) cat('     só na atual:', paste(setdiff(x, y), collapse = '; '), '\n     só na nova:', paste(setdiff(y, x), collapse = '; '), '\n')
 }
+a <- ler('config', 'vizinhos_rim.csv'); testar(sprintf('regiões vizinhas: %d pares', nrow(a) / 2), isTRUE(all.equal(a, ler(nova, 'vizinhos_rim.csv'))))
 atualizar_pnad(nova)
 a <- ler('config', 'mpi_pnad.csv'); b <- ler(nova, 'mpi_pnad.csv')
 if (isTRUE(all.equal(a, b))) testar('série do MPI-PNAD', TRUE) else cat('  aviso   a série publicada do MPI-PNAD mudou: rode atualizar_pnad() se quiser usá-la\n')

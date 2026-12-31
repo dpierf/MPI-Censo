@@ -66,7 +66,7 @@ O projeto foi validado com o R 4.6.2 e com as versões listadas em [config/pacot
 source('R/figuras/graficos.R', encoding = 'UTF-8')
 ```
 
-Gera 20 figuras e 4 anexos em `output/figuras`, a partir das tabelas que já vêm no repositório.
+Gera 25 figuras e 5 anexos em `output/figuras`, a partir das tabelas que já vêm no repositório.
 
 ### 3. O índice
 
@@ -109,6 +109,7 @@ A pasta precisa ficar **fora do projeto e da nuvem**: o código recusa OneDrive,
 | Bases | `base_rim()`, `base_rm()`, `amostra_modelos()` | Médias por região imediata e metropolitana e amostra para modelos |
 | Resultados | `gerar_resultados()` | Tabelas agregadas de `docs/dados` |
 | Modelos | `gerar_regressoes()` | Quem é mais pobre, com as demais características iguais, e de onde vêm as diferenças entre grupos |
+| Regiões | `gerar_regioes()`, `gerar_componentes()` | Convergência, tipos de região e concentração da pobreza nas 510 regiões imediatas |
 | Página | `gerar_pagina()` | Dados e mapas da página |
 | Conferência | `conferir_referencia()` | Compara com o resultado esperado e avisa se algo mudou |
 
@@ -141,6 +142,7 @@ Cada arquivo roda sozinho, na pasta principal. Exemplo: `Rscript tests/01_regras
 | `06_resultados.R` | Tabelas iguais ao índice, coerentes entre si e só com agregados | Índice |
 | `07_pagina.R` | Página e README iguais às tabelas; nenhum dado por domicílio em `docs` | Pacotes do pipeline |
 | `08_modelos.R` | Regressões e decomposição refeitas por outro caminho | Índice |
+| `09_regioes.R` | Convergência, tipos de região, concentração e componentes refeitos por outro caminho | Índice |
 
 ---
 
@@ -169,11 +171,11 @@ MPI-Censo/
 │   ├── comum/                     # regras do índice, dicionário dos Censos, versões e referência
 │   ├── coleta/                    # 01 e 02: Censos e território
 │   ├── processamento/             # 02 a 05: índice, bases, tabelas e página
-│   ├── modelagem/                 # 01: regressões e diferenças entre grupos
+│   ├── modelagem/                 # 01 a 03: regressões, regiões e componentes
 │   ├── figuras/graficos.R         # figuras em PNG
-│   └── 00 e 05 a 08               # modelos da versão anterior, em revisão (ver abaixo)
+│   └── 00 e 08                    # migração, da versão anterior, em revisão (ver abaixo)
 ├── config/                        # inflação, território, versões e resultado de referência
-├── tests/                         # 01 a 08
+├── tests/                         # 01 a 09
 ├── docs/                          # página de resultados e, em dados/, as tabelas em CSV
 ├── output/00_revisao/             # análises de sensibilidade e efeito da revisão do índice
 ├── METODOLOGIA.md
@@ -182,7 +184,7 @@ MPI-Censo/
 
 O repositório traz só código e resultados agregados.
 
-> **Modelos em revisão.** Os scripts `00_packages.R` e `05` a `08` (componentes principais, *random forest*, agrupamentos, regressões, convergência, decomposições e análise espacial) são da versão anterior do índice, com corte de 1/3 e sem 2022. Eles **não rodam** com as bases atuais. As regressões e a decomposição entre grupos já foram refeitas, em `R/modelagem`; o restante será refeito ou retirado.
+> **Migração em revisão.** Os scripts `00_packages.R` e `08_espacial.R` (redes migratórias e modelos gravitacionais) são da versão anterior do índice, com corte de 1/3 e sem 2022. Eles **não rodam** com as bases atuais e serão refeitos.
 
 ---
 
@@ -195,7 +197,8 @@ O repositório traz só código e resultados agregados.
 - **Novas faixas:** vulnerável (15% a menos de 25%), pobre (25% a menos de 50%) e extremamente pobre (50% ou mais).
 - **Página de resultados** e tabelas agregadas. As figuras passaram a ser geradas por quem roda o projeto.
 - **Erros corrigidos nas figuras:** a decomposição do MPI contava uma parte duas vezes; as curvas de dominância de 1991 incluíam domicílios sem renda informada; a escala de cores dos mapas era irregular.
-- **Versão anterior retirada:** scripts `01` a `04`, testes de comparação e figuras. Tudo continua no histórico do repositório.
+- **Modelos refeitos:** regressões e diferenças entre grupos com o Censo inteiro e sem a renda, que faz parte do índice; convergência, tipos de região e concentração até 2022. Saíram *random forest*, regressão quantílica, *hotspots* e modelos espaciais de 2010.
+- **Versão anterior retirada:** scripts `01` a `07`, testes de comparação e figuras. Tudo continua no histórico do repositório.
 
 **30/12/2026: revisão do índice**
 

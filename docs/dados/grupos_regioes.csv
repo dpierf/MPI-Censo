@@ -1,0 +1,2546 @@
+rim,nome,uf,ano,grupo
+110001,Porto Velho,RO,1980,2
+110002,Ariquemes,RO,1980,2
+110004,Ji-Paraná,RO,1980,2
+110005,Cacoal,RO,1980,2
+110006,Vilhena,RO,1980,2
+120001,Rio Branco,AC,1980,1
+120002,Brasiléia,AC,1980,1
+120003,Sena Madureira,AC,1980,1
+120004,Cruzeiro do Sul,AC,1980,1
+120005,Tarauacá,AC,1980,1
+130001,Manaus,AM,1980,1
+130002,São Gabriel da Cachoeira,AM,1980,1
+130003,Coari,AM,1980,1
+130004,Manacapuru,AM,1980,1
+130005,Tefé,AM,1980,1
+130006,Tabatinga,AM,1980,1
+130007,Eirunepé,AM,1980,1
+130008,Lábrea,AM,1980,1
+130009,Manicoré,AM,1980,1
+130010,Parintins,AM,1980,1
+130011,Itacoatiara,AM,1980,1
+140002,Pacaraima,RR,1980,1
+140003,Rorainópolis,RR,1980,1
+150001,Belém,PA,1980,3
+150002,Cametá,PA,1980,1
+150003,Abaetetuba,PA,1980,1
+150004,Castanhal,PA,1980,1
+150005,Bragança,PA,1980,1
+150006,Capanema,PA,1980,1
+150007,Paragominas,PA,1980,2
+150008,Capitão Poço,PA,1980,1
+150009,Marabá,PA,1980,1
+150010,Parauapebas,PA,1980,1
+150011,Tucuruí,PA,1980,2
+150012,Redenção,PA,1980,1
+150013,Tucumã - São Félix do Xingu,PA,1980,1
+150014,Xinguara,PA,1980,1
+150015,Santarém,PA,1980,1
+150016,Itaituba,PA,1980,1
+150017,Oriximiná,PA,1980,1
+150018,Altamira,PA,1980,1
+150019,Almeirim - Porto de Moz,PA,1980,1
+150020,Breves,PA,1980,1
+150021,Soure-Salvaterra,PA,1980,1
+160002,Laranjal do Jari,AP,1980,1
+160003,Oiapoque,AP,1980,1
+160004,Porto Grande,AP,1980,3
+170001,Palmas,TO,1980,1
+170002,Porto Nacional,TO,1980,1
+170003,Paraíso do Tocantins,TO,1980,1
+170004,Miracema do Tocantins,TO,1980,1
+170005,Araguaína,TO,1980,1
+170006,Guaraí,TO,1980,1
+170007,Colinas do Tocantins,TO,1980,1
+170008,Tocantinópolis,TO,1980,1
+170009,Araguatins,TO,1980,1
+170010,Gurupi,TO,1980,1
+170011,Dianópolis,TO,1980,1
+210001,São Luís,MA,1980,1
+210002,Pinheiro,MA,1980,1
+210003,Chapadinha,MA,1980,1
+210004,Itapecuru Mirim,MA,1980,1
+210005,Viana,MA,1980,1
+210006,Barreirinhas,MA,1980,1
+210007,Tutóia - Araioses,MA,1980,1
+210008,Cururupu,MA,1980,1
+210009,Santa Inês,MA,1980,1
+210010,Bacabal,MA,1980,1
+210011,Governador Nunes Freire,MA,1980,1
+210012,Pedreiras,MA,1980,1
+210013,Caxias,MA,1980,1
+210014,Timon,MA,1980,1
+210015,Codó,MA,1980,1
+210016,Presidente Dutra,MA,1980,1
+210017,São João dos Patos,MA,1980,1
+210018,Colinas,MA,1980,1
+210019,Imperatriz,MA,1980,1
+210020,Barra do Corda,MA,1980,1
+210021,Açailândia,MA,1980,1
+210022,Balsas,MA,1980,1
+220001,Teresina,PI,1980,1
+220002,Amarante - Água Branca - Regeneração,PI,1980,1
+220003,Campo Maior,PI,1980,1
+220004,Valença do Piauí,PI,1980,2
+220005,Barras,PI,1980,1
+220006,Parnaíba,PI,1980,1
+220007,Piripiri,PI,1980,1
+220008,Esperantina,PI,1980,1
+220009,Picos,PI,1980,2
+220010,Paulistana,PI,1980,1
+220011,Oeiras,PI,1980,1
+220012,Simplício Mendes,PI,1980,2
+220013,São Raimundo Nonato,PI,1980,1
+220014,São João do Piauí,PI,1980,2
+220015,Corrente,PI,1980,1
+220016,Bom Jesus,PI,1980,1
+220017,Floriano,PI,1980,1
+220018,Uruçuí,PI,1980,1
+220019,Canto do Buriti,PI,1980,2
+230001,Fortaleza,CE,1980,3
+230002,Itapipoca,CE,1980,1
+230003,Redenção-Acarape,CE,1980,2
+230004,Canindé,CE,1980,2
+230005,Itapagé,CE,1980,2
+230006,Quixadá,CE,1980,2
+230007,Russas - Limoeiro do Norte,CE,1980,2
+230008,Aracati,CE,1980,1
+230009,Iguatu,CE,1980,2
+230010,Icó,CE,1980,2
+230011,Juazeiro do Norte,CE,1980,2
+230012,Brejo Santo,CE,1980,2
+230013,Crateús,CE,1980,2
+230014,Tauá,CE,1980,2
+230015,Sobral,CE,1980,2
+230016,São Benedito - Ipu - Guaraciaba do Norte - Tianguá,CE,1980,2
+230017,Acaraú,CE,1980,1
+230018,Camocim,CE,1980,1
+240001,Natal,RN,1980,3
+240002,Santo Antônio - Passa e Fica - Nova Cruz,RN,1980,2
+240003,Canguaretama,RN,1980,2
+240004,Santa Cruz,RN,1980,2
+240005,João Câmara,RN,1980,2
+240006,São Paulo do Potengi,RN,1980,2
+240007,Caicó,RN,1980,2
+240008,Currais Novos,RN,1980,2
+240009,Mossoró,RN,1980,2
+240010,Pau dos Ferros,RN,1980,2
+240011,Açu,RN,1980,2
+250001,João Pessoa,PB,1980,3
+250002,Guarabira,PB,1980,2
+250003,Mamanguape - Rio Tinto,PB,1980,2
+250004,Itabaiana,PB,1980,2
+250005,Campina Grande,PB,1980,2
+250006,Cuité - Nova Floresta,PB,1980,2
+250007,Monteiro,PB,1980,2
+250008,Sumé,PB,1980,2
+250009,Patos,PB,1980,2
+250010,Itaporanga,PB,1980,2
+250011,Catolé do Rocha - São Bento,PB,1980,2
+250012,Pombal,PB,1980,2
+250013,Princesa Isabel,PB,1980,2
+250014,Sousa,PB,1980,2
+250015,Cajazeiras,PB,1980,2
+260001,Recife,PE,1980,3
+260002,Goiana – Timbaúba,PE,1980,2
+260003,Palmares,PE,1980,2
+260004,Limoeiro,PE,1980,2
+260005,Vitória de Santo Antão,PE,1980,2
+260006,Carpina,PE,1980,2
+260007,Barreiros - Sirinhaém,PE,1980,2
+260008,Surubim,PE,1980,2
+260009,Caruaru,PE,1980,2
+260010,Garanhuns,PE,1980,2
+260011,Arcoverde,PE,1980,2
+260012,Belo Jardim – Pesqueira,PE,1980,2
+260013,Serra Talhada,PE,1980,2
+260014,Afogados da Ingazeira,PE,1980,2
+260015,Petrolina,PE,1980,2
+260016,Araripina,PE,1980,2
+260017,Salgueiro,PE,1980,2
+260018,Escada - Ribeirão,PE,1980,2
+270001,Maceió,AL,1980,3
+270002,Porto Calvo - São Luís do Quitunde,AL,1980,2
+270003,Penedo,AL,1980,2
+270004,São Miguel dos Campos,AL,1980,2
+270005,União dos Palmares,AL,1980,2
+270006,Atalaia,AL,1980,2
+270007,Arapiraca,AL,1980,2
+270008,Palmeira dos Índios,AL,1980,2
+270009,Delmiro Gouveia,AL,1980,2
+270010,Santana do Ipanema,AL,1980,2
+270011,Pão de Açúcar - Olho d'Água das Flores – Batalha,AL,1980,2
+280001,Aracaju,SE,1980,3
+280002,Estância,SE,1980,2
+280003,Propriá,SE,1980,1
+280004,Itabaiana,SE,1980,2
+280005,Lagarto,SE,1980,2
+280006,Nossa Senhora da Glória,SE,1980,1
+290001,Salvador,BA,1980,3
+290002,Alagoinhas,BA,1980,2
+290003,Santo Antônio de Jesus,BA,1980,2
+290004,Cruz das Almas,BA,1980,2
+290005,Valença,BA,1980,2
+290006,Nazaré – Maragogipe,BA,1980,2
+290007,Ilhéus – Itabuna,BA,1980,2
+290008,Teixeira de Freitas,BA,1980,2
+290009,Eunápolis - Porto Seguro,BA,1980,2
+290010,Camacan,BA,1980,2
+290011,Vitória da Conquista,BA,1980,2
+290012,Jequié,BA,1980,2
+290013,Brumado,BA,1980,2
+290014,Ipiaú,BA,1980,2
+290015,Itapetinga,BA,1980,2
+290016,Guanambi,BA,1980,2
+290017,Bom Jesus da Lapa,BA,1980,2
+290018,Barreiras,BA,1980,2
+290019,Santa Maria da Vitoria,BA,1980,2
+290020,Irecê,BA,1980,2
+290021,Xique-Xique – Barra,BA,1980,1
+290022,Juazeiro,BA,1980,1
+290023,Senhor do Bonfim,BA,1980,2
+290024,Paulo Afonso,BA,1980,2
+290025,Ribeira do Pombal,BA,1980,2
+290026,Euclides da Cunha,BA,1980,2
+290027,Cícero Dantas,BA,1980,2
+290028,Jeremoabo,BA,1980,2
+290029,Feira de Santana,BA,1980,2
+290030,Jacobina,BA,1980,2
+290031,Itaberaba,BA,1980,2
+290032,Conceição do Coité,BA,1980,2
+290033,Serrinha,BA,1980,2
+290034,Seabra,BA,1980,2
+310001,Belo Horizonte,MG,1980,4
+310002,Sete Lagoas,MG,1980,3
+310003,Santa Bárbara - Ouro Preto,MG,1980,3
+310004,Curvelo,MG,1980,3
+310005,Itabira,MG,1980,3
+310006,Montes Claros,MG,1980,2
+310007,Janaúba,MG,1980,2
+310008,Salinas,MG,1980,2
+310009,Januária,MG,1980,1
+310010,Pirapora,MG,1980,2
+310011,São Francisco,MG,1980,2
+310012,Espinosa,MG,1980,2
+310013,Teófilo Otoni,MG,1980,2
+310014,Capelinha,MG,1980,2
+310015,Almenara,MG,1980,2
+310016,Diamantina,MG,1980,2
+310017,Araçuaí,MG,1980,2
+310018,Pedra Azul,MG,1980,2
+310019,Águas Formosas,MG,1980,2
+310020,Governador Valadares,MG,1980,3
+310021,Guanhães,MG,1980,2
+310022,Mantena,MG,1980,2
+310023,Aimorés - Resplendor,MG,1980,2
+310024,Ipatinga,MG,1980,3
+310025,Caratinga,MG,1980,2
+310026,João Monlevade,MG,1980,3
+310027,Juiz de Fora,MG,1980,3
+310028,Manhuaçu,MG,1980,2
+310029,Ubá,MG,1980,3
+310030,Ponte Nova,MG,1980,2
+310031,Muriaé,MG,1980,3
+310032,Cataguases,MG,1980,3
+310033,Viçosa,MG,1980,2
+310034,Carangola,MG,1980,2
+310035,São João Nepomuceno - Bicas,MG,1980,3
+310036,Além Paraíba,MG,1980,3
+310037,Barbacena,MG,1980,3
+310038,Conselheiro Lafaiete,MG,1980,3
+310039,São João del Rei,MG,1980,3
+310040,Varginha,MG,1980,3
+310041,Passos,MG,1980,3
+310042,Alfenas,MG,1980,3
+310043,Lavras,MG,1980,3
+310044,Guaxupé,MG,1980,3
+310045,Três Corações,MG,1980,3
+310046,Três Pontas - Boa Esperança,MG,1980,3
+310047,São Sebastião do Paraíso,MG,1980,3
+310048,Campo Belo,MG,1980,3
+310049,Piumhi,MG,1980,3
+310050,Pouso Alegre,MG,1980,3
+310051,Poços de Caldas,MG,1980,3
+310052,Itajubá,MG,1980,3
+310053,São Lourenço,MG,1980,3
+310054,Caxambu - Baependi,MG,1980,3
+310055,Uberaba,MG,1980,3
+310056,Araxá,MG,1980,3
+310057,Frutal,MG,1980,3
+310058,Iturama,MG,1980,2
+310059,Uberlândia,MG,1980,3
+310060,Ituiutaba,MG,1980,3
+310061,Monte Carmelo,MG,1980,3
+310062,Patos de Minas,MG,1980,2
+310063,Unaí,MG,1980,2
+310064,Patrocínio,MG,1980,3
+310065,Divinópolis,MG,1980,3
+310066,Formiga,MG,1980,3
+310067,Dores do Indaiá,MG,1980,3
+310068,Pará de Minas,MG,1980,3
+310069,Oliveira,MG,1980,3
+310070,Abaeté,MG,1980,2
+320001,Vitória,ES,1980,3
+320002,Afonso Cláudio - Venda Nova do Imigrante - Santa Maria de Jetibá,ES,1980,2
+320003,São Mateus,ES,1980,2
+320004,Linhares,ES,1980,3
+320005,Colatina,ES,1980,2
+320006,Nova Venécia,ES,1980,2
+320007,Cachoeiro de Itapemirim,ES,1980,3
+320008,Alegre,ES,1980,2
+330001,Rio de Janeiro,RJ,1980,4
+330002,Angra dos Reis,RJ,1980,3
+330003,Rio Bonito,RJ,1980,2
+330004,Volta Redonda - Barra Mansa,RJ,1980,4
+330005,Resende,RJ,1980,3
+330006,Valença,RJ,1980,3
+330007,Petrópolis,RJ,1980,3
+330008,Nova Friburgo,RJ,1980,3
+330009,Três Rios - Paraíba do Sul,RJ,1980,3
+330010,Campos dos Goytacazes,RJ,1980,3
+330011,Itaperuna,RJ,1980,3
+330012,Santo Antônio de Pádua,RJ,1980,3
+330013,Cabo Frio,RJ,1980,3
+330014,Macaé - Rio das Ostras,RJ,1980,3
+350001,São Paulo,SP,1980,4
+350002,Santos,SP,1980,4
+350003,Sorocaba,SP,1980,3
+350004,Itapeva,SP,1980,2
+350005,Registro,SP,1980,2
+350006,Itapetininga,SP,1980,3
+350007,Avaré,SP,1980,3
+350008,Tatuí,SP,1980,3
+350009,Bauru,SP,1980,3
+350010,Jaú,SP,1980,3
+350011,Botucatu,SP,1980,3
+350012,Lins,SP,1980,3
+350013,Marília,SP,1980,3
+350014,Assis,SP,1980,3
+350015,Ourinhos,SP,1980,3
+350016,Tupã,SP,1980,3
+350017,Piraju,SP,1980,3
+350018,Presidente Prudente,SP,1980,3
+350019,Adamantina - Lucélia,SP,1980,3
+350020,Dracena,SP,1980,3
+350021,Presidente Epitácio-Presidente Venceslau,SP,1980,3
+350022,Araçatuba,SP,1980,3
+350023,Birigui - Penápolis,SP,1980,3
+350024,Andradina,SP,1980,3
+350025,São José do Rio Preto,SP,1980,3
+350026,Catanduva,SP,1980,3
+350027,Votuporanga,SP,1980,3
+350028,Jales,SP,1980,3
+350029,Fernandópolis,SP,1980,3
+350030,Santa Fé do Sul,SP,1980,3
+350031,Ribeirão Preto,SP,1980,4
+350032,Barretos,SP,1980,3
+350033,Franca,SP,1980,3
+350034,São Joaquim da Barra – Orlândia,SP,1980,3
+350035,Ituverava,SP,1980,3
+350036,Araraquara,SP,1980,3
+350037,São Carlos,SP,1980,4
+350038,Campinas,SP,1980,4
+350039,Jundiaí,SP,1980,4
+350040,Piracicaba,SP,1980,4
+350041,Bragança Paulista,SP,1980,3
+350042,Limeira,SP,1980,4
+350043,Mogi Guaçu,SP,1980,3
+350044,São João da Boa Vista,SP,1980,3
+350045,Araras,SP,1980,3
+350046,Rio Claro,SP,1980,4
+350047,São José do Rio Pardo - Mococa,SP,1980,3
+350048,Amparo,SP,1980,3
+350049,São José dos Campos,SP,1980,4
+350050,Taubaté - Pindamonhangaba,SP,1980,3
+350051,Caraguatatuba - Ubatuba - São Sebastião,SP,1980,3
+350052,Guaratinguetá,SP,1980,3
+350053,Cruzeiro,SP,1980,3
+410001,Curitiba,PR,1980,4
+410002,Paranaguá,PR,1980,3
+410003,União da Vitória,PR,1980,3
+410004,Guarapuava,PR,1980,2
+410005,Pitanga,PR,1980,2
+410006,Cascavel,PR,1980,2
+410007,Foz do Iguaçu,PR,1980,3
+410008,Toledo,PR,1980,2
+410009,Francisco Beltrão,PR,1980,2
+410010,Pato Branco,PR,1980,2
+410011,Laranjeiras do Sul - Quedas do Iguaçu,PR,1980,2
+410012,Dois Vizinhos,PR,1980,2
+410013,Marechal Cândido Rondon,PR,1980,3
+410014,Maringá,PR,1980,3
+410015,Campo Mourão,PR,1980,2
+410016,Umuarama,PR,1980,2
+410017,Paranavaí,PR,1980,3
+410018,Cianorte,PR,1980,2
+410019,Paranacity - Colorado,PR,1980,2
+410020,Loanda,PR,1980,2
+410021,Londrina,PR,1980,3
+410022,Santo Antônio da Platina,PR,1980,2
+410023,Apucarana,PR,1980,3
+410024,Cornélio Procópio – Bandeirantes,PR,1980,2
+410025,Ivaiporã,PR,1980,2
+410026,Ibaiti,PR,1980,2
+410027,Ponta Grossa,PR,1980,3
+410028,Telêmaco Borba,PR,1980,2
+410029,Irati,PR,1980,2
+420001,Florianópolis,SC,1980,4
+420002,Criciúma,SC,1980,3
+420003,Tubarão,SC,1980,3
+420004,Araranguá,SC,1980,3
+420005,Lages,SC,1980,3
+420006,Curitibanos,SC,1980,3
+420007,Chapecó,SC,1980,3
+420008,Joaçaba - Herval d'Oeste,SC,1980,3
+420009,São Miguel do Oeste,SC,1980,2
+420010,Concórdia,SC,1980,3
+420011,Xanxerê,SC,1980,2
+420012,Maravilha,SC,1980,2
+420013,São Lourenço do Oeste,SC,1980,2
+420014,Caçador,SC,1980,3
+420015,Videira,SC,1980,3
+420016,Joinville,SC,1980,4
+420017,Mafra,SC,1980,3
+420018,São Bento do Sul - Rio Negrinho,SC,1980,3
+420019,Blumenau,SC,1980,4
+420020,Itajaí,SC,1980,3
+420021,Brusque,SC,1980,3
+420022,Rio do Sul,SC,1980,3
+420023,Ibirama - Presidente Getúlio,SC,1980,3
+420024,Ituporanga,SC,1980,2
+430001,Porto Alegre,RS,1980,4
+430002,Novo Hamburgo - São Leopoldo,RS,1980,4
+430003,Tramandaí - Osório,RS,1980,3
+430004,Taquara - Parobé - Igrejinha,RS,1980,3
+430005,Camaquã,RS,1980,3
+430006,Charqueadas - Triunfo - São Jerônimo,RS,1980,3
+430007,Montenegro,RS,1980,3
+430008,Torres,RS,1980,3
+430009,Pelotas,RS,1980,3
+430010,Bagé,RS,1980,3
+430011,Santa Maria,RS,1980,3
+430012,São Gabriel - Caçapava do Sul,RS,1980,3
+430013,Cachoeira do Sul,RS,1980,3
+430014,Santiago,RS,1980,3
+430015,Uruguaiana,RS,1980,3
+430016,Santana do Livramento,RS,1980,3
+430017,São Borja,RS,1980,3
+430018,Ijuí,RS,1980,3
+430019,Santa Rosa,RS,1980,3
+430020,Santo Ângelo,RS,1980,3
+430021,Três Passos,RS,1980,2
+430022,São Luiz Gonzaga,RS,1980,2
+430023,Três de Maio,RS,1980,3
+430024,Cerro Largo,RS,1980,3
+430025,Passo Fundo,RS,1980,3
+430026,Erechim,RS,1980,3
+430027,Cruz Alta,RS,1980,3
+430028,Carazinho,RS,1980,3
+430029,Frederico Westphalen,RS,1980,2
+430030,Marau,RS,1980,3
+430031,Soledade,RS,1980,2
+430032,Tapejara - Sananduva,RS,1980,3
+430033,Lagoa Vermelha,RS,1980,3
+430034,Palmeira das Missões,RS,1980,2
+430035,Nonoai,RS,1980,2
+430036,Caxias do Sul,RS,1980,4
+430037,Bento Gonçalves,RS,1980,4
+430038,Nova Prata - Guaporé,RS,1980,3
+430039,Vacaria,RS,1980,3
+430040,Santa Cruz do Sul,RS,1980,3
+430041,Lajeado,RS,1980,3
+430042,Sobradinho,RS,1980,2
+430043,Encantado,RS,1980,3
+500001,Campo Grande,MS,1980,3
+500002,Três Lagoas,MS,1980,3
+500003,Paranaíba - Chapadão do Sul - Cassilândia,MS,1980,2
+500004,Coxim,MS,1980,2
+500005,Dourados,MS,1980,2
+500006,Naviraí - Mundo Novo,MS,1980,2
+500007,Nova Andradina,MS,1980,2
+500008,Ponta Porã,MS,1980,2
+500009,Amambai,MS,1980,2
+500010,Corumbá,MS,1980,3
+500011,Jardim,MS,1980,2
+500012,Aquidauana - Anastácio,MS,1980,2
+510001,Cuiabá,MT,1980,3
+510002,Tangará da Serra,MT,1980,2
+510003,Diamantino,MT,1980,2
+510004,Cáceres,MT,1980,2
+510005,Pontes e Lacerda - Comodoro,MT,1980,2
+510006,Mirassol D'oeste,MT,1980,2
+510007,Sinop,MT,1980,2
+510008,Sorriso,MT,1980,2
+510009,Juína,MT,1980,2
+510010,Alta Floresta,MT,1980,2
+510012,Juara,MT,1980,2
+510013,Barra do Garças,MT,1980,2
+510014,Confresa - Vila Rica,MT,1980,2
+510015,Água Boa,MT,1980,2
+510016,Rondonópolis,MT,1980,2
+510017,Primavera do Leste,MT,1980,2
+510018,Jaciara,MT,1980,2
+520001,Goiânia,GO,1980,3
+520002,Anápolis,GO,1980,3
+520003,Inhumas - Itaberaí - Anicuns,GO,1980,2
+520004,Catalão,GO,1980,3
+520005,Goiás - Itapuranga,GO,1980,2
+520006,Pires do Rio,GO,1980,3
+520007,Itumbiara,GO,1980,3
+520008,Caldas Novas-Morrinhos,GO,1980,3
+520009,Piracanjuba,GO,1980,2
+520010,Rio Verde,GO,1980,2
+520011,Jataí-Mineiros,GO,1980,2
+520012,Quirinópolis,GO,1980,2
+520013,São Luís de Montes Belos,GO,1980,2
+520014,Iporá,GO,1980,2
+520015,Palmeiras de Goiás,GO,1980,2
+520016,Porangatu,GO,1980,2
+520017,Uruaçu - Niquelândia,GO,1980,2
+520018,Ceres - Rialma - Goianésia,GO,1980,2
+520019,Luziânia,GO,1980,2
+520020,Águas Lindas de Goiás,GO,1980,2
+520021,Posse-Campos Belos,GO,1980,2
+520022,Flores de Goiás,GO,1980,2
+530001,Distrito Federal,DF,1980,4
+110001,Porto Velho,RO,1991,3
+110002,Ariquemes,RO,1991,2
+110003,Jaru,RO,1991,2
+110004,Ji-Paraná,RO,1991,2
+110005,Cacoal,RO,1991,2
+110006,Vilhena,RO,1991,3
+120001,Rio Branco,AC,1991,3
+120002,Brasiléia,AC,1991,1
+120003,Sena Madureira,AC,1991,1
+120004,Cruzeiro do Sul,AC,1991,1
+120005,Tarauacá,AC,1991,1
+130001,Manaus,AM,1991,3
+130002,São Gabriel da Cachoeira,AM,1991,1
+130003,Coari,AM,1991,1
+130004,Manacapuru,AM,1991,1
+130005,Tefé,AM,1991,1
+130006,Tabatinga,AM,1991,1
+130007,Eirunepé,AM,1991,1
+130008,Lábrea,AM,1991,1
+130009,Manicoré,AM,1991,1
+130010,Parintins,AM,1991,1
+130011,Itacoatiara,AM,1991,1
+140001,Boa Vista,RR,1991,1
+140002,Pacaraima,RR,1991,1
+140003,Rorainópolis,RR,1991,1
+140004,Caracaraí,RR,1991,1
+150001,Belém,PA,1991,3
+150002,Cametá,PA,1991,1
+150003,Abaetetuba,PA,1991,1
+150004,Castanhal,PA,1991,1
+150005,Bragança,PA,1991,1
+150006,Capanema,PA,1991,1
+150007,Paragominas,PA,1991,2
+150008,Capitão Poço,PA,1991,1
+150009,Marabá,PA,1991,2
+150010,Parauapebas,PA,1991,2
+150011,Tucuruí,PA,1991,2
+150012,Redenção,PA,1991,2
+150013,Tucumã - São Félix do Xingu,PA,1991,2
+150014,Xinguara,PA,1991,2
+150015,Santarém,PA,1991,2
+150016,Itaituba,PA,1991,1
+150017,Oriximiná,PA,1991,1
+150018,Altamira,PA,1991,1
+150019,Almeirim - Porto de Moz,PA,1991,1
+150020,Breves,PA,1991,1
+150021,Soure-Salvaterra,PA,1991,1
+160001,Macapá,AP,1991,1
+160002,Laranjal do Jari,AP,1991,1
+160003,Oiapoque,AP,1991,1
+160004,Porto Grande,AP,1991,3
+170001,Palmas,TO,1991,1
+170002,Porto Nacional,TO,1991,2
+170003,Paraíso do Tocantins,TO,1991,2
+170004,Miracema do Tocantins,TO,1991,2
+170005,Araguaína,TO,1991,2
+170006,Guaraí,TO,1991,2
+170007,Colinas do Tocantins,TO,1991,2
+170008,Tocantinópolis,TO,1991,2
+170009,Araguatins,TO,1991,1
+170010,Gurupi,TO,1991,2
+170011,Dianópolis,TO,1991,2
+210001,São Luís,MA,1991,3
+210002,Pinheiro,MA,1991,1
+210003,Chapadinha,MA,1991,1
+210004,Itapecuru Mirim,MA,1991,1
+210005,Viana,MA,1991,1
+210006,Barreirinhas,MA,1991,1
+210007,Tutóia - Araioses,MA,1991,1
+210008,Cururupu,MA,1991,1
+210009,Santa Inês,MA,1991,1
+210010,Bacabal,MA,1991,1
+210011,Governador Nunes Freire,MA,1991,1
+210012,Pedreiras,MA,1991,1
+210013,Caxias,MA,1991,1
+210014,Timon,MA,1991,1
+210015,Codó,MA,1991,1
+210016,Presidente Dutra,MA,1991,1
+210017,São João dos Patos,MA,1991,1
+210018,Colinas,MA,1991,1
+210019,Imperatriz,MA,1991,2
+210020,Barra do Corda,MA,1991,1
+210021,Açailândia,MA,1991,2
+210022,Balsas,MA,1991,1
+220001,Teresina,PI,1991,3
+220002,Amarante - Água Branca - Regeneração,PI,1991,2
+220003,Campo Maior,PI,1991,2
+220004,Valença do Piauí,PI,1991,2
+220005,Barras,PI,1991,1
+220006,Parnaíba,PI,1991,2
+220007,Piripiri,PI,1991,2
+220008,Esperantina,PI,1991,1
+220009,Picos,PI,1991,2
+220010,Paulistana,PI,1991,2
+220011,Oeiras,PI,1991,2
+220012,Simplício Mendes,PI,1991,2
+220013,São Raimundo Nonato,PI,1991,2
+220014,São João do Piauí,PI,1991,2
+220015,Corrente,PI,1991,2
+220016,Bom Jesus,PI,1991,2
+220017,Floriano,PI,1991,2
+220018,Uruçuí,PI,1991,2
+220019,Canto do Buriti,PI,1991,2
+230001,Fortaleza,CE,1991,3
+230002,Itapipoca,CE,1991,2
+230003,Redenção-Acarape,CE,1991,2
+230004,Canindé,CE,1991,2
+230005,Itapagé,CE,1991,2
+230006,Quixadá,CE,1991,2
+230007,Russas - Limoeiro do Norte,CE,1991,2
+230008,Aracati,CE,1991,2
+230009,Iguatu,CE,1991,2
+230010,Icó,CE,1991,2
+230011,Juazeiro do Norte,CE,1991,2
+230012,Brejo Santo,CE,1991,2
+230013,Crateús,CE,1991,2
+230014,Tauá,CE,1991,2
+230015,Sobral,CE,1991,2
+230016,São Benedito - Ipu - Guaraciaba do Norte - Tianguá,CE,1991,2
+230017,Acaraú,CE,1991,2
+230018,Camocim,CE,1991,2
+240001,Natal,RN,1991,3
+240002,Santo Antônio - Passa e Fica - Nova Cruz,RN,1991,2
+240003,Canguaretama,RN,1991,2
+240004,Santa Cruz,RN,1991,2
+240005,João Câmara,RN,1991,2
+240006,São Paulo do Potengi,RN,1991,2
+240007,Caicó,RN,1991,3
+240008,Currais Novos,RN,1991,3
+240009,Mossoró,RN,1991,3
+240010,Pau dos Ferros,RN,1991,2
+240011,Açu,RN,1991,3
+250001,João Pessoa,PB,1991,3
+250002,Guarabira,PB,1991,2
+250003,Mamanguape - Rio Tinto,PB,1991,2
+250004,Itabaiana,PB,1991,2
+250005,Campina Grande,PB,1991,3
+250006,Cuité - Nova Floresta,PB,1991,2
+250007,Monteiro,PB,1991,2
+250008,Sumé,PB,1991,2
+250009,Patos,PB,1991,2
+250010,Itaporanga,PB,1991,2
+250011,Catolé do Rocha - São Bento,PB,1991,2
+250012,Pombal,PB,1991,2
+250013,Princesa Isabel,PB,1991,2
+250014,Sousa,PB,1991,2
+250015,Cajazeiras,PB,1991,2
+260001,Recife,PE,1991,4
+260002,Goiana – Timbaúba,PE,1991,2
+260003,Palmares,PE,1991,2
+260004,Limoeiro,PE,1991,2
+260005,Vitória de Santo Antão,PE,1991,3
+260006,Carpina,PE,1991,3
+260007,Barreiros - Sirinhaém,PE,1991,2
+260008,Surubim,PE,1991,2
+260009,Caruaru,PE,1991,3
+260010,Garanhuns,PE,1991,2
+260011,Arcoverde,PE,1991,2
+260012,Belo Jardim – Pesqueira,PE,1991,3
+260013,Serra Talhada,PE,1991,2
+260014,Afogados da Ingazeira,PE,1991,2
+260015,Petrolina,PE,1991,3
+260016,Araripina,PE,1991,2
+260017,Salgueiro,PE,1991,2
+260018,Escada - Ribeirão,PE,1991,2
+270001,Maceió,AL,1991,3
+270002,Porto Calvo - São Luís do Quitunde,AL,1991,2
+270003,Penedo,AL,1991,2
+270004,São Miguel dos Campos,AL,1991,2
+270005,União dos Palmares,AL,1991,2
+270006,Atalaia,AL,1991,2
+270007,Arapiraca,AL,1991,2
+270008,Palmeira dos Índios,AL,1991,2
+270009,Delmiro Gouveia,AL,1991,2
+270010,Santana do Ipanema,AL,1991,2
+270011,Pão de Açúcar - Olho d'Água das Flores – Batalha,AL,1991,2
+280001,Aracaju,SE,1991,3
+280002,Estância,SE,1991,2
+280003,Propriá,SE,1991,3
+280004,Itabaiana,SE,1991,2
+280005,Lagarto,SE,1991,2
+280006,Nossa Senhora da Glória,SE,1991,2
+290001,Salvador,BA,1991,4
+290002,Alagoinhas,BA,1991,2
+290003,Santo Antônio de Jesus,BA,1991,2
+290004,Cruz das Almas,BA,1991,3
+290005,Valença,BA,1991,2
+290006,Nazaré – Maragogipe,BA,1991,3
+290007,Ilhéus – Itabuna,BA,1991,2
+290008,Teixeira de Freitas,BA,1991,2
+290009,Eunápolis - Porto Seguro,BA,1991,2
+290010,Camacan,BA,1991,2
+290011,Vitória da Conquista,BA,1991,2
+290012,Jequié,BA,1991,2
+290013,Brumado,BA,1991,2
+290014,Ipiaú,BA,1991,2
+290015,Itapetinga,BA,1991,2
+290016,Guanambi,BA,1991,2
+290017,Bom Jesus da Lapa,BA,1991,2
+290018,Barreiras,BA,1991,2
+290019,Santa Maria da Vitoria,BA,1991,2
+290020,Irecê,BA,1991,2
+290021,Xique-Xique – Barra,BA,1991,2
+290022,Juazeiro,BA,1991,2
+290023,Senhor do Bonfim,BA,1991,2
+290024,Paulo Afonso,BA,1991,3
+290025,Ribeira do Pombal,BA,1991,2
+290026,Euclides da Cunha,BA,1991,2
+290027,Cícero Dantas,BA,1991,2
+290028,Jeremoabo,BA,1991,2
+290029,Feira de Santana,BA,1991,3
+290030,Jacobina,BA,1991,2
+290031,Itaberaba,BA,1991,2
+290032,Conceição do Coité,BA,1991,2
+290033,Serrinha,BA,1991,2
+290034,Seabra,BA,1991,2
+310001,Belo Horizonte,MG,1991,4
+310002,Sete Lagoas,MG,1991,3
+310003,Santa Bárbara - Ouro Preto,MG,1991,3
+310004,Curvelo,MG,1991,3
+310005,Itabira,MG,1991,3
+310006,Montes Claros,MG,1991,3
+310007,Janaúba,MG,1991,2
+310008,Salinas,MG,1991,2
+310009,Januária,MG,1991,2
+310010,Pirapora,MG,1991,3
+310011,São Francisco,MG,1991,2
+310012,Espinosa,MG,1991,2
+310013,Teófilo Otoni,MG,1991,3
+310014,Capelinha,MG,1991,2
+310015,Almenara,MG,1991,2
+310016,Diamantina,MG,1991,3
+310017,Araçuaí,MG,1991,2
+310018,Pedra Azul,MG,1991,2
+310019,Águas Formosas,MG,1991,2
+310020,Governador Valadares,MG,1991,3
+310021,Guanhães,MG,1991,2
+310022,Mantena,MG,1991,3
+310023,Aimorés - Resplendor,MG,1991,3
+310024,Ipatinga,MG,1991,3
+310025,Caratinga,MG,1991,3
+310026,João Monlevade,MG,1991,3
+310027,Juiz de Fora,MG,1991,4
+310028,Manhuaçu,MG,1991,3
+310029,Ubá,MG,1991,3
+310030,Ponte Nova,MG,1991,3
+310031,Muriaé,MG,1991,3
+310032,Cataguases,MG,1991,3
+310033,Viçosa,MG,1991,3
+310034,Carangola,MG,1991,3
+310035,São João Nepomuceno - Bicas,MG,1991,4
+310036,Além Paraíba,MG,1991,3
+310037,Barbacena,MG,1991,3
+310038,Conselheiro Lafaiete,MG,1991,3
+310039,São João del Rei,MG,1991,3
+310040,Varginha,MG,1991,4
+310041,Passos,MG,1991,3
+310042,Alfenas,MG,1991,3
+310043,Lavras,MG,1991,3
+310044,Guaxupé,MG,1991,3
+310045,Três Corações,MG,1991,3
+310046,Três Pontas - Boa Esperança,MG,1991,3
+310047,São Sebastião do Paraíso,MG,1991,3
+310048,Campo Belo,MG,1991,3
+310049,Piumhi,MG,1991,3
+310050,Pouso Alegre,MG,1991,3
+310051,Poços de Caldas,MG,1991,4
+310052,Itajubá,MG,1991,3
+310053,São Lourenço,MG,1991,3
+310054,Caxambu - Baependi,MG,1991,3
+310055,Uberaba,MG,1991,4
+310056,Araxá,MG,1991,4
+310057,Frutal,MG,1991,3
+310058,Iturama,MG,1991,3
+310059,Uberlândia,MG,1991,4
+310060,Ituiutaba,MG,1991,3
+310061,Monte Carmelo,MG,1991,3
+310062,Patos de Minas,MG,1991,3
+310063,Unaí,MG,1991,2
+310064,Patrocínio,MG,1991,3
+310065,Divinópolis,MG,1991,4
+310066,Formiga,MG,1991,3
+310067,Dores do Indaiá,MG,1991,3
+310068,Pará de Minas,MG,1991,3
+310069,Oliveira,MG,1991,3
+310070,Abaeté,MG,1991,3
+320001,Vitória,ES,1991,4
+320002,Afonso Cláudio - Venda Nova do Imigrante - Santa Maria de Jetibá,ES,1991,3
+320003,São Mateus,ES,1991,3
+320004,Linhares,ES,1991,3
+320005,Colatina,ES,1991,3
+320006,Nova Venécia,ES,1991,3
+320007,Cachoeiro de Itapemirim,ES,1991,3
+320008,Alegre,ES,1991,3
+330001,Rio de Janeiro,RJ,1991,4
+330002,Angra dos Reis,RJ,1991,3
+330003,Rio Bonito,RJ,1991,3
+330004,Volta Redonda - Barra Mansa,RJ,1991,4
+330005,Resende,RJ,1991,4
+330006,Valença,RJ,1991,3
+330007,Petrópolis,RJ,1991,3
+330008,Nova Friburgo,RJ,1991,3
+330009,Três Rios - Paraíba do Sul,RJ,1991,3
+330010,Campos dos Goytacazes,RJ,1991,3
+330011,Itaperuna,RJ,1991,3
+330012,Santo Antônio de Pádua,RJ,1991,3
+330013,Cabo Frio,RJ,1991,3
+330014,Macaé - Rio das Ostras,RJ,1991,4
+350001,São Paulo,SP,1991,4
+350002,Santos,SP,1991,4
+350003,Sorocaba,SP,1991,4
+350004,Itapeva,SP,1991,3
+350005,Registro,SP,1991,3
+350006,Itapetininga,SP,1991,3
+350007,Avaré,SP,1991,3
+350008,Tatuí,SP,1991,4
+350009,Bauru,SP,1991,4
+350010,Jaú,SP,1991,4
+350011,Botucatu,SP,1991,4
+350012,Lins,SP,1991,4
+350013,Marília,SP,1991,4
+350014,Assis,SP,1991,4
+350015,Ourinhos,SP,1991,4
+350016,Tupã,SP,1991,4
+350017,Piraju,SP,1991,3
+350018,Presidente Prudente,SP,1991,4
+350019,Adamantina - Lucélia,SP,1991,4
+350020,Dracena,SP,1991,3
+350021,Presidente Epitácio-Presidente Venceslau,SP,1991,3
+350022,Araçatuba,SP,1991,4
+350023,Birigui - Penápolis,SP,1991,4
+350024,Andradina,SP,1991,4
+350025,São José do Rio Preto,SP,1991,4
+350026,Catanduva,SP,1991,4
+350027,Votuporanga,SP,1991,4
+350028,Jales,SP,1991,3
+350029,Fernandópolis,SP,1991,4
+350030,Santa Fé do Sul,SP,1991,3
+350031,Ribeirão Preto,SP,1991,4
+350032,Barretos,SP,1991,4
+350033,Franca,SP,1991,4
+350034,São Joaquim da Barra – Orlândia,SP,1991,4
+350035,Ituverava,SP,1991,4
+350036,Araraquara,SP,1991,4
+350037,São Carlos,SP,1991,4
+350038,Campinas,SP,1991,4
+350039,Jundiaí,SP,1991,4
+350040,Piracicaba,SP,1991,4
+350041,Bragança Paulista,SP,1991,3
+350042,Limeira,SP,1991,4
+350043,Mogi Guaçu,SP,1991,4
+350044,São João da Boa Vista,SP,1991,4
+350045,Araras,SP,1991,4
+350046,Rio Claro,SP,1991,4
+350047,São José do Rio Pardo - Mococa,SP,1991,3
+350048,Amparo,SP,1991,4
+350049,São José dos Campos,SP,1991,4
+350050,Taubaté - Pindamonhangaba,SP,1991,4
+350051,Caraguatatuba - Ubatuba - São Sebastião,SP,1991,3
+350052,Guaratinguetá,SP,1991,4
+350053,Cruzeiro,SP,1991,4
+410001,Curitiba,PR,1991,4
+410002,Paranaguá,PR,1991,3
+410003,União da Vitória,PR,1991,3
+410004,Guarapuava,PR,1991,3
+410005,Pitanga,PR,1991,2
+410006,Cascavel,PR,1991,3
+410007,Foz do Iguaçu,PR,1991,3
+410008,Toledo,PR,1991,3
+410009,Francisco Beltrão,PR,1991,3
+410010,Pato Branco,PR,1991,3
+410011,Laranjeiras do Sul - Quedas do Iguaçu,PR,1991,3
+410012,Dois Vizinhos,PR,1991,3
+410013,Marechal Cândido Rondon,PR,1991,3
+410014,Maringá,PR,1991,4
+410015,Campo Mourão,PR,1991,3
+410016,Umuarama,PR,1991,3
+410017,Paranavaí,PR,1991,3
+410018,Cianorte,PR,1991,3
+410019,Paranacity - Colorado,PR,1991,3
+410020,Loanda,PR,1991,3
+410021,Londrina,PR,1991,4
+410022,Santo Antônio da Platina,PR,1991,3
+410023,Apucarana,PR,1991,3
+410024,Cornélio Procópio – Bandeirantes,PR,1991,3
+410025,Ivaiporã,PR,1991,3
+410026,Ibaiti,PR,1991,3
+410027,Ponta Grossa,PR,1991,3
+410028,Telêmaco Borba,PR,1991,3
+410029,Irati,PR,1991,3
+420001,Florianópolis,SC,1991,4
+420002,Criciúma,SC,1991,4
+420003,Tubarão,SC,1991,4
+420004,Araranguá,SC,1991,3
+420005,Lages,SC,1991,3
+420006,Curitibanos,SC,1991,3
+420007,Chapecó,SC,1991,3
+420008,Joaçaba - Herval d'Oeste,SC,1991,3
+420009,São Miguel do Oeste,SC,1991,3
+420010,Concórdia,SC,1991,3
+420011,Xanxerê,SC,1991,3
+420012,Maravilha,SC,1991,3
+420013,São Lourenço do Oeste,SC,1991,3
+420014,Caçador,SC,1991,3
+420015,Videira,SC,1991,3
+420016,Joinville,SC,1991,4
+420017,Mafra,SC,1991,3
+420018,São Bento do Sul - Rio Negrinho,SC,1991,4
+420019,Blumenau,SC,1991,4
+420020,Itajaí,SC,1991,4
+420021,Brusque,SC,1991,4
+420022,Rio do Sul,SC,1991,3
+420023,Ibirama - Presidente Getúlio,SC,1991,3
+420024,Ituporanga,SC,1991,3
+430001,Porto Alegre,RS,1991,5
+430002,Novo Hamburgo - São Leopoldo,RS,1991,4
+430003,Tramandaí - Osório,RS,1991,4
+430004,Taquara - Parobé - Igrejinha,RS,1991,4
+430005,Camaquã,RS,1991,3
+430006,Charqueadas - Triunfo - São Jerônimo,RS,1991,3
+430007,Montenegro,RS,1991,4
+430008,Torres,RS,1991,3
+430009,Pelotas,RS,1991,4
+430010,Bagé,RS,1991,4
+430011,Santa Maria,RS,1991,4
+430012,São Gabriel - Caçapava do Sul,RS,1991,3
+430013,Cachoeira do Sul,RS,1991,3
+430014,Santiago,RS,1991,4
+430015,Uruguaiana,RS,1991,4
+430016,Santana do Livramento,RS,1991,4
+430017,São Borja,RS,1991,3
+430018,Ijuí,RS,1991,4
+430019,Santa Rosa,RS,1991,3
+430020,Santo Ângelo,RS,1991,3
+430021,Três Passos,RS,1991,3
+430022,São Luiz Gonzaga,RS,1991,3
+430023,Três de Maio,RS,1991,3
+430024,Cerro Largo,RS,1991,3
+430025,Passo Fundo,RS,1991,4
+430026,Erechim,RS,1991,3
+430027,Cruz Alta,RS,1991,3
+430028,Carazinho,RS,1991,3
+430029,Frederico Westphalen,RS,1991,3
+430030,Marau,RS,1991,3
+430031,Soledade,RS,1991,3
+430032,Tapejara - Sananduva,RS,1991,3
+430033,Lagoa Vermelha,RS,1991,3
+430034,Palmeira das Missões,RS,1991,3
+430035,Nonoai,RS,1991,3
+430036,Caxias do Sul,RS,1991,4
+430037,Bento Gonçalves,RS,1991,4
+430038,Nova Prata - Guaporé,RS,1991,4
+430039,Vacaria,RS,1991,3
+430040,Santa Cruz do Sul,RS,1991,4
+430041,Lajeado,RS,1991,4
+430042,Sobradinho,RS,1991,3
+430043,Encantado,RS,1991,4
+500001,Campo Grande,MS,1991,3
+500002,Três Lagoas,MS,1991,3
+500003,Paranaíba - Chapadão do Sul - Cassilândia,MS,1991,3
+500004,Coxim,MS,1991,3
+500005,Dourados,MS,1991,3
+500006,Naviraí - Mundo Novo,MS,1991,3
+500007,Nova Andradina,MS,1991,3
+500008,Ponta Porã,MS,1991,3
+500009,Amambai,MS,1991,2
+500010,Corumbá,MS,1991,3
+500011,Jardim,MS,1991,3
+500012,Aquidauana - Anastácio,MS,1991,3
+510001,Cuiabá,MT,1991,3
+510002,Tangará da Serra,MT,1991,3
+510003,Diamantino,MT,1991,3
+510004,Cáceres,MT,1991,2
+510005,Pontes e Lacerda - Comodoro,MT,1991,2
+510006,Mirassol D'oeste,MT,1991,2
+510007,Sinop,MT,1991,2
+510008,Sorriso,MT,1991,3
+510009,Juína,MT,1991,2
+510010,Alta Floresta,MT,1991,2
+510011,Peixoto de Azevedo - Guarantã do Norte,MT,1991,2
+510012,Juara,MT,1991,2
+510013,Barra do Garças,MT,1991,3
+510014,Confresa - Vila Rica,MT,1991,2
+510015,Água Boa,MT,1991,2
+510016,Rondonópolis,MT,1991,3
+510017,Primavera do Leste,MT,1991,3
+510018,Jaciara,MT,1991,3
+520001,Goiânia,GO,1991,4
+520002,Anápolis,GO,1991,3
+520003,Inhumas - Itaberaí - Anicuns,GO,1991,3
+520004,Catalão,GO,1991,3
+520005,Goiás - Itapuranga,GO,1991,2
+520006,Pires do Rio,GO,1991,3
+520007,Itumbiara,GO,1991,3
+520008,Caldas Novas-Morrinhos,GO,1991,3
+520009,Piracanjuba,GO,1991,3
+520010,Rio Verde,GO,1991,3
+520011,Jataí-Mineiros,GO,1991,3
+520012,Quirinópolis,GO,1991,3
+520013,São Luís de Montes Belos,GO,1991,3
+520014,Iporá,GO,1991,3
+520015,Palmeiras de Goiás,GO,1991,3
+520016,Porangatu,GO,1991,3
+520017,Uruaçu - Niquelândia,GO,1991,2
+520018,Ceres - Rialma - Goianésia,GO,1991,3
+520019,Luziânia,GO,1991,3
+520020,Águas Lindas de Goiás,GO,1991,3
+520021,Posse-Campos Belos,GO,1991,2
+520022,Flores de Goiás,GO,1991,2
+530001,Distrito Federal,DF,1991,4
+110001,Porto Velho,RO,2000,4
+110002,Ariquemes,RO,2000,3
+110003,Jaru,RO,2000,3
+110004,Ji-Paraná,RO,2000,3
+110005,Cacoal,RO,2000,3
+110006,Vilhena,RO,2000,3
+120001,Rio Branco,AC,2000,3
+120002,Brasiléia,AC,2000,3
+120003,Sena Madureira,AC,2000,2
+120004,Cruzeiro do Sul,AC,2000,3
+120005,Tarauacá,AC,2000,1
+130001,Manaus,AM,2000,4
+130002,São Gabriel da Cachoeira,AM,2000,1
+130003,Coari,AM,2000,1
+130004,Manacapuru,AM,2000,1
+130005,Tefé,AM,2000,1
+130006,Tabatinga,AM,2000,1
+130007,Eirunepé,AM,2000,1
+130008,Lábrea,AM,2000,1
+130009,Manicoré,AM,2000,2
+130010,Parintins,AM,2000,1
+130011,Itacoatiara,AM,2000,3
+140001,Boa Vista,RR,2000,4
+140002,Pacaraima,RR,2000,1
+140003,Rorainópolis,RR,2000,3
+140004,Caracaraí,RR,2000,3
+150001,Belém,PA,2000,4
+150002,Cametá,PA,2000,1
+150003,Abaetetuba,PA,2000,1
+150004,Castanhal,PA,2000,3
+150005,Bragança,PA,2000,2
+150006,Capanema,PA,2000,3
+150007,Paragominas,PA,2000,2
+150008,Capitão Poço,PA,2000,2
+150009,Marabá,PA,2000,3
+150010,Parauapebas,PA,2000,3
+150011,Tucuruí,PA,2000,3
+150012,Redenção,PA,2000,3
+150013,Tucumã - São Félix do Xingu,PA,2000,2
+150014,Xinguara,PA,2000,2
+150015,Santarém,PA,2000,3
+150016,Itaituba,PA,2000,2
+150017,Oriximiná,PA,2000,1
+150018,Altamira,PA,2000,2
+150019,Almeirim - Porto de Moz,PA,2000,3
+150020,Breves,PA,2000,1
+150021,Soure-Salvaterra,PA,2000,3
+160001,Macapá,AP,2000,3
+160002,Laranjal do Jari,AP,2000,3
+160003,Oiapoque,AP,2000,1
+160004,Porto Grande,AP,2000,3
+170001,Palmas,TO,2000,4
+170002,Porto Nacional,TO,2000,3
+170003,Paraíso do Tocantins,TO,2000,3
+170004,Miracema do Tocantins,TO,2000,3
+170005,Araguaína,TO,2000,3
+170006,Guaraí,TO,2000,3
+170007,Colinas do Tocantins,TO,2000,3
+170008,Tocantinópolis,TO,2000,3
+170009,Araguatins,TO,2000,3
+170010,Gurupi,TO,2000,3
+170011,Dianópolis,TO,2000,3
+210001,São Luís,MA,2000,4
+210002,Pinheiro,MA,2000,2
+210003,Chapadinha,MA,2000,2
+210004,Itapecuru Mirim,MA,2000,3
+210005,Viana,MA,2000,3
+210006,Barreirinhas,MA,2000,2
+210007,Tutóia - Araioses,MA,2000,2
+210008,Cururupu,MA,2000,3
+210009,Santa Inês,MA,2000,3
+210010,Bacabal,MA,2000,3
+210011,Governador Nunes Freire,MA,2000,2
+210012,Pedreiras,MA,2000,3
+210013,Caxias,MA,2000,3
+210014,Timon,MA,2000,3
+210015,Codó,MA,2000,3
+210016,Presidente Dutra,MA,2000,3
+210017,São João dos Patos,MA,2000,3
+210018,Colinas,MA,2000,3
+210019,Imperatriz,MA,2000,3
+210020,Barra do Corda,MA,2000,2
+210021,Açailândia,MA,2000,3
+210022,Balsas,MA,2000,3
+220001,Teresina,PI,2000,4
+220002,Amarante - Água Branca - Regeneração,PI,2000,3
+220003,Campo Maior,PI,2000,3
+220004,Valença do Piauí,PI,2000,3
+220005,Barras,PI,2000,3
+220006,Parnaíba,PI,2000,3
+220007,Piripiri,PI,2000,3
+220008,Esperantina,PI,2000,3
+220009,Picos,PI,2000,3
+220010,Paulistana,PI,2000,2
+220011,Oeiras,PI,2000,3
+220012,Simplício Mendes,PI,2000,3
+220013,São Raimundo Nonato,PI,2000,3
+220014,São João do Piauí,PI,2000,3
+220015,Corrente,PI,2000,3
+220016,Bom Jesus,PI,2000,3
+220017,Floriano,PI,2000,3
+220018,Uruçuí,PI,2000,3
+220019,Canto do Buriti,PI,2000,3
+230001,Fortaleza,CE,2000,4
+230002,Itapipoca,CE,2000,3
+230003,Redenção-Acarape,CE,2000,3
+230004,Canindé,CE,2000,3
+230005,Itapagé,CE,2000,3
+230006,Quixadá,CE,2000,3
+230007,Russas - Limoeiro do Norte,CE,2000,3
+230008,Aracati,CE,2000,3
+230009,Iguatu,CE,2000,3
+230010,Icó,CE,2000,3
+230011,Juazeiro do Norte,CE,2000,3
+230012,Brejo Santo,CE,2000,3
+230013,Crateús,CE,2000,3
+230014,Tauá,CE,2000,3
+230015,Sobral,CE,2000,3
+230016,São Benedito - Ipu - Guaraciaba do Norte - Tianguá,CE,2000,3
+230017,Acaraú,CE,2000,3
+230018,Camocim,CE,2000,3
+240001,Natal,RN,2000,4
+240002,Santo Antônio - Passa e Fica - Nova Cruz,RN,2000,3
+240003,Canguaretama,RN,2000,3
+240004,Santa Cruz,RN,2000,3
+240005,João Câmara,RN,2000,3
+240006,São Paulo do Potengi,RN,2000,3
+240007,Caicó,RN,2000,4
+240008,Currais Novos,RN,2000,3
+240009,Mossoró,RN,2000,3
+240010,Pau dos Ferros,RN,2000,3
+240011,Açu,RN,2000,3
+250001,João Pessoa,PB,2000,4
+250002,Guarabira,PB,2000,3
+250003,Mamanguape - Rio Tinto,PB,2000,3
+250004,Itabaiana,PB,2000,3
+250005,Campina Grande,PB,2000,3
+250006,Cuité - Nova Floresta,PB,2000,3
+250007,Monteiro,PB,2000,3
+250008,Sumé,PB,2000,3
+250009,Patos,PB,2000,3
+250010,Itaporanga,PB,2000,3
+250011,Catolé do Rocha - São Bento,PB,2000,3
+250012,Pombal,PB,2000,3
+250013,Princesa Isabel,PB,2000,3
+250014,Sousa,PB,2000,3
+250015,Cajazeiras,PB,2000,3
+260001,Recife,PE,2000,4
+260002,Goiana – Timbaúba,PE,2000,3
+260003,Palmares,PE,2000,3
+260004,Limoeiro,PE,2000,3
+260005,Vitória de Santo Antão,PE,2000,3
+260006,Carpina,PE,2000,3
+260007,Barreiros - Sirinhaém,PE,2000,3
+260008,Surubim,PE,2000,3
+260009,Caruaru,PE,2000,3
+260010,Garanhuns,PE,2000,3
+260011,Arcoverde,PE,2000,3
+260012,Belo Jardim – Pesqueira,PE,2000,3
+260013,Serra Talhada,PE,2000,3
+260014,Afogados da Ingazeira,PE,2000,3
+260015,Petrolina,PE,2000,3
+260016,Araripina,PE,2000,3
+260017,Salgueiro,PE,2000,3
+260018,Escada - Ribeirão,PE,2000,3
+270001,Maceió,AL,2000,4
+270002,Porto Calvo - São Luís do Quitunde,AL,2000,2
+270003,Penedo,AL,2000,3
+270004,São Miguel dos Campos,AL,2000,3
+270005,União dos Palmares,AL,2000,3
+270006,Atalaia,AL,2000,3
+270007,Arapiraca,AL,2000,3
+270008,Palmeira dos Índios,AL,2000,3
+270009,Delmiro Gouveia,AL,2000,3
+270010,Santana do Ipanema,AL,2000,2
+270011,Pão de Açúcar - Olho d'Água das Flores – Batalha,AL,2000,3
+280001,Aracaju,SE,2000,4
+280002,Estância,SE,2000,3
+280003,Propriá,SE,2000,3
+280004,Itabaiana,SE,2000,3
+280005,Lagarto,SE,2000,3
+280006,Nossa Senhora da Glória,SE,2000,3
+290001,Salvador,BA,2000,4
+290002,Alagoinhas,BA,2000,3
+290003,Santo Antônio de Jesus,BA,2000,3
+290004,Cruz das Almas,BA,2000,3
+290005,Valença,BA,2000,3
+290006,Nazaré – Maragogipe,BA,2000,3
+290007,Ilhéus – Itabuna,BA,2000,3
+290008,Teixeira de Freitas,BA,2000,3
+290009,Eunápolis - Porto Seguro,BA,2000,3
+290010,Camacan,BA,2000,3
+290011,Vitória da Conquista,BA,2000,3
+290012,Jequié,BA,2000,3
+290013,Brumado,BA,2000,3
+290014,Ipiaú,BA,2000,3
+290015,Itapetinga,BA,2000,3
+290016,Guanambi,BA,2000,3
+290017,Bom Jesus da Lapa,BA,2000,3
+290018,Barreiras,BA,2000,3
+290019,Santa Maria da Vitoria,BA,2000,3
+290020,Irecê,BA,2000,3
+290021,Xique-Xique – Barra,BA,2000,3
+290022,Juazeiro,BA,2000,3
+290023,Senhor do Bonfim,BA,2000,3
+290024,Paulo Afonso,BA,2000,3
+290025,Ribeira do Pombal,BA,2000,3
+290026,Euclides da Cunha,BA,2000,3
+290027,Cícero Dantas,BA,2000,3
+290028,Jeremoabo,BA,2000,3
+290029,Feira de Santana,BA,2000,3
+290030,Jacobina,BA,2000,3
+290031,Itaberaba,BA,2000,3
+290032,Conceição do Coité,BA,2000,3
+290033,Serrinha,BA,2000,3
+290034,Seabra,BA,2000,3
+310001,Belo Horizonte,MG,2000,5
+310002,Sete Lagoas,MG,2000,4
+310003,Santa Bárbara - Ouro Preto,MG,2000,4
+310004,Curvelo,MG,2000,4
+310005,Itabira,MG,2000,4
+310006,Montes Claros,MG,2000,4
+310007,Janaúba,MG,2000,3
+310008,Salinas,MG,2000,3
+310009,Januária,MG,2000,3
+310010,Pirapora,MG,2000,3
+310011,São Francisco,MG,2000,3
+310012,Espinosa,MG,2000,3
+310013,Teófilo Otoni,MG,2000,3
+310014,Capelinha,MG,2000,3
+310015,Almenara,MG,2000,3
+310016,Diamantina,MG,2000,4
+310017,Araçuaí,MG,2000,3
+310018,Pedra Azul,MG,2000,3
+310019,Águas Formosas,MG,2000,3
+310020,Governador Valadares,MG,2000,4
+310021,Guanhães,MG,2000,3
+310022,Mantena,MG,2000,3
+310023,Aimorés - Resplendor,MG,2000,4
+310024,Ipatinga,MG,2000,4
+310025,Caratinga,MG,2000,3
+310026,João Monlevade,MG,2000,4
+310027,Juiz de Fora,MG,2000,5
+310028,Manhuaçu,MG,2000,3
+310029,Ubá,MG,2000,4
+310030,Ponte Nova,MG,2000,4
+310031,Muriaé,MG,2000,4
+310032,Cataguases,MG,2000,4
+310033,Viçosa,MG,2000,4
+310034,Carangola,MG,2000,4
+310035,São João Nepomuceno - Bicas,MG,2000,4
+310036,Além Paraíba,MG,2000,4
+310037,Barbacena,MG,2000,4
+310038,Conselheiro Lafaiete,MG,2000,4
+310039,São João del Rei,MG,2000,4
+310040,Varginha,MG,2000,5
+310041,Passos,MG,2000,4
+310042,Alfenas,MG,2000,4
+310043,Lavras,MG,2000,4
+310044,Guaxupé,MG,2000,4
+310045,Três Corações,MG,2000,4
+310046,Três Pontas - Boa Esperança,MG,2000,4
+310047,São Sebastião do Paraíso,MG,2000,4
+310048,Campo Belo,MG,2000,4
+310049,Piumhi,MG,2000,4
+310050,Pouso Alegre,MG,2000,4
+310051,Poços de Caldas,MG,2000,5
+310052,Itajubá,MG,2000,4
+310053,São Lourenço,MG,2000,4
+310054,Caxambu - Baependi,MG,2000,4
+310055,Uberaba,MG,2000,5
+310056,Araxá,MG,2000,4
+310057,Frutal,MG,2000,4
+310058,Iturama,MG,2000,4
+310059,Uberlândia,MG,2000,5
+310060,Ituiutaba,MG,2000,4
+310061,Monte Carmelo,MG,2000,4
+310062,Patos de Minas,MG,2000,4
+310063,Unaí,MG,2000,3
+310064,Patrocínio,MG,2000,4
+310065,Divinópolis,MG,2000,4
+310066,Formiga,MG,2000,4
+310067,Dores do Indaiá,MG,2000,4
+310068,Pará de Minas,MG,2000,4
+310069,Oliveira,MG,2000,4
+310070,Abaeté,MG,2000,4
+320001,Vitória,ES,2000,4
+320002,Afonso Cláudio - Venda Nova do Imigrante - Santa Maria de Jetibá,ES,2000,3
+320003,São Mateus,ES,2000,4
+320004,Linhares,ES,2000,4
+320005,Colatina,ES,2000,4
+320006,Nova Venécia,ES,2000,3
+320007,Cachoeiro de Itapemirim,ES,2000,4
+320008,Alegre,ES,2000,3
+330001,Rio de Janeiro,RJ,2000,5
+330002,Angra dos Reis,RJ,2000,4
+330003,Rio Bonito,RJ,2000,4
+330004,Volta Redonda - Barra Mansa,RJ,2000,4
+330005,Resende,RJ,2000,5
+330006,Valença,RJ,2000,4
+330007,Petrópolis,RJ,2000,4
+330008,Nova Friburgo,RJ,2000,4
+330009,Três Rios - Paraíba do Sul,RJ,2000,4
+330010,Campos dos Goytacazes,RJ,2000,4
+330011,Itaperuna,RJ,2000,4
+330012,Santo Antônio de Pádua,RJ,2000,4
+330013,Cabo Frio,RJ,2000,4
+330014,Macaé - Rio das Ostras,RJ,2000,4
+350001,São Paulo,SP,2000,5
+350002,Santos,SP,2000,5
+350003,Sorocaba,SP,2000,4
+350004,Itapeva,SP,2000,4
+350005,Registro,SP,2000,4
+350006,Itapetininga,SP,2000,4
+350007,Avaré,SP,2000,4
+350008,Tatuí,SP,2000,4
+350009,Bauru,SP,2000,5
+350010,Jaú,SP,2000,5
+350011,Botucatu,SP,2000,5
+350012,Lins,SP,2000,5
+350013,Marília,SP,2000,5
+350014,Assis,SP,2000,5
+350015,Ourinhos,SP,2000,5
+350016,Tupã,SP,2000,4
+350017,Piraju,SP,2000,4
+350018,Presidente Prudente,SP,2000,4
+350019,Adamantina - Lucélia,SP,2000,5
+350020,Dracena,SP,2000,4
+350021,Presidente Epitácio-Presidente Venceslau,SP,2000,4
+350022,Araçatuba,SP,2000,5
+350023,Birigui - Penápolis,SP,2000,5
+350024,Andradina,SP,2000,4
+350025,São José do Rio Preto,SP,2000,5
+350026,Catanduva,SP,2000,5
+350027,Votuporanga,SP,2000,4
+350028,Jales,SP,2000,4
+350029,Fernandópolis,SP,2000,4
+350030,Santa Fé do Sul,SP,2000,4
+350031,Ribeirão Preto,SP,2000,5
+350032,Barretos,SP,2000,5
+350033,Franca,SP,2000,5
+350034,São Joaquim da Barra – Orlândia,SP,2000,5
+350035,Ituverava,SP,2000,4
+350036,Araraquara,SP,2000,5
+350037,São Carlos,SP,2000,5
+350038,Campinas,SP,2000,5
+350039,Jundiaí,SP,2000,5
+350040,Piracicaba,SP,2000,5
+350041,Bragança Paulista,SP,2000,4
+350042,Limeira,SP,2000,5
+350043,Mogi Guaçu,SP,2000,5
+350044,São João da Boa Vista,SP,2000,5
+350045,Araras,SP,2000,5
+350046,Rio Claro,SP,2000,5
+350047,São José do Rio Pardo - Mococa,SP,2000,4
+350048,Amparo,SP,2000,5
+350049,São José dos Campos,SP,2000,5
+350050,Taubaté - Pindamonhangaba,SP,2000,4
+350051,Caraguatatuba - Ubatuba - São Sebastião,SP,2000,4
+350052,Guaratinguetá,SP,2000,4
+350053,Cruzeiro,SP,2000,4
+410001,Curitiba,PR,2000,5
+410002,Paranaguá,PR,2000,4
+410003,União da Vitória,PR,2000,4
+410004,Guarapuava,PR,2000,4
+410005,Pitanga,PR,2000,3
+410006,Cascavel,PR,2000,4
+410007,Foz do Iguaçu,PR,2000,4
+410008,Toledo,PR,2000,4
+410009,Francisco Beltrão,PR,2000,4
+410010,Pato Branco,PR,2000,4
+410011,Laranjeiras do Sul - Quedas do Iguaçu,PR,2000,3
+410012,Dois Vizinhos,PR,2000,4
+410013,Marechal Cândido Rondon,PR,2000,4
+410014,Maringá,PR,2000,4
+410015,Campo Mourão,PR,2000,4
+410016,Umuarama,PR,2000,4
+410017,Paranavaí,PR,2000,4
+410018,Cianorte,PR,2000,4
+410019,Paranacity - Colorado,PR,2000,4
+410020,Loanda,PR,2000,4
+410021,Londrina,PR,2000,4
+410022,Santo Antônio da Platina,PR,2000,4
+410023,Apucarana,PR,2000,4
+410024,Cornélio Procópio – Bandeirantes,PR,2000,4
+410025,Ivaiporã,PR,2000,3
+410026,Ibaiti,PR,2000,3
+410027,Ponta Grossa,PR,2000,4
+410028,Telêmaco Borba,PR,2000,3
+410029,Irati,PR,2000,4
+420001,Florianópolis,SC,2000,5
+420002,Criciúma,SC,2000,5
+420003,Tubarão,SC,2000,4
+420004,Araranguá,SC,2000,4
+420005,Lages,SC,2000,4
+420006,Curitibanos,SC,2000,4
+420007,Chapecó,SC,2000,4
+420008,Joaçaba - Herval d'Oeste,SC,2000,4
+420009,São Miguel do Oeste,SC,2000,4
+420010,Concórdia,SC,2000,4
+420011,Xanxerê,SC,2000,4
+420012,Maravilha,SC,2000,4
+420013,São Lourenço do Oeste,SC,2000,4
+420014,Caçador,SC,2000,4
+420015,Videira,SC,2000,4
+420016,Joinville,SC,2000,5
+420017,Mafra,SC,2000,4
+420018,São Bento do Sul - Rio Negrinho,SC,2000,5
+420019,Blumenau,SC,2000,5
+420020,Itajaí,SC,2000,5
+420021,Brusque,SC,2000,5
+420022,Rio do Sul,SC,2000,4
+420023,Ibirama - Presidente Getúlio,SC,2000,4
+420024,Ituporanga,SC,2000,4
+430001,Porto Alegre,RS,2000,5
+430002,Novo Hamburgo - São Leopoldo,RS,2000,5
+430003,Tramandaí - Osório,RS,2000,4
+430004,Taquara - Parobé - Igrejinha,RS,2000,5
+430005,Camaquã,RS,2000,4
+430006,Charqueadas - Triunfo - São Jerônimo,RS,2000,4
+430007,Montenegro,RS,2000,5
+430008,Torres,RS,2000,4
+430009,Pelotas,RS,2000,4
+430010,Bagé,RS,2000,4
+430011,Santa Maria,RS,2000,4
+430012,São Gabriel - Caçapava do Sul,RS,2000,4
+430013,Cachoeira do Sul,RS,2000,4
+430014,Santiago,RS,2000,4
+430015,Uruguaiana,RS,2000,4
+430016,Santana do Livramento,RS,2000,4
+430017,São Borja,RS,2000,4
+430018,Ijuí,RS,2000,4
+430019,Santa Rosa,RS,2000,4
+430020,Santo Ângelo,RS,2000,4
+430021,Três Passos,RS,2000,4
+430022,São Luiz Gonzaga,RS,2000,4
+430023,Três de Maio,RS,2000,4
+430024,Cerro Largo,RS,2000,4
+430025,Passo Fundo,RS,2000,4
+430026,Erechim,RS,2000,4
+430027,Cruz Alta,RS,2000,4
+430028,Carazinho,RS,2000,4
+430029,Frederico Westphalen,RS,2000,4
+430030,Marau,RS,2000,4
+430031,Soledade,RS,2000,4
+430032,Tapejara - Sananduva,RS,2000,4
+430033,Lagoa Vermelha,RS,2000,4
+430034,Palmeira das Missões,RS,2000,4
+430035,Nonoai,RS,2000,3
+430036,Caxias do Sul,RS,2000,5
+430037,Bento Gonçalves,RS,2000,5
+430038,Nova Prata - Guaporé,RS,2000,5
+430039,Vacaria,RS,2000,4
+430040,Santa Cruz do Sul,RS,2000,4
+430041,Lajeado,RS,2000,5
+430042,Sobradinho,RS,2000,3
+430043,Encantado,RS,2000,5
+500001,Campo Grande,MS,2000,4
+500002,Três Lagoas,MS,2000,4
+500003,Paranaíba - Chapadão do Sul - Cassilândia,MS,2000,4
+500004,Coxim,MS,2000,3
+500005,Dourados,MS,2000,4
+500006,Naviraí - Mundo Novo,MS,2000,3
+500007,Nova Andradina,MS,2000,3
+500008,Ponta Porã,MS,2000,3
+500009,Amambai,MS,2000,3
+500010,Corumbá,MS,2000,4
+500011,Jardim,MS,2000,3
+500012,Aquidauana - Anastácio,MS,2000,3
+510001,Cuiabá,MT,2000,4
+510002,Tangará da Serra,MT,2000,3
+510003,Diamantino,MT,2000,3
+510004,Cáceres,MT,2000,3
+510005,Pontes e Lacerda - Comodoro,MT,2000,3
+510006,Mirassol D'oeste,MT,2000,3
+510007,Sinop,MT,2000,3
+510008,Sorriso,MT,2000,4
+510009,Juína,MT,2000,3
+510010,Alta Floresta,MT,2000,3
+510011,Peixoto de Azevedo - Guarantã do Norte,MT,2000,3
+510012,Juara,MT,2000,3
+510013,Barra do Garças,MT,2000,4
+510014,Confresa - Vila Rica,MT,2000,3
+510015,Água Boa,MT,2000,3
+510016,Rondonópolis,MT,2000,4
+510017,Primavera do Leste,MT,2000,3
+510018,Jaciara,MT,2000,3
+520001,Goiânia,GO,2000,4
+520002,Anápolis,GO,2000,4
+520003,Inhumas - Itaberaí - Anicuns,GO,2000,4
+520004,Catalão,GO,2000,4
+520005,Goiás - Itapuranga,GO,2000,3
+520006,Pires do Rio,GO,2000,4
+520007,Itumbiara,GO,2000,4
+520008,Caldas Novas-Morrinhos,GO,2000,4
+520009,Piracanjuba,GO,2000,4
+520010,Rio Verde,GO,2000,4
+520011,Jataí-Mineiros,GO,2000,4
+520012,Quirinópolis,GO,2000,4
+520013,São Luís de Montes Belos,GO,2000,4
+520014,Iporá,GO,2000,3
+520015,Palmeiras de Goiás,GO,2000,3
+520016,Porangatu,GO,2000,3
+520017,Uruaçu - Niquelândia,GO,2000,3
+520018,Ceres - Rialma - Goianésia,GO,2000,3
+520019,Luziânia,GO,2000,3
+520020,Águas Lindas de Goiás,GO,2000,3
+520021,Posse-Campos Belos,GO,2000,3
+520022,Flores de Goiás,GO,2000,3
+530001,Distrito Federal,DF,2000,5
+110001,Porto Velho,RO,2010,4
+110002,Ariquemes,RO,2010,4
+110003,Jaru,RO,2010,4
+110004,Ji-Paraná,RO,2010,4
+110005,Cacoal,RO,2010,4
+110006,Vilhena,RO,2010,4
+120001,Rio Branco,AC,2010,4
+120002,Brasiléia,AC,2010,4
+120003,Sena Madureira,AC,2010,3
+120004,Cruzeiro do Sul,AC,2010,3
+120005,Tarauacá,AC,2010,1
+130001,Manaus,AM,2010,4
+130002,São Gabriel da Cachoeira,AM,2010,1
+130003,Coari,AM,2010,3
+130004,Manacapuru,AM,2010,3
+130005,Tefé,AM,2010,3
+130006,Tabatinga,AM,2010,1
+130007,Eirunepé,AM,2010,1
+130008,Lábrea,AM,2010,3
+130009,Manicoré,AM,2010,3
+130010,Parintins,AM,2010,3
+130011,Itacoatiara,AM,2010,4
+140001,Boa Vista,RR,2010,4
+140002,Pacaraima,RR,2010,1
+140003,Rorainópolis,RR,2010,4
+140004,Caracaraí,RR,2010,3
+150001,Belém,PA,2010,4
+150002,Cametá,PA,2010,3
+150003,Abaetetuba,PA,2010,3
+150004,Castanhal,PA,2010,4
+150005,Bragança,PA,2010,3
+150006,Capanema,PA,2010,4
+150007,Paragominas,PA,2010,3
+150008,Capitão Poço,PA,2010,3
+150009,Marabá,PA,2010,4
+150010,Parauapebas,PA,2010,4
+150011,Tucuruí,PA,2010,3
+150012,Redenção,PA,2010,3
+150013,Tucumã - São Félix do Xingu,PA,2010,3
+150014,Xinguara,PA,2010,3
+150015,Santarém,PA,2010,4
+150016,Itaituba,PA,2010,3
+150017,Oriximiná,PA,2010,3
+150018,Altamira,PA,2010,3
+150019,Almeirim - Porto de Moz,PA,2010,3
+150020,Breves,PA,2010,1
+150021,Soure-Salvaterra,PA,2010,3
+160001,Macapá,AP,2010,4
+160002,Laranjal do Jari,AP,2010,4
+160003,Oiapoque,AP,2010,3
+160004,Porto Grande,AP,2010,3
+170001,Palmas,TO,2010,5
+170002,Porto Nacional,TO,2010,4
+170003,Paraíso do Tocantins,TO,2010,4
+170004,Miracema do Tocantins,TO,2010,4
+170005,Araguaína,TO,2010,4
+170006,Guaraí,TO,2010,4
+170007,Colinas do Tocantins,TO,2010,4
+170008,Tocantinópolis,TO,2010,4
+170009,Araguatins,TO,2010,4
+170010,Gurupi,TO,2010,4
+170011,Dianópolis,TO,2010,4
+210001,São Luís,MA,2010,4
+210002,Pinheiro,MA,2010,3
+210003,Chapadinha,MA,2010,3
+210004,Itapecuru Mirim,MA,2010,3
+210005,Viana,MA,2010,3
+210006,Barreirinhas,MA,2010,3
+210007,Tutóia - Araioses,MA,2010,3
+210008,Cururupu,MA,2010,4
+210009,Santa Inês,MA,2010,3
+210010,Bacabal,MA,2010,3
+210011,Governador Nunes Freire,MA,2010,3
+210012,Pedreiras,MA,2010,4
+210013,Caxias,MA,2010,4
+210014,Timon,MA,2010,4
+210015,Codó,MA,2010,3
+210016,Presidente Dutra,MA,2010,4
+210017,São João dos Patos,MA,2010,4
+210018,Colinas,MA,2010,3
+210019,Imperatriz,MA,2010,4
+210020,Barra do Corda,MA,2010,3
+210021,Açailândia,MA,2010,4
+210022,Balsas,MA,2010,4
+220001,Teresina,PI,2010,4
+220002,Amarante - Água Branca - Regeneração,PI,2010,4
+220003,Campo Maior,PI,2010,4
+220004,Valença do Piauí,PI,2010,4
+220005,Barras,PI,2010,3
+220006,Parnaíba,PI,2010,4
+220007,Piripiri,PI,2010,4
+220008,Esperantina,PI,2010,3
+220009,Picos,PI,2010,4
+220010,Paulistana,PI,2010,3
+220011,Oeiras,PI,2010,4
+220012,Simplício Mendes,PI,2010,3
+220013,São Raimundo Nonato,PI,2010,3
+220014,São João do Piauí,PI,2010,3
+220015,Corrente,PI,2010,3
+220016,Bom Jesus,PI,2010,4
+220017,Floriano,PI,2010,4
+220018,Uruçuí,PI,2010,4
+220019,Canto do Buriti,PI,2010,4
+230001,Fortaleza,CE,2010,4
+230002,Itapipoca,CE,2010,4
+230003,Redenção-Acarape,CE,2010,4
+230004,Canindé,CE,2010,3
+230005,Itapagé,CE,2010,4
+230006,Quixadá,CE,2010,4
+230007,Russas - Limoeiro do Norte,CE,2010,4
+230008,Aracati,CE,2010,4
+230009,Iguatu,CE,2010,4
+230010,Icó,CE,2010,4
+230011,Juazeiro do Norte,CE,2010,4
+230012,Brejo Santo,CE,2010,4
+230013,Crateús,CE,2010,4
+230014,Tauá,CE,2010,4
+230015,Sobral,CE,2010,4
+230016,São Benedito - Ipu - Guaraciaba do Norte - Tianguá,CE,2010,4
+230017,Acaraú,CE,2010,4
+230018,Camocim,CE,2010,3
+240001,Natal,RN,2010,4
+240002,Santo Antônio - Passa e Fica - Nova Cruz,RN,2010,4
+240003,Canguaretama,RN,2010,4
+240004,Santa Cruz,RN,2010,4
+240005,João Câmara,RN,2010,4
+240006,São Paulo do Potengi,RN,2010,4
+240007,Caicó,RN,2010,4
+240008,Currais Novos,RN,2010,4
+240009,Mossoró,RN,2010,4
+240010,Pau dos Ferros,RN,2010,4
+240011,Açu,RN,2010,4
+250001,João Pessoa,PB,2010,4
+250002,Guarabira,PB,2010,4
+250003,Mamanguape - Rio Tinto,PB,2010,3
+250004,Itabaiana,PB,2010,3
+250005,Campina Grande,PB,2010,4
+250006,Cuité - Nova Floresta,PB,2010,4
+250007,Monteiro,PB,2010,4
+250008,Sumé,PB,2010,4
+250009,Patos,PB,2010,4
+250010,Itaporanga,PB,2010,4
+250011,Catolé do Rocha - São Bento,PB,2010,4
+250012,Pombal,PB,2010,4
+250013,Princesa Isabel,PB,2010,4
+250014,Sousa,PB,2010,4
+250015,Cajazeiras,PB,2010,4
+260001,Recife,PE,2010,4
+260002,Goiana – Timbaúba,PE,2010,4
+260003,Palmares,PE,2010,3
+260004,Limoeiro,PE,2010,4
+260005,Vitória de Santo Antão,PE,2010,4
+260006,Carpina,PE,2010,4
+260007,Barreiros - Sirinhaém,PE,2010,3
+260008,Surubim,PE,2010,4
+260009,Caruaru,PE,2010,4
+260010,Garanhuns,PE,2010,4
+260011,Arcoverde,PE,2010,4
+260012,Belo Jardim – Pesqueira,PE,2010,4
+260013,Serra Talhada,PE,2010,4
+260014,Afogados da Ingazeira,PE,2010,4
+260015,Petrolina,PE,2010,4
+260016,Araripina,PE,2010,4
+260017,Salgueiro,PE,2010,4
+260018,Escada - Ribeirão,PE,2010,4
+270001,Maceió,AL,2010,4
+270002,Porto Calvo - São Luís do Quitunde,AL,2010,3
+270003,Penedo,AL,2010,4
+270004,São Miguel dos Campos,AL,2010,4
+270005,União dos Palmares,AL,2010,3
+270006,Atalaia,AL,2010,3
+270007,Arapiraca,AL,2010,4
+270008,Palmeira dos Índios,AL,2010,3
+270009,Delmiro Gouveia,AL,2010,3
+270010,Santana do Ipanema,AL,2010,3
+270011,Pão de Açúcar - Olho d'Água das Flores – Batalha,AL,2010,3
+280001,Aracaju,SE,2010,4
+280002,Estância,SE,2010,4
+280003,Propriá,SE,2010,4
+280004,Itabaiana,SE,2010,4
+280005,Lagarto,SE,2010,4
+280006,Nossa Senhora da Glória,SE,2010,3
+290001,Salvador,BA,2010,5
+290002,Alagoinhas,BA,2010,4
+290003,Santo Antônio de Jesus,BA,2010,4
+290004,Cruz das Almas,BA,2010,4
+290005,Valença,BA,2010,4
+290006,Nazaré – Maragogipe,BA,2010,4
+290007,Ilhéus – Itabuna,BA,2010,4
+290008,Teixeira de Freitas,BA,2010,4
+290009,Eunápolis - Porto Seguro,BA,2010,4
+290010,Camacan,BA,2010,3
+290011,Vitória da Conquista,BA,2010,4
+290012,Jequié,BA,2010,4
+290013,Brumado,BA,2010,4
+290014,Ipiaú,BA,2010,4
+290015,Itapetinga,BA,2010,4
+290016,Guanambi,BA,2010,4
+290017,Bom Jesus da Lapa,BA,2010,4
+290018,Barreiras,BA,2010,4
+290019,Santa Maria da Vitoria,BA,2010,4
+290020,Irecê,BA,2010,4
+290021,Xique-Xique – Barra,BA,2010,4
+290022,Juazeiro,BA,2010,4
+290023,Senhor do Bonfim,BA,2010,4
+290024,Paulo Afonso,BA,2010,4
+290025,Ribeira do Pombal,BA,2010,4
+290026,Euclides da Cunha,BA,2010,3
+290027,Cícero Dantas,BA,2010,4
+290028,Jeremoabo,BA,2010,3
+290029,Feira de Santana,BA,2010,4
+290030,Jacobina,BA,2010,4
+290031,Itaberaba,BA,2010,4
+290032,Conceição do Coité,BA,2010,4
+290033,Serrinha,BA,2010,4
+290034,Seabra,BA,2010,4
+310001,Belo Horizonte,MG,2010,5
+310002,Sete Lagoas,MG,2010,5
+310003,Santa Bárbara - Ouro Preto,MG,2010,5
+310004,Curvelo,MG,2010,5
+310005,Itabira,MG,2010,5
+310006,Montes Claros,MG,2010,4
+310007,Janaúba,MG,2010,4
+310008,Salinas,MG,2010,4
+310009,Januária,MG,2010,4
+310010,Pirapora,MG,2010,4
+310011,São Francisco,MG,2010,4
+310012,Espinosa,MG,2010,4
+310013,Teófilo Otoni,MG,2010,4
+310014,Capelinha,MG,2010,4
+310015,Almenara,MG,2010,4
+310016,Diamantina,MG,2010,4
+310017,Araçuaí,MG,2010,4
+310018,Pedra Azul,MG,2010,4
+310019,Águas Formosas,MG,2010,4
+310020,Governador Valadares,MG,2010,5
+310021,Guanhães,MG,2010,4
+310022,Mantena,MG,2010,4
+310023,Aimorés - Resplendor,MG,2010,4
+310024,Ipatinga,MG,2010,5
+310025,Caratinga,MG,2010,4
+310026,João Monlevade,MG,2010,5
+310027,Juiz de Fora,MG,2010,5
+310028,Manhuaçu,MG,2010,4
+310029,Ubá,MG,2010,5
+310030,Ponte Nova,MG,2010,4
+310031,Muriaé,MG,2010,5
+310032,Cataguases,MG,2010,5
+310033,Viçosa,MG,2010,5
+310034,Carangola,MG,2010,4
+310035,São João Nepomuceno - Bicas,MG,2010,5
+310036,Além Paraíba,MG,2010,5
+310037,Barbacena,MG,2010,5
+310038,Conselheiro Lafaiete,MG,2010,5
+310039,São João del Rei,MG,2010,5
+310040,Varginha,MG,2010,5
+310041,Passos,MG,2010,5
+310042,Alfenas,MG,2010,5
+310043,Lavras,MG,2010,5
+310044,Guaxupé,MG,2010,5
+310045,Três Corações,MG,2010,5
+310046,Três Pontas - Boa Esperança,MG,2010,5
+310047,São Sebastião do Paraíso,MG,2010,5
+310048,Campo Belo,MG,2010,5
+310049,Piumhi,MG,2010,5
+310050,Pouso Alegre,MG,2010,5
+310051,Poços de Caldas,MG,2010,5
+310052,Itajubá,MG,2010,5
+310053,São Lourenço,MG,2010,5
+310054,Caxambu - Baependi,MG,2010,5
+310055,Uberaba,MG,2010,5
+310056,Araxá,MG,2010,5
+310057,Frutal,MG,2010,5
+310058,Iturama,MG,2010,5
+310059,Uberlândia,MG,2010,5
+310060,Ituiutaba,MG,2010,5
+310061,Monte Carmelo,MG,2010,5
+310062,Patos de Minas,MG,2010,5
+310063,Unaí,MG,2010,4
+310064,Patrocínio,MG,2010,5
+310065,Divinópolis,MG,2010,5
+310066,Formiga,MG,2010,5
+310067,Dores do Indaiá,MG,2010,5
+310068,Pará de Minas,MG,2010,5
+310069,Oliveira,MG,2010,5
+310070,Abaeté,MG,2010,5
+320001,Vitória,ES,2010,5
+320002,Afonso Cláudio - Venda Nova do Imigrante - Santa Maria de Jetibá,ES,2010,5
+320003,São Mateus,ES,2010,4
+320004,Linhares,ES,2010,5
+320005,Colatina,ES,2010,5
+320006,Nova Venécia,ES,2010,4
+320007,Cachoeiro de Itapemirim,ES,2010,5
+320008,Alegre,ES,2010,4
+330001,Rio de Janeiro,RJ,2010,5
+330002,Angra dos Reis,RJ,2010,5
+330003,Rio Bonito,RJ,2010,5
+330004,Volta Redonda - Barra Mansa,RJ,2010,5
+330005,Resende,RJ,2010,5
+330006,Valença,RJ,2010,5
+330007,Petrópolis,RJ,2010,5
+330008,Nova Friburgo,RJ,2010,5
+330009,Três Rios - Paraíba do Sul,RJ,2010,5
+330010,Campos dos Goytacazes,RJ,2010,4
+330011,Itaperuna,RJ,2010,5
+330012,Santo Antônio de Pádua,RJ,2010,5
+330013,Cabo Frio,RJ,2010,5
+330014,Macaé - Rio das Ostras,RJ,2010,5
+350001,São Paulo,SP,2010,5
+350002,Santos,SP,2010,5
+350003,Sorocaba,SP,2010,5
+350004,Itapeva,SP,2010,4
+350005,Registro,SP,2010,5
+350006,Itapetininga,SP,2010,5
+350007,Avaré,SP,2010,5
+350008,Tatuí,SP,2010,5
+350009,Bauru,SP,2010,5
+350010,Jaú,SP,2010,5
+350011,Botucatu,SP,2010,5
+350012,Lins,SP,2010,5
+350013,Marília,SP,2010,5
+350014,Assis,SP,2010,5
+350015,Ourinhos,SP,2010,5
+350016,Tupã,SP,2010,5
+350017,Piraju,SP,2010,5
+350018,Presidente Prudente,SP,2010,5
+350019,Adamantina - Lucélia,SP,2010,5
+350020,Dracena,SP,2010,5
+350021,Presidente Epitácio-Presidente Venceslau,SP,2010,5
+350022,Araçatuba,SP,2010,5
+350023,Birigui - Penápolis,SP,2010,5
+350024,Andradina,SP,2010,5
+350025,São José do Rio Preto,SP,2010,5
+350026,Catanduva,SP,2010,5
+350027,Votuporanga,SP,2010,5
+350028,Jales,SP,2010,5
+350029,Fernandópolis,SP,2010,5
+350030,Santa Fé do Sul,SP,2010,5
+350031,Ribeirão Preto,SP,2010,5
+350032,Barretos,SP,2010,5
+350033,Franca,SP,2010,5
+350034,São Joaquim da Barra – Orlândia,SP,2010,5
+350035,Ituverava,SP,2010,5
+350036,Araraquara,SP,2010,5
+350037,São Carlos,SP,2010,5
+350038,Campinas,SP,2010,5
+350039,Jundiaí,SP,2010,5
+350040,Piracicaba,SP,2010,5
+350041,Bragança Paulista,SP,2010,5
+350042,Limeira,SP,2010,5
+350043,Mogi Guaçu,SP,2010,5
+350044,São João da Boa Vista,SP,2010,5
+350045,Araras,SP,2010,5
+350046,Rio Claro,SP,2010,5
+350047,São José do Rio Pardo - Mococa,SP,2010,5
+350048,Amparo,SP,2010,5
+350049,São José dos Campos,SP,2010,5
+350050,Taubaté - Pindamonhangaba,SP,2010,5
+350051,Caraguatatuba - Ubatuba - São Sebastião,SP,2010,5
+350052,Guaratinguetá,SP,2010,5
+350053,Cruzeiro,SP,2010,5
+410001,Curitiba,PR,2010,5
+410002,Paranaguá,PR,2010,5
+410003,União da Vitória,PR,2010,5
+410004,Guarapuava,PR,2010,4
+410005,Pitanga,PR,2010,4
+410006,Cascavel,PR,2010,5
+410007,Foz do Iguaçu,PR,2010,5
+410008,Toledo,PR,2010,5
+410009,Francisco Beltrão,PR,2010,5
+410010,Pato Branco,PR,2010,5
+410011,Laranjeiras do Sul - Quedas do Iguaçu,PR,2010,4
+410012,Dois Vizinhos,PR,2010,5
+410013,Marechal Cândido Rondon,PR,2010,5
+410014,Maringá,PR,2010,5
+410015,Campo Mourão,PR,2010,4
+410016,Umuarama,PR,2010,5
+410017,Paranavaí,PR,2010,5
+410018,Cianorte,PR,2010,5
+410019,Paranacity - Colorado,PR,2010,5
+410020,Loanda,PR,2010,5
+410021,Londrina,PR,2010,5
+410022,Santo Antônio da Platina,PR,2010,5
+410023,Apucarana,PR,2010,5
+410024,Cornélio Procópio – Bandeirantes,PR,2010,5
+410025,Ivaiporã,PR,2010,4
+410026,Ibaiti,PR,2010,4
+410027,Ponta Grossa,PR,2010,5
+410028,Telêmaco Borba,PR,2010,4
+410029,Irati,PR,2010,5
+420001,Florianópolis,SC,2010,5
+420002,Criciúma,SC,2010,5
+420003,Tubarão,SC,2010,5
+420004,Araranguá,SC,2010,5
+420005,Lages,SC,2010,5
+420006,Curitibanos,SC,2010,5
+420007,Chapecó,SC,2010,5
+420008,Joaçaba - Herval d'Oeste,SC,2010,5
+420009,São Miguel do Oeste,SC,2010,5
+420010,Concórdia,SC,2010,5
+420011,Xanxerê,SC,2010,5
+420012,Maravilha,SC,2010,5
+420013,São Lourenço do Oeste,SC,2010,5
+420014,Caçador,SC,2010,5
+420015,Videira,SC,2010,5
+420016,Joinville,SC,2010,5
+420017,Mafra,SC,2010,5
+420018,São Bento do Sul - Rio Negrinho,SC,2010,5
+420019,Blumenau,SC,2010,5
+420020,Itajaí,SC,2010,5
+420021,Brusque,SC,2010,5
+420022,Rio do Sul,SC,2010,5
+420023,Ibirama - Presidente Getúlio,SC,2010,5
+420024,Ituporanga,SC,2010,5
+430001,Porto Alegre,RS,2010,5
+430002,Novo Hamburgo - São Leopoldo,RS,2010,5
+430003,Tramandaí - Osório,RS,2010,5
+430004,Taquara - Parobé - Igrejinha,RS,2010,5
+430005,Camaquã,RS,2010,5
+430006,Charqueadas - Triunfo - São Jerônimo,RS,2010,5
+430007,Montenegro,RS,2010,5
+430008,Torres,RS,2010,5
+430009,Pelotas,RS,2010,5
+430010,Bagé,RS,2010,5
+430011,Santa Maria,RS,2010,5
+430012,São Gabriel - Caçapava do Sul,RS,2010,5
+430013,Cachoeira do Sul,RS,2010,5
+430014,Santiago,RS,2010,5
+430015,Uruguaiana,RS,2010,5
+430016,Santana do Livramento,RS,2010,5
+430017,São Borja,RS,2010,5
+430018,Ijuí,RS,2010,5
+430019,Santa Rosa,RS,2010,5
+430020,Santo Ângelo,RS,2010,5
+430021,Três Passos,RS,2010,5
+430022,São Luiz Gonzaga,RS,2010,4
+430023,Três de Maio,RS,2010,5
+430024,Cerro Largo,RS,2010,5
+430025,Passo Fundo,RS,2010,5
+430026,Erechim,RS,2010,5
+430027,Cruz Alta,RS,2010,5
+430028,Carazinho,RS,2010,5
+430029,Frederico Westphalen,RS,2010,5
+430030,Marau,RS,2010,5
+430031,Soledade,RS,2010,5
+430032,Tapejara - Sananduva,RS,2010,5
+430033,Lagoa Vermelha,RS,2010,5
+430034,Palmeira das Missões,RS,2010,4
+430035,Nonoai,RS,2010,4
+430036,Caxias do Sul,RS,2010,5
+430037,Bento Gonçalves,RS,2010,5
+430038,Nova Prata - Guaporé,RS,2010,5
+430039,Vacaria,RS,2010,5
+430040,Santa Cruz do Sul,RS,2010,5
+430041,Lajeado,RS,2010,5
+430042,Sobradinho,RS,2010,5
+430043,Encantado,RS,2010,5
+500001,Campo Grande,MS,2010,5
+500002,Três Lagoas,MS,2010,5
+500003,Paranaíba - Chapadão do Sul - Cassilândia,MS,2010,5
+500004,Coxim,MS,2010,4
+500005,Dourados,MS,2010,5
+500006,Naviraí - Mundo Novo,MS,2010,4
+500007,Nova Andradina,MS,2010,4
+500008,Ponta Porã,MS,2010,4
+500009,Amambai,MS,2010,4
+500010,Corumbá,MS,2010,4
+500011,Jardim,MS,2010,4
+500012,Aquidauana - Anastácio,MS,2010,4
+510001,Cuiabá,MT,2010,5
+510002,Tangará da Serra,MT,2010,4
+510003,Diamantino,MT,2010,4
+510004,Cáceres,MT,2010,4
+510005,Pontes e Lacerda - Comodoro,MT,2010,4
+510006,Mirassol D'oeste,MT,2010,4
+510007,Sinop,MT,2010,4
+510008,Sorriso,MT,2010,5
+510009,Juína,MT,2010,4
+510010,Alta Floresta,MT,2010,4
+510011,Peixoto de Azevedo - Guarantã do Norte,MT,2010,4
+510012,Juara,MT,2010,4
+510013,Barra do Garças,MT,2010,4
+510014,Confresa - Vila Rica,MT,2010,4
+510015,Água Boa,MT,2010,4
+510016,Rondonópolis,MT,2010,5
+510017,Primavera do Leste,MT,2010,4
+510018,Jaciara,MT,2010,4
+520001,Goiânia,GO,2010,5
+520002,Anápolis,GO,2010,5
+520003,Inhumas - Itaberaí - Anicuns,GO,2010,4
+520004,Catalão,GO,2010,5
+520005,Goiás - Itapuranga,GO,2010,4
+520006,Pires do Rio,GO,2010,4
+520007,Itumbiara,GO,2010,5
+520008,Caldas Novas-Morrinhos,GO,2010,5
+520009,Piracanjuba,GO,2010,4
+520010,Rio Verde,GO,2010,5
+520011,Jataí-Mineiros,GO,2010,5
+520012,Quirinópolis,GO,2010,5
+520013,São Luís de Montes Belos,GO,2010,4
+520014,Iporá,GO,2010,4
+520015,Palmeiras de Goiás,GO,2010,4
+520016,Porangatu,GO,2010,4
+520017,Uruaçu - Niquelândia,GO,2010,4
+520018,Ceres - Rialma - Goianésia,GO,2010,4
+520019,Luziânia,GO,2010,4
+520020,Águas Lindas de Goiás,GO,2010,4
+520021,Posse-Campos Belos,GO,2010,4
+520022,Flores de Goiás,GO,2010,4
+530001,Distrito Federal,DF,2010,5
+110001,Porto Velho,RO,2022,4
+110002,Ariquemes,RO,2022,4
+110003,Jaru,RO,2022,4
+110004,Ji-Paraná,RO,2022,4
+110005,Cacoal,RO,2022,5
+110006,Vilhena,RO,2022,5
+120001,Rio Branco,AC,2022,5
+120002,Brasiléia,AC,2022,4
+120003,Sena Madureira,AC,2022,4
+120004,Cruzeiro do Sul,AC,2022,4
+120005,Tarauacá,AC,2022,3
+130001,Manaus,AM,2022,4
+130002,São Gabriel da Cachoeira,AM,2022,3
+130003,Coari,AM,2022,4
+130004,Manacapuru,AM,2022,4
+130005,Tefé,AM,2022,4
+130006,Tabatinga,AM,2022,4
+130007,Eirunepé,AM,2022,3
+130008,Lábrea,AM,2022,4
+130009,Manicoré,AM,2022,4
+130010,Parintins,AM,2022,4
+130011,Itacoatiara,AM,2022,4
+140001,Boa Vista,RR,2022,5
+140002,Pacaraima,RR,2022,1
+140003,Rorainópolis,RR,2022,4
+140004,Caracaraí,RR,2022,4
+150001,Belém,PA,2022,5
+150002,Cametá,PA,2022,4
+150003,Abaetetuba,PA,2022,4
+150004,Castanhal,PA,2022,4
+150005,Bragança,PA,2022,4
+150006,Capanema,PA,2022,4
+150007,Paragominas,PA,2022,4
+150008,Capitão Poço,PA,2022,4
+150009,Marabá,PA,2022,4
+150010,Parauapebas,PA,2022,5
+150011,Tucuruí,PA,2022,4
+150012,Redenção,PA,2022,4
+150013,Tucumã - São Félix do Xingu,PA,2022,4
+150014,Xinguara,PA,2022,4
+150015,Santarém,PA,2022,4
+150016,Itaituba,PA,2022,4
+150017,Oriximiná,PA,2022,4
+150018,Altamira,PA,2022,4
+150019,Almeirim - Porto de Moz,PA,2022,4
+150020,Breves,PA,2022,3
+150021,Soure-Salvaterra,PA,2022,4
+160001,Macapá,AP,2022,4
+160002,Laranjal do Jari,AP,2022,4
+160003,Oiapoque,AP,2022,4
+160004,Porto Grande,AP,2022,4
+170001,Palmas,TO,2022,5
+170002,Porto Nacional,TO,2022,5
+170003,Paraíso do Tocantins,TO,2022,5
+170004,Miracema do Tocantins,TO,2022,4
+170005,Araguaína,TO,2022,5
+170006,Guaraí,TO,2022,4
+170007,Colinas do Tocantins,TO,2022,5
+170008,Tocantinópolis,TO,2022,4
+170009,Araguatins,TO,2022,4
+170010,Gurupi,TO,2022,5
+170011,Dianópolis,TO,2022,4
+210001,São Luís,MA,2022,5
+210002,Pinheiro,MA,2022,4
+210003,Chapadinha,MA,2022,4
+210004,Itapecuru Mirim,MA,2022,4
+210005,Viana,MA,2022,4
+210006,Barreirinhas,MA,2022,4
+210007,Tutóia - Araioses,MA,2022,4
+210008,Cururupu,MA,2022,4
+210009,Santa Inês,MA,2022,4
+210010,Bacabal,MA,2022,4
+210011,Governador Nunes Freire,MA,2022,4
+210012,Pedreiras,MA,2022,4
+210013,Caxias,MA,2022,4
+210014,Timon,MA,2022,4
+210015,Codó,MA,2022,4
+210016,Presidente Dutra,MA,2022,4
+210017,São João dos Patos,MA,2022,4
+210018,Colinas,MA,2022,4
+210019,Imperatriz,MA,2022,4
+210020,Barra do Corda,MA,2022,4
+210021,Açailândia,MA,2022,4
+210022,Balsas,MA,2022,4
+220001,Teresina,PI,2022,5
+220002,Amarante - Água Branca - Regeneração,PI,2022,4
+220003,Campo Maior,PI,2022,4
+220004,Valença do Piauí,PI,2022,4
+220005,Barras,PI,2022,4
+220006,Parnaíba,PI,2022,4
+220007,Piripiri,PI,2022,4
+220008,Esperantina,PI,2022,4
+220009,Picos,PI,2022,4
+220010,Paulistana,PI,2022,4
+220011,Oeiras,PI,2022,4
+220012,Simplício Mendes,PI,2022,4
+220013,São Raimundo Nonato,PI,2022,4
+220014,São João do Piauí,PI,2022,4
+220015,Corrente,PI,2022,4
+220016,Bom Jesus,PI,2022,4
+220017,Floriano,PI,2022,4
+220018,Uruçuí,PI,2022,4
+220019,Canto do Buriti,PI,2022,4
+230001,Fortaleza,CE,2022,5
+230002,Itapipoca,CE,2022,4
+230003,Redenção-Acarape,CE,2022,4
+230004,Canindé,CE,2022,4
+230005,Itapagé,CE,2022,4
+230006,Quixadá,CE,2022,4
+230007,Russas - Limoeiro do Norte,CE,2022,4
+230008,Aracati,CE,2022,4
+230009,Iguatu,CE,2022,4
+230010,Icó,CE,2022,4
+230011,Juazeiro do Norte,CE,2022,4
+230012,Brejo Santo,CE,2022,4
+230013,Crateús,CE,2022,4
+230014,Tauá,CE,2022,4
+230015,Sobral,CE,2022,4
+230016,São Benedito - Ipu - Guaraciaba do Norte - Tianguá,CE,2022,4
+230017,Acaraú,CE,2022,4
+230018,Camocim,CE,2022,4
+240001,Natal,RN,2022,5
+240002,Santo Antônio - Passa e Fica - Nova Cruz,RN,2022,4
+240003,Canguaretama,RN,2022,4
+240004,Santa Cruz,RN,2022,4
+240005,João Câmara,RN,2022,4
+240006,São Paulo do Potengi,RN,2022,4
+240007,Caicó,RN,2022,5
+240008,Currais Novos,RN,2022,5
+240009,Mossoró,RN,2022,5
+240010,Pau dos Ferros,RN,2022,4
+240011,Açu,RN,2022,4
+250001,João Pessoa,PB,2022,5
+250002,Guarabira,PB,2022,4
+250003,Mamanguape - Rio Tinto,PB,2022,4
+250004,Itabaiana,PB,2022,4
+250005,Campina Grande,PB,2022,4
+250006,Cuité - Nova Floresta,PB,2022,4
+250007,Monteiro,PB,2022,4
+250008,Sumé,PB,2022,4
+250009,Patos,PB,2022,4
+250010,Itaporanga,PB,2022,4
+250011,Catolé do Rocha - São Bento,PB,2022,4
+250012,Pombal,PB,2022,4
+250013,Princesa Isabel,PB,2022,4
+250014,Sousa,PB,2022,4
+250015,Cajazeiras,PB,2022,4
+260001,Recife,PE,2022,5
+260002,Goiana – Timbaúba,PE,2022,4
+260003,Palmares,PE,2022,4
+260004,Limoeiro,PE,2022,4
+260005,Vitória de Santo Antão,PE,2022,4
+260006,Carpina,PE,2022,4
+260007,Barreiros - Sirinhaém,PE,2022,4
+260008,Surubim,PE,2022,4
+260009,Caruaru,PE,2022,4
+260010,Garanhuns,PE,2022,4
+260011,Arcoverde,PE,2022,4
+260012,Belo Jardim – Pesqueira,PE,2022,4
+260013,Serra Talhada,PE,2022,4
+260014,Afogados da Ingazeira,PE,2022,4
+260015,Petrolina,PE,2022,5
+260016,Araripina,PE,2022,4
+260017,Salgueiro,PE,2022,4
+260018,Escada - Ribeirão,PE,2022,4
+270001,Maceió,AL,2022,5
+270002,Porto Calvo - São Luís do Quitunde,AL,2022,4
+270003,Penedo,AL,2022,4
+270004,São Miguel dos Campos,AL,2022,4
+270005,União dos Palmares,AL,2022,4
+270006,Atalaia,AL,2022,4
+270007,Arapiraca,AL,2022,4
+270008,Palmeira dos Índios,AL,2022,4
+270009,Delmiro Gouveia,AL,2022,4
+270010,Santana do Ipanema,AL,2022,4
+270011,Pão de Açúcar - Olho d'Água das Flores – Batalha,AL,2022,4
+280001,Aracaju,SE,2022,5
+280002,Estância,SE,2022,4
+280003,Propriá,SE,2022,4
+280004,Itabaiana,SE,2022,4
+280005,Lagarto,SE,2022,4
+280006,Nossa Senhora da Glória,SE,2022,4
+290001,Salvador,BA,2022,5
+290002,Alagoinhas,BA,2022,4
+290003,Santo Antônio de Jesus,BA,2022,4
+290004,Cruz das Almas,BA,2022,4
+290005,Valença,BA,2022,4
+290006,Nazaré – Maragogipe,BA,2022,4
+290007,Ilhéus – Itabuna,BA,2022,5
+290008,Teixeira de Freitas,BA,2022,5
+290009,Eunápolis - Porto Seguro,BA,2022,5
+290010,Camacan,BA,2022,4
+290011,Vitória da Conquista,BA,2022,4
+290012,Jequié,BA,2022,4
+290013,Brumado,BA,2022,4
+290014,Ipiaú,BA,2022,4
+290015,Itapetinga,BA,2022,5
+290016,Guanambi,BA,2022,4
+290017,Bom Jesus da Lapa,BA,2022,4
+290018,Barreiras,BA,2022,4
+290019,Santa Maria da Vitoria,BA,2022,4
+290020,Irecê,BA,2022,4
+290021,Xique-Xique – Barra,BA,2022,4
+290022,Juazeiro,BA,2022,4
+290023,Senhor do Bonfim,BA,2022,4
+290024,Paulo Afonso,BA,2022,4
+290025,Ribeira do Pombal,BA,2022,4
+290026,Euclides da Cunha,BA,2022,4
+290027,Cícero Dantas,BA,2022,4
+290028,Jeremoabo,BA,2022,4
+290029,Feira de Santana,BA,2022,4
+290030,Jacobina,BA,2022,4
+290031,Itaberaba,BA,2022,4
+290032,Conceição do Coité,BA,2022,4
+290033,Serrinha,BA,2022,4
+290034,Seabra,BA,2022,4
+310001,Belo Horizonte,MG,2022,5
+310002,Sete Lagoas,MG,2022,5
+310003,Santa Bárbara - Ouro Preto,MG,2022,5
+310004,Curvelo,MG,2022,5
+310005,Itabira,MG,2022,5
+310006,Montes Claros,MG,2022,5
+310007,Janaúba,MG,2022,4
+310008,Salinas,MG,2022,4
+310009,Januária,MG,2022,4
+310010,Pirapora,MG,2022,5
+310011,São Francisco,MG,2022,4
+310012,Espinosa,MG,2022,4
+310013,Teófilo Otoni,MG,2022,5
+310014,Capelinha,MG,2022,5
+310015,Almenara,MG,2022,4
+310016,Diamantina,MG,2022,5
+310017,Araçuaí,MG,2022,4
+310018,Pedra Azul,MG,2022,4
+310019,Águas Formosas,MG,2022,4
+310020,Governador Valadares,MG,2022,5
+310021,Guanhães,MG,2022,5
+310022,Mantena,MG,2022,5
+310023,Aimorés - Resplendor,MG,2022,5
+310024,Ipatinga,MG,2022,5
+310025,Caratinga,MG,2022,5
+310026,João Monlevade,MG,2022,5
+310027,Juiz de Fora,MG,2022,5
+310028,Manhuaçu,MG,2022,5
+310029,Ubá,MG,2022,5
+310030,Ponte Nova,MG,2022,5
+310031,Muriaé,MG,2022,5
+310032,Cataguases,MG,2022,5
+310033,Viçosa,MG,2022,5
+310034,Carangola,MG,2022,5
+310035,São João Nepomuceno - Bicas,MG,2022,5
+310036,Além Paraíba,MG,2022,5
+310037,Barbacena,MG,2022,5
+310038,Conselheiro Lafaiete,MG,2022,5
+310039,São João del Rei,MG,2022,5
+310040,Varginha,MG,2022,5
+310041,Passos,MG,2022,5
+310042,Alfenas,MG,2022,5
+310043,Lavras,MG,2022,5
+310044,Guaxupé,MG,2022,5
+310045,Três Corações,MG,2022,5
+310046,Três Pontas - Boa Esperança,MG,2022,5
+310047,São Sebastião do Paraíso,MG,2022,5
+310048,Campo Belo,MG,2022,5
+310049,Piumhi,MG,2022,5
+310050,Pouso Alegre,MG,2022,5
+310051,Poços de Caldas,MG,2022,5
+310052,Itajubá,MG,2022,5
+310053,São Lourenço,MG,2022,5
+310054,Caxambu - Baependi,MG,2022,5
+310055,Uberaba,MG,2022,5
+310056,Araxá,MG,2022,5
+310057,Frutal,MG,2022,5
+310058,Iturama,MG,2022,5
+310059,Uberlândia,MG,2022,5
+310060,Ituiutaba,MG,2022,5
+310061,Monte Carmelo,MG,2022,5
+310062,Patos de Minas,MG,2022,5
+310063,Unaí,MG,2022,5
+310064,Patrocínio,MG,2022,5
+310065,Divinópolis,MG,2022,5
+310066,Formiga,MG,2022,5
+310067,Dores do Indaiá,MG,2022,5
+310068,Pará de Minas,MG,2022,5
+310069,Oliveira,MG,2022,5
+310070,Abaeté,MG,2022,5
+320001,Vitória,ES,2022,5
+320002,Afonso Cláudio - Venda Nova do Imigrante - Santa Maria de Jetibá,ES,2022,5
+320003,São Mateus,ES,2022,5
+320004,Linhares,ES,2022,5
+320005,Colatina,ES,2022,5
+320006,Nova Venécia,ES,2022,5
+320007,Cachoeiro de Itapemirim,ES,2022,5
+320008,Alegre,ES,2022,5
+330001,Rio de Janeiro,RJ,2022,5
+330002,Angra dos Reis,RJ,2022,5
+330003,Rio Bonito,RJ,2022,5
+330004,Volta Redonda - Barra Mansa,RJ,2022,5
+330005,Resende,RJ,2022,5
+330006,Valença,RJ,2022,5
+330007,Petrópolis,RJ,2022,5
+330008,Nova Friburgo,RJ,2022,5
+330009,Três Rios - Paraíba do Sul,RJ,2022,5
+330010,Campos dos Goytacazes,RJ,2022,5
+330011,Itaperuna,RJ,2022,5
+330012,Santo Antônio de Pádua,RJ,2022,5
+330013,Cabo Frio,RJ,2022,5
+330014,Macaé - Rio das Ostras,RJ,2022,5
+350001,São Paulo,SP,2022,5
+350002,Santos,SP,2022,5
+350003,Sorocaba,SP,2022,5
+350004,Itapeva,SP,2022,5
+350005,Registro,SP,2022,5
+350006,Itapetininga,SP,2022,5
+350007,Avaré,SP,2022,5
+350008,Tatuí,SP,2022,5
+350009,Bauru,SP,2022,5
+350010,Jaú,SP,2022,5
+350011,Botucatu,SP,2022,5
+350012,Lins,SP,2022,5
+350013,Marília,SP,2022,5
+350014,Assis,SP,2022,5
+350015,Ourinhos,SP,2022,5
+350016,Tupã,SP,2022,5
+350017,Piraju,SP,2022,5
+350018,Presidente Prudente,SP,2022,5
+350019,Adamantina - Lucélia,SP,2022,5
+350020,Dracena,SP,2022,5
+350021,Presidente Epitácio-Presidente Venceslau,SP,2022,5
+350022,Araçatuba,SP,2022,5
+350023,Birigui - Penápolis,SP,2022,5
+350024,Andradina,SP,2022,5
+350025,São José do Rio Preto,SP,2022,5
+350026,Catanduva,SP,2022,5
+350027,Votuporanga,SP,2022,5
+350028,Jales,SP,2022,5
+350029,Fernandópolis,SP,2022,5
+350030,Santa Fé do Sul,SP,2022,5
+350031,Ribeirão Preto,SP,2022,5
+350032,Barretos,SP,2022,5
+350033,Franca,SP,2022,5
+350034,São Joaquim da Barra – Orlândia,SP,2022,5
+350035,Ituverava,SP,2022,5
+350036,Araraquara,SP,2022,5
+350037,São Carlos,SP,2022,5
+350038,Campinas,SP,2022,5
+350039,Jundiaí,SP,2022,5
+350040,Piracicaba,SP,2022,5
+350041,Bragança Paulista,SP,2022,5
+350042,Limeira,SP,2022,5
+350043,Mogi Guaçu,SP,2022,5
+350044,São João da Boa Vista,SP,2022,5
+350045,Araras,SP,2022,5
+350046,Rio Claro,SP,2022,5
+350047,São José do Rio Pardo - Mococa,SP,2022,5
+350048,Amparo,SP,2022,5
+350049,São José dos Campos,SP,2022,5
+350050,Taubaté - Pindamonhangaba,SP,2022,5
+350051,Caraguatatuba - Ubatuba - São Sebastião,SP,2022,5
+350052,Guaratinguetá,SP,2022,5
+350053,Cruzeiro,SP,2022,5
+410001,Curitiba,PR,2022,5
+410002,Paranaguá,PR,2022,5
+410003,União da Vitória,PR,2022,5
+410004,Guarapuava,PR,2022,5
+410005,Pitanga,PR,2022,5
+410006,Cascavel,PR,2022,5
+410007,Foz do Iguaçu,PR,2022,5
+410008,Toledo,PR,2022,5
+410009,Francisco Beltrão,PR,2022,5
+410010,Pato Branco,PR,2022,5
+410011,Laranjeiras do Sul - Quedas do Iguaçu,PR,2022,5
+410012,Dois Vizinhos,PR,2022,5
+410013,Marechal Cândido Rondon,PR,2022,5
+410014,Maringá,PR,2022,5
+410015,Campo Mourão,PR,2022,5
+410016,Umuarama,PR,2022,5
+410017,Paranavaí,PR,2022,5
+410018,Cianorte,PR,2022,5
+410019,Paranacity - Colorado,PR,2022,5
+410020,Loanda,PR,2022,5
+410021,Londrina,PR,2022,5
+410022,Santo Antônio da Platina,PR,2022,5
+410023,Apucarana,PR,2022,5
+410024,Cornélio Procópio – Bandeirantes,PR,2022,5
+410025,Ivaiporã,PR,2022,5
+410026,Ibaiti,PR,2022,5
+410027,Ponta Grossa,PR,2022,5
+410028,Telêmaco Borba,PR,2022,5
+410029,Irati,PR,2022,5
+420001,Florianópolis,SC,2022,5
+420002,Criciúma,SC,2022,5
+420003,Tubarão,SC,2022,5
+420004,Araranguá,SC,2022,5
+420005,Lages,SC,2022,5
+420006,Curitibanos,SC,2022,5
+420007,Chapecó,SC,2022,5
+420008,Joaçaba - Herval d'Oeste,SC,2022,5
+420009,São Miguel do Oeste,SC,2022,5
+420010,Concórdia,SC,2022,5
+420011,Xanxerê,SC,2022,5
+420012,Maravilha,SC,2022,5
+420013,São Lourenço do Oeste,SC,2022,5
+420014,Caçador,SC,2022,5
+420015,Videira,SC,2022,5
+420016,Joinville,SC,2022,5
+420017,Mafra,SC,2022,5
+420018,São Bento do Sul - Rio Negrinho,SC,2022,5
+420019,Blumenau,SC,2022,5
+420020,Itajaí,SC,2022,5
+420021,Brusque,SC,2022,5
+420022,Rio do Sul,SC,2022,5
+420023,Ibirama - Presidente Getúlio,SC,2022,5
+420024,Ituporanga,SC,2022,5
+430001,Porto Alegre,RS,2022,5
+430002,Novo Hamburgo - São Leopoldo,RS,2022,5
+430003,Tramandaí - Osório,RS,2022,5
+430004,Taquara - Parobé - Igrejinha,RS,2022,5
+430005,Camaquã,RS,2022,5
+430006,Charqueadas - Triunfo - São Jerônimo,RS,2022,5
+430007,Montenegro,RS,2022,5
+430008,Torres,RS,2022,5
+430009,Pelotas,RS,2022,5
+430010,Bagé,RS,2022,5
+430011,Santa Maria,RS,2022,5
+430012,São Gabriel - Caçapava do Sul,RS,2022,5
+430013,Cachoeira do Sul,RS,2022,5
+430014,Santiago,RS,2022,5
+430015,Uruguaiana,RS,2022,5
+430016,Santana do Livramento,RS,2022,5
+430017,São Borja,RS,2022,5
+430018,Ijuí,RS,2022,5
+430019,Santa Rosa,RS,2022,5
+430020,Santo Ângelo,RS,2022,5
+430021,Três Passos,RS,2022,5
+430022,São Luiz Gonzaga,RS,2022,5
+430023,Três de Maio,RS,2022,5
+430024,Cerro Largo,RS,2022,5
+430025,Passo Fundo,RS,2022,5
+430026,Erechim,RS,2022,5
+430027,Cruz Alta,RS,2022,5
+430028,Carazinho,RS,2022,5
+430029,Frederico Westphalen,RS,2022,5
+430030,Marau,RS,2022,5
+430031,Soledade,RS,2022,5
+430032,Tapejara - Sananduva,RS,2022,5
+430033,Lagoa Vermelha,RS,2022,5
+430034,Palmeira das Missões,RS,2022,5
+430035,Nonoai,RS,2022,5
+430036,Caxias do Sul,RS,2022,5
+430037,Bento Gonçalves,RS,2022,5
+430038,Nova Prata - Guaporé,RS,2022,5
+430039,Vacaria,RS,2022,5
+430040,Santa Cruz do Sul,RS,2022,5
+430041,Lajeado,RS,2022,5
+430042,Sobradinho,RS,2022,5
+430043,Encantado,RS,2022,5
+500001,Campo Grande,MS,2022,5
+500002,Três Lagoas,MS,2022,5
+500003,Paranaíba - Chapadão do Sul - Cassilândia,MS,2022,5
+500004,Coxim,MS,2022,5
+500005,Dourados,MS,2022,5
+500006,Naviraí - Mundo Novo,MS,2022,5
+500007,Nova Andradina,MS,2022,5
+500008,Ponta Porã,MS,2022,5
+500009,Amambai,MS,2022,4
+500010,Corumbá,MS,2022,5
+500011,Jardim,MS,2022,5
+500012,Aquidauana - Anastácio,MS,2022,5
+510001,Cuiabá,MT,2022,5
+510002,Tangará da Serra,MT,2022,5
+510003,Diamantino,MT,2022,5
+510004,Cáceres,MT,2022,5
+510005,Pontes e Lacerda - Comodoro,MT,2022,5
+510006,Mirassol D'oeste,MT,2022,5
+510007,Sinop,MT,2022,5
+510008,Sorriso,MT,2022,5
+510009,Juína,MT,2022,4
+510010,Alta Floresta,MT,2022,5
+510011,Peixoto de Azevedo - Guarantã do Norte,MT,2022,5
+510012,Juara,MT,2022,5
+510013,Barra do Garças,MT,2022,5
+510014,Confresa - Vila Rica,MT,2022,4
+510015,Água Boa,MT,2022,5
+510016,Rondonópolis,MT,2022,5
+510017,Primavera do Leste,MT,2022,5
+510018,Jaciara,MT,2022,5
+520001,Goiânia,GO,2022,5
+520002,Anápolis,GO,2022,5
+520003,Inhumas - Itaberaí - Anicuns,GO,2022,5
+520004,Catalão,GO,2022,5
+520005,Goiás - Itapuranga,GO,2022,5
+520006,Pires do Rio,GO,2022,5
+520007,Itumbiara,GO,2022,5
+520008,Caldas Novas-Morrinhos,GO,2022,5
+520009,Piracanjuba,GO,2022,5
+520010,Rio Verde,GO,2022,5
+520011,Jataí-Mineiros,GO,2022,5
+520012,Quirinópolis,GO,2022,5
+520013,São Luís de Montes Belos,GO,2022,5
+520014,Iporá,GO,2022,5
+520015,Palmeiras de Goiás,GO,2022,5
+520016,Porangatu,GO,2022,5
+520017,Uruaçu - Niquelândia,GO,2022,5
+520018,Ceres - Rialma - Goianésia,GO,2022,5
+520019,Luziânia,GO,2022,5
+520020,Águas Lindas de Goiás,GO,2022,5
+520021,Posse-Campos Belos,GO,2022,4
+520022,Flores de Goiás,GO,2022,4
+530001,Distrito Federal,DF,2022,5

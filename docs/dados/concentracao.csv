@@ -1,0 +1,2546 @@
+rim,nome,uf,ano,MPI,tipo,forca,p_corrigido
+110001,Porto Velho,RO,1980,0.357,Sem concentração,1.6094,0.1751
+110002,Ariquemes,RO,1980,0.4848,Sem concentração,-0.402,0.7952
+110004,Ji-Paraná,RO,1980,0.5008,Sem concentração,0.5178,0.7197
+110005,Cacoal,RO,1980,0.5063,Sem concentração,1.075,0.3968
+110006,Vilhena,RO,1980,0.4735,Sem concentração,1.2757,0.2959
+120001,Rio Branco,AC,1980,0.3852,Sem concentração,1.651,0.1583
+120002,Brasiléia,AC,1980,0.5341,Sem concentração,0.7465,0.6251
+120003,Sena Madureira,AC,1980,0.5585,Sem concentração,1.8899,0.097
+120004,Cruzeiro do Sul,AC,1980,0.5474,Pobreza alta,2.4324,0.0023
+120005,Tarauacá,AC,1980,0.5862,Pobreza alta,2.7162,0.0023
+130001,Manaus,AM,1980,0.3149,Menos pobre que as vizinhas,2.4881,0.0252
+130002,São Gabriel da Cachoeira,AM,1980,0.6038,Pobreza alta,2.205,0.0404
+130003,Coari,AM,1980,0.5382,Pobreza alta,2.3896,0.0264
+130004,Manacapuru,AM,1980,0.5622,Sem concentração,1.368,0.2526
+130005,Tefé,AM,1980,0.5572,Pobreza alta,3.1296,0.0023
+130006,Tabatinga,AM,1980,0.5427,Pobreza alta,2.3772,0.0091
+130007,Eirunepé,AM,1980,0.6025,Pobreza alta,2.9004,0.0023
+130008,Lábrea,AM,1980,0.5779,Pobreza alta,2.531,0.0259
+130009,Manicoré,AM,1980,0.526,Sem concentração,1.5295,0.1963
+130010,Parintins,AM,1980,0.5434,Sem concentração,1.3189,0.2686
+130011,Itacoatiara,AM,1980,0.4947,Sem concentração,1.0775,0.3794
+140002,Pacaraima,RR,1980,0.3385,Sem concentração,0,1
+140003,Rorainópolis,RR,1980,0.4965,Sem concentração,2.084,0.0713
+150001,Belém,PA,1980,0.2928,Sem concentração,1.722,0.14
+150002,Cametá,PA,1980,0.5516,Sem concentração,1.8809,0.1033
+150003,Abaetetuba,PA,1980,0.5122,Sem concentração,1.0543,0.3979
+150004,Castanhal,PA,1980,0.5018,Sem concentração,0.9634,0.4399
+150005,Bragança,PA,1980,0.5644,Pobreza alta,2.1712,0.0245
+150006,Capanema,PA,1980,0.513,Sem concentração,1.995,0.0576
+150007,Paragominas,PA,1980,0.4869,Sem concentração,2.0709,0.0798
+150008,Capitão Poço,PA,1980,0.5696,Pobreza alta,2.3484,0.0295
+150009,Marabá,PA,1980,0.5567,Pobreza alta,2.5431,0.0285
+150010,Parauapebas,PA,1980,0.4254,Sem concentração,1.8474,0.0906
+150011,Tucuruí,PA,1980,0.4496,Pobreza alta,2.5756,0.0252
+150012,Redenção,PA,1980,0.512,Pobreza alta,2.6626,0.0193
+150013,Tucumã - São Félix do Xingu,PA,1980,0.5395,Sem concentração,1.7309,0.14
+150014,Xinguara,PA,1980,0.5146,Sem concentração,1.8923,0.101
+150015,Santarém,PA,1980,0.4864,Sem concentração,1.0194,0.4169
+150016,Itaituba,PA,1980,0.4595,Sem concentração,2.0338,0.0865
+150017,Oriximiná,PA,1980,0.5311,Sem concentração,1.6199,0.1728
+150018,Altamira,PA,1980,0.4394,Sem concentração,1.7539,0.1351
+150019,Almeirim - Porto de Moz,PA,1980,0.4416,Sem concentração,1.8969,0.1024
+150020,Breves,PA,1980,0.5844,Sem concentração,1.6605,0.162
+150021,Soure-Salvaterra,PA,1980,0.538,Sem concentração,1.3064,0.2789
+160002,Laranjal do Jari,AP,1980,0.5119,Sem concentração,1.103,0.3794
+160003,Oiapoque,AP,1980,0.499,Sem concentração,0.3789,0.7952
+160004,Porto Grande,AP,1980,0.3693,Sem concentração,1.1577,0.3874
+170001,Palmas,TO,1980,0.5973,Pobreza alta,3.1359,0.0023
+170002,Porto Nacional,TO,1980,0.5456,Pobreza alta,2.5302,0.008
+170003,Paraíso do Tocantins,TO,1980,0.5225,Pobreza alta,2.4811,0.0185
+170004,Miracema do Tocantins,TO,1980,0.5621,Pobreza alta,2.4277,0.0122
+170005,Araguaína,TO,1980,0.512,Pobreza alta,3.5661,0.0023
+170006,Guaraí,TO,1980,0.5497,Pobreza alta,3.0603,0.0034
+170007,Colinas do Tocantins,TO,1980,0.5549,Sem concentração,1.7218,0.136
+170008,Tocantinópolis,TO,1980,0.5299,Pobreza alta,2.2311,0.0185
+170009,Araguatins,TO,1980,0.5844,Pobreza alta,2.3516,0.0166
+170010,Gurupi,TO,1980,0.5042,Sem concentração,2.1398,0.0651
+170011,Dianópolis,TO,1980,0.5239,Pobreza alta,2.68,0.008
+210001,São Luís,MA,1980,0.3733,Menos pobre que as vizinhas,3.1778,0.0023
+210002,Pinheiro,MA,1980,0.5808,Pobreza alta,2.3954,0.027
+210003,Chapadinha,MA,1980,0.5773,Pobreza alta,3.1341,0.0023
+210004,Itapecuru Mirim,MA,1980,0.5779,Pobreza alta,2.2535,0.042
+210005,Viana,MA,1980,0.573,Pobreza alta,2.3537,0.0342
+210006,Barreirinhas,MA,1980,0.5831,Sem concentração,1.5303,0.1952
+210007,Tutóia - Araioses,MA,1980,0.5901,Pobreza alta,2.4769,0.0122
+210008,Cururupu,MA,1980,0.5716,Sem concentração,1.457,0.1077
+210009,Santa Inês,MA,1980,0.5598,Pobreza alta,3.488,0.0023
+210010,Bacabal,MA,1980,0.5637,Pobreza alta,3.2646,0.0023
+210011,Governador Nunes Freire,MA,1980,0.5964,Pobreza alta,2.7126,0.0131
+210012,Pedreiras,MA,1980,0.5673,Pobreza alta,2.6111,0.0034
+210013,Caxias,MA,1980,0.5458,Pobreza alta,2.2673,0.0388
+210014,Timon,MA,1980,0.5465,Pobreza alta,2.4233,0.0295
+210015,Codó,MA,1980,0.5485,Pobreza alta,3.2128,0.0023
+210016,Presidente Dutra,MA,1980,0.5552,Pobreza alta,2.9754,0.0023
+210017,São João dos Patos,MA,1980,0.5482,Pobreza alta,2.778,0.0034
+210018,Colinas,MA,1980,0.551,Pobreza alta,2.7969,0.0034
+210019,Imperatriz,MA,1980,0.5921,Pobreza alta,3.2663,0.0034
+210020,Barra do Corda,MA,1980,0.5816,Pobreza alta,3.477,0.0023
+210021,Açailândia,MA,1980,0.479,Pobreza alta,2.7948,0.0023
+210022,Balsas,MA,1980,0.5616,Pobreza alta,3.8953,0.0023
+220001,Teresina,PI,1980,0.4147,Pobreza alta,2.9144,0.0023
+220002,Amarante - Água Branca - Regeneração,PI,1980,0.5332,Pobreza alta,2.4415,0.0268
+220003,Campo Maior,PI,1980,0.549,Pobreza alta,2.3509,0.0346
+220004,Valença do Piauí,PI,1980,0.5328,Pobreza alta,2.7219,0.0101
+220005,Barras,PI,1980,0.5607,Pobreza alta,2.2999,0.0342
+220006,Parnaíba,PI,1980,0.4839,Pobreza alta,2.9353,0.0023
+220007,Piripiri,PI,1980,0.5368,Pobreza alta,2.8711,0.0034
+220008,Esperantina,PI,1980,0.5732,Pobreza alta,2.6405,0.0101
+220009,Picos,PI,1980,0.5132,Pobreza alta,2.8077,0.0061
+220010,Paulistana,PI,1980,0.557,Sem concentração,1.9067,0.1033
+220011,Oeiras,PI,1980,0.546,Sem concentração,2.0917,0.0651
+220012,Simplício Mendes,PI,1980,0.5218,Pobreza alta,2.2456,0.0356
+220013,São Raimundo Nonato,PI,1980,0.5416,Sem concentração,2.0245,0.0695
+220014,São João do Piauí,PI,1980,0.5274,Pobreza alta,2.3883,0.0321
+220015,Corrente,PI,1980,0.5746,Pobreza alta,3.0768,0.0023
+220016,Bom Jesus,PI,1980,0.5599,Pobreza alta,2.5307,0.0208
+220017,Floriano,PI,1980,0.493,Pobreza alta,2.9768,0.0023
+220018,Uruçuí,PI,1980,0.5742,Pobreza alta,2.8526,0.0049
+220019,Canto do Buriti,PI,1980,0.5376,Pobreza alta,2.4466,0.0212
+230001,Fortaleza,CE,1980,0.339,Menos pobre que as vizinhas,2.6049,0.0148
+230002,Itapipoca,CE,1980,0.5588,Sem concentração,1.3981,0.2339
+230003,Redenção-Acarape,CE,1980,0.5416,Sem concentração,1.3961,0.2461
+230004,Canindé,CE,1980,0.5665,Sem concentração,2.0184,0.0878
+230005,Itapagé,CE,1980,0.534,Sem concentração,1.5463,0.1952
+230006,Quixadá,CE,1980,0.5393,Pobreza alta,2.8922,0.0091
+230007,Russas - Limoeiro do Norte,CE,1980,0.5135,Sem concentração,1.8921,0.109
+230008,Aracati,CE,1980,0.4917,Sem concentração,0.3625,0.812
+230009,Iguatu,CE,1980,0.524,Sem concentração,2.1436,0.0511
+230010,Icó,CE,1980,0.5136,Pobreza alta,2.2535,0.0495
+230011,Juazeiro do Norte,CE,1980,0.4871,Pobreza alta,2.7297,0.0138
+230012,Brejo Santo,CE,1980,0.5405,Sem concentração,1.867,0.1086
+230013,Crateús,CE,1980,0.5483,Pobreza alta,3.3249,0.0023
+230014,Tauá,CE,1980,0.5532,Pobreza alta,2.4055,0.0321
+230015,Sobral,CE,1980,0.5327,Pobreza alta,3.2697,0.0023
+230016,São Benedito - Ipu - Guaraciaba do Norte - Tianguá,CE,1980,0.5642,Pobreza alta,2.3262,0.0318
+230017,Acaraú,CE,1980,0.558,Pobreza alta,2.092,0.0384
+230018,Camocim,CE,1980,0.56,Pobreza alta,2.1339,0.0492
+240001,Natal,RN,1980,0.3159,Sem concentração,2.0187,0.0702
+240002,Santo Antônio - Passa e Fica - Nova Cruz,RN,1980,0.521,Sem concentração,1.5352,0.188
+240003,Canguaretama,RN,1980,0.5127,Sem concentração,0.547,0.7005
+240004,Santa Cruz,RN,1980,0.5125,Sem concentração,1.9298,0.0991
+240005,João Câmara,RN,1980,0.5347,Sem concentração,0.6597,0.64
+240006,São Paulo do Potengi,RN,1980,0.5396,Sem concentração,1.3815,0.2488
+240007,Caicó,RN,1980,0.4468,Sem concentração,1.8025,0.1301
+240008,Currais Novos,RN,1980,0.4564,Sem concentração,1.8079,0.1172
+240009,Mossoró,RN,1980,0.4435,Sem concentração,1.8364,0.1077
+240010,Pau dos Ferros,RN,1980,0.5223,Sem concentração,1.6653,0.1603
+240011,Açu,RN,1980,0.5032,Sem concentração,1.4469,0.2281
+250001,João Pessoa,PB,1980,0.3454,Sem concentração,1.6033,0.1734
+250002,Guarabira,PB,1980,0.5132,Sem concentração,1.3603,0.2523
+250003,Mamanguape - Rio Tinto,PB,1980,0.4999,Sem concentração,1.0921,0.3755
+250004,Itabaiana,PB,1980,0.5169,Sem concentração,0.6246,0.644
+250005,Campina Grande,PB,1980,0.4443,Sem concentração,1.8294,0.1269
+250006,Cuité - Nova Floresta,PB,1980,0.5195,Sem concentração,1.2718,0.29
+250007,Monteiro,PB,1980,0.5057,Sem concentração,1.3834,0.2513
+250008,Sumé,PB,1980,0.5107,Sem concentração,1.2174,0.3095
+250009,Patos,PB,1980,0.4759,Sem concentração,2.0909,0.0791
+250010,Itaporanga,PB,1980,0.547,Sem concentração,1.9498,0.0975
+250011,Catolé do Rocha - São Bento,PB,1980,0.512,Sem concentração,1.4426,0.2281
+250012,Pombal,PB,1980,0.5202,Sem concentração,1.2273,0.3123
+250013,Princesa Isabel,PB,1980,0.5169,Sem concentração,1.6077,0.1734
+250014,Sousa,PB,1980,0.4906,Pobreza alta,2.3292,0.0372
+250015,Cajazeiras,PB,1980,0.4896,Sem concentração,1.9973,0.0823
+260001,Recife,PE,1980,0.2948,Sem concentração,1.3929,0.2472
+260002,Goiana – Timbaúba,PE,1980,0.4879,Sem concentração,0.2985,0.8416
+260003,Palmares,PE,1980,0.4897,Sem concentração,1.9932,0.0964
+260004,Limoeiro,PE,1980,0.5006,Sem concentração,1.4377,0.2281
+260005,Vitória de Santo Antão,PE,1980,0.4679,Sem concentração,0.5401,0.6856
+260006,Carpina,PE,1980,0.4534,Sem concentração,0.4922,0.7227
+260007,Barreiros - Sirinhaém,PE,1980,0.5198,Sem concentração,0.8106,0.546
+260008,Surubim,PE,1980,0.4932,Sem concentração,0.7984,0.5461
+260009,Caruaru,PE,1980,0.4448,Sem concentração,2.0159,0.0836
+260010,Garanhuns,PE,1980,0.4908,Sem concentração,2.2295,0.0521
+260011,Arcoverde,PE,1980,0.4943,Sem concentração,2.0073,0.083
+260012,Belo Jardim – Pesqueira,PE,1980,0.4603,Sem concentração,1.28,0.293
+260013,Serra Talhada,PE,1980,0.4986,Sem concentração,2.2355,0.0521
+260014,Afogados da Ingazeira,PE,1980,0.4931,Sem concentração,1.8847,0.1033
+260015,Petrolina,PE,1980,0.4082,Sem concentração,1.9337,0.0948
+260016,Araripina,PE,1980,0.5417,Sem concentração,1.633,0.1651
+260017,Salgueiro,PE,1980,0.5087,Sem concentração,1.6563,0.1714
+260018,Escada - Ribeirão,PE,1980,0.4832,Sem concentração,0.6719,0.6218
+270001,Maceió,AL,1980,0.3432,Menos pobre que as vizinhas,2.1375,0.0495
+270002,Porto Calvo - São Luís do Quitunde,AL,1980,0.5594,Sem concentração,1.0558,0.3979
+270003,Penedo,AL,1980,0.4961,Sem concentração,1.3029,0.293
+270004,São Miguel dos Campos,AL,1980,0.5132,Sem concentração,1.1289,0.3634
+270005,União dos Palmares,AL,1980,0.5283,Sem concentração,1.4599,0.2234
+270006,Atalaia,AL,1980,0.5457,Sem concentração,1.556,0.1935
+270007,Arapiraca,AL,1980,0.5151,Pobreza alta,2.4029,0.027
+270008,Palmeira dos Índios,AL,1980,0.5119,Sem concentração,2.1052,0.0665
+270009,Delmiro Gouveia,AL,1980,0.5023,Sem concentração,1.949,0.099
+270010,Santana do Ipanema,AL,1980,0.536,Sem concentração,1.7854,0.1275
+270011,Pão de Açúcar - Olho d'Água das Flores – Batalha,AL,1980,0.5235,Sem concentração,2.1409,0.0591
+280001,Aracaju,SE,1980,0.3093,Sem concentração,1.651,0.1603
+280002,Estância,SE,1980,0.476,Sem concentração,0.1885,0.9162
+280003,Propriá,SE,1980,0.466,Sem concentração,1.0323,0.4108
+280004,Itabaiana,SE,1980,0.4886,Sem concentração,1.3602,0.2546
+280005,Lagarto,SE,1980,0.4956,Sem concentração,1.0178,0.4169
+280006,Nossa Senhora da Glória,SE,1980,0.5531,Sem concentração,1.4897,0.2096
+290001,Salvador,BA,1980,0.2421,Sem concentração,0.7661,0.5698
+290002,Alagoinhas,BA,1980,0.4587,Sem concentração,0.6902,0.6062
+290003,Santo Antônio de Jesus,BA,1980,0.4754,Sem concentração,1.4308,0.2344
+290004,Cruz das Almas,BA,1980,0.4633,Sem concentração,0.3333,0.812
+290005,Valença,BA,1980,0.4653,Sem concentração,0.897,0.4918
+290006,Nazaré – Maragogipe,BA,1980,0.4605,Sem concentração,0.0794,0.9699
+290007,Ilhéus – Itabuna,BA,1980,0.4134,Sem concentração,1.4179,0.2365
+290008,Teixeira de Freitas,BA,1980,0.5066,Sem concentração,1.5645,0.1869
+290009,Eunápolis - Porto Seguro,BA,1980,0.5122,Sem concentração,1.5089,0.201
+290010,Camacan,BA,1980,0.4951,Sem concentração,0.8641,0.5152
+290011,Vitória da Conquista,BA,1980,0.4814,Pobreza alta,2.3735,0.0342
+290012,Jequié,BA,1980,0.4593,Sem concentração,1.4262,0.2362
+290013,Brumado,BA,1980,0.4699,Sem concentração,1.5657,0.1803
+290014,Ipiaú,BA,1980,0.499,Sem concentração,0.9397,0.4534
+290015,Itapetinga,BA,1980,0.4786,Sem concentração,1.4141,0.2364
+290016,Guanambi,BA,1980,0.5086,Sem concentração,1.9667,0.0906
+290017,Bom Jesus da Lapa,BA,1980,0.5022,Sem concentração,2.1195,0.0639
+290018,Barreiras,BA,1980,0.5215,Pobreza alta,2.9939,0.0034
+290019,Santa Maria da Vitoria,BA,1980,0.5245,Pobreza alta,2.4,0.0298
+290020,Irecê,BA,1980,0.4932,Sem concentração,1.7825,0.1298
+290021,Xique-Xique – Barra,BA,1980,0.538,Pobreza alta,2.2017,0.0495
+290022,Juazeiro,BA,1980,0.4848,Pobreza alta,3.0899,0.0073
+290023,Senhor do Bonfim,BA,1980,0.4812,Sem concentração,1.6166,0.1724
+290024,Paulo Afonso,BA,1980,0.4181,Pobreza alta,2.4284,0.0268
+290025,Ribeira do Pombal,BA,1980,0.504,Sem concentração,1.6926,0.1576
+290026,Euclides da Cunha,BA,1980,0.5312,Sem concentração,1.9684,0.0991
+290027,Cícero Dantas,BA,1980,0.501,Sem concentração,1.967,0.09
+290028,Jeremoabo,BA,1980,0.5394,Sem concentração,1.6809,0.1593
+290029,Feira de Santana,BA,1980,0.4353,Sem concentração,1.1791,0.3368
+290030,Jacobina,BA,1980,0.4954,Sem concentração,1.5891,0.1752
+290031,Itaberaba,BA,1980,0.5106,Sem concentração,1.6369,0.1728
+290032,Conceição do Coité,BA,1980,0.5,Sem concentração,1.4888,0.2131
+290033,Serrinha,BA,1980,0.4942,Sem concentração,1.463,0.2208
+290034,Seabra,BA,1980,0.5108,Sem concentração,1.9074,0.1065
+310001,Belo Horizonte,MG,1980,0.2048,Sem concentração,-2.0845,0.1024
+310002,Sete Lagoas,MG,1980,0.3177,Sem concentração,-1.0133,0.4169
+310003,Santa Bárbara - Ouro Preto,MG,1980,0.2663,Sem concentração,-1.9717,0.1254
+310004,Curvelo,MG,1980,0.3553,Sem concentração,-0.6616,0.6048
+310005,Itabira,MG,1980,0.3284,Sem concentração,-1.9986,0.1197
+310006,Montes Claros,MG,1980,0.4293,Sem concentração,1.7136,0.147
+310007,Janaúba,MG,1980,0.4928,Sem concentração,1.5576,0.1844
+310008,Salinas,MG,1980,0.5158,Sem concentração,1.625,0.1723
+310009,Januária,MG,1980,0.5139,Sem concentração,1.6991,0.1476
+310010,Pirapora,MG,1980,0.4117,Sem concentração,0.581,0.6714
+310011,São Francisco,MG,1980,0.5381,Sem concentração,1.2318,0.3137
+310012,Espinosa,MG,1980,0.4901,Sem concentração,1.5314,0.198
+310013,Teófilo Otoni,MG,1980,0.46,Sem concentração,1.9675,0.097
+310014,Capelinha,MG,1980,0.5101,Sem concentração,0.9701,0.4382
+310015,Almenara,MG,1980,0.5104,Sem concentração,2.0202,0.0866
+310016,Diamantina,MG,1980,0.433,Sem concentração,0.3456,0.7952
+310017,Araçuaí,MG,1980,0.5168,Sem concentração,1.4435,0.2339
+310018,Pedra Azul,MG,1980,0.5127,Sem concentração,1.7004,0.1424
+310019,Águas Formosas,MG,1980,0.5364,Sem concentração,1.2394,0.3164
+310020,Governador Valadares,MG,1980,0.3696,Sem concentração,0.6153,0.6477
+310021,Guanhães,MG,1980,0.5169,Sem concentração,-0.6018,0.64
+310022,Mantena,MG,1980,0.4639,Sem concentração,0.1178,0.9541
+310023,Aimorés - Resplendor,MG,1980,0.4012,Sem concentração,-0.1559,0.8771
+310024,Ipatinga,MG,1980,0.2991,Sem concentração,-0.5281,0.676
+310025,Caratinga,MG,1980,0.4293,Sem concentração,-0.5584,0.6507
+310026,João Monlevade,MG,1980,0.257,Sem concentração,-1.3979,0.2696
+310027,Juiz de Fora,MG,1980,0.2259,Pobreza baixa,-3.0617,0.02
+310028,Manhuaçu,MG,1980,0.4344,Sem concentração,-0.0705,0.9308
+310029,Ubá,MG,1980,0.3588,Sem concentração,-2.1316,0.1024
+310030,Ponte Nova,MG,1980,0.394,Sem concentração,-1.3358,0.2796
+310031,Muriaé,MG,1980,0.3449,Sem concentração,-1.0043,0.4244
+310032,Cataguases,MG,1980,0.2973,Sem concentração,-1.5454,0.2131
+310033,Viçosa,MG,1980,0.3999,Sem concentração,-0.8221,0.5135
+310034,Carangola,MG,1980,0.406,Sem concentração,-0.4646,0.7005
+310035,São João Nepomuceno - Bicas,MG,1980,0.2679,Sem concentração,-1.8708,0.1456
+310036,Além Paraíba,MG,1980,0.2908,Pobreza baixa,-2.6663,0.0342
+310037,Barbacena,MG,1980,0.3237,Sem concentração,-1.7437,0.1714
+310038,Conselheiro Lafaiete,MG,1980,0.3151,Sem concentração,-1.8364,0.1496
+310039,São João del Rei,MG,1980,0.3064,Sem concentração,-1.9257,0.134
+310040,Varginha,MG,1980,0.2365,Sem concentração,-1.6204,0.198
+310041,Passos,MG,1980,0.3097,Pobreza baixa,-2.5528,0.0409
+310042,Alfenas,MG,1980,0.3273,Sem concentração,-2.2101,0.09
+310043,Lavras,MG,1980,0.317,Sem concentração,-1.553,0.2131
+310044,Guaxupé,MG,1980,0.3284,Sem concentração,-2.1216,0.097
+310045,Três Corações,MG,1980,0.2942,Sem concentração,-1.8485,0.1392
+310046,Três Pontas - Boa Esperança,MG,1980,0.3499,Sem concentração,-2.1385,0.1029
+310047,São Sebastião do Paraíso,MG,1980,0.3143,Pobreza baixa,-2.9219,0.0212
+310048,Campo Belo,MG,1980,0.3389,Sem concentração,-1.6521,0.1851
+310049,Piumhi,MG,1980,0.3286,Sem concentração,-2.0254,0.1164
+310050,Pouso Alegre,MG,1980,0.3153,Pobreza baixa,-4.3029,0.0023
+310051,Poços de Caldas,MG,1980,0.2518,Sem concentração,-2.2424,0.081
+310052,Itajubá,MG,1980,0.3076,Pobreza baixa,-3.3596,0.008
+310053,São Lourenço,MG,1980,0.3203,Pobreza baixa,-3.2897,0.008
+310054,Caxambu - Baependi,MG,1980,0.3136,Sem concentração,-2.1247,0.0954
+310055,Uberaba,MG,1980,0.244,Pobreza baixa,-3.321,0.0131
+310056,Araxá,MG,1980,0.2682,Sem concentração,-1.6926,0.1751
+310057,Frutal,MG,1980,0.3242,Pobreza baixa,-2.6335,0.0408
+310058,Iturama,MG,1980,0.4456,Sem concentração,-1.9565,0.1231
+310059,Uberlândia,MG,1980,0.2341,Sem concentração,-1.4361,0.2405
+310060,Ituiutaba,MG,1980,0.3108,Sem concentração,-0.7549,0.5576
+310061,Monte Carmelo,MG,1980,0.3556,Sem concentração,-2.2518,0.0823
+310062,Patos de Minas,MG,1980,0.3852,Sem concentração,-0.9334,0.4513
+310063,Unaí,MG,1980,0.4873,Sem concentração,0.6212,0.6465
+310064,Patrocínio,MG,1980,0.3381,Sem concentração,-1.1077,0.3825
+310065,Divinópolis,MG,1980,0.2834,Sem concentração,-1.7975,0.1578
+310066,Formiga,MG,1980,0.3182,Sem concentração,-1.8795,0.1427
+310067,Dores do Indaiá,MG,1980,0.3541,Sem concentração,-1.6935,0.1796
+310068,Pará de Minas,MG,1980,0.3069,Sem concentração,-1.9426,0.1275
+310069,Oliveira,MG,1980,0.3817,Sem concentração,-2.3338,0.0715
+310070,Abaeté,MG,1980,0.3981,Sem concentração,-0.6134,0.64
+320001,Vitória,ES,1980,0.2172,Sem concentração,-0.5855,0.6434
+320002,Afonso Cláudio - Venda Nova do Imigrante - Santa Maria de Jetibá,ES,1980,0.4231,Sem concentração,-1.1102,0.3666
+320003,São Mateus,ES,1980,0.4373,Sem concentração,0.4326,0.7502
+320004,Linhares,ES,1980,0.3568,Sem concentração,-0.7606,0.546
+320005,Colatina,ES,1980,0.3675,Sem concentração,0.1991,0.9032
+320006,Nova Venécia,ES,1980,0.4595,Sem concentração,0.4137,0.7774
+320007,Cachoeiro de Itapemirim,ES,1980,0.3226,Sem concentração,-1.2813,0.3047
+320008,Alegre,ES,1980,0.4045,Sem concentração,-0.4484,0.7227
+330001,Rio de Janeiro,RJ,1980,0.1417,Pobreza baixa,-2.998,0.0245
+330002,Angra dos Reis,RJ,1980,0.2417,Pobreza baixa,-3.8516,0.0034
+330003,Rio Bonito,RJ,1980,0.3794,Pobreza baixa,-3.0009,0.025
+330004,Volta Redonda - Barra Mansa,RJ,1980,0.1755,Pobreza baixa,-3.4766,0.0034
+330005,Resende,RJ,1980,0.2126,Pobreza baixa,-3.0284,0.0157
+330006,Valença,RJ,1980,0.2682,Pobreza baixa,-4.2283,0.0023
+330007,Petrópolis,RJ,1980,0.2135,Pobreza baixa,-2.7104,0.0318
+330008,Nova Friburgo,RJ,1980,0.2763,Sem concentração,-2.3715,0.0576
+330009,Três Rios - Paraíba do Sul,RJ,1980,0.2395,Pobreza baixa,-2.8408,0.0298
+330010,Campos dos Goytacazes,RJ,1980,0.3207,Sem concentração,-1.6704,0.1836
+330011,Itaperuna,RJ,1980,0.329,Sem concentração,-0.9948,0.4169
+330012,Santo Antônio de Pádua,RJ,1980,0.355,Sem concentração,-1.9574,0.1234
+330013,Cabo Frio,RJ,1980,0.2929,Sem concentração,-1.942,0.1374
+330014,Macaé - Rio das Ostras,RJ,1980,0.3007,Sem concentração,-1.5198,0.229
+350001,São Paulo,SP,1980,0.1202,Pobreza baixa,-4.4181,0.0023
+350002,Santos,SP,1980,0.1123,Sem concentração,-2.4402,0.0618
+350003,Sorocaba,SP,1980,0.1865,Pobreza baixa,-4.4766,0.0023
+350004,Itapeva,SP,1980,0.389,Sem concentração,-2.1737,0.0848
+350005,Registro,SP,1980,0.3605,Pobreza baixa,-4.0208,0.0023
+350006,Itapetininga,SP,1980,0.2788,Pobreza baixa,-2.541,0.0475
+350007,Avaré,SP,1980,0.3034,Pobreza baixa,-2.7698,0.0321
+350008,Tatuí,SP,1980,0.244,Pobreza baixa,-3.3615,0.0061
+350009,Bauru,SP,1980,0.1877,Pobreza baixa,-4.1368,0.0023
+350010,Jaú,SP,1980,0.1768,Pobreza baixa,-4.4215,0.0023
+350011,Botucatu,SP,1980,0.2059,Pobreza baixa,-3.8248,0.0034
+350012,Lins,SP,1980,0.2537,Pobreza baixa,-2.8279,0.0264
+350013,Marília,SP,1980,0.2553,Pobreza baixa,-3.3658,0.008
+350014,Assis,SP,1980,0.2367,Sem concentração,-1.8775,0.141
+350015,Ourinhos,SP,1980,0.2522,Pobreza baixa,-2.5849,0.0361
+350016,Tupã,SP,1980,0.2954,Sem concentração,-2.0924,0.101
+350017,Piraju,SP,1980,0.3205,Sem concentração,-1.2699,0.3064
+350018,Presidente Prudente,SP,1980,0.2683,Sem concentração,-2.2017,0.0877
+350019,Adamantina - Lucélia,SP,1980,0.3162,Pobreza baixa,-2.6661,0.0342
+350020,Dracena,SP,1980,0.3206,Sem concentração,-1.9904,0.1269
+350021,Presidente Epitácio-Presidente Venceslau,SP,1980,0.2974,Sem concentração,-0.9708,0.4401
+350022,Araçatuba,SP,1980,0.2386,Pobreza baixa,-2.5568,0.0472
+350023,Birigui - Penápolis,SP,1980,0.2813,Pobreza baixa,-2.897,0.0245
+350024,Andradina,SP,1980,0.2603,Sem concentração,-1.6763,0.1734
+350025,São José do Rio Preto,SP,1980,0.2267,Pobreza baixa,-3.9617,0.0034
+350026,Catanduva,SP,1980,0.2351,Pobreza baixa,-3.5646,0.0023
+350027,Votuporanga,SP,1980,0.2998,Sem concentração,-1.8407,0.1496
+350028,Jales,SP,1980,0.3544,Sem concentração,-1.7166,0.1728
+350029,Fernandópolis,SP,1980,0.3048,Sem concentração,-1.2109,0.3319
+350030,Santa Fé do Sul,SP,1980,0.3172,Sem concentração,-0.6272,0.6267
+350031,Ribeirão Preto,SP,1980,0.1546,Pobreza baixa,-4.6776,0.0034
+350032,Barretos,SP,1980,0.2213,Pobreza baixa,-3.7891,0.0034
+350033,Franca,SP,1980,0.1926,Pobreza baixa,-3.3225,0.0138
+350034,São Joaquim da Barra – Orlândia,SP,1980,0.2276,Pobreza baixa,-3.5026,0.0049
+350035,Ituverava,SP,1980,0.2353,Pobreza baixa,-3.0873,0.0138
+350036,Araraquara,SP,1980,0.1759,Pobreza baixa,-4.4794,0.0023
+350037,São Carlos,SP,1980,0.1445,Pobreza baixa,-5.6691,0.0023
+350038,Campinas,SP,1980,0.145,Pobreza baixa,-4.9322,0.0023
+350039,Jundiaí,SP,1980,0.1582,Pobreza baixa,-4.2082,0.0023
+350040,Piracicaba,SP,1980,0.1397,Pobreza baixa,-5.5184,0.0023
+350041,Bragança Paulista,SP,1980,0.2546,Pobreza baixa,-4.082,0.0023
+350042,Limeira,SP,1980,0.1491,Pobreza baixa,-4.7328,0.0023
+350043,Mogi Guaçu,SP,1980,0.1828,Pobreza baixa,-4.8229,0.0023
+350044,São João da Boa Vista,SP,1980,0.2097,Pobreza baixa,-4.3189,0.0023
+350045,Araras,SP,1980,0.1694,Pobreza baixa,-4.4858,0.0023
+350046,Rio Claro,SP,1980,0.1367,Pobreza baixa,-4.2763,0.0023
+350047,São José do Rio Pardo - Mococa,SP,1980,0.2562,Pobreza baixa,-2.9028,0.0212
+350048,Amparo,SP,1980,0.1953,Pobreza baixa,-3.6812,0.0034
+350049,São José dos Campos,SP,1980,0.1604,Pobreza baixa,-3.3728,0.0049
+350050,Taubaté - Pindamonhangaba,SP,1980,0.2194,Pobreza baixa,-2.9654,0.027
+350051,Caraguatatuba - Ubatuba - São Sebastião,SP,1980,0.2317,Pobreza baixa,-4.6345,0.0023
+350052,Guaratinguetá,SP,1980,0.2145,Pobreza baixa,-3.0146,0.02
+350053,Cruzeiro,SP,1980,0.236,Pobreza baixa,-3.312,0.008
+410001,Curitiba,PR,1980,0.2017,Sem concentração,-2.1975,0.0954
+410002,Paranaguá,PR,1980,0.2737,Pobreza baixa,-2.7279,0.0321
+410003,União da Vitória,PR,1980,0.3771,Sem concentração,-1.5123,0.2252
+410004,Guarapuava,PR,1980,0.4109,Sem concentração,0.2947,0.8277
+410005,Pitanga,PR,1980,0.528,Sem concentração,0.5647,0.6763
+410006,Cascavel,PR,1980,0.4029,Sem concentração,0.4843,0.7227
+410007,Foz do Iguaçu,PR,1980,0.3142,Sem concentração,-0.0184,0.9603
+410008,Toledo,PR,1980,0.379,Sem concentração,-0.2147,0.8487
+410009,Francisco Beltrão,PR,1980,0.4382,Sem concentração,-0.1363,0.9017
+410010,Pato Branco,PR,1980,0.3909,Sem concentração,0.0122,0.9799
+410011,Laranjeiras do Sul - Quedas do Iguaçu,PR,1980,0.4386,Sem concentração,0.5817,0.6685
+410012,Dois Vizinhos,PR,1980,0.4599,Sem concentração,0.1896,0.9162
+410013,Marechal Cândido Rondon,PR,1980,0.2925,Sem concentração,-0.2236,0.8532
+410014,Maringá,PR,1980,0.2824,Sem concentração,-0.6172,0.6299
+410015,Campo Mourão,PR,1980,0.4469,Sem concentração,0.0828,0.9699
+410016,Umuarama,PR,1980,0.4278,Sem concentração,0.1958,0.9017
+410017,Paranavaí,PR,1980,0.3518,Sem concentração,-0.5261,0.6796
+410018,Cianorte,PR,1980,0.4183,Sem concentração,-0.5124,0.6856
+410019,Paranacity - Colorado,PR,1980,0.4121,Sem concentração,-1.8537,0.14
+410020,Loanda,PR,1980,0.415,Sem concentração,0.4102,0.7774
+410021,Londrina,PR,1980,0.279,Sem concentração,-0.7541,0.5588
+410022,Santo Antônio da Platina,PR,1980,0.3838,Sem concentração,-1.5398,0.2137
+410023,Apucarana,PR,1980,0.357,Sem concentração,-0.4368,0.7227
+410024,Cornélio Procópio – Bandeirantes,PR,1980,0.3791,Sem concentração,-1.3273,0.287
+410025,Ivaiporã,PR,1980,0.4894,Sem concentração,-0.2964,0.7982
+410026,Ibaiti,PR,1980,0.4645,Sem concentração,-0.5627,0.6588
+410027,Ponta Grossa,PR,1980,0.3109,Sem concentração,-0.336,0.7877
+410028,Telêmaco Borba,PR,1980,0.4202,Sem concentração,-0.5666,0.6545
+410029,Irati,PR,1980,0.4086,Sem concentração,-0.5853,0.6499
+420001,Florianópolis,SC,1980,0.1955,Sem concentração,-1.9235,0.1287
+420002,Criciúma,SC,1980,0.2446,Sem concentração,-1.3671,0.2774
+420003,Tubarão,SC,1980,0.2873,Sem concentração,-2.1281,0.1047
+420004,Araranguá,SC,1980,0.3458,Sem concentração,-2.39,0.0713
+420005,Lages,SC,1980,0.3393,Sem concentração,-2.3534,0.0681
+420006,Curitibanos,SC,1980,0.3645,Sem concentração,-1.6018,0.198
+420007,Chapecó,SC,1980,0.3693,Sem concentração,-0.3801,0.7502
+420008,Joaçaba - Herval d'Oeste,SC,1980,0.316,Sem concentração,-1.4958,0.2281
+420009,São Miguel do Oeste,SC,1980,0.3977,Sem concentração,-0.0022,0.973
+420010,Concórdia,SC,1980,0.3397,Sem concentração,-1.1903,0.3433
+420011,Xanxerê,SC,1980,0.3839,Sem concentração,-0.6758,0.6048
+420012,Maravilha,SC,1980,0.3917,Sem concentração,-0.0691,0.9203
+420013,São Lourenço do Oeste,SC,1980,0.4385,Sem concentração,-0.2541,0.8254
+420014,Caçador,SC,1980,0.3222,Sem concentração,-1.1147,0.3749
+420015,Videira,SC,1980,0.2949,Sem concentração,-1.0487,0.4116
+420016,Joinville,SC,1980,0.1861,Pobreza baixa,-3.5306,0.008
+420017,Mafra,SC,1980,0.3826,Pobreza baixa,-2.6809,0.0342
+420018,São Bento do Sul - Rio Negrinho,SC,1980,0.2343,Pobreza baixa,-3.161,0.0112
+420019,Blumenau,SC,1980,0.1623,Pobreza baixa,-2.8474,0.025
+420020,Itajaí,SC,1980,0.2347,Pobreza baixa,-3.4897,0.0073
+420021,Brusque,SC,1980,0.2509,Pobreza baixa,-2.642,0.0409
+420022,Rio do Sul,SC,1980,0.3239,Sem concentração,-1.902,0.1325
+420023,Ibirama - Presidente Getúlio,SC,1980,0.3387,Sem concentração,-1.6989,0.1836
+420024,Ituporanga,SC,1980,0.4104,Sem concentração,-2.168,0.0975
+430001,Porto Alegre,RS,1980,0.1336,Pobreza baixa,-3.5179,0.0061
+430002,Novo Hamburgo - São Leopoldo,RS,1980,0.1622,Pobreza baixa,-4.1997,0.0023
+430003,Tramandaí - Osório,RS,1980,0.2661,Pobreza baixa,-3.3028,0.0073
+430004,Taquara - Parobé - Igrejinha,RS,1980,0.2163,Pobreza baixa,-3.7675,0.0034
+430005,Camaquã,RS,1980,0.341,Pobreza baixa,-2.7439,0.0321
+430006,Charqueadas - Triunfo - São Jerônimo,RS,1980,0.2901,Pobreza baixa,-2.8197,0.0252
+430007,Montenegro,RS,1980,0.2307,Pobreza baixa,-3.8149,0.0023
+430008,Torres,RS,1980,0.3164,Sem concentração,-2.1044,0.101
+430009,Pelotas,RS,1980,0.2428,Pobreza baixa,-2.6633,0.0351
+430010,Bagé,RS,1980,0.2373,Sem concentração,-1.9787,0.1246
+430011,Santa Maria,RS,1980,0.276,Pobreza baixa,-2.6444,0.0342
+430012,São Gabriel - Caçapava do Sul,RS,1980,0.3195,Pobreza baixa,-2.8519,0.0291
+430013,Cachoeira do Sul,RS,1980,0.2886,Sem concentração,-1.3967,0.2675
+430014,Santiago,RS,1980,0.2695,Sem concentração,-1.7413,0.1686
+430015,Uruguaiana,RS,1980,0.2414,Sem concentração,-1.8224,0.1559
+430016,Santana do Livramento,RS,1980,0.2539,Sem concentração,-2.3279,0.0651
+430017,São Borja,RS,1980,0.3184,Sem concentração,-1.9342,0.136
+430018,Ijuí,RS,1980,0.2813,Sem concentração,-1.3259,0.29
+430019,Santa Rosa,RS,1980,0.3245,Sem concentração,-1.0621,0.399
+430020,Santo Ângelo,RS,1980,0.3127,Sem concentração,-2.0053,0.1098
+430021,Três Passos,RS,1980,0.3911,Sem concentração,-0.9053,0.4691
+430022,São Luiz Gonzaga,RS,1980,0.3828,Sem concentração,-1.4785,0.2405
+430023,Três de Maio,RS,1980,0.3139,Sem concentração,-1.3442,0.2832
+430024,Cerro Largo,RS,1980,0.3718,Sem concentração,-0.9697,0.4415
+430025,Passo Fundo,RS,1980,0.2598,Sem concentração,-1.2246,0.3164
+430026,Erechim,RS,1980,0.3186,Sem concentração,-1.0298,0.4066
+430027,Cruz Alta,RS,1980,0.2759,Sem concentração,-2.3467,0.0734
+430028,Carazinho,RS,1980,0.2763,Sem concentração,-1.2343,0.3311
+430029,Frederico Westphalen,RS,1980,0.4153,Sem concentração,-1.0268,0.4103
+430030,Marau,RS,1980,0.3287,Sem concentração,-1.4245,0.2526
+430031,Soledade,RS,1980,0.4169,Sem concentração,-2.3358,0.0667
+430032,Tapejara - Sananduva,RS,1980,0.3507,Sem concentração,-1.5944,0.2073
+430033,Lagoa Vermelha,RS,1980,0.3595,Sem concentração,-1.7331,0.1728
+430034,Palmeira das Missões,RS,1980,0.3885,Sem concentração,-1.4586,0.2407
+430035,Nonoai,RS,1980,0.4435,Sem concentração,-1.0956,0.3819
+430036,Caxias do Sul,RS,1980,0.168,Pobreza baixa,-3.5411,0.0061
+430037,Bento Gonçalves,RS,1980,0.1672,Pobreza baixa,-3.6496,0.0023
+430038,Nova Prata - Guaporé,RS,1980,0.2698,Sem concentração,-2.5178,0.0521
+430039,Vacaria,RS,1980,0.3287,Pobreza baixa,-2.5509,0.0438
+430040,Santa Cruz do Sul,RS,1980,0.3026,Sem concentração,-2.0455,0.1077
+430041,Lajeado,RS,1980,0.2656,Pobreza baixa,-2.5696,0.0404
+430042,Sobradinho,RS,1980,0.3982,Sem concentração,-2.1247,0.098
+430043,Encantado,RS,1980,0.2781,Sem concentração,-2.1341,0.0991
+500001,Campo Grande,MS,1980,0.2881,Sem concentração,0.2933,0.8401
+500002,Três Lagoas,MS,1980,0.3561,Sem concentração,-1.3524,0.2832
+500003,Paranaíba - Chapadão do Sul - Cassilândia,MS,1980,0.4168,Sem concentração,-0.9394,0.4479
+500004,Coxim,MS,1980,0.4725,Sem concentração,-0.7458,0.5588
+500005,Dourados,MS,1980,0.4083,Sem concentração,0.3623,0.7952
+500006,Naviraí - Mundo Novo,MS,1980,0.4894,Sem concentração,0.4436,0.7464
+500007,Nova Andradina,MS,1980,0.4548,Sem concentração,-1.1292,0.3616
+500008,Ponta Porã,MS,1980,0.3828,Sem concentração,0.5756,0.6791
+500009,Amambai,MS,1980,0.485,Sem concentração,0.2738,0.8662
+500010,Corumbá,MS,1980,0.3119,Sem concentração,0.3307,0.8133
+500011,Jardim,MS,1980,0.4448,Sem concentração,-0.441,0.7227
+500012,Aquidauana - Anastácio,MS,1980,0.4192,Sem concentração,-0.4001,0.7483
+510001,Cuiabá,MT,1980,0.3325,Sem concentração,0.7325,0.5769
+510002,Tangará da Serra,MT,1980,0.4875,Sem concentração,1.4133,0.2365
+510003,Diamantino,MT,1980,0.4532,Sem concentração,0.5709,0.6828
+510004,Cáceres,MT,1980,0.4861,Sem concentração,0.1193,0.9516
+510005,Pontes e Lacerda - Comodoro,MT,1980,0.5131,Sem concentração,1.3303,0.2686
+510006,Mirassol D'oeste,MT,1980,0.5253,Sem concentração,1.2863,0.2912
+510007,Sinop,MT,1980,0.4915,Sem concentração,1.5301,0.203
+510008,Sorriso,MT,1980,0.4301,Sem concentração,0.8867,0.4897
+510009,Juína,MT,1980,0.4685,Pobreza alta,2.2998,0.0441
+510010,Alta Floresta,MT,1980,0.5148,Sem concentração,1.5806,0.1781
+510012,Juara,MT,1980,0.518,Sem concentração,1.3827,0.2499
+510013,Barra do Garças,MT,1980,0.4897,Sem concentração,0.615,0.6477
+510014,Confresa - Vila Rica,MT,1980,0.501,Sem concentração,1.9271,0.101
+510015,Água Boa,MT,1980,0.4451,Sem concentração,1.7758,0.1374
+510016,Rondonópolis,MT,1980,0.3922,Sem concentração,0.2975,0.8416
+510017,Primavera do Leste,MT,1980,0.478,Sem concentração,0.631,0.6394
+510018,Jaciara,MT,1980,0.4692,Sem concentração,-0.0765,0.9278
+520001,Goiânia,GO,1980,0.2705,Sem concentração,0.0776,0.9737
+520002,Anápolis,GO,1980,0.365,Sem concentração,-0.3215,0.7952
+520003,Inhumas - Itaberaí - Anicuns,GO,1980,0.4169,Sem concentração,-0.0047,0.9699
+520004,Catalão,GO,1980,0.3496,Sem concentração,-1.2898,0.2959
+520005,Goiás - Itapuranga,GO,1980,0.4741,Sem concentração,0.9472,0.4427
+520006,Pires do Rio,GO,1980,0.3789,Sem concentração,-0.5975,0.64
+520007,Itumbiara,GO,1980,0.3612,Sem concentração,-1.0796,0.3936
+520008,Caldas Novas-Morrinhos,GO,1980,0.3738,Sem concentração,-1.131,0.3662
+520009,Piracanjuba,GO,1980,0.4118,Sem concentração,-0.8026,0.538
+520010,Rio Verde,GO,1980,0.3987,Sem concentração,-0.1103,0.9185
+520011,Jataí-Mineiros,GO,1980,0.3939,Sem concentração,0.7573,0.567
+520012,Quirinópolis,GO,1980,0.3939,Sem concentração,-0.7239,0.5698
+520013,São Luís de Montes Belos,GO,1980,0.4415,Sem concentração,0.4719,0.7335
+520014,Iporá,GO,1980,0.4451,Sem concentração,0.6981,0.611
+520015,Palmeiras de Goiás,GO,1980,0.4511,Sem concentração,-0.3842,0.7502
+520016,Porangatu,GO,1980,0.4728,Sem concentração,1.4167,0.2404
+520017,Uruaçu - Niquelândia,GO,1980,0.4798,Sem concentração,1.0568,0.3979
+520018,Ceres - Rialma - Goianésia,GO,1980,0.4434,Sem concentração,0.7462,0.5797
+520019,Luziânia,GO,1980,0.3737,Sem concentração,-0.9199,0.4534
+520020,Águas Lindas de Goiás,GO,1980,0.4499,Sem concentração,-0.1057,0.9307
+520021,Posse-Campos Belos,GO,1980,0.5337,Sem concentração,2.0165,0.0713
+520022,Flores de Goiás,GO,1980,0.5164,Sem concentração,1.9207,0.1069
+530001,Distrito Federal,DF,1980,0.1505,Sem concentração,0.4238,0.7764
+110001,Porto Velho,RO,1991,0.2865,Sem concentração,2.0343,0.0863
+110002,Ariquemes,RO,1991,0.4147,Sem concentração,0.2356,0.8675
+110003,Jaru,RO,1991,0.4624,Sem concentração,1.1503,0.3559
+110004,Ji-Paraná,RO,1991,0.4178,Sem concentração,0.8268,0.5213
+110005,Cacoal,RO,1991,0.425,Sem concentração,0.8314,0.5175
+110006,Vilhena,RO,1991,0.3825,Sem concentração,1.0764,0.4016
+120001,Rio Branco,AC,1991,0.3198,Sem concentração,1.686,0.1527
+120002,Brasiléia,AC,1991,0.4439,Sem concentração,0.7691,0.5666
+120003,Sena Madureira,AC,1991,0.5102,Sem concentração,1.9862,0.0842
+120004,Cruzeiro do Sul,AC,1991,0.4915,Pobreza alta,2.8228,0.005
+120005,Tarauacá,AC,1991,0.5454,Pobreza alta,3.1361,0.0021
+130001,Manaus,AM,1991,0.2634,Menos pobre que as vizinhas,2.537,0.0287
+130002,São Gabriel da Cachoeira,AM,1991,0.5541,Pobreza alta,2.2644,0.0491
+130003,Coari,AM,1991,0.4765,Pobreza alta,2.7098,0.0168
+130004,Manacapuru,AM,1991,0.4678,Sem concentração,1.5358,0.1935
+130005,Tefé,AM,1991,0.5102,Pobreza alta,3.4932,0.0021
+130006,Tabatinga,AM,1991,0.5121,Pobreza alta,2.5367,0.0163
+130007,Eirunepé,AM,1991,0.5578,Pobreza alta,3.3715,0.0021
+130008,Lábrea,AM,1991,0.5639,Pobreza alta,2.7743,0.0195
+130009,Manicoré,AM,1991,0.5169,Sem concentração,2.0543,0.0831
+130010,Parintins,AM,1991,0.4668,Sem concentração,1.8769,0.11
+130011,Itacoatiara,AM,1991,0.4405,Sem concentração,1.1376,0.3622
+140001,Boa Vista,RR,1991,0.4681,Sem concentração,0.148,0.9207
+140002,Pacaraima,RR,1991,0.3137,Sem concentração,0.9961,0.4669
+140003,Rorainópolis,RR,1991,0.4664,Sem concentração,2.0461,0.0767
+140004,Caracaraí,RR,1991,0.4198,Sem concentração,2.1411,0.0573
+150001,Belém,PA,1991,0.2714,Sem concentração,2.1711,0.0573
+150002,Cametá,PA,1991,0.5088,Pobreza alta,2.6194,0.0074
+150003,Abaetetuba,PA,1991,0.4828,Sem concentração,1.8089,0.1193
+150004,Castanhal,PA,1991,0.4504,Sem concentração,1.5241,0.1906
+150005,Bragança,PA,1991,0.5344,Pobreza alta,2.5992,0.0092
+150006,Capanema,PA,1991,0.4538,Pobreza alta,2.3644,0.0251
+150007,Paragominas,PA,1991,0.4945,Pobreza alta,2.7737,0.0135
+150008,Capitão Poço,PA,1991,0.5481,Pobreza alta,2.8912,0.005
+150009,Marabá,PA,1991,0.4712,Pobreza alta,3.2882,0.0086
+150010,Parauapebas,PA,1991,0.5024,Sem concentração,1.9166,0.1045
+150011,Tucuruí,PA,1991,0.4706,Pobreza alta,3.4832,0.0021
+150012,Redenção,PA,1991,0.4654,Pobreza alta,2.5484,0.0303
+150013,Tucumã - São Félix do Xingu,PA,1991,0.5065,Pobreza alta,2.9149,0.0092
+150014,Xinguara,PA,1991,0.4613,Pobreza alta,2.416,0.0352
+150015,Santarém,PA,1991,0.4306,Sem concentração,1.9669,0.0886
+150016,Itaituba,PA,1991,0.4862,Pobreza alta,2.5926,0.0314
+150017,Oriximiná,PA,1991,0.4791,Sem concentração,2.0826,0.0683
+150018,Altamira,PA,1991,0.4859,Pobreza alta,2.8152,0.0135
+150019,Almeirim - Porto de Moz,PA,1991,0.4198,Pobreza alta,2.4809,0.0361
+150020,Breves,PA,1991,0.5813,Pobreza alta,2.426,0.0363
+150021,Soure-Salvaterra,PA,1991,0.4892,Sem concentração,1.8898,0.1045
+160001,Macapá,AP,1991,0.407,Sem concentração,1.5885,0.183
+160002,Laranjal do Jari,AP,1991,0.4281,Sem concentração,1.5933,0.1812
+160003,Oiapoque,AP,1991,0.472,Sem concentração,0.333,0.8237
+160004,Porto Grande,AP,1991,0.2985,Sem concentração,1.2274,0.319
+170001,Palmas,TO,1991,0.4757,Pobreza alta,2.5892,0.0255
+170002,Porto Nacional,TO,1991,0.4417,Sem concentração,1.7129,0.1415
+170003,Paraíso do Tocantins,TO,1991,0.4266,Sem concentração,2.0248,0.0842
+170004,Miracema do Tocantins,TO,1991,0.4326,Sem concentração,1.6967,0.1421
+170005,Araguaína,TO,1991,0.4408,Pobreza alta,3.2701,0.0038
+170006,Guaraí,TO,1991,0.4578,Pobreza alta,2.4674,0.0337
+170007,Colinas do Tocantins,TO,1991,0.4889,Sem concentração,1.5193,0.2043
+170008,Tocantinópolis,TO,1991,0.4849,Sem concentração,1.7988,0.1203
+170009,Araguatins,TO,1991,0.5406,Sem concentração,1.8415,0.1124
+170010,Gurupi,TO,1991,0.4283,Sem concentração,2.0511,0.0835
+170011,Dianópolis,TO,1991,0.4578,Sem concentração,2.1224,0.0659
+210001,São Luís,MA,1991,0.3083,Menos pobre que as vizinhas,3.65,0.0021
+210002,Pinheiro,MA,1991,0.5387,Pobreza alta,2.7552,0.0135
+210003,Chapadinha,MA,1991,0.5259,Pobreza alta,3.3474,0.0021
+210004,Itapecuru Mirim,MA,1991,0.5284,Pobreza alta,2.4525,0.0303
+210005,Viana,MA,1991,0.5411,Pobreza alta,2.5237,0.0287
+210006,Barreirinhas,MA,1991,0.5643,Sem concentração,1.6338,0.1741
+210007,Tutóia - Araioses,MA,1991,0.5549,Pobreza alta,2.648,0.0135
+210008,Cururupu,MA,1991,0.5227,Sem concentração,1.6075,0.1045
+210009,Santa Inês,MA,1991,0.53,Pobreza alta,3.7848,0.0021
+210010,Bacabal,MA,1991,0.5107,Pobreza alta,3.671,0.0021
+210011,Governador Nunes Freire,MA,1991,0.5759,Pobreza alta,3.5511,0.0021
+210012,Pedreiras,MA,1991,0.4967,Pobreza alta,2.807,0.0092
+210013,Caxias,MA,1991,0.4977,Sem concentração,2.2314,0.0571
+210014,Timon,MA,1991,0.4769,Pobreza alta,2.4249,0.0357
+210015,Codó,MA,1991,0.5096,Pobreza alta,3.348,0.0021
+210016,Presidente Dutra,MA,1991,0.5004,Pobreza alta,3.2763,0.0021
+210017,São João dos Patos,MA,1991,0.4935,Pobreza alta,2.7605,0.0111
+210018,Colinas,MA,1991,0.521,Pobreza alta,2.9048,0.0063
+210019,Imperatriz,MA,1991,0.4401,Pobreza alta,3.5139,0.0021
+210020,Barra do Corda,MA,1991,0.5444,Pobreza alta,3.4234,0.0021
+210021,Açailândia,MA,1991,0.4591,Pobreza alta,2.9111,0.0074
+210022,Balsas,MA,1991,0.5044,Pobreza alta,3.5498,0.0021
+220001,Teresina,PI,1991,0.3294,Menos pobre que as vizinhas,2.9464,0.0086
+220002,Amarante - Água Branca - Regeneração,PI,1991,0.4668,Sem concentração,2.1312,0.0683
+220003,Campo Maior,PI,1991,0.4771,Sem concentração,2.1598,0.0661
+220004,Valença do Piauí,PI,1991,0.4587,Pobreza alta,2.6218,0.0183
+220005,Barras,PI,1991,0.5215,Sem concentração,2.1781,0.0599
+220006,Parnaíba,PI,1991,0.4117,Pobreza alta,3.1494,0.0021
+220007,Piripiri,PI,1991,0.4655,Pobreza alta,2.9045,0.005
+220008,Esperantina,PI,1991,0.5177,Pobreza alta,2.7764,0.0092
+220009,Picos,PI,1991,0.4528,Pobreza alta,2.8525,0.0132
+220010,Paulistana,PI,1991,0.5118,Sem concentração,2.1279,0.0692
+220011,Oeiras,PI,1991,0.4717,Sem concentração,1.923,0.1073
+220012,Simplício Mendes,PI,1991,0.4742,Sem concentração,2.2271,0.0573
+220013,São Raimundo Nonato,PI,1991,0.5021,Sem concentração,2.0507,0.0801
+220014,São João do Piauí,PI,1991,0.4967,Pobreza alta,2.4609,0.0294
+220015,Corrente,PI,1991,0.5017,Pobreza alta,2.8509,0.0135
+220016,Bom Jesus,PI,1991,0.4716,Pobreza alta,2.5895,0.0191
+220017,Floriano,PI,1991,0.4112,Pobreza alta,3.025,0.0074
+220018,Uruçuí,PI,1991,0.5144,Pobreza alta,2.6578,0.0175
+220019,Canto do Buriti,PI,1991,0.4732,Pobreza alta,2.4355,0.0337
+230001,Fortaleza,CE,1991,0.304,Menos pobre que as vizinhas,2.6226,0.0202
+230002,Itapipoca,CE,1991,0.504,Sem concentração,1.5968,0.1811
+230003,Redenção-Acarape,CE,1991,0.4855,Sem concentração,1.2888,0.2881
+230004,Canindé,CE,1991,0.4841,Sem concentração,2.1361,0.069
+230005,Itapagé,CE,1991,0.4794,Sem concentração,1.5535,0.1889
+230006,Quixadá,CE,1991,0.4822,Pobreza alta,2.8969,0.0111
+230007,Russas - Limoeiro do Norte,CE,1991,0.45,Sem concentração,2.0302,0.0847
+230008,Aracati,CE,1991,0.4583,Sem concentração,0.3125,0.8371
+230009,Iguatu,CE,1991,0.481,Sem concentração,2.166,0.0571
+230010,Icó,CE,1991,0.4627,Sem concentração,2.2037,0.0618
+230011,Juazeiro do Norte,CE,1991,0.4384,Pobreza alta,2.7751,0.0195
+230012,Brejo Santo,CE,1991,0.493,Sem concentração,1.7709,0.1346
+230013,Crateús,CE,1991,0.4916,Pobreza alta,3.1796,0.0021
+230014,Tauá,CE,1991,0.4941,Pobreza alta,2.4365,0.0335
+230015,Sobral,CE,1991,0.4748,Pobreza alta,3.4557,0.0021
+230016,São Benedito - Ipu - Guaraciaba do Norte - Tianguá,CE,1991,0.5132,Pobreza alta,2.3041,0.0467
+230017,Acaraú,CE,1991,0.5251,Pobreza alta,2.2264,0.0397
+230018,Camocim,CE,1991,0.5205,Pobreza alta,2.2177,0.0491
+240001,Natal,RN,1991,0.2584,Sem concentração,1.908,0.1045
+240002,Santo Antônio - Passa e Fica - Nova Cruz,RN,1991,0.4635,Sem concentração,1.2997,0.2896
+240003,Canguaretama,RN,1991,0.4468,Sem concentração,0.5882,0.6635
+240004,Santa Cruz,RN,1991,0.4378,Sem concentração,1.6153,0.1719
+240005,João Câmara,RN,1991,0.467,Sem concentração,0.3954,0.7879
+240006,São Paulo do Potengi,RN,1991,0.4683,Sem concentração,0.9994,0.4203
+240007,Caicó,RN,1991,0.3414,Sem concentração,1.5092,0.1993
+240008,Currais Novos,RN,1991,0.365,Sem concentração,1.392,0.2463
+240009,Mossoró,RN,1991,0.3723,Sem concentração,1.5412,0.1906
+240010,Pau dos Ferros,RN,1991,0.4395,Sem concentração,1.5401,0.1892
+240011,Açu,RN,1991,0.4163,Sem concentração,0.9586,0.438
+250001,João Pessoa,PB,1991,0.2843,Sem concentração,1.4675,0.2237
+250002,Guarabira,PB,1991,0.4196,Sem concentração,1.2477,0.3032
+250003,Mamanguape - Rio Tinto,PB,1991,0.4592,Sem concentração,0.8782,0.4873
+250004,Itabaiana,PB,1991,0.463,Sem concentração,0.5636,0.6635
+250005,Campina Grande,PB,1991,0.3678,Sem concentração,1.5837,0.183
+250006,Cuité - Nova Floresta,PB,1991,0.466,Sem concentração,0.6103,0.6374
+250007,Monteiro,PB,1991,0.4251,Sem concentração,1.2928,0.2783
+250008,Sumé,PB,1991,0.4444,Sem concentração,1.0124,0.4203
+250009,Patos,PB,1991,0.4273,Sem concentração,1.8367,0.119
+250010,Itaporanga,PB,1991,0.4774,Sem concentração,1.9934,0.0863
+250011,Catolé do Rocha - São Bento,PB,1991,0.4507,Sem concentração,1.0486,0.4114
+250012,Pombal,PB,1991,0.4588,Sem concentração,1.0044,0.4194
+250013,Princesa Isabel,PB,1991,0.4768,Sem concentração,1.5875,0.1746
+250014,Sousa,PB,1991,0.4289,Sem concentração,2.1622,0.0675
+250015,Cajazeiras,PB,1991,0.4157,Sem concentração,2.0645,0.0769
+260001,Recife,PE,1991,0.2542,Sem concentração,1.4471,0.2164
+260002,Goiana – Timbaúba,PE,1991,0.4421,Sem concentração,0.2631,0.8576
+260003,Palmares,PE,1991,0.4591,Sem concentração,2.2348,0.0531
+260004,Limoeiro,PE,1991,0.4494,Sem concentração,1.2973,0.2774
+260005,Vitória de Santo Antão,PE,1991,0.3874,Sem concentração,0.5835,0.6586
+260006,Carpina,PE,1991,0.3922,Sem concentração,0.4903,0.7175
+260007,Barreiros - Sirinhaém,PE,1991,0.4747,Sem concentração,1.1706,0.3445
+260008,Surubim,PE,1991,0.4438,Sem concentração,0.6423,0.6235
+260009,Caruaru,PE,1991,0.3767,Sem concentração,2.0203,0.0858
+260010,Garanhuns,PE,1991,0.4399,Pobreza alta,2.3912,0.0399
+260011,Arcoverde,PE,1991,0.4407,Sem concentração,1.9479,0.1033
+260012,Belo Jardim – Pesqueira,PE,1991,0.4086,Sem concentração,1.1454,0.3559
+260013,Serra Talhada,PE,1991,0.4371,Pobreza alta,2.4342,0.0363
+260014,Afogados da Ingazeira,PE,1991,0.4328,Sem concentração,1.8894,0.1057
+260015,Petrolina,PE,1991,0.3627,Sem concentração,2.0661,0.0748
+260016,Araripina,PE,1991,0.4891,Sem concentração,1.7633,0.1264
+260017,Salgueiro,PE,1991,0.4513,Sem concentração,1.9445,0.102
+260018,Escada - Ribeirão,PE,1991,0.4511,Sem concentração,0.6986,0.589
+270001,Maceió,AL,1991,0.3004,Menos pobre que as vizinhas,2.4424,0.029
+270002,Porto Calvo - São Luís do Quitunde,AL,1991,0.5216,Sem concentração,1.3455,0.26
+270003,Penedo,AL,1991,0.4387,Sem concentração,1.3716,0.2584
+270004,São Miguel dos Campos,AL,1991,0.4773,Sem concentração,1.2079,0.3251
+270005,União dos Palmares,AL,1991,0.489,Sem concentração,1.7097,0.1427
+270006,Atalaia,AL,1991,0.4902,Sem concentração,1.7975,0.1231
+270007,Arapiraca,AL,1991,0.4686,Pobreza alta,2.424,0.0347
+270008,Palmeira dos Índios,AL,1991,0.4603,Sem concentração,2.3436,0.0504
+270009,Delmiro Gouveia,AL,1991,0.4393,Sem concentração,2.1171,0.0712
+270010,Santana do Ipanema,AL,1991,0.4893,Sem concentração,1.9123,0.1041
+270011,Pão de Açúcar - Olho d'Água das Flores – Batalha,AL,1991,0.4757,Pobreza alta,2.2281,0.0491
+280001,Aracaju,SE,1991,0.2591,Sem concentração,1.4809,0.2175
+280002,Estância,SE,1991,0.4364,Sem concentração,0.0709,0.9802
+280003,Propriá,SE,1991,0.3924,Sem concentração,0.9802,0.439
+280004,Itabaiana,SE,1991,0.426,Sem concentração,1.4503,0.2204
+280005,Lagarto,SE,1991,0.4189,Sem concentração,1.1693,0.3455
+280006,Nossa Senhora da Glória,SE,1991,0.4745,Sem concentração,1.6708,0.1471
+290001,Salvador,BA,1991,0.2197,Sem concentração,0.9373,0.4583
+290002,Alagoinhas,BA,1991,0.4,Sem concentração,0.9092,0.4569
+290003,Santo Antônio de Jesus,BA,1991,0.4178,Sem concentração,1.8705,0.1115
+290004,Cruz das Almas,BA,1991,0.4262,Sem concentração,0.4644,0.7151
+290005,Valença,BA,1991,0.4748,Sem concentração,1.2692,0.3006
+290006,Nazaré – Maragogipe,BA,1991,0.4098,Sem concentração,0.5135,0.7069
+290007,Ilhéus – Itabuna,BA,1991,0.4088,Sem concentração,1.9725,0.0927
+290008,Teixeira de Freitas,BA,1991,0.4382,Sem concentração,1.174,0.3416
+290009,Eunápolis - Porto Seguro,BA,1991,0.4493,Sem concentração,1.5812,0.1845
+290010,Camacan,BA,1991,0.4751,Sem concentração,1.099,0.3802
+290011,Vitória da Conquista,BA,1991,0.4299,Pobreza alta,2.5965,0.0287
+290012,Jequié,BA,1991,0.42,Sem concentração,1.5315,0.1922
+290013,Brumado,BA,1991,0.4251,Sem concentração,1.6585,0.1656
+290014,Ipiaú,BA,1991,0.4698,Sem concentração,1.4874,0.2199
+290015,Itapetinga,BA,1991,0.4243,Sem concentração,1.6707,0.1586
+290016,Guanambi,BA,1991,0.4457,Sem concentração,2.0898,0.0748
+290017,Bom Jesus da Lapa,BA,1991,0.462,Sem concentração,2.1685,0.0651
+290018,Barreiras,BA,1991,0.4545,Pobreza alta,2.7443,0.0168
+290019,Santa Maria da Vitoria,BA,1991,0.4649,Sem concentração,2.2921,0.0516
+290020,Irecê,BA,1991,0.4633,Sem concentração,1.9183,0.1041
+290021,Xique-Xique – Barra,BA,1991,0.4805,Pobreza alta,2.3399,0.0477
+290022,Juazeiro,BA,1991,0.4401,Pobreza alta,3.4558,0.0021
+290023,Senhor do Bonfim,BA,1991,0.4417,Sem concentração,1.9207,0.1041
+290024,Paulo Afonso,BA,1991,0.4052,Pobreza alta,2.5393,0.03
+290025,Ribeira do Pombal,BA,1991,0.4579,Sem concentração,1.8576,0.1122
+290026,Euclides da Cunha,BA,1991,0.4996,Pobreza alta,2.4974,0.033
+290027,Cícero Dantas,BA,1991,0.478,Sem concentração,2.1463,0.0659
+290028,Jeremoabo,BA,1991,0.5081,Sem concentração,2.0056,0.0857
+290029,Feira de Santana,BA,1991,0.3964,Sem concentração,1.4655,0.2175
+290030,Jacobina,BA,1991,0.4451,Sem concentração,1.8595,0.1115
+290031,Itaberaba,BA,1991,0.4507,Sem concentração,1.9487,0.1037
+290032,Conceição do Coité,BA,1991,0.4621,Sem concentração,1.8463,0.1124
+290033,Serrinha,BA,1991,0.4497,Sem concentração,1.727,0.1355
+290034,Seabra,BA,1991,0.4567,Sem concentração,2.0752,0.0755
+310001,Belo Horizonte,MG,1991,0.1766,Sem concentração,-1.9589,0.1045
+310002,Sete Lagoas,MG,1991,0.2759,Sem concentração,-0.9541,0.442
+310003,Santa Bárbara - Ouro Preto,MG,1991,0.2403,Sem concentração,-1.843,0.1261
+310004,Curvelo,MG,1991,0.3183,Sem concentração,-0.9369,0.4477
+310005,Itabira,MG,1991,0.2878,Sem concentração,-1.7544,0.1504
+310006,Montes Claros,MG,1991,0.3539,Sem concentração,1.8024,0.1291
+310007,Janaúba,MG,1991,0.439,Sem concentração,1.4821,0.213
+310008,Salinas,MG,1991,0.4629,Sem concentração,1.5189,0.2115
+310009,Januária,MG,1991,0.4459,Sem concentração,1.688,0.1502
+310010,Pirapora,MG,1991,0.3758,Sem concentração,0.3572,0.796
+310011,São Francisco,MG,1991,0.4988,Sem concentração,1.0658,0.3912
+310012,Espinosa,MG,1991,0.4388,Sem concentração,1.5804,0.1869
+310013,Teófilo Otoni,MG,1991,0.3951,Sem concentração,1.4711,0.2164
+310014,Capelinha,MG,1991,0.4523,Sem concentração,0.7216,0.5666
+310015,Almenara,MG,1991,0.4344,Sem concentração,1.8182,0.1135
+310016,Diamantina,MG,1991,0.3705,Sem concentração,0.3032,0.8237
+310017,Araçuaí,MG,1991,0.4526,Sem concentração,1.2844,0.2957
+310018,Pedra Azul,MG,1991,0.4357,Sem concentração,1.5792,0.1834
+310019,Águas Formosas,MG,1991,0.4555,Sem concentração,1.062,0.3934
+310020,Governador Valadares,MG,1991,0.3033,Sem concentração,0.4293,0.7412
+310021,Guanhães,MG,1991,0.451,Sem concentração,-0.6476,0.6099
+310022,Mantena,MG,1991,0.3837,Sem concentração,-0.1272,0.9166
+310023,Aimorés - Resplendor,MG,1991,0.3485,Sem concentração,-0.1823,0.8899
+310024,Ipatinga,MG,1991,0.2631,Sem concentração,-0.5236,0.6799
+310025,Caratinga,MG,1991,0.3676,Sem concentração,-0.622,0.6258
+310026,João Monlevade,MG,1991,0.2358,Sem concentração,-1.3142,0.2881
+310027,Juiz de Fora,MG,1991,0.1748,Pobreza baixa,-2.8281,0.0175
+310028,Manhuaçu,MG,1991,0.3687,Sem concentração,-0.1459,0.9102
+310029,Ubá,MG,1991,0.2859,Sem concentração,-2.3853,0.0578
+310030,Ponte Nova,MG,1991,0.3353,Sem concentração,-1.2353,0.3229
+310031,Muriaé,MG,1991,0.2783,Sem concentração,-1.4193,0.2389
+310032,Cataguases,MG,1991,0.2322,Sem concentração,-1.8535,0.1305
+310033,Viçosa,MG,1991,0.3332,Sem concentração,-0.995,0.4295
+310034,Carangola,MG,1991,0.3528,Sem concentração,-0.7512,0.5483
+310035,São João Nepomuceno - Bicas,MG,1991,0.2082,Sem concentração,-2.0912,0.0833
+310036,Além Paraíba,MG,1991,0.2485,Sem concentração,-2.4098,0.0507
+310037,Barbacena,MG,1991,0.2645,Sem concentração,-1.8471,0.1261
+310038,Conselheiro Lafaiete,MG,1991,0.2692,Sem concentração,-1.8935,0.1193
+310039,São João del Rei,MG,1991,0.2686,Sem concentração,-2.0973,0.077
+310040,Varginha,MG,1991,0.1894,Sem concentração,-1.8808,0.1231
+310041,Passos,MG,1991,0.2487,Pobreza baixa,-3.0771,0.0149
+310042,Alfenas,MG,1991,0.2614,Pobreza baixa,-2.4628,0.0399
+310043,Lavras,MG,1991,0.2471,Sem concentração,-1.744,0.1471
+310044,Guaxupé,MG,1991,0.2654,Sem concentração,-2.3898,0.0567
+310045,Três Corações,MG,1991,0.2402,Sem concentração,-2.1056,0.0842
+310046,Três Pontas - Boa Esperança,MG,1991,0.2747,Sem concentração,-2.3834,0.0513
+310047,São Sebastião do Paraíso,MG,1991,0.2354,Pobreza baixa,-3.0033,0.0092
+310048,Campo Belo,MG,1991,0.2748,Sem concentração,-2.0034,0.1045
+310049,Piumhi,MG,1991,0.258,Sem concentração,-2.3086,0.0576
+310050,Pouso Alegre,MG,1991,0.2549,Pobreza baixa,-4.2133,0.0021
+310051,Poços de Caldas,MG,1991,0.1974,Sem concentração,-2.3778,0.0513
+310052,Itajubá,MG,1991,0.2567,Pobreza baixa,-3.198,0.0063
+310053,São Lourenço,MG,1991,0.2616,Pobreza baixa,-3.296,0.005
+310054,Caxambu - Baependi,MG,1991,0.2619,Sem concentração,-2.2936,0.0599
+310055,Uberaba,MG,1991,0.1757,Pobreza baixa,-3.6521,0.0038
+310056,Araxá,MG,1991,0.2171,Sem concentração,-2.2421,0.0748
+310057,Frutal,MG,1991,0.2392,Pobreza baixa,-3.1074,0.0092
+310058,Iturama,MG,1991,0.3364,Pobreza baixa,-2.7307,0.0277
+310059,Uberlândia,MG,1991,0.1852,Sem concentração,-1.9989,0.1045
+310060,Ituiutaba,MG,1991,0.2441,Sem concentração,-1.2,0.3401
+310061,Monte Carmelo,MG,1991,0.2899,Sem concentração,-2.452,0.0504
+310062,Patos de Minas,MG,1991,0.2938,Sem concentração,-1.0942,0.3801
+310063,Unaí,MG,1991,0.4022,Sem concentração,0.6981,0.5844
+310064,Patrocínio,MG,1991,0.2683,Sem concentração,-1.3912,0.2531
+310065,Divinópolis,MG,1991,0.2285,Sem concentração,-2.0158,0.1045
+310066,Formiga,MG,1991,0.2522,Sem concentração,-2.2176,0.07
+310067,Dores do Indaiá,MG,1991,0.2802,Sem concentração,-1.9423,0.1093
+310068,Pará de Minas,MG,1991,0.2586,Sem concentração,-1.9251,0.1104
+310069,Oliveira,MG,1991,0.3223,Pobreza baixa,-2.3987,0.0491
+310070,Abaeté,MG,1991,0.3295,Sem concentração,-0.8529,0.5093
+320001,Vitória,ES,1991,0.1896,Sem concentração,-0.4728,0.7116
+320002,Afonso Cláudio - Venda Nova do Imigrante - Santa Maria de Jetibá,ES,1991,0.3894,Sem concentração,-1.1077,0.3727
+320003,São Mateus,ES,1991,0.3398,Sem concentração,0.2339,0.8675
+320004,Linhares,ES,1991,0.3059,Sem concentração,-0.8282,0.5124
+320005,Colatina,ES,1991,0.3142,Sem concentração,-0.1135,0.9207
+320006,Nova Venécia,ES,1991,0.3771,Sem concentração,0.0515,0.9779
+320007,Cachoeiro de Itapemirim,ES,1991,0.2758,Sem concentração,-1.2013,0.3335
+320008,Alegre,ES,1991,0.3456,Sem concentração,-0.5036,0.6892
+330001,Rio de Janeiro,RJ,1991,0.1484,Sem concentração,-2.1834,0.0755
+330002,Angra dos Reis,RJ,1991,0.257,Pobreza baixa,-3.2417,0.0063
+330003,Rio Bonito,RJ,1991,0.3171,Sem concentração,-2.3615,0.0571
+330004,Volta Redonda - Barra Mansa,RJ,1991,0.187,Pobreza baixa,-2.8626,0.0149
+330005,Resende,RJ,1991,0.2061,Pobreza baixa,-2.8146,0.0163
+330006,Valença,RJ,1991,0.2401,Pobreza baixa,-3.1242,0.0102
+330007,Petrópolis,RJ,1991,0.2589,Sem concentração,-2.0139,0.1045
+330008,Nova Friburgo,RJ,1991,0.2773,Sem concentração,-1.912,0.1124
+330009,Três Rios - Paraíba do Sul,RJ,1991,0.2799,Sem concentração,-2.2687,0.0659
+330010,Campos dos Goytacazes,RJ,1991,0.2914,Sem concentração,-1.8057,0.1397
+330011,Itaperuna,RJ,1991,0.2549,Sem concentração,-1.1102,0.3734
+330012,Santo Antônio de Pádua,RJ,1991,0.2769,Sem concentração,-1.9644,0.102
+330013,Cabo Frio,RJ,1991,0.2576,Sem concentração,-1.8663,0.1267
+330014,Macaé - Rio das Ostras,RJ,1991,0.2317,Sem concentração,-1.2243,0.3227
+350001,São Paulo,SP,1991,0.1183,Pobreza baixa,-3.85,0.0021
+350002,Santos,SP,1991,0.1324,Sem concentração,-2.1199,0.0816
+350003,Sorocaba,SP,1991,0.1757,Pobreza baixa,-4.0278,0.0021
+350004,Itapeva,SP,1991,0.3209,Pobreza baixa,-2.4353,0.0481
+350005,Registro,SP,1991,0.3039,Pobreza baixa,-3.6374,0.0038
+350006,Itapetininga,SP,1991,0.2252,Pobreza baixa,-2.598,0.0397
+350007,Avaré,SP,1991,0.2371,Pobreza baixa,-2.8397,0.0195
+350008,Tatuí,SP,1991,0.199,Pobreza baixa,-3.1256,0.0063
+350009,Bauru,SP,1991,0.1494,Pobreza baixa,-4.4023,0.0021
+350010,Jaú,SP,1991,0.142,Pobreza baixa,-4.1225,0.0038
+350011,Botucatu,SP,1991,0.1717,Pobreza baixa,-3.7295,0.0021
+350012,Lins,SP,1991,0.1903,Pobreza baixa,-3.2147,0.0021
+350013,Marília,SP,1991,0.1836,Pobreza baixa,-3.6919,0.0021
+350014,Assis,SP,1991,0.1911,Sem concentração,-2.1968,0.0781
+350015,Ourinhos,SP,1991,0.2058,Pobreza baixa,-2.8628,0.0163
+350016,Tupã,SP,1991,0.214,Pobreza baixa,-2.5817,0.0352
+350017,Piraju,SP,1991,0.2606,Sem concentração,-1.5457,0.2115
+350018,Presidente Prudente,SP,1991,0.2169,Pobreza baixa,-2.8648,0.0168
+350019,Adamantina - Lucélia,SP,1991,0.2346,Pobreza baixa,-3.1265,0.0132
+350020,Dracena,SP,1991,0.2512,Sem concentração,-2.1488,0.0833
+350021,Presidente Epitácio-Presidente Venceslau,SP,1991,0.2414,Sem concentração,-1.0358,0.4145
+350022,Araçatuba,SP,1991,0.1739,Pobreza baixa,-3.2948,0.005
+350023,Birigui - Penápolis,SP,1991,0.1969,Pobreza baixa,-3.4482,0.005
+350024,Andradina,SP,1991,0.2131,Sem concentração,-2.2648,0.0631
+350025,São José do Rio Preto,SP,1991,0.1547,Pobreza baixa,-4.4881,0.0021
+350026,Catanduva,SP,1991,0.1657,Pobreza baixa,-3.5235,0.0021
+350027,Votuporanga,SP,1991,0.2281,Pobreza baixa,-2.5525,0.0314
+350028,Jales,SP,1991,0.2541,Sem concentração,-2.3282,0.0558
+350029,Fernandópolis,SP,1991,0.2193,Sem concentração,-1.8592,0.1231
+350030,Santa Fé do Sul,SP,1991,0.2351,Sem concentração,-1.2726,0.3083
+350031,Ribeirão Preto,SP,1991,0.1307,Pobreza baixa,-4.6931,0.0021
+350032,Barretos,SP,1991,0.1768,Pobreza baixa,-4.1185,0.0021
+350033,Franca,SP,1991,0.1413,Pobreza baixa,-3.4499,0.0021
+350034,São Joaquim da Barra – Orlândia,SP,1991,0.1811,Pobreza baixa,-3.3351,0.0021
+350035,Ituverava,SP,1991,0.201,Pobreza baixa,-3.2586,0.0038
+350036,Araraquara,SP,1991,0.1526,Pobreza baixa,-4.4997,0.0021
+350037,São Carlos,SP,1991,0.1319,Pobreza baixa,-5.1695,0.0021
+350038,Campinas,SP,1991,0.1302,Pobreza baixa,-4.3252,0.0021
+350039,Jundiaí,SP,1991,0.1487,Pobreza baixa,-3.7704,0.0021
+350040,Piracicaba,SP,1991,0.1358,Pobreza baixa,-5.1316,0.0021
+350041,Bragança Paulista,SP,1991,0.2152,Pobreza baixa,-3.6437,0.0021
+350042,Limeira,SP,1991,0.1331,Pobreza baixa,-4.2788,0.0021
+350043,Mogi Guaçu,SP,1991,0.1494,Pobreza baixa,-4.4238,0.0021
+350044,São João da Boa Vista,SP,1991,0.1772,Pobreza baixa,-4.1517,0.0021
+350045,Araras,SP,1991,0.1559,Pobreza baixa,-4.1974,0.0021
+350046,Rio Claro,SP,1991,0.1179,Pobreza baixa,-3.7721,0.0021
+350047,São José do Rio Pardo - Mococa,SP,1991,0.217,Pobreza baixa,-3.0272,0.0158
+350048,Amparo,SP,1991,0.1691,Pobreza baixa,-3.4379,0.0021
+350049,São José dos Campos,SP,1991,0.1484,Pobreza baixa,-3.1297,0.0092
+350050,Taubaté - Pindamonhangaba,SP,1991,0.1784,Pobreza baixa,-2.6781,0.0255
+350051,Caraguatatuba - Ubatuba - São Sebastião,SP,1991,0.2221,Pobreza baixa,-3.9902,0.0021
+350052,Guaratinguetá,SP,1991,0.1873,Pobreza baixa,-2.6275,0.0352
+350053,Cruzeiro,SP,1991,0.1952,Pobreza baixa,-2.7182,0.0294
+410001,Curitiba,PR,1991,0.166,Sem concentração,-2.3318,0.0638
+410002,Paranaguá,PR,1991,0.2376,Pobreza baixa,-2.593,0.0325
+410003,União da Vitória,PR,1991,0.3211,Sem concentração,-1.6588,0.173
+410004,Guarapuava,PR,1991,0.3621,Sem concentração,0.0878,0.9548
+410005,Pitanga,PR,1991,0.4718,Sem concentração,0.18,0.9104
+410006,Cascavel,PR,1991,0.3076,Sem concentração,0.0877,0.9548
+410007,Foz do Iguaçu,PR,1991,0.2653,Sem concentração,-0.5056,0.6917
+410008,Toledo,PR,1991,0.3025,Sem concentração,-0.728,0.56
+410009,Francisco Beltrão,PR,1991,0.3562,Sem concentração,-0.6831,0.5883
+410010,Pato Branco,PR,1991,0.3262,Sem concentração,-0.304,0.816
+410011,Laranjeiras do Sul - Quedas do Iguaçu,PR,1991,0.3939,Sem concentração,0.2295,0.8668
+410012,Dois Vizinhos,PR,1991,0.3591,Sem concentração,-0.1523,0.8972
+410013,Marechal Cândido Rondon,PR,1991,0.2791,Sem concentração,-0.442,0.8179
+410014,Maringá,PR,1991,0.2373,Sem concentração,-1.1298,0.3645
+410015,Campo Mourão,PR,1991,0.3533,Sem concentração,-0.4658,0.7116
+410016,Umuarama,PR,1991,0.3364,Sem concentração,-0.3541,0.7848
+410017,Paranavaí,PR,1991,0.3002,Sem concentração,-1.0166,0.4143
+410018,Cianorte,PR,1991,0.3296,Sem concentração,-0.8295,0.5124
+410019,Paranacity - Colorado,PR,1991,0.316,Sem concentração,-1.9661,0.11
+410020,Loanda,PR,1991,0.359,Sem concentração,-0.0565,0.9513
+410021,Londrina,PR,1991,0.2148,Sem concentração,-1.1559,0.3416
+410022,Santo Antônio da Platina,PR,1991,0.3014,Sem concentração,-1.8683,0.1256
+410023,Apucarana,PR,1991,0.296,Sem concentração,-0.8073,0.5124
+410024,Cornélio Procópio – Bandeirantes,PR,1991,0.3026,Sem concentração,-1.6476,0.1811
+410025,Ivaiporã,PR,1991,0.4011,Sem concentração,-0.54,0.6635
+410026,Ibaiti,PR,1991,0.3831,Sem concentração,-0.8516,0.4992
+410027,Ponta Grossa,PR,1991,0.2574,Sem concentração,-0.7117,0.5666
+410028,Telêmaco Borba,PR,1991,0.3628,Sem concentração,-0.9598,0.442
+410029,Irati,PR,1991,0.335,Sem concentração,-0.6348,0.6145
+420001,Florianópolis,SC,1991,0.1533,Pobreza baixa,-2.4304,0.0491
+420002,Criciúma,SC,1991,0.1996,Sem concentração,-1.9205,0.1141
+420003,Tubarão,SC,1991,0.2155,Sem concentração,-2.2775,0.0599
+420004,Araranguá,SC,1991,0.2644,Pobreza baixa,-2.5048,0.0403
+420005,Lages,SC,1991,0.2558,Pobreza baixa,-2.727,0.0244
+420006,Curitibanos,SC,1991,0.3006,Sem concentração,-1.91,0.1124
+420007,Chapecó,SC,1991,0.2874,Sem concentração,-0.6642,0.5883
+420008,Joaçaba - Herval d'Oeste,SC,1991,0.269,Sem concentração,-1.9192,0.1138
+420009,São Miguel do Oeste,SC,1991,0.3203,Sem concentração,-0.3255,0.8099
+420010,Concórdia,SC,1991,0.2625,Sem concentração,-1.3267,0.2854
+420011,Xanxerê,SC,1991,0.3162,Sem concentração,-1.0693,0.3934
+420012,Maravilha,SC,1991,0.3309,Sem concentração,-0.5182,0.6892
+420013,São Lourenço do Oeste,SC,1991,0.3567,Sem concentração,-0.6621,0.594
+420014,Caçador,SC,1991,0.2886,Sem concentração,-1.3475,0.2758
+420015,Videira,SC,1991,0.2404,Sem concentração,-1.0279,0.4191
+420016,Joinville,SC,1991,0.1544,Pobreza baixa,-3.3301,0.0021
+420017,Mafra,SC,1991,0.2993,Pobreza baixa,-2.7659,0.027
+420018,São Bento do Sul - Rio Negrinho,SC,1991,0.2096,Pobreza baixa,-3.0688,0.0149
+420019,Blumenau,SC,1991,0.1385,Pobreza baixa,-3.1646,0.0102
+420020,Itajaí,SC,1991,0.1714,Pobreza baixa,-3.4312,0.0021
+420021,Brusque,SC,1991,0.1845,Pobreza baixa,-2.8796,0.0149
+420022,Rio do Sul,SC,1991,0.2433,Sem concentração,-2.3396,0.0571
+420023,Ibirama - Presidente Getúlio,SC,1991,0.2654,Sem concentração,-1.969,0.1104
+420024,Ituporanga,SC,1991,0.3302,Pobreza baixa,-2.5336,0.0347
+430001,Porto Alegre,RS,1991,0.1308,Pobreza baixa,-3.1912,0.0111
+430002,Novo Hamburgo - São Leopoldo,RS,1991,0.1719,Pobreza baixa,-3.7435,0.0021
+430003,Tramandaí - Osório,RS,1991,0.2092,Pobreza baixa,-2.9633,0.0135
+430004,Taquara - Parobé - Igrejinha,RS,1991,0.2115,Pobreza baixa,-3.3366,0.005
+430005,Camaquã,RS,1991,0.2951,Pobreza baixa,-2.5129,0.0352
+430006,Charqueadas - Triunfo - São Jerônimo,RS,1991,0.2446,Pobreza baixa,-2.7717,0.0219
+430007,Montenegro,RS,1991,0.1794,Pobreza baixa,-3.3293,0.0074
+430008,Torres,RS,1991,0.262,Sem concentração,-2.277,0.0597
+430009,Pelotas,RS,1991,0.2146,Pobreza baixa,-2.4016,0.0464
+430010,Bagé,RS,1991,0.21,Sem concentração,-1.8238,0.1346
+430011,Santa Maria,RS,1991,0.2077,Sem concentração,-2.1892,0.0744
+430012,São Gabriel - Caçapava do Sul,RS,1991,0.2809,Pobreza baixa,-2.7622,0.029
+430013,Cachoeira do Sul,RS,1991,0.2675,Sem concentração,-1.312,0.2854
+430014,Santiago,RS,1991,0.2685,Sem concentração,-1.7483,0.1494
+430015,Uruguaiana,RS,1991,0.2018,Sem concentração,-1.9795,0.1065
+430016,Santana do Livramento,RS,1991,0.2107,Sem concentração,-2.2738,0.0658
+430017,São Borja,RS,1991,0.2536,Sem concentração,-1.7734,0.1471
+430018,Ijuí,RS,1991,0.2593,Sem concentração,-1.0198,0.4145
+430019,Santa Rosa,RS,1991,0.2892,Sem concentração,-0.9612,0.442
+430020,Santo Ângelo,RS,1991,0.2689,Sem concentração,-1.529,0.2115
+430021,Três Passos,RS,1991,0.3504,Sem concentração,-0.8207,0.5124
+430022,São Luiz Gonzaga,RS,1991,0.3338,Sem concentração,-1.4162,0.256
+430023,Três de Maio,RS,1991,0.3015,Sem concentração,-1.099,0.3792
+430024,Cerro Largo,RS,1991,0.3049,Sem concentração,-0.8799,0.486
+430025,Passo Fundo,RS,1991,0.2401,Sem concentração,-0.8051,0.5179
+430026,Erechim,RS,1991,0.2733,Sem concentração,-1.0205,0.4145
+430027,Cruz Alta,RS,1991,0.2681,Sem concentração,-1.9066,0.1141
+430028,Carazinho,RS,1991,0.2749,Sem concentração,-1.0147,0.427
+430029,Frederico Westphalen,RS,1991,0.3574,Sem concentração,-0.9278,0.4548
+430030,Marau,RS,1991,0.2893,Sem concentração,-1.4739,0.2366
+430031,Soledade,RS,1991,0.3546,Sem concentração,-2.1913,0.0766
+430032,Tapejara - Sananduva,RS,1991,0.3138,Sem concentração,-1.6156,0.1773
+430033,Lagoa Vermelha,RS,1991,0.2929,Sem concentração,-1.96,0.1089
+430034,Palmeira das Missões,RS,1991,0.3229,Sem concentração,-1.0272,0.4143
+430035,Nonoai,RS,1991,0.4052,Sem concentração,-1.1477,0.3559
+430036,Caxias do Sul,RS,1991,0.1414,Pobreza baixa,-3.4674,0.0021
+430037,Bento Gonçalves,RS,1991,0.1574,Pobreza baixa,-3.4509,0.005
+430038,Nova Prata - Guaporé,RS,1991,0.1955,Pobreza baixa,-2.5062,0.0396
+430039,Vacaria,RS,1991,0.249,Pobreza baixa,-2.8788,0.0149
+430040,Santa Cruz do Sul,RS,1991,0.2476,Sem concentração,-1.7963,0.141
+430041,Lajeado,RS,1991,0.218,Pobreza baixa,-2.4765,0.044
+430042,Sobradinho,RS,1991,0.3836,Sem concentração,-1.9281,0.1124
+430043,Encantado,RS,1991,0.2452,Sem concentração,-2.1427,0.0835
+500001,Campo Grande,MS,1991,0.2482,Sem concentração,-0.0507,0.9548
+500002,Três Lagoas,MS,1991,0.3259,Sem concentração,-1.6675,0.1705
+500003,Paranaíba - Chapadão do Sul - Cassilândia,MS,1991,0.3233,Sem concentração,-1.3618,0.2584
+500004,Coxim,MS,1991,0.3748,Sem concentração,-0.9244,0.4486
+500005,Dourados,MS,1991,0.3205,Sem concentração,0.0634,0.9612
+500006,Naviraí - Mundo Novo,MS,1991,0.3835,Sem concentração,-0.0575,0.9548
+500007,Nova Andradina,MS,1991,0.3847,Sem concentração,-1.3546,0.2669
+500008,Ponta Porã,MS,1991,0.3275,Sem concentração,0.1534,0.9245
+500009,Amambai,MS,1991,0.4068,Sem concentração,-0.1684,0.8973
+500010,Corumbá,MS,1991,0.3012,Sem concentração,-0.2805,0.8237
+500011,Jardim,MS,1991,0.3697,Sem concentração,-0.3702,0.7781
+500012,Aquidauana - Anastácio,MS,1991,0.3803,Sem concentração,-0.623,0.615
+510001,Cuiabá,MT,1991,0.2504,Sem concentração,-0.2759,0.8337
+510002,Tangará da Serra,MT,1991,0.3609,Sem concentração,0.755,0.5561
+510003,Diamantino,MT,1991,0.3801,Sem concentração,-0.2264,0.8575
+510004,Cáceres,MT,1991,0.3966,Sem concentração,-0.4589,0.718
+510005,Pontes e Lacerda - Comodoro,MT,1991,0.4262,Sem concentração,0.6771,0.5996
+510006,Mirassol D'oeste,MT,1991,0.4045,Sem concentração,0.6082,0.6494
+510007,Sinop,MT,1991,0.4166,Sem concentração,1.4463,0.2228
+510008,Sorriso,MT,1991,0.3254,Sem concentração,0.2577,0.8568
+510009,Juína,MT,1991,0.4283,Sem concentração,1.9934,0.0932
+510010,Alta Floresta,MT,1991,0.4495,Sem concentração,2.1361,0.0699
+510011,Peixoto de Azevedo - Guarantã do Norte,MT,1991,0.4427,Pobreza alta,2.4622,0.0319
+510012,Juara,MT,1991,0.4241,Sem concentração,0.8304,0.5124
+510013,Barra do Garças,MT,1991,0.3432,Sem concentração,0.3002,0.8337
+510014,Confresa - Vila Rica,MT,1991,0.4687,Sem concentração,2.1394,0.0668
+510015,Água Boa,MT,1991,0.4405,Sem concentração,1.1133,0.3585
+510016,Rondonópolis,MT,1991,0.2844,Sem concentração,-0.5717,0.6507
+510017,Primavera do Leste,MT,1991,0.3661,Sem concentração,-0.2556,0.8383
+510018,Jaciara,MT,1991,0.3407,Sem concentração,-0.8374,0.5124
+520001,Goiânia,GO,1991,0.2265,Sem concentração,-0.0579,0.95
+520002,Anápolis,GO,1991,0.3093,Sem concentração,-0.2881,0.8225
+520003,Inhumas - Itaberaí - Anicuns,GO,1991,0.3604,Sem concentração,-0.2541,0.8406
+520004,Catalão,GO,1991,0.2992,Sem concentração,-1.6071,0.1845
+520005,Goiás - Itapuranga,GO,1991,0.4018,Sem concentração,0.659,0.6132
+520006,Pires do Rio,GO,1991,0.3278,Sem concentração,-0.6344,0.6145
+520007,Itumbiara,GO,1991,0.3114,Sem concentração,-1.386,0.2559
+520008,Caldas Novas-Morrinhos,GO,1991,0.3085,Sem concentração,-1.0965,0.3792
+520009,Piracanjuba,GO,1991,0.3718,Sem concentração,-1.004,0.4186
+520010,Rio Verde,GO,1991,0.3272,Sem concentração,-0.6566,0.6057
+520011,Jataí-Mineiros,GO,1991,0.3311,Sem concentração,-0.1986,0.8675
+520012,Quirinópolis,GO,1991,0.311,Sem concentração,-0.899,0.4658
+520013,São Luís de Montes Belos,GO,1991,0.3645,Sem concentração,0.1663,0.907
+520014,Iporá,GO,1991,0.3876,Sem concentração,0.0964,0.9548
+520015,Palmeiras de Goiás,GO,1991,0.3674,Sem concentração,-0.5258,0.6739
+520016,Porangatu,GO,1991,0.3982,Sem concentração,1.468,0.2199
+520017,Uruaçu - Niquelândia,GO,1991,0.4146,Sem concentração,0.9779,0.436
+520018,Ceres - Rialma - Goianésia,GO,1991,0.3852,Sem concentração,0.5382,0.6799
+520019,Luziânia,GO,1991,0.3234,Sem concentração,-1.0156,0.4145
+520020,Águas Lindas de Goiás,GO,1991,0.3968,Sem concentração,-0.1161,0.929
+520021,Posse-Campos Belos,GO,1991,0.4583,Sem concentração,1.8479,0.1124
+520022,Flores de Goiás,GO,1991,0.4629,Sem concentração,1.577,0.1859
+530001,Distrito Federal,DF,1991,0.1491,Sem concentração,0.2828,0.8564
+110001,Porto Velho,RO,2000,0.229,Menos pobre que as vizinhas,2.3974,0.0364
+110002,Ariquemes,RO,2000,0.3379,Sem concentração,0.5606,0.6418
+110003,Jaru,RO,2000,0.3669,Sem concentração,1.4837,0.2128
+110004,Ji-Paraná,RO,2000,0.3268,Sem concentração,1.0162,0.4048
+110005,Cacoal,RO,2000,0.3104,Sem concentração,0.8281,0.4815
+110006,Vilhena,RO,2000,0.2663,Sem concentração,0.9573,0.4269
+120001,Rio Branco,AC,2000,0.2659,Sem concentração,1.9607,0.0928
+120002,Brasiléia,AC,2000,0.3551,Sem concentração,1.0797,0.4026
+120003,Sena Madureira,AC,2000,0.4045,Pobreza alta,2.4323,0.034
+120004,Cruzeiro do Sul,AC,2000,0.3794,Pobreza alta,3.4769,0.0023
+120005,Tarauacá,AC,2000,0.4701,Pobreza alta,3.3612,0.0023
+130001,Manaus,AM,2000,0.2238,Menos pobre que as vizinhas,2.9789,0.0115
+130002,São Gabriel da Cachoeira,AM,2000,0.456,Pobreza alta,2.6139,0.0249
+130003,Coari,AM,2000,0.4333,Pobreza alta,3.2502,0.0037
+130004,Manacapuru,AM,2000,0.393,Sem concentração,2.0229,0.087
+130005,Tefé,AM,2000,0.446,Pobreza alta,4.1866,0.0023
+130006,Tabatinga,AM,2000,0.4475,Pobreza alta,2.9798,0.0063
+130007,Eirunepé,AM,2000,0.494,Pobreza alta,3.8642,0.0023
+130008,Lábrea,AM,2000,0.4562,Pobreza alta,3.6465,0.0037
+130009,Manicoré,AM,2000,0.4069,Pobreza alta,2.6823,0.0247
+130010,Parintins,AM,2000,0.3892,Pobreza alta,2.3217,0.0385
+130011,Itacoatiara,AM,2000,0.359,Sem concentração,1.5465,0.1814
+140001,Boa Vista,RR,2000,0.1776,Sem concentração,1.1976,0.3527
+140002,Pacaraima,RR,2000,0.4058,Sem concentração,-0.6965,0.6949
+140003,Rorainópolis,RR,2000,0.3354,Pobreza alta,2.5863,0.0273
+140004,Caracaraí,RR,2000,0.288,Sem concentração,1.1008,0.3514
+150001,Belém,PA,2000,0.2179,Menos pobre que as vizinhas,2.406,0.0372
+150002,Cametá,PA,2000,0.4337,Pobreza alta,2.9825,0.0023
+150003,Abaetetuba,PA,2000,0.4059,Pobreza alta,2.3319,0.0464
+150004,Castanhal,PA,2000,0.3404,Sem concentração,1.8975,0.1046
+150005,Bragança,PA,2000,0.419,Pobreza alta,2.6761,0.0107
+150006,Capanema,PA,2000,0.3568,Pobreza alta,2.4062,0.03
+150007,Paragominas,PA,2000,0.3992,Pobreza alta,3.2012,0.0037
+150008,Capitão Poço,PA,2000,0.4576,Pobreza alta,2.8928,0.0074
+150009,Marabá,PA,2000,0.3703,Pobreza alta,3.0155,0.0157
+150010,Parauapebas,PA,2000,0.3333,Sem concentração,2.0881,0.0736
+150011,Tucuruí,PA,2000,0.3887,Pobreza alta,3.7563,0.0023
+150012,Redenção,PA,2000,0.3658,Sem concentração,2.2144,0.0569
+150013,Tucumã - São Félix do Xingu,PA,2000,0.3948,Pobreza alta,2.9708,0.0107
+150014,Xinguara,PA,2000,0.388,Sem concentração,2.064,0.0772
+150015,Santarém,PA,2000,0.344,Pobreza alta,2.3452,0.0472
+150016,Itaituba,PA,2000,0.4148,Pobreza alta,2.7985,0.0235
+150017,Oriximiná,PA,2000,0.4023,Pobreza alta,2.4594,0.0385
+150018,Altamira,PA,2000,0.3752,Pobreza alta,3.2407,0.0023
+150019,Almeirim - Porto de Moz,PA,2000,0.339,Pobreza alta,2.7735,0.0235
+150020,Breves,PA,2000,0.4826,Pobreza alta,2.6374,0.0235
+150021,Soure-Salvaterra,PA,2000,0.3965,Pobreza alta,2.4439,0.036
+160001,Macapá,AP,2000,0.2575,Pobreza alta,2.6076,0.0222
+160002,Laranjal do Jari,AP,2000,0.3427,Pobreza alta,2.336,0.041
+160003,Oiapoque,AP,2000,0.3894,Sem concentração,1.0663,0.3712
+160004,Porto Grande,AP,2000,0.3661,Sem concentração,1.2198,0.3068
+170001,Palmas,TO,2000,0.1894,Sem concentração,2.2553,0.0535
+170002,Porto Nacional,TO,2000,0.3262,Sem concentração,0.755,0.5136
+170003,Paraíso do Tocantins,TO,2000,0.3002,Sem concentração,1.807,0.1256
+170004,Miracema do Tocantins,TO,2000,0.3176,Sem concentração,0.6433,0.5976
+170005,Araguaína,TO,2000,0.3034,Pobreza alta,2.7187,0.0249
+170006,Guaraí,TO,2000,0.3365,Sem concentração,1.3562,0.2463
+170007,Colinas do Tocantins,TO,2000,0.3271,Sem concentração,1.2908,0.2859
+170008,Tocantinópolis,TO,2000,0.3376,Sem concentração,1.1985,0.3163
+170009,Araguatins,TO,2000,0.3857,Sem concentração,1.3623,0.2473
+170010,Gurupi,TO,2000,0.2945,Sem concentração,1.884,0.1086
+170011,Dianópolis,TO,2000,0.3527,Sem concentração,1.2274,0.3028
+210001,São Luís,MA,2000,0.2344,Menos pobre que as vizinhas,3.5671,0.0023
+210002,Pinheiro,MA,2000,0.4336,Pobreza alta,2.5694,0.0276
+210003,Chapadinha,MA,2000,0.4253,Pobreza alta,3.3326,0.0053
+210004,Itapecuru Mirim,MA,2000,0.4042,Pobreza alta,2.483,0.0273
+210005,Viana,MA,2000,0.4027,Pobreza alta,2.497,0.0351
+210006,Barreirinhas,MA,2000,0.4691,Sem concentração,1.864,0.1188
+210007,Tutóia - Araioses,MA,2000,0.4563,Pobreza alta,2.8617,0.0107
+210008,Cururupu,MA,2000,0.404,Sem concentração,1.6373,0.0955
+210009,Santa Inês,MA,2000,0.4003,Pobreza alta,3.5747,0.0023
+210010,Bacabal,MA,2000,0.408,Pobreza alta,3.3226,0.0037
+210011,Governador Nunes Freire,MA,2000,0.4548,Pobreza alta,3.6506,0.0023
+210012,Pedreiras,MA,2000,0.3799,Pobreza alta,2.666,0.0187
+210013,Caxias,MA,2000,0.3658,Sem concentração,2.041,0.0808
+210014,Timon,MA,2000,0.3456,Sem concentração,2.2365,0.0535
+210015,Codó,MA,2000,0.4015,Pobreza alta,3.1282,0.0063
+210016,Presidente Dutra,MA,2000,0.3726,Pobreza alta,2.9792,0.0095
+210017,São João dos Patos,MA,2000,0.3995,Pobreza alta,2.427,0.038
+210018,Colinas,MA,2000,0.4112,Pobreza alta,2.586,0.0273
+210019,Imperatriz,MA,2000,0.3004,Pobreza alta,3.0121,0.0115
+210020,Barra do Corda,MA,2000,0.4203,Pobreza alta,3.0111,0.0103
+210021,Açailândia,MA,2000,0.3763,Pobreza alta,2.6959,0.0209
+210022,Balsas,MA,2000,0.3652,Pobreza alta,2.6648,0.0247
+220001,Teresina,PI,2000,0.2246,Menos pobre que as vizinhas,2.7324,0.0234
+220002,Amarante - Água Branca - Regeneração,PI,2000,0.3496,Sem concentração,2.1802,0.069
+220003,Campo Maior,PI,2000,0.3794,Sem concentração,2.1027,0.0735
+220004,Valença do Piauí,PI,2000,0.3606,Pobreza alta,2.761,0.0173
+220005,Barras,PI,2000,0.4004,Sem concentração,2.2938,0.051
+220006,Parnaíba,PI,2000,0.3209,Pobreza alta,3.1831,0.0063
+220007,Piripiri,PI,2000,0.3691,Pobreza alta,2.9251,0.0107
+220008,Esperantina,PI,2000,0.4167,Pobreza alta,2.9041,0.0103
+220009,Picos,PI,2000,0.3675,Pobreza alta,3.2125,0.0095
+220010,Paulistana,PI,2000,0.433,Pobreza alta,2.4107,0.041
+220011,Oeiras,PI,2000,0.3729,Sem concentração,2.1587,0.0676
+220012,Simplício Mendes,PI,2000,0.4001,Pobreza alta,2.5444,0.0329
+220013,São Raimundo Nonato,PI,2000,0.4147,Sem concentração,2.0018,0.0882
+220014,São João do Piauí,PI,2000,0.4015,Pobreza alta,2.7583,0.0215
+220015,Corrente,PI,2000,0.4002,Sem concentração,1.8646,0.114
+220016,Bom Jesus,PI,2000,0.3538,Pobreza alta,2.544,0.0327
+220017,Floriano,PI,2000,0.3163,Pobreza alta,3.1251,0.0063
+220018,Uruçuí,PI,2000,0.3803,Pobreza alta,2.6078,0.0249
+220019,Canto do Buriti,PI,2000,0.3709,Pobreza alta,2.4553,0.036
+230001,Fortaleza,CE,2000,0.2152,Menos pobre que as vizinhas,2.7632,0.0157
+230002,Itapipoca,CE,2000,0.4005,Sem concentração,1.6017,0.18
+230003,Redenção-Acarape,CE,2000,0.3926,Sem concentração,1.36,0.2528
+230004,Canindé,CE,2000,0.3989,Sem concentração,2.1143,0.0696
+230005,Itapagé,CE,2000,0.3805,Sem concentração,1.6297,0.1627
+230006,Quixadá,CE,2000,0.3642,Pobreza alta,3.1105,0.0085
+230007,Russas - Limoeiro do Norte,CE,2000,0.342,Sem concentração,2.1767,0.065
+230008,Aracati,CE,2000,0.3505,Sem concentração,0.4119,0.7462
+230009,Iguatu,CE,2000,0.375,Sem concentração,2.2336,0.0535
+230010,Icó,CE,2000,0.3703,Sem concentração,2.2865,0.0567
+230011,Juazeiro do Norte,CE,2000,0.3339,Pobreza alta,2.894,0.0157
+230012,Brejo Santo,CE,2000,0.3751,Sem concentração,1.6901,0.1492
+230013,Crateús,CE,2000,0.3818,Pobreza alta,3.2602,0.0023
+230014,Tauá,CE,2000,0.4028,Pobreza alta,2.4943,0.0317
+230015,Sobral,CE,2000,0.3506,Pobreza alta,3.5045,0.0023
+230016,São Benedito - Ipu - Guaraciaba do Norte - Tianguá,CE,2000,0.3973,Sem concentração,2.2653,0.0535
+230017,Acaraú,CE,2000,0.4185,Sem concentração,2.0893,0.0648
+230018,Camocim,CE,2000,0.4026,Sem concentração,2.1595,0.0576
+240001,Natal,RN,2000,0.2003,Sem concentração,2.1101,0.0778
+240002,Santo Antônio - Passa e Fica - Nova Cruz,RN,2000,0.3805,Sem concentração,1.7045,0.1509
+240003,Canguaretama,RN,2000,0.3478,Sem concentração,1.001,0.4038
+240004,Santa Cruz,RN,2000,0.3375,Sem concentração,1.9649,0.0908
+240005,João Câmara,RN,2000,0.3766,Sem concentração,0.6365,0.6052
+240006,São Paulo do Potengi,RN,2000,0.3612,Sem concentração,1.392,0.2366
+240007,Caicó,RN,2000,0.2503,Sem concentração,1.6166,0.1666
+240008,Currais Novos,RN,2000,0.2773,Sem concentração,1.5032,0.2031
+240009,Mossoró,RN,2000,0.2819,Sem concentração,1.6267,0.1717
+240010,Pau dos Ferros,RN,2000,0.3466,Sem concentração,1.6459,0.1591
+240011,Açu,RN,2000,0.3208,Sem concentração,1.1626,0.3243
+250001,João Pessoa,PB,2000,0.2257,Sem concentração,1.921,0.1031
+250002,Guarabira,PB,2000,0.3595,Sem concentração,1.6361,0.1627
+250003,Mamanguape - Rio Tinto,PB,2000,0.3693,Sem concentração,1.3898,0.2424
+250004,Itabaiana,PB,2000,0.3863,Sem concentração,0.9464,0.429
+250005,Campina Grande,PB,2000,0.2823,Sem concentração,2.154,0.0699
+250006,Cuité - Nova Floresta,PB,2000,0.366,Sem concentração,0.9694,0.415
+250007,Monteiro,PB,2000,0.3325,Sem concentração,1.5274,0.1894
+250008,Sumé,PB,2000,0.3745,Sem concentração,1.0401,0.3838
+250009,Patos,PB,2000,0.3009,Sem concentração,2.0742,0.0735
+250010,Itaporanga,PB,2000,0.3726,Sem concentração,1.9855,0.0883
+250011,Catolé do Rocha - São Bento,PB,2000,0.3418,Sem concentração,1.2157,0.3163
+250012,Pombal,PB,2000,0.3559,Sem concentração,0.9619,0.4189
+250013,Princesa Isabel,PB,2000,0.3824,Sem concentração,1.4476,0.2199
+250014,Sousa,PB,2000,0.3307,Sem concentração,2.2371,0.0593
+250015,Cajazeiras,PB,2000,0.3307,Sem concentração,2.1024,0.0652
+260001,Recife,PE,2000,0.1952,Sem concentração,1.5981,0.174
+260002,Goiana – Timbaúba,PE,2000,0.3454,Sem concentração,0.8713,0.4578
+260003,Palmares,PE,2000,0.3517,Sem concentração,2.2673,0.0518
+260004,Limoeiro,PE,2000,0.3643,Sem concentração,1.7335,0.1369
+260005,Vitória de Santo Antão,PE,2000,0.2961,Sem concentração,0.892,0.4489
+260006,Carpina,PE,2000,0.3135,Sem concentração,0.8505,0.4803
+260007,Barreiros - Sirinhaém,PE,2000,0.3756,Sem concentração,1.3241,0.2676
+260008,Surubim,PE,2000,0.3691,Sem concentração,0.8669,0.4593
+260009,Caruaru,PE,2000,0.2806,Pobreza alta,2.3859,0.041
+260010,Garanhuns,PE,2000,0.3451,Pobreza alta,2.7112,0.0215
+260011,Arcoverde,PE,2000,0.3471,Pobreza alta,2.3498,0.0472
+260012,Belo Jardim – Pesqueira,PE,2000,0.3155,Sem concentração,1.3145,0.2676
+260013,Serra Talhada,PE,2000,0.3288,Pobreza alta,2.4243,0.0359
+260014,Afogados da Ingazeira,PE,2000,0.3215,Sem concentração,2.0477,0.081
+260015,Petrolina,PE,2000,0.2701,Sem concentração,2.045,0.0831
+260016,Araripina,PE,2000,0.3979,Sem concentração,1.8548,0.11
+260017,Salgueiro,PE,2000,0.3105,Sem concentração,1.8598,0.1154
+260018,Escada - Ribeirão,PE,2000,0.3321,Sem concentração,0.9462,0.426
+270001,Maceió,AL,2000,0.2383,Menos pobre que as vizinhas,2.4059,0.0357
+270002,Porto Calvo - São Luís do Quitunde,AL,2000,0.4247,Sem concentração,1.4954,0.2001
+270003,Penedo,AL,2000,0.3627,Sem concentração,1.6617,0.1616
+270004,São Miguel dos Campos,AL,2000,0.3593,Sem concentração,1.6513,0.1657
+270005,União dos Palmares,AL,2000,0.3704,Sem concentração,1.9658,0.0963
+270006,Atalaia,AL,2000,0.39,Sem concentração,2.1032,0.0735
+270007,Arapiraca,AL,2000,0.3879,Pobreza alta,2.8815,0.0155
+270008,Palmeira dos Índios,AL,2000,0.3862,Pobreza alta,2.8337,0.0132
+270009,Delmiro Gouveia,AL,2000,0.3803,Pobreza alta,2.3783,0.041
+270010,Santana do Ipanema,AL,2000,0.4308,Pobreza alta,2.4501,0.0372
+270011,Pão de Açúcar - Olho d'Água das Flores – Batalha,AL,2000,0.4003,Pobreza alta,2.8699,0.0085
+280001,Aracaju,SE,2000,0.2002,Sem concentração,1.9802,0.0947
+280002,Estância,SE,2000,0.3713,Sem concentração,0.6564,0.588
+280003,Propriá,SE,2000,0.332,Sem concentração,1.4114,0.2347
+280004,Itabaiana,SE,2000,0.3217,Sem concentração,1.7886,0.1219
+280005,Lagarto,SE,2000,0.3512,Sem concentração,1.5961,0.178
+280006,Nossa Senhora da Glória,SE,2000,0.3712,Sem concentração,2.2311,0.0541
+290001,Salvador,BA,2000,0.1501,Sem concentração,1.1294,0.3489
+290002,Alagoinhas,BA,2000,0.3322,Sem concentração,1.3847,0.2385
+290003,Santo Antônio de Jesus,BA,2000,0.3064,Sem concentração,1.7549,0.1375
+290004,Cruz das Almas,BA,2000,0.3234,Sem concentração,0.5467,0.6418
+290005,Valença,BA,2000,0.3466,Sem concentração,1.1071,0.3514
+290006,Nazaré – Maragogipe,BA,2000,0.3056,Sem concentração,0.4982,0.6862
+290007,Ilhéus – Itabuna,BA,2000,0.2858,Sem concentração,1.7159,0.1427
+290008,Teixeira de Freitas,BA,2000,0.3075,Sem concentração,0.9411,0.4292
+290009,Eunápolis - Porto Seguro,BA,2000,0.3161,Sem concentração,1.1284,0.344
+290010,Camacan,BA,2000,0.3698,Sem concentração,0.5511,0.6494
+290011,Vitória da Conquista,BA,2000,0.3498,Pobreza alta,2.4718,0.0351
+290012,Jequié,BA,2000,0.316,Sem concentração,1.5599,0.183
+290013,Brumado,BA,2000,0.3341,Sem concentração,1.9614,0.1009
+290014,Ipiaú,BA,2000,0.3575,Sem concentração,1.3859,0.2486
+290015,Itapetinga,BA,2000,0.2634,Sem concentração,1.5122,0.2078
+290016,Guanambi,BA,2000,0.3592,Pobreza alta,2.4234,0.0383
+290017,Bom Jesus da Lapa,BA,2000,0.3777,Sem concentração,2.2885,0.051
+290018,Barreiras,BA,2000,0.3241,Sem concentração,2.2357,0.0582
+290019,Santa Maria da Vitoria,BA,2000,0.3732,Sem concentração,2.0765,0.0751
+290020,Irecê,BA,2000,0.3506,Sem concentração,1.9085,0.105
+290021,Xique-Xique – Barra,BA,2000,0.3787,Sem concentração,2.2789,0.0505
+290022,Juazeiro,BA,2000,0.3212,Pobreza alta,3.5725,0.0023
+290023,Senhor do Bonfim,BA,2000,0.3457,Sem concentração,1.9943,0.0908
+290024,Paulo Afonso,BA,2000,0.2819,Pobreza alta,2.6646,0.0247
+290025,Ribeira do Pombal,BA,2000,0.3612,Sem concentração,2.3006,0.0502
+290026,Euclides da Cunha,BA,2000,0.4243,Pobreza alta,2.4931,0.0351
+290027,Cícero Dantas,BA,2000,0.3646,Pobreza alta,2.4969,0.0303
+290028,Jeremoabo,BA,2000,0.4124,Sem concentração,2.0337,0.0799
+290029,Feira de Santana,BA,2000,0.2991,Sem concentração,1.6636,0.1627
+290030,Jacobina,BA,2000,0.3403,Sem concentração,1.8214,0.1232
+290031,Itaberaba,BA,2000,0.3427,Sem concentração,2.0085,0.087
+290032,Conceição do Coité,BA,2000,0.3555,Sem concentração,2.0874,0.0772
+290033,Serrinha,BA,2000,0.3554,Sem concentração,2.0534,0.0799
+290034,Seabra,BA,2000,0.355,Sem concentração,2.2702,0.0535
+310001,Belo Horizonte,MG,2000,0.1095,Sem concentração,-2.1973,0.0576
+310002,Sete Lagoas,MG,2000,0.1652,Sem concentração,-1.1475,0.3349
+310003,Santa Bárbara - Ouro Preto,MG,2000,0.1448,Sem concentração,-1.7228,0.1375
+310004,Curvelo,MG,2000,0.2059,Sem concentração,-1.2283,0.303
+310005,Itabira,MG,2000,0.1745,Sem concentração,-1.7885,0.1305
+310006,Montes Claros,MG,2000,0.2397,Sem concentração,1.5992,0.1712
+310007,Janaúba,MG,2000,0.3393,Sem concentração,1.5946,0.1779
+310008,Salinas,MG,2000,0.3599,Sem concentração,1.5795,0.1875
+310009,Januária,MG,2000,0.3384,Sem concentração,1.6902,0.1527
+310010,Pirapora,MG,2000,0.2837,Sem concentração,-0.1323,0.907
+310011,São Francisco,MG,2000,0.3668,Sem concentração,0.9476,0.4256
+310012,Espinosa,MG,2000,0.356,Sem concentração,1.8089,0.1293
+310013,Teófilo Otoni,MG,2000,0.2873,Sem concentração,1.0606,0.3664
+310014,Capelinha,MG,2000,0.3291,Sem concentração,0.3871,0.7418
+310015,Almenara,MG,2000,0.315,Sem concentração,1.4576,0.2128
+310016,Diamantina,MG,2000,0.2614,Sem concentração,-0.0719,0.9564
+310017,Araçuaí,MG,2000,0.3277,Sem concentração,1.1343,0.3489
+310018,Pedra Azul,MG,2000,0.3286,Sem concentração,1.5308,0.1977
+310019,Águas Formosas,MG,2000,0.3383,Sem concentração,0.8202,0.4913
+310020,Governador Valadares,MG,2000,0.1943,Sem concentração,-0.0835,0.9491
+310021,Guanhães,MG,2000,0.311,Sem concentração,-0.9073,0.4458
+310022,Mantena,MG,2000,0.2625,Sem concentração,-0.3829,0.7472
+310023,Aimorés - Resplendor,MG,2000,0.2271,Sem concentração,-0.6488,0.5874
+310024,Ipatinga,MG,2000,0.1592,Sem concentração,-0.7636,0.5168
+310025,Caratinga,MG,2000,0.2485,Sem concentração,-0.8663,0.4703
+310026,João Monlevade,MG,2000,0.1573,Sem concentração,-1.4326,0.227
+310027,Juiz de Fora,MG,2000,0.1023,Pobreza baixa,-2.853,0.0123
+310028,Manhuaçu,MG,2000,0.2354,Sem concentração,-0.7008,0.5572
+310029,Ubá,MG,2000,0.1738,Sem concentração,-2.2619,0.0535
+310030,Ponte Nova,MG,2000,0.2289,Sem concentração,-1.5482,0.1898
+310031,Muriaé,MG,2000,0.1806,Sem concentração,-1.7235,0.1387
+310032,Cataguases,MG,2000,0.14,Sem concentração,-1.8655,0.1185
+310033,Viçosa,MG,2000,0.2113,Sem concentração,-1.24,0.2965
+310034,Carangola,MG,2000,0.209,Sem concentração,-1.0441,0.3754
+310035,São João Nepomuceno - Bicas,MG,2000,0.133,Sem concentração,-2.0437,0.0737
+310036,Além Paraíba,MG,2000,0.151,Pobreza baixa,-2.5764,0.0247
+310037,Barbacena,MG,2000,0.1746,Sem concentração,-1.8077,0.1263
+310038,Conselheiro Lafaiete,MG,2000,0.1737,Sem concentração,-1.9785,0.0895
+310039,São João del Rei,MG,2000,0.1693,Sem concentração,-2.069,0.0699
+310040,Varginha,MG,2000,0.0987,Sem concentração,-2.1721,0.0571
+310041,Passos,MG,2000,0.1381,Pobreza baixa,-3.4406,0.0023
+310042,Alfenas,MG,2000,0.1377,Pobreza baixa,-2.7434,0.0181
+310043,Lavras,MG,2000,0.1404,Sem concentração,-2.0009,0.0809
+310044,Guaxupé,MG,2000,0.1425,Pobreza baixa,-2.5751,0.0273
+310045,Três Corações,MG,2000,0.1422,Sem concentração,-2.2359,0.051
+310046,Três Pontas - Boa Esperança,MG,2000,0.1471,Pobreza baixa,-2.6553,0.0234
+310047,São Sebastião do Paraíso,MG,2000,0.127,Pobreza baixa,-2.8775,0.0103
+310048,Campo Belo,MG,2000,0.1522,Pobreza baixa,-2.4083,0.0353
+310049,Piumhi,MG,2000,0.1332,Pobreza baixa,-2.428,0.0308
+310050,Pouso Alegre,MG,2000,0.1466,Pobreza baixa,-4.0788,0.0023
+310051,Poços de Caldas,MG,2000,0.1043,Pobreza baixa,-2.5537,0.0234
+310052,Itajubá,MG,2000,0.1579,Pobreza baixa,-2.951,0.0074
+310053,São Lourenço,MG,2000,0.1607,Pobreza baixa,-3.1801,0.0063
+310054,Caxambu - Baependi,MG,2000,0.1709,Sem concentração,-2.2712,0.0535
+310055,Uberaba,MG,2000,0.0948,Pobreza baixa,-3.6847,0.0023
+310056,Araxá,MG,2000,0.1168,Pobreza baixa,-2.6913,0.0234
+310057,Frutal,MG,2000,0.1459,Pobreza baixa,-3.1394,0.0053
+310058,Iturama,MG,2000,0.1889,Pobreza baixa,-3.01,0.0123
+310059,Uberlândia,MG,2000,0.1022,Pobreza baixa,-2.4085,0.041
+310060,Ituiutaba,MG,2000,0.1446,Sem concentração,-1.5436,0.1894
+310061,Monte Carmelo,MG,2000,0.1597,Pobreza baixa,-2.5409,0.0276
+310062,Patos de Minas,MG,2000,0.1626,Sem concentração,-1.3457,0.2523
+310063,Unaí,MG,2000,0.2621,Sem concentração,0.8887,0.4489
+310064,Patrocínio,MG,2000,0.1561,Sem concentração,-1.8228,0.1185
+310065,Divinópolis,MG,2000,0.1176,Sem concentração,-2.2522,0.0567
+310066,Formiga,MG,2000,0.1347,Pobreza baixa,-2.5992,0.0247
+310067,Dores do Indaiá,MG,2000,0.167,Pobreza baixa,-2.3109,0.0494
+310068,Pará de Minas,MG,2000,0.1536,Sem concentração,-2.03,0.0783
+310069,Oliveira,MG,2000,0.2027,Pobreza baixa,-2.4789,0.0351
+310070,Abaeté,MG,2000,0.2164,Sem concentração,-1.1759,0.3281
+320001,Vitória,ES,2000,0.1178,Sem concentração,-0.8028,0.4986
+320002,Afonso Cláudio - Venda Nova do Imigrante - Santa Maria de Jetibá,ES,2000,0.2457,Sem concentração,-1.4374,0.227
+320003,São Mateus,ES,2000,0.2418,Sem concentração,-0.1367,0.917
+320004,Linhares,ES,2000,0.191,Sem concentração,-0.9829,0.415
+320005,Colatina,ES,2000,0.1955,Sem concentração,-0.5466,0.6507
+320006,Nova Venécia,ES,2000,0.2514,Sem concentração,-0.131,0.917
+320007,Cachoeiro de Itapemirim,ES,2000,0.1716,Sem concentração,-1.3115,0.2676
+320008,Alegre,ES,2000,0.2203,Sem concentração,-0.9894,0.4102
+330001,Rio de Janeiro,RJ,2000,0.0977,Sem concentração,-2.2535,0.0539
+330002,Angra dos Reis,RJ,2000,0.1506,Pobreza baixa,-2.7878,0.0146
+330003,Rio Bonito,RJ,2000,0.1977,Pobreza baixa,-2.4345,0.0359
+330004,Volta Redonda - Barra Mansa,RJ,2000,0.1148,Pobreza baixa,-2.5871,0.0233
+330005,Resende,RJ,2000,0.111,Pobreza baixa,-2.5017,0.0255
+330006,Valença,RJ,2000,0.1563,Pobreza baixa,-3.0541,0.0103
+330007,Petrópolis,RJ,2000,0.1346,Sem concentração,-2.1979,0.06
+330008,Nova Friburgo,RJ,2000,0.1394,Sem concentração,-2.1976,0.0567
+330009,Três Rios - Paraíba do Sul,RJ,2000,0.1413,Pobreza baixa,-2.4044,0.0376
+330010,Campos dos Goytacazes,RJ,2000,0.2042,Sem concentração,-1.9923,0.087
+330011,Itaperuna,RJ,2000,0.1614,Sem concentração,-1.3765,0.2386
+330012,Santo Antônio de Pádua,RJ,2000,0.1682,Sem concentração,-2.0388,0.0772
+330013,Cabo Frio,RJ,2000,0.162,Sem concentração,-1.7154,0.1477
+330014,Macaé - Rio das Ostras,RJ,2000,0.1406,Sem concentração,-1.4351,0.2231
+350001,São Paulo,SP,2000,0.0852,Pobreza baixa,-3.3219,0.0037
+350002,Santos,SP,2000,0.091,Sem concentração,-1.7322,0.1458
+350003,Sorocaba,SP,2000,0.1012,Pobreza baixa,-3.4169,0.0023
+350004,Itapeva,SP,2000,0.2267,Pobreza baixa,-2.4149,0.0394
+350005,Registro,SP,2000,0.2046,Pobreza baixa,-3.0349,0.0085
+350006,Itapetininga,SP,2000,0.1372,Pobreza baixa,-2.3658,0.041
+350007,Avaré,SP,2000,0.1405,Pobreza baixa,-2.7096,0.0165
+350008,Tatuí,SP,2000,0.1215,Pobreza baixa,-2.7832,0.0115
+350009,Bauru,SP,2000,0.0802,Pobreza baixa,-4.0752,0.0023
+350010,Jaú,SP,2000,0.0751,Pobreza baixa,-3.5815,0.0023
+350011,Botucatu,SP,2000,0.097,Pobreza baixa,-3.3537,0.0037
+350012,Lins,SP,2000,0.1024,Pobreza baixa,-3.0392,0.0023
+350013,Marília,SP,2000,0.0918,Pobreza baixa,-3.5993,0.0023
+350014,Assis,SP,2000,0.1022,Pobreza baixa,-2.2911,0.0492
+350015,Ourinhos,SP,2000,0.1064,Pobreza baixa,-2.8578,0.0132
+350016,Tupã,SP,2000,0.1207,Pobreza baixa,-2.7576,0.0138
+350017,Piraju,SP,2000,0.1421,Sem concentração,-1.5993,0.18
+350018,Presidente Prudente,SP,2000,0.122,Pobreza baixa,-3.1672,0.0063
+350019,Adamantina - Lucélia,SP,2000,0.1057,Pobreza baixa,-3.1929,0.0063
+350020,Dracena,SP,2000,0.1375,Pobreza baixa,-2.3604,0.0461
+350021,Presidente Epitácio-Presidente Venceslau,SP,2000,0.1357,Sem concentração,-1.2454,0.3039
+350022,Araçatuba,SP,2000,0.0855,Pobreza baixa,-3.5984,0.0023
+350023,Birigui - Penápolis,SP,2000,0.0918,Pobreza baixa,-3.4276,0.0023
+350024,Andradina,SP,2000,0.1182,Pobreza baixa,-2.5821,0.0261
+350025,São José do Rio Preto,SP,2000,0.0831,Pobreza baixa,-4.2616,0.0023
+350026,Catanduva,SP,2000,0.0953,Pobreza baixa,-3.0612,0.0023
+350027,Votuporanga,SP,2000,0.1045,Pobreza baixa,-2.687,0.0146
+350028,Jales,SP,2000,0.1323,Pobreza baixa,-2.6219,0.0204
+350029,Fernandópolis,SP,2000,0.1093,Pobreza baixa,-2.2811,0.0472
+350030,Santa Fé do Sul,SP,2000,0.1213,Sem concentração,-1.5677,0.1831
+350031,Ribeirão Preto,SP,2000,0.0752,Pobreza baixa,-4.2638,0.0023
+350032,Barretos,SP,2000,0.1006,Pobreza baixa,-3.7551,0.0023
+350033,Franca,SP,2000,0.0791,Pobreza baixa,-3.3137,0.0023
+350034,São Joaquim da Barra – Orlândia,SP,2000,0.0949,Pobreza baixa,-2.9403,0.0023
+350035,Ituverava,SP,2000,0.1077,Pobreza baixa,-2.9467,0.0037
+350036,Araraquara,SP,2000,0.0867,Pobreza baixa,-3.9023,0.0023
+350037,São Carlos,SP,2000,0.0675,Pobreza baixa,-4.5095,0.0023
+350038,Campinas,SP,2000,0.074,Pobreza baixa,-3.837,0.0023
+350039,Jundiaí,SP,2000,0.0833,Pobreza baixa,-3.2419,0.0053
+350040,Piracicaba,SP,2000,0.0715,Pobreza baixa,-4.4339,0.0023
+350041,Bragança Paulista,SP,2000,0.1317,Pobreza baixa,-3.2146,0.0023
+350042,Limeira,SP,2000,0.0737,Pobreza baixa,-3.702,0.0023
+350043,Mogi Guaçu,SP,2000,0.0765,Pobreza baixa,-4.0003,0.0023
+350044,São João da Boa Vista,SP,2000,0.097,Pobreza baixa,-3.7848,0.0023
+350045,Araras,SP,2000,0.0859,Pobreza baixa,-3.6729,0.0023
+350046,Rio Claro,SP,2000,0.0595,Pobreza baixa,-3.2629,0.0023
+350047,São José do Rio Pardo - Mococa,SP,2000,0.1256,Pobreza baixa,-2.9555,0.0107
+350048,Amparo,SP,2000,0.0778,Pobreza baixa,-3.0861,0.0023
+350049,São José dos Campos,SP,2000,0.0822,Pobreza baixa,-2.7944,0.0138
+350050,Taubaté - Pindamonhangaba,SP,2000,0.0997,Pobreza baixa,-2.4335,0.0317
+350051,Caraguatatuba - Ubatuba - São Sebastião,SP,2000,0.1392,Pobreza baixa,-3.4044,0.0037
+350052,Guaratinguetá,SP,2000,0.1081,Pobreza baixa,-2.4655,0.0353
+350053,Cruzeiro,SP,2000,0.1211,Pobreza baixa,-2.6405,0.0247
+410001,Curitiba,PR,2000,0.0973,Pobreza baixa,-2.3867,0.0409
+410002,Paranaguá,PR,2000,0.148,Pobreza baixa,-2.4588,0.0303
+410003,União da Vitória,PR,2000,0.2112,Sem concentração,-1.8273,0.1182
+410004,Guarapuava,PR,2000,0.2477,Sem concentração,-0.2604,0.821
+410005,Pitanga,PR,2000,0.318,Sem concentração,-0.1429,0.907
+410006,Cascavel,PR,2000,0.1854,Sem concentração,-0.6667,0.5856
+410007,Foz do Iguaçu,PR,2000,0.1561,Sem concentração,-1.0573,0.3728
+410008,Toledo,PR,2000,0.1711,Sem concentração,-1.1998,0.3116
+410009,Francisco Beltrão,PR,2000,0.2049,Sem concentração,-1.2587,0.2965
+410010,Pato Branco,PR,2000,0.206,Sem concentração,-0.8777,0.4578
+410011,Laranjeiras do Sul - Quedas do Iguaçu,PR,2000,0.2918,Sem concentração,-0.4148,0.7289
+410012,Dois Vizinhos,PR,2000,0.2032,Sem concentração,-0.5689,0.6415
+410013,Marechal Cândido Rondon,PR,2000,0.129,Sem concentração,-0.7391,0.6805
+410014,Maringá,PR,2000,0.1278,Sem concentração,-1.5489,0.1875
+410015,Campo Mourão,PR,2000,0.2323,Sem concentração,-1.164,0.3235
+410016,Umuarama,PR,2000,0.2137,Sem concentração,-0.8388,0.4753
+410017,Paranavaí,PR,2000,0.1896,Sem concentração,-1.5493,0.1916
+410018,Cianorte,PR,2000,0.1905,Sem concentração,-1.1347,0.344
+410019,Paranacity - Colorado,PR,2000,0.1857,Sem concentração,-2.052,0.0793
+410020,Loanda,PR,2000,0.2271,Sem concentração,-0.275,0.8183
+410021,Londrina,PR,2000,0.1246,Sem concentração,-1.4932,0.2025
+410022,Santo Antônio da Platina,PR,2000,0.1898,Sem concentração,-2.0013,0.0855
+410023,Apucarana,PR,2000,0.1798,Sem concentração,-1.0365,0.3822
+410024,Cornélio Procópio – Bandeirantes,PR,2000,0.1939,Sem concentração,-1.7534,0.1375
+410025,Ivaiporã,PR,2000,0.2746,Sem concentração,-0.8521,0.4578
+410026,Ibaiti,PR,2000,0.2605,Sem concentração,-0.942,0.4299
+410027,Ponta Grossa,PR,2000,0.1681,Sem concentração,-0.9025,0.4416
+410028,Telêmaco Borba,PR,2000,0.2557,Sem concentração,-1.1752,0.3191
+410029,Irati,PR,2000,0.2271,Sem concentração,-0.7126,0.5598
+420001,Florianópolis,SC,2000,0.0791,Pobreza baixa,-2.482,0.0329
+420002,Criciúma,SC,2000,0.0971,Sem concentração,-1.9066,0.1005
+420003,Tubarão,SC,2000,0.1186,Sem concentração,-2.185,0.051
+420004,Araranguá,SC,2000,0.1578,Pobreza baixa,-2.3569,0.0447
+420005,Lages,SC,2000,0.1658,Pobreza baixa,-2.9222,0.0138
+420006,Curitibanos,SC,2000,0.2068,Sem concentração,-2.092,0.0735
+420007,Chapecó,SC,2000,0.1606,Sem concentração,-1.2855,0.2893
+420008,Joaçaba - Herval d'Oeste,SC,2000,0.1446,Sem concentração,-2.0654,0.0772
+420009,São Miguel do Oeste,SC,2000,0.2025,Sem concentração,-0.9869,0.4133
+420010,Concórdia,SC,2000,0.127,Sem concentração,-1.7871,0.1305
+420011,Xanxerê,SC,2000,0.2179,Sem concentração,-1.6403,0.1616
+420012,Maravilha,SC,2000,0.1859,Sem concentração,-0.9097,0.4458
+420013,São Lourenço do Oeste,SC,2000,0.228,Sem concentração,-1.2572,0.2946
+420014,Caçador,SC,2000,0.1998,Sem concentração,-1.5836,0.181
+420015,Videira,SC,2000,0.1449,Sem concentração,-1.0891,0.3643
+420016,Joinville,SC,2000,0.0768,Pobreza baixa,-3.106,0.0037
+420017,Mafra,SC,2000,0.1736,Pobreza baixa,-2.8532,0.0157
+420018,São Bento do Sul - Rio Negrinho,SC,2000,0.0996,Pobreza baixa,-2.9261,0.0107
+420019,Blumenau,SC,2000,0.0576,Pobreza baixa,-3.3776,0.0037
+420020,Itajaí,SC,2000,0.0997,Pobreza baixa,-3.2379,0.0023
+420021,Brusque,SC,2000,0.0861,Pobreza baixa,-2.8767,0.0074
+420022,Rio do Sul,SC,2000,0.1321,Pobreza baixa,-2.632,0.0266
+420023,Ibirama - Presidente Getúlio,SC,2000,0.1288,Sem concentração,-2.1221,0.0613
+420024,Ituporanga,SC,2000,0.1918,Pobreza baixa,-2.5009,0.0233
+430001,Porto Alegre,RS,2000,0.0845,Pobreza baixa,-2.9876,0.0107
+430002,Novo Hamburgo - São Leopoldo,RS,2000,0.0908,Pobreza baixa,-3.4578,0.0023
+430003,Tramandaí - Osório,RS,2000,0.1418,Pobreza baixa,-2.6051,0.0209
+430004,Taquara - Parobé - Igrejinha,RS,2000,0.1103,Pobreza baixa,-2.8603,0.0095
+430005,Camaquã,RS,2000,0.1826,Pobreza baixa,-2.2725,0.0475
+430006,Charqueadas - Triunfo - São Jerônimo,RS,2000,0.1388,Pobreza baixa,-2.6427,0.0229
+430007,Montenegro,RS,2000,0.1033,Pobreza baixa,-3.2179,0.0037
+430008,Torres,RS,2000,0.1833,Sem concentração,-2.0724,0.0628
+430009,Pelotas,RS,2000,0.141,Sem concentração,-2.1658,0.0611
+430010,Bagé,RS,2000,0.1316,Sem concentração,-1.4753,0.2151
+430011,Santa Maria,RS,2000,0.1381,Sem concentração,-1.961,0.0943
+430012,São Gabriel - Caçapava do Sul,RS,2000,0.194,Pobreza baixa,-2.4293,0.041
+430013,Cachoeira do Sul,RS,2000,0.1667,Sem concentração,-1.2534,0.2913
+430014,Santiago,RS,2000,0.1586,Sem concentração,-1.4826,0.2081
+430015,Uruguaiana,RS,2000,0.1393,Sem concentração,-1.5263,0.2031
+430016,Santana do Livramento,RS,2000,0.148,Sem concentração,-1.8703,0.1086
+430017,São Borja,RS,2000,0.1823,Sem concentração,-1.5724,0.1827
+430018,Ijuí,RS,2000,0.171,Sem concentração,-1.0091,0.3989
+430019,Santa Rosa,RS,2000,0.1727,Sem concentração,-0.9742,0.4126
+430020,Santo Ângelo,RS,2000,0.1839,Sem concentração,-1.6556,0.1662
+430021,Três Passos,RS,2000,0.229,Sem concentração,-0.8404,0.4732
+430022,São Luiz Gonzaga,RS,2000,0.2325,Sem concentração,-1.2638,0.2998
+430023,Três de Maio,RS,2000,0.1789,Sem concentração,-1.1743,0.3283
+430024,Cerro Largo,RS,2000,0.2136,Sem concentração,-0.9146,0.442
+430025,Passo Fundo,RS,2000,0.1339,Sem concentração,-1.5039,0.2034
+430026,Erechim,RS,2000,0.1471,Sem concentração,-1.5871,0.1716
+430027,Cruz Alta,RS,2000,0.1711,Sem concentração,-1.8776,0.1086
+430028,Carazinho,RS,2000,0.1498,Sem concentração,-0.9273,0.4416
+430029,Frederico Westphalen,RS,2000,0.2508,Sem concentração,-1.278,0.2893
+430030,Marau,RS,2000,0.1314,Sem concentração,-1.8842,0.1086
+430031,Soledade,RS,2000,0.2241,Pobreza baixa,-2.7745,0.0235
+430032,Tapejara - Sananduva,RS,2000,0.1837,Sem concentração,-2.2223,0.0537
+430033,Lagoa Vermelha,RS,2000,0.1826,Pobreza baixa,-2.5823,0.0327
+430034,Palmeira das Missões,RS,2000,0.2555,Sem concentração,-1.1973,0.3191
+430035,Nonoai,RS,2000,0.2705,Sem concentração,-1.4676,0.2128
+430036,Caxias do Sul,RS,2000,0.0675,Pobreza baixa,-3.394,0.0023
+430037,Bento Gonçalves,RS,2000,0.0548,Pobreza baixa,-3.5626,0.0023
+430038,Nova Prata - Guaporé,RS,2000,0.0828,Pobreza baixa,-2.964,0.0157
+430039,Vacaria,RS,2000,0.1564,Pobreza baixa,-3.0343,0.0074
+430040,Santa Cruz do Sul,RS,2000,0.1464,Sem concentração,-1.9762,0.092
+430041,Lajeado,RS,2000,0.1085,Pobreza baixa,-2.7726,0.0187
+430042,Sobradinho,RS,2000,0.2615,Sem concentração,-2.0095,0.087
+430043,Encantado,RS,2000,0.1042,Pobreza baixa,-2.4768,0.0281
+500001,Campo Grande,MS,2000,0.1721,Sem concentração,-0.1708,0.8922
+500002,Três Lagoas,MS,2000,0.2142,Sem concentração,-1.7206,0.14
+500003,Paranaíba - Chapadão do Sul - Cassilândia,MS,2000,0.2289,Sem concentração,-1.7412,0.1375
+500004,Coxim,MS,2000,0.2565,Sem concentração,-0.7792,0.5061
+500005,Dourados,MS,2000,0.2314,Sem concentração,0.2641,0.8228
+500006,Naviraí - Mundo Novo,MS,2000,0.2846,Sem concentração,-0.3592,0.7554
+500007,Nova Andradina,MS,2000,0.2649,Sem concentração,-1.4475,0.2177
+500008,Ponta Porã,MS,2000,0.2647,Sem concentração,0.3032,0.8083
+500009,Amambai,MS,2000,0.313,Sem concentração,0.1,0.9447
+500010,Corumbá,MS,2000,0.2272,Sem concentração,-0.3124,0.7974
+500011,Jardim,MS,2000,0.2749,Sem concentração,-0.0552,0.9564
+500012,Aquidauana - Anastácio,MS,2000,0.2742,Sem concentração,-0.4255,0.7289
+510001,Cuiabá,MT,2000,0.1692,Sem concentração,-0.3705,0.756
+510002,Tangará da Serra,MT,2000,0.2369,Sem concentração,0.5385,0.6571
+510003,Diamantino,MT,2000,0.2753,Sem concentração,-0.4235,0.7372
+510004,Cáceres,MT,2000,0.2623,Sem concentração,-0.4414,0.7213
+510005,Pontes e Lacerda - Comodoro,MT,2000,0.3084,Sem concentração,0.4498,0.7049
+510006,Mirassol D'oeste,MT,2000,0.2864,Sem concentração,0.2515,0.8359
+510007,Sinop,MT,2000,0.2658,Sem concentração,1.0962,0.3612
+510008,Sorriso,MT,2000,0.2047,Sem concentração,-0.0417,0.9633
+510009,Juína,MT,2000,0.3255,Sem concentração,1.73,0.1433
+510010,Alta Floresta,MT,2000,0.3165,Sem concentração,2.0835,0.0788
+510011,Peixoto de Azevedo - Guarantã do Norte,MT,2000,0.3548,Pobreza alta,2.2859,0.0492
+510012,Juara,MT,2000,0.3035,Sem concentração,0.3913,0.7462
+510013,Barra do Garças,MT,2000,0.2257,Sem concentração,-0.052,0.9612
+510014,Confresa - Vila Rica,MT,2000,0.3638,Sem concentração,1.7606,0.1369
+510015,Água Boa,MT,2000,0.3056,Sem concentração,0.6515,0.588
+510016,Rondonópolis,MT,2000,0.2048,Sem concentração,-0.6282,0.5981
+510017,Primavera do Leste,MT,2000,0.2408,Sem concentração,-0.4449,0.7116
+510018,Jaciara,MT,2000,0.2655,Sem concentração,-0.7725,0.519
+520001,Goiânia,GO,2000,0.1512,Sem concentração,-0.268,0.8183
+520002,Anápolis,GO,2000,0.2109,Sem concentração,-0.2987,0.8008
+520003,Inhumas - Itaberaí - Anicuns,GO,2000,0.2462,Sem concentração,-0.3768,0.7515
+520004,Catalão,GO,2000,0.1729,Sem concentração,-1.8556,0.1061
+520005,Goiás - Itapuranga,GO,2000,0.2826,Sem concentração,0.2716,0.8234
+520006,Pires do Rio,GO,2000,0.2114,Sem concentração,-0.824,0.4779
+520007,Itumbiara,GO,2000,0.2,Sem concentração,-1.681,0.1509
+520008,Caldas Novas-Morrinhos,GO,2000,0.1879,Sem concentração,-1.392,0.2386
+520009,Piracanjuba,GO,2000,0.24,Sem concentração,-1.1974,0.3124
+520010,Rio Verde,GO,2000,0.2029,Sem concentração,-1.1097,0.3514
+520011,Jataí-Mineiros,GO,2000,0.204,Sem concentração,-0.4461,0.7049
+520012,Quirinópolis,GO,2000,0.1984,Sem concentração,-1.1009,0.3518
+520013,São Luís de Montes Belos,GO,2000,0.2429,Sem concentração,-0.2231,0.8531
+520014,Iporá,GO,2000,0.2677,Sem concentração,-0.271,0.8183
+520015,Palmeiras de Goiás,GO,2000,0.2604,Sem concentração,-0.8687,0.4578
+520016,Porangatu,GO,2000,0.2926,Sem concentração,1.1485,0.3349
+520017,Uruaçu - Niquelândia,GO,2000,0.2975,Sem concentração,1.0471,0.3838
+520018,Ceres - Rialma - Goianésia,GO,2000,0.2696,Sem concentração,0.4301,0.7204
+520019,Luziânia,GO,2000,0.2558,Sem concentração,-1.1945,0.3139
+520020,Águas Lindas de Goiás,GO,2000,0.3078,Sem concentração,-0.0034,0.9956
+520021,Posse-Campos Belos,GO,2000,0.3416,Sem concentração,1.7285,0.1427
+520022,Flores de Goiás,GO,2000,0.3744,Sem concentração,1.3059,0.2762
+530001,Distrito Federal,DF,2000,0.1022,Sem concentração,0.3335,0.7944
+110001,Porto Velho,RO,2010,0.1456,Sem concentração,2.3012,0.0582
+110002,Ariquemes,RO,2010,0.2045,Sem concentração,0.4198,0.687
+110003,Jaru,RO,2010,0.2187,Sem concentração,1.4402,0.2323
+110004,Ji-Paraná,RO,2010,0.188,Sem concentração,0.7534,0.5049
+110005,Cacoal,RO,2010,0.1662,Sem concentração,0.4712,0.6738
+110006,Vilhena,RO,2010,0.1302,Sem concentração,0.5026,0.6472
+120001,Rio Branco,AC,2010,0.1748,Sem concentração,2.3058,0.062
+120002,Brasiléia,AC,2010,0.2471,Sem concentração,1.3302,0.2902
+120003,Sena Madureira,AC,2010,0.3024,Pobreza alta,2.8641,0.0237
+120004,Cruzeiro do Sul,AC,2010,0.2804,Pobreza alta,4.1946,0.0024
+120005,Tarauacá,AC,2010,0.3757,Pobreza alta,3.9068,0.0024
+130001,Manaus,AM,2010,0.1454,Menos pobre que as vizinhas,3.4691,0.0077
+130002,São Gabriel da Cachoeira,AM,2010,0.4115,Pobreza alta,3.2482,0.0122
+130003,Coari,AM,2010,0.3087,Pobreza alta,3.9266,0.0024
+130004,Manacapuru,AM,2010,0.2743,Pobreza alta,2.8462,0.028
+130005,Tefé,AM,2010,0.3147,Pobreza alta,5.085,0.0024
+130006,Tabatinga,AM,2010,0.3607,Pobreza alta,3.3031,0.0096
+130007,Eirunepé,AM,2010,0.3899,Pobreza alta,4.4783,0.0024
+130008,Lábrea,AM,2010,0.3488,Pobreza alta,4.1731,0.0024
+130009,Manicoré,AM,2010,0.306,Pobreza alta,2.8055,0.0244
+130010,Parintins,AM,2010,0.2958,Pobreza alta,2.9022,0.0242
+130011,Itacoatiara,AM,2010,0.2552,Sem concentração,2.1032,0.087
+140001,Boa Vista,RR,2010,0.1372,Menos pobre que as vizinhas,2.5444,0.0382
+140002,Pacaraima,RR,2010,0.3844,Sem concentração,-0.1736,0.9837
+140003,Rorainópolis,RR,2010,0.2679,Pobreza alta,3.5826,0.0024
+140004,Caracaraí,RR,2010,0.2595,Sem concentração,2.2083,0.0795
+150001,Belém,PA,2010,0.1535,Pobreza alta,3.0414,0.0155
+150002,Cametá,PA,2010,0.3336,Pobreza alta,3.9481,0.0024
+150003,Abaetetuba,PA,2010,0.3296,Pobreza alta,2.9896,0.0158
+150004,Castanhal,PA,2010,0.2555,Sem concentração,2.3863,0.0584
+150005,Bragança,PA,2010,0.3453,Pobreza alta,2.9453,0.0144
+150006,Capanema,PA,2010,0.2599,Pobreza alta,3.0838,0.0122
+150007,Paragominas,PA,2010,0.2907,Pobreza alta,3.9186,0.0036
+150008,Capitão Poço,PA,2010,0.3556,Pobreza alta,3.4549,0.0065
+150009,Marabá,PA,2010,0.2616,Pobreza alta,2.9659,0.0242
+150010,Parauapebas,PA,2010,0.1867,Sem concentração,2.1514,0.0808
+150011,Tucuruí,PA,2010,0.3034,Pobreza alta,4.6026,0.0024
+150012,Redenção,PA,2010,0.2747,Sem concentração,1.7068,0.1556
+150013,Tucumã - São Félix do Xingu,PA,2010,0.275,Pobreza alta,2.8731,0.0237
+150014,Xinguara,PA,2010,0.266,Sem concentração,1.9814,0.1027
+150015,Santarém,PA,2010,0.2433,Pobreza alta,3.1227,0.0155
+150016,Itaituba,PA,2010,0.3073,Pobreza alta,2.8134,0.0262
+150017,Oriximiná,PA,2010,0.2939,Pobreza alta,3.3161,0.0129
+150018,Altamira,PA,2010,0.2889,Pobreza alta,3.8622,0.0024
+150019,Almeirim - Porto de Moz,PA,2010,0.3065,Pobreza alta,3.3522,0.0122
+150020,Breves,PA,2010,0.4165,Pobreza alta,3.5121,0.0036
+150021,Soure-Salvaterra,PA,2010,0.3008,Pobreza alta,3.4154,0.0096
+160001,Macapá,AP,2010,0.1738,Pobreza alta,3.1081,0.0151
+160002,Laranjal do Jari,AP,2010,0.2192,Pobreza alta,3.2992,0.0112
+160003,Oiapoque,AP,2010,0.2852,Sem concentração,1.2131,0.3073
+160004,Porto Grande,AP,2010,0.2637,Sem concentração,1.3744,0.2523
+170001,Palmas,TO,2010,0.0815,Sem concentração,1.8836,0.1178
+170002,Porto Nacional,TO,2010,0.1688,Sem concentração,0.332,0.7479
+170003,Paraíso do Tocantins,TO,2010,0.1701,Sem concentração,1.2959,0.2685
+170004,Miracema do Tocantins,TO,2010,0.2071,Sem concentração,-0.0315,0.999
+170005,Araguaína,TO,2010,0.1756,Pobreza alta,2.5608,0.042
+170006,Guaraí,TO,2010,0.1879,Sem concentração,1.1532,0.3178
+170007,Colinas do Tocantins,TO,2010,0.1985,Sem concentração,1.1061,0.3469
+170008,Tocantinópolis,TO,2010,0.2123,Sem concentração,0.9801,0.393
+170009,Araguatins,TO,2010,0.2561,Sem concentração,1.1993,0.3073
+170010,Gurupi,TO,2010,0.158,Sem concentração,1.0711,0.3552
+170011,Dianópolis,TO,2010,0.2194,Sem concentração,0.5424,0.6246
+210001,São Luís,MA,2010,0.145,Menos pobre que as vizinhas,4.4759,0.0024
+210002,Pinheiro,MA,2010,0.3251,Pobreza alta,2.9252,0.0227
+210003,Chapadinha,MA,2010,0.3465,Pobreza alta,3.9961,0.0024
+210004,Itapecuru Mirim,MA,2010,0.3312,Pobreza alta,3.0892,0.0129
+210005,Viana,MA,2010,0.3149,Pobreza alta,3.014,0.0158
+210006,Barreirinhas,MA,2010,0.367,Sem concentração,2.2452,0.0714
+210007,Tutóia - Araioses,MA,2010,0.3317,Pobreza alta,3.5064,0.0065
+210008,Cururupu,MA,2010,0.2977,Sem concentração,1.8396,0.1168
+210009,Santa Inês,MA,2010,0.2953,Pobreza alta,3.9635,0.0024
+210010,Bacabal,MA,2010,0.2962,Pobreza alta,3.994,0.0024
+210011,Governador Nunes Freire,MA,2010,0.3191,Pobreza alta,4.2813,0.0024
+210012,Pedreiras,MA,2010,0.2664,Pobreza alta,3.1065,0.0112
+210013,Caxias,MA,2010,0.2812,Pobreza alta,2.6002,0.0408
+210014,Timon,MA,2010,0.2421,Pobreza alta,2.7961,0.0249
+210015,Codó,MA,2010,0.2989,Pobreza alta,3.8838,0.0024
+210016,Presidente Dutra,MA,2010,0.279,Pobreza alta,3.6195,0.0065
+210017,São João dos Patos,MA,2010,0.276,Pobreza alta,2.7474,0.0288
+210018,Colinas,MA,2010,0.3337,Pobreza alta,2.8919,0.0237
+210019,Imperatriz,MA,2010,0.1871,Pobreza alta,3.0974,0.012
+210020,Barra do Corda,MA,2010,0.3222,Pobreza alta,3.4348,0.0086
+210021,Açailândia,MA,2010,0.2662,Pobreza alta,2.8472,0.0227
+210022,Balsas,MA,2010,0.2499,Pobreza alta,2.739,0.0253
+220001,Teresina,PI,2010,0.1442,Menos pobre que as vizinhas,3.2091,0.0134
+220002,Amarante - Água Branca - Regeneração,PI,2010,0.2472,Sem concentração,2.1632,0.0796
+220003,Campo Maior,PI,2010,0.2487,Sem concentração,2.2754,0.0665
+220004,Valença do Piauí,PI,2010,0.2443,Pobreza alta,2.4418,0.0452
+220005,Barras,PI,2010,0.2951,Pobreza alta,2.6319,0.0362
+220006,Parnaíba,PI,2010,0.2405,Pobreza alta,3.249,0.0122
+220007,Piripiri,PI,2010,0.2611,Pobreza alta,2.9704,0.0155
+220008,Esperantina,PI,2010,0.2985,Pobreza alta,3.4583,0.0086
+220009,Picos,PI,2010,0.238,Pobreza alta,2.9058,0.0242
+220010,Paulistana,PI,2010,0.3107,Sem concentração,2.3214,0.061
+220011,Oeiras,PI,2010,0.2369,Sem concentração,2.1118,0.0858
+220012,Simplício Mendes,PI,2010,0.2711,Sem concentração,2.4046,0.058
+220013,São Raimundo Nonato,PI,2010,0.2876,Sem concentração,2.126,0.0853
+220014,São João do Piauí,PI,2010,0.2787,Pobreza alta,2.7961,0.0272
+220015,Corrente,PI,2010,0.3014,Sem concentração,1.8674,0.121
+220016,Bom Jesus,PI,2010,0.2474,Pobreza alta,2.7504,0.0275
+220017,Floriano,PI,2010,0.2042,Pobreza alta,3.1201,0.0112
+220018,Uruçuí,PI,2010,0.2658,Pobreza alta,2.7868,0.0258
+220019,Canto do Buriti,PI,2010,0.2607,Pobreza alta,2.5081,0.0408
+230001,Fortaleza,CE,2010,0.1206,Menos pobre que as vizinhas,2.6135,0.0304
+230002,Itapipoca,CE,2010,0.2812,Sem concentração,1.4271,0.241
+230003,Redenção-Acarape,CE,2010,0.2557,Sem concentração,1.2169,0.3047
+230004,Canindé,CE,2010,0.2747,Sem concentração,1.8653,0.1184
+230005,Itapagé,CE,2010,0.2633,Sem concentração,1.5242,0.1997
+230006,Quixadá,CE,2010,0.2377,Pobreza alta,2.6541,0.0307
+230007,Russas - Limoeiro do Norte,CE,2010,0.2144,Sem concentração,1.8093,0.1292
+230008,Aracati,CE,2010,0.229,Sem concentração,0.2119,0.8327
+230009,Iguatu,CE,2010,0.2398,Sem concentração,1.7816,0.1404
+230010,Icó,CE,2010,0.2312,Sem concentração,1.842,0.1283
+230011,Juazeiro do Norte,CE,2010,0.202,Sem concentração,2.4096,0.0568
+230012,Brejo Santo,CE,2010,0.2342,Sem concentração,1.4584,0.2239
+230013,Crateús,CE,2010,0.2484,Pobreza alta,2.9464,0.0202
+230014,Tauá,CE,2010,0.2501,Sem concentração,2.1832,0.0766
+230015,Sobral,CE,2010,0.2174,Pobreza alta,3.3523,0.012
+230016,São Benedito - Ipu - Guaraciaba do Norte - Tianguá,CE,2010,0.254,Sem concentração,2.3445,0.0614
+230017,Acaraú,CE,2010,0.275,Sem concentração,2.0574,0.0963
+230018,Camocim,CE,2010,0.2895,Sem concentração,2.0151,0.0994
+240001,Natal,RN,2010,0.1234,Sem concentração,1.8913,0.125
+240002,Santo Antônio - Passa e Fica - Nova Cruz,RN,2010,0.2402,Sem concentração,1.7317,0.15
+240003,Canguaretama,RN,2010,0.229,Sem concentração,1.096,0.3496
+240004,Santa Cruz,RN,2010,0.2196,Sem concentração,1.7229,0.1514
+240005,João Câmara,RN,2010,0.2541,Sem concentração,0.5972,0.591
+240006,São Paulo do Potengi,RN,2010,0.2325,Sem concentração,1.2487,0.2865
+240007,Caicó,RN,2010,0.1447,Sem concentração,1.369,0.243
+240008,Currais Novos,RN,2010,0.1633,Sem concentração,1.3383,0.2605
+240009,Mossoró,RN,2010,0.1603,Sem concentração,1.3889,0.243
+240010,Pau dos Ferros,RN,2010,0.2256,Sem concentração,1.2857,0.2819
+240011,Açu,RN,2010,0.2012,Sem concentração,0.9228,0.4145
+250001,João Pessoa,PB,2010,0.1421,Sem concentração,2.0172,0.0998
+250002,Guarabira,PB,2010,0.2369,Sem concentração,1.6696,0.1631
+250003,Mamanguape - Rio Tinto,PB,2010,0.2727,Sem concentração,1.2932,0.2772
+250004,Itabaiana,PB,2010,0.2719,Sem concentração,0.9727,0.4001
+250005,Campina Grande,PB,2010,0.1803,Sem concentração,1.9061,0.1153
+250006,Cuité - Nova Floresta,PB,2010,0.2472,Sem concentração,0.8459,0.4561
+250007,Monteiro,PB,2010,0.2197,Sem concentração,1.4471,0.2193
+250008,Sumé,PB,2010,0.2188,Sem concentração,0.998,0.3864
+250009,Patos,PB,2010,0.1887,Sem concentração,1.6795,0.1552
+250010,Itaporanga,PB,2010,0.2407,Sem concentração,1.5944,0.1834
+250011,Catolé do Rocha - São Bento,PB,2010,0.2175,Sem concentração,0.9439,0.4142
+250012,Pombal,PB,2010,0.2253,Sem concentração,0.7883,0.4881
+250013,Princesa Isabel,PB,2010,0.244,Sem concentração,1.3364,0.2614
+250014,Sousa,PB,2010,0.2079,Sem concentração,1.8229,0.1247
+250015,Cajazeiras,PB,2010,0.1902,Sem concentração,1.6784,0.1597
+260001,Recife,PE,2010,0.1229,Sem concentração,1.6898,0.1552
+260002,Goiana – Timbaúba,PE,2010,0.2262,Sem concentração,1.0382,0.3713
+260003,Palmares,PE,2010,0.2533,Sem concentração,2.3308,0.0555
+260004,Limoeiro,PE,2010,0.242,Sem concentração,1.7172,0.1479
+260005,Vitória de Santo Antão,PE,2010,0.2055,Sem concentração,0.935,0.4142
+260006,Carpina,PE,2010,0.2082,Sem concentração,0.9842,0.3998
+260007,Barreiros - Sirinhaém,PE,2010,0.265,Sem concentração,1.5158,0.2051
+260008,Surubim,PE,2010,0.2258,Sem concentração,0.8304,0.4677
+260009,Caruaru,PE,2010,0.1734,Sem concentração,2.2931,0.0612
+260010,Garanhuns,PE,2010,0.2366,Pobreza alta,2.9975,0.0187
+260011,Arcoverde,PE,2010,0.2521,Sem concentração,2.4749,0.0505
+260012,Belo Jardim – Pesqueira,PE,2010,0.2098,Sem concentração,1.4299,0.2323
+260013,Serra Talhada,PE,2010,0.2169,Pobreza alta,2.3802,0.0481
+260014,Afogados da Ingazeira,PE,2010,0.2088,Sem concentração,1.8644,0.1241
+260015,Petrolina,PE,2010,0.1623,Sem concentração,2.1663,0.0795
+260016,Araripina,PE,2010,0.2686,Sem concentração,1.7712,0.1387
+260017,Salgueiro,PE,2010,0.2158,Sem concentração,1.6803,0.158
+260018,Escada - Ribeirão,PE,2010,0.2141,Sem concentração,1.2191,0.3073
+270001,Maceió,AL,2010,0.155,Pobreza alta,2.5567,0.0408
+270002,Porto Calvo - São Luís do Quitunde,AL,2010,0.3046,Sem concentração,1.7213,0.1541
+270003,Penedo,AL,2010,0.2447,Sem concentração,1.7173,0.1556
+270004,São Miguel dos Campos,AL,2010,0.2455,Sem concentração,1.8017,0.1351
+270005,União dos Palmares,AL,2010,0.2538,Sem concentração,2.2648,0.0724
+270006,Atalaia,AL,2010,0.2876,Sem concentração,2.2188,0.0729
+270007,Arapiraca,AL,2010,0.2626,Pobreza alta,3.1666,0.0134
+270008,Palmeira dos Índios,AL,2010,0.2717,Pobreza alta,3.0921,0.0158
+270009,Delmiro Gouveia,AL,2010,0.267,Pobreza alta,2.6806,0.0303
+270010,Santana do Ipanema,AL,2010,0.3192,Pobreza alta,2.7253,0.0317
+270011,Pão de Açúcar - Olho d'Água das Flores – Batalha,AL,2010,0.2967,Pobreza alta,3.0392,0.0139
+280001,Aracaju,SE,2010,0.1214,Sem concentração,1.9757,0.1064
+280002,Estância,SE,2010,0.2576,Sem concentração,0.6773,0.5474
+280003,Propriá,SE,2010,0.2315,Sem concentração,1.517,0.2051
+280004,Itabaiana,SE,2010,0.1973,Sem concentração,1.8063,0.1292
+280005,Lagarto,SE,2010,0.22,Sem concentração,1.6009,0.1858
+280006,Nossa Senhora da Glória,SE,2010,0.2649,Sem concentração,2.3633,0.0518
+290001,Salvador,BA,2010,0.085,Sem concentração,1.1692,0.3239
+290002,Alagoinhas,BA,2010,0.2268,Sem concentração,1.3307,0.265
+290003,Santo Antônio de Jesus,BA,2010,0.1893,Sem concentração,1.737,0.15
+290004,Cruz das Almas,BA,2010,0.2152,Sem concentração,0.6344,0.5573
+290005,Valença,BA,2010,0.2256,Sem concentração,0.9885,0.3912
+290006,Nazaré – Maragogipe,BA,2010,0.2058,Sem concentração,0.53,0.6328
+290007,Ilhéus – Itabuna,BA,2010,0.1681,Sem concentração,1.3629,0.2538
+290008,Teixeira de Freitas,BA,2010,0.1809,Sem concentração,0.5355,0.6267
+290009,Eunápolis - Porto Seguro,BA,2010,0.1783,Sem concentração,0.7844,0.4756
+290010,Camacan,BA,2010,0.2475,Sem concentração,0.1056,0.8943
+290011,Vitória da Conquista,BA,2010,0.2122,Sem concentração,1.989,0.0963
+290012,Jequié,BA,2010,0.1967,Sem concentração,1.4022,0.241
+290013,Brumado,BA,2010,0.2092,Sem concentração,1.7153,0.1552
+290014,Ipiaú,BA,2010,0.2337,Sem concentração,1.0922,0.3469
+290015,Itapetinga,BA,2010,0.1321,Sem concentração,1.14,0.3287
+290016,Guanambi,BA,2010,0.2274,Sem concentração,2.0305,0.0963
+290017,Bom Jesus da Lapa,BA,2010,0.2534,Sem concentração,2.0943,0.0805
+290018,Barreiras,BA,2010,0.2013,Sem concentração,2.0838,0.0879
+290019,Santa Maria da Vitoria,BA,2010,0.2479,Sem concentração,1.6895,0.1552
+290020,Irecê,BA,2010,0.2394,Sem concentração,2.0061,0.1013
+290021,Xique-Xique – Barra,BA,2010,0.2668,Sem concentração,2.3522,0.0603
+290022,Juazeiro,BA,2010,0.2196,Pobreza alta,3.78,0.0036
+290023,Senhor do Bonfim,BA,2010,0.2355,Sem concentração,1.9611,0.1158
+290024,Paulo Afonso,BA,2010,0.1809,Pobreza alta,2.8207,0.0242
+290025,Ribeira do Pombal,BA,2010,0.2378,Sem concentração,2.2135,0.074
+290026,Euclides da Cunha,BA,2010,0.297,Sem concentração,2.4122,0.0538
+290027,Cícero Dantas,BA,2010,0.245,Sem concentração,2.2963,0.0644
+290028,Jeremoabo,BA,2010,0.2864,Sem concentração,2.02,0.0963
+290029,Feira de Santana,BA,2010,0.1835,Sem concentração,1.7549,0.1479
+290030,Jacobina,BA,2010,0.2348,Sem concentração,1.7947,0.1372
+290031,Itaberaba,BA,2010,0.2386,Sem concentração,1.8563,0.1219
+290032,Conceição do Coité,BA,2010,0.2174,Sem concentração,2.0804,0.0928
+290033,Serrinha,BA,2010,0.2352,Sem concentração,1.9029,0.1156
+290034,Seabra,BA,2010,0.2373,Sem concentração,2.1807,0.0795
+310001,Belo Horizonte,MG,2010,0.0501,Pobreza baixa,-2.2779,0.0328
+310002,Sete Lagoas,MG,2010,0.0768,Sem concentração,-1.2084,0.2915
+310003,Santa Bárbara - Ouro Preto,MG,2010,0.0651,Sem concentração,-1.7119,0.1236
+310004,Curvelo,MG,2010,0.1092,Sem concentração,-1.4788,0.1906
+310005,Itabira,MG,2010,0.0828,Sem concentração,-1.7448,0.1216
+310006,Montes Claros,MG,2010,0.1333,Sem concentração,1.0495,0.3661
+310007,Janaúba,MG,2010,0.2088,Sem concentração,1.1582,0.3239
+310008,Salinas,MG,2010,0.2084,Sem concentração,1.177,0.3178
+310009,Januária,MG,2010,0.2226,Sem concentração,1.3371,0.261
+310010,Pirapora,MG,2010,0.1659,Sem concentração,-0.3747,0.7586
+310011,São Francisco,MG,2010,0.2252,Sem concentração,0.7347,0.51
+310012,Espinosa,MG,2010,0.2137,Sem concentração,1.307,0.2772
+310013,Teófilo Otoni,MG,2010,0.1796,Sem concentração,0.5733,0.603
+310014,Capelinha,MG,2010,0.1836,Sem concentração,0.1927,0.8484
+310015,Almenara,MG,2010,0.1963,Sem concentração,0.9215,0.4149
+310016,Diamantina,MG,2010,0.1529,Sem concentração,-0.3875,0.7558
+310017,Araçuaí,MG,2010,0.2009,Sem concentração,0.7327,0.5049
+310018,Pedra Azul,MG,2010,0.2156,Sem concentração,1.1192,0.3469
+310019,Águas Formosas,MG,2010,0.1974,Sem concentração,0.6273,0.5733
+310020,Governador Valadares,MG,2010,0.1099,Sem concentração,-0.2906,0.8236
+310021,Guanhães,MG,2010,0.186,Sem concentração,-1.0783,0.3469
+310022,Mantena,MG,2010,0.1534,Sem concentração,-0.4877,0.6969
+310023,Aimorés - Resplendor,MG,2010,0.1379,Sem concentração,-0.7505,0.519
+310024,Ipatinga,MG,2010,0.0758,Sem concentração,-0.9045,0.4354
+310025,Caratinga,MG,2010,0.1425,Sem concentração,-0.8744,0.4537
+310026,João Monlevade,MG,2010,0.0753,Sem concentração,-1.4991,0.1891
+310027,Juiz de Fora,MG,2010,0.0563,Pobreza baixa,-2.4923,0.0207
+310028,Manhuaçu,MG,2010,0.1434,Sem concentração,-0.7149,0.5396
+310029,Ubá,MG,2010,0.0803,Sem concentração,-2.0477,0.0665
+310030,Ponte Nova,MG,2010,0.1185,Sem concentração,-1.4726,0.1938
+310031,Muriaé,MG,2010,0.0894,Sem concentração,-1.5521,0.1647
+310032,Cataguases,MG,2010,0.0717,Sem concentração,-1.7475,0.1238
+310033,Viçosa,MG,2010,0.1089,Sem concentração,-1.2365,0.2819
+310034,Carangola,MG,2010,0.1401,Sem concentração,-1.0663,0.3496
+310035,São João Nepomuceno - Bicas,MG,2010,0.0656,Sem concentração,-1.7607,0.1125
+310036,Além Paraíba,MG,2010,0.0801,Sem concentração,-2.152,0.051
+310037,Barbacena,MG,2010,0.0922,Sem concentração,-1.7054,0.1292
+310038,Conselheiro Lafaiete,MG,2010,0.0845,Sem concentração,-2.0794,0.0641
+310039,São João del Rei,MG,2010,0.0781,Sem concentração,-1.9311,0.078
+310040,Varginha,MG,2010,0.0517,Sem concentração,-1.8646,0.0923
+310041,Passos,MG,2010,0.0608,Pobreza baixa,-3.0444,0.0036
+310042,Alfenas,MG,2010,0.0712,Pobreza baixa,-2.3916,0.0251
+310043,Lavras,MG,2010,0.0661,Sem concentração,-1.9508,0.0724
+310044,Guaxupé,MG,2010,0.0685,Pobreza baixa,-2.265,0.0324
+310045,Três Corações,MG,2010,0.0742,Sem concentração,-1.8892,0.0879
+310046,Três Pontas - Boa Esperança,MG,2010,0.0763,Pobreza baixa,-2.3379,0.0285
+310047,São Sebastião do Paraíso,MG,2010,0.0561,Pobreza baixa,-2.4845,0.0139
+310048,Campo Belo,MG,2010,0.0668,Pobreza baixa,-2.3419,0.0253
+310049,Piumhi,MG,2010,0.0633,Pobreza baixa,-2.1883,0.0251
+310050,Pouso Alegre,MG,2010,0.0693,Pobreza baixa,-3.3047,0.0036
+310051,Poços de Caldas,MG,2010,0.0491,Pobreza baixa,-2.2275,0.0304
+310052,Itajubá,MG,2010,0.0785,Pobreza baixa,-2.3976,0.018
+310053,São Lourenço,MG,2010,0.0868,Pobreza baixa,-2.6645,0.0139
+310054,Caxambu - Baependi,MG,2010,0.0936,Sem concentração,-1.9726,0.0751
+310055,Uberaba,MG,2010,0.0432,Pobreza baixa,-3.2728,0.0024
+310056,Araxá,MG,2010,0.0519,Pobreza baixa,-2.571,0.0155
+310057,Frutal,MG,2010,0.0674,Pobreza baixa,-2.8297,0.0036
+310058,Iturama,MG,2010,0.0758,Pobreza baixa,-3.1212,0.0036
+310059,Uberlândia,MG,2010,0.0459,Pobreza baixa,-2.623,0.0144
+310060,Ituiutaba,MG,2010,0.0589,Sem concentração,-1.9074,0.0808
+310061,Monte Carmelo,MG,2010,0.074,Pobreza baixa,-2.3234,0.0267
+310062,Patos de Minas,MG,2010,0.0758,Sem concentração,-1.6677,0.1392
+310063,Unaí,MG,2010,0.1491,Sem concentração,0.3339,0.7479
+310064,Patrocínio,MG,2010,0.0727,Sem concentração,-1.8298,0.0959
+310065,Divinópolis,MG,2010,0.0468,Pobreza baixa,-2.2992,0.0336
+310066,Formiga,MG,2010,0.0535,Pobreza baixa,-2.4747,0.0173
+310067,Dores do Indaiá,MG,2010,0.0743,Pobreza baixa,-2.3492,0.0275
+310068,Pará de Minas,MG,2010,0.0695,Sem concentração,-1.9539,0.0751
+310069,Oliveira,MG,2010,0.0897,Pobreza baixa,-2.356,0.0307
+310070,Abaeté,MG,2010,0.0952,Sem concentração,-1.251,0.2975
+320001,Vitória,ES,2010,0.0576,Sem concentração,-0.9412,0.4172
+320002,Afonso Cláudio - Venda Nova do Imigrante - Santa Maria de Jetibá,ES,2010,0.1217,Sem concentração,-1.2994,0.261
+320003,São Mateus,ES,2010,0.1278,Sem concentração,-0.3768,0.7665
+320004,Linhares,ES,2010,0.0948,Sem concentração,-1.1277,0.3249
+320005,Colatina,ES,2010,0.0993,Sem concentração,-0.793,0.4945
+320006,Nova Venécia,ES,2010,0.1343,Sem concentração,-0.2994,0.8236
+320007,Cachoeiro de Itapemirim,ES,2010,0.0928,Sem concentração,-1.1741,0.3073
+320008,Alegre,ES,2010,0.1311,Sem concentração,-0.8829,0.4499
+330001,Rio de Janeiro,RJ,2010,0.0629,Sem concentração,-1.822,0.0998
+330002,Angra dos Reis,RJ,2010,0.0761,Pobreza baixa,-2.1708,0.0423
+330003,Rio Bonito,RJ,2010,0.1131,Sem concentração,-1.9057,0.0888
+330004,Volta Redonda - Barra Mansa,RJ,2010,0.0583,Sem concentração,-2.0312,0.0641
+330005,Resende,RJ,2010,0.0515,Sem concentração,-1.9667,0.072
+330006,Valença,RJ,2010,0.093,Pobreza baixa,-2.3391,0.0324
+330007,Petrópolis,RJ,2010,0.0836,Sem concentração,-1.6919,0.1334
+330008,Nova Friburgo,RJ,2010,0.0732,Sem concentração,-1.7788,0.1089
+330009,Três Rios - Paraíba do Sul,RJ,2010,0.0768,Sem concentração,-1.8527,0.0982
+330010,Campos dos Goytacazes,RJ,2010,0.1302,Sem concentração,-1.741,0.1198
+330011,Itaperuna,RJ,2010,0.0855,Sem concentração,-1.1184,0.3287
+330012,Santo Antônio de Pádua,RJ,2010,0.0869,Sem concentração,-1.725,0.1156
+330013,Cabo Frio,RJ,2010,0.084,Sem concentração,-1.3443,0.2555
+330014,Macaé - Rio das Ostras,RJ,2010,0.0685,Sem concentração,-1.1721,0.3042
+350001,São Paulo,SP,2010,0.0527,Pobreza baixa,-2.6484,0.0122
+350002,Santos,SP,2010,0.053,Sem concentração,-1.3515,0.2511
+350003,Sorocaba,SP,2010,0.0482,Pobreza baixa,-2.7375,0.0086
+350004,Itapeva,SP,2010,0.1225,Pobreza baixa,-2.2894,0.0371
+350005,Registro,SP,2010,0.1142,Pobreza baixa,-2.4436,0.0158
+350006,Itapetininga,SP,2010,0.068,Sem concentração,-2.0899,0.0628
+350007,Avaré,SP,2010,0.0608,Pobreza baixa,-2.3448,0.0251
+350008,Tatuí,SP,2010,0.0548,Pobreza baixa,-2.2415,0.0242
+350009,Bauru,SP,2010,0.0379,Pobreza baixa,-3.4301,0.0024
+350010,Jaú,SP,2010,0.0317,Pobreza baixa,-2.8182,0.0024
+350011,Botucatu,SP,2010,0.0483,Pobreza baixa,-2.7925,0.0036
+350012,Lins,SP,2010,0.0425,Pobreza baixa,-2.5063,0.0036
+350013,Marília,SP,2010,0.042,Pobreza baixa,-3.1128,0.0024
+350014,Assis,SP,2010,0.0427,Sem concentração,-2.1354,0.0525
+350015,Ourinhos,SP,2010,0.0488,Pobreza baixa,-2.582,0.0134
+350016,Tupã,SP,2010,0.0482,Pobreza baixa,-2.394,0.0107
+350017,Piraju,SP,2010,0.0593,Sem concentração,-1.604,0.1604
+350018,Presidente Prudente,SP,2010,0.0514,Pobreza baixa,-3.2712,0.0024
+350019,Adamantina - Lucélia,SP,2010,0.0415,Pobreza baixa,-2.8965,0.0036
+350020,Dracena,SP,2010,0.0454,Pobreza baixa,-2.2649,0.0324
+350021,Presidente Epitácio-Presidente Venceslau,SP,2010,0.0647,Sem concentração,-1.6379,0.1485
+350022,Araçatuba,SP,2010,0.0388,Pobreza baixa,-3.2607,0.0024
+350023,Birigui - Penápolis,SP,2010,0.0355,Pobreza baixa,-2.9423,0.0024
+350024,Andradina,SP,2010,0.054,Pobreza baixa,-2.7658,0.0086
+350025,São José do Rio Preto,SP,2010,0.0337,Pobreza baixa,-3.6834,0.0024
+350026,Catanduva,SP,2010,0.029,Pobreza baixa,-2.5664,0.0024
+350027,Votuporanga,SP,2010,0.0403,Pobreza baixa,-2.5084,0.0086
+350028,Jales,SP,2010,0.046,Pobreza baixa,-2.5508,0.0112
+350029,Fernandópolis,SP,2010,0.0349,Pobreza baixa,-2.2198,0.0207
+350030,Santa Fé do Sul,SP,2010,0.0351,Sem concentração,-1.8366,0.1002
+350031,Ribeirão Preto,SP,2010,0.0355,Pobreza baixa,-3.6407,0.0024
+350032,Barretos,SP,2010,0.0376,Pobreza baixa,-3.2033,0.0024
+350033,Franca,SP,2010,0.0345,Pobreza baixa,-2.8361,0.0024
+350034,São Joaquim da Barra – Orlândia,SP,2010,0.0393,Pobreza baixa,-2.4564,0.0052
+350035,Ituverava,SP,2010,0.0464,Pobreza baixa,-2.484,0.0052
+350036,Araraquara,SP,2010,0.0354,Pobreza baixa,-3.1873,0.0024
+350037,São Carlos,SP,2010,0.0322,Pobreza baixa,-3.5937,0.0024
+350038,Campinas,SP,2010,0.0378,Pobreza baixa,-2.9789,0.0024
+350039,Jundiaí,SP,2010,0.0382,Pobreza baixa,-2.4996,0.012
+350040,Piracicaba,SP,2010,0.0359,Pobreza baixa,-3.5173,0.0024
+350041,Bragança Paulista,SP,2010,0.0668,Pobreza baixa,-2.5052,0.0112
+350042,Limeira,SP,2010,0.0379,Pobreza baixa,-2.8736,0.0024
+350043,Mogi Guaçu,SP,2010,0.036,Pobreza baixa,-3.1854,0.0024
+350044,São João da Boa Vista,SP,2010,0.0438,Pobreza baixa,-3.0869,0.0024
+350045,Araras,SP,2010,0.0372,Pobreza baixa,-2.8756,0.0024
+350046,Rio Claro,SP,2010,0.0274,Pobreza baixa,-2.5374,0.0024
+350047,São José do Rio Pardo - Mococa,SP,2010,0.0562,Pobreza baixa,-2.4917,0.0139
+350048,Amparo,SP,2010,0.0424,Pobreza baixa,-2.5108,0.0107
+350049,São José dos Campos,SP,2010,0.0422,Pobreza baixa,-2.3003,0.0292
+350050,Taubaté - Pindamonhangaba,SP,2010,0.0496,Sem concentração,-1.9744,0.066
+350051,Caraguatatuba - Ubatuba - São Sebastião,SP,2010,0.0745,Pobreza baixa,-2.6426,0.0112
+350052,Guaratinguetá,SP,2010,0.0567,Sem concentração,-2.0654,0.0601
+350053,Cruzeiro,SP,2010,0.0641,Pobreza baixa,-2.2334,0.0406
+410001,Curitiba,PR,2010,0.0439,Pobreza baixa,-2.2061,0.0455
+410002,Paranaguá,PR,2010,0.0813,Sem concentração,-2.0587,0.0507
+410003,União da Vitória,PR,2010,0.1059,Sem concentração,-2.0424,0.0713
+410004,Guarapuava,PR,2010,0.1333,Sem concentração,-0.8408,0.4711
+410005,Pitanga,PR,2010,0.1727,Sem concentração,-0.7632,0.5155
+410006,Cascavel,PR,2010,0.077,Sem concentração,-1.3608,0.2231
+410007,Foz do Iguaçu,PR,2010,0.0769,Sem concentração,-1.4695,0.2114
+410008,Toledo,PR,2010,0.0687,Sem concentração,-1.6713,0.1305
+410009,Francisco Beltrão,PR,2010,0.0798,Sem concentração,-1.9278,0.0809
+410010,Pato Branco,PR,2010,0.0952,Sem concentração,-1.6353,0.1493
+410011,Laranjeiras do Sul - Quedas do Iguaçu,PR,2010,0.1581,Sem concentração,-0.9807,0.393
+410012,Dois Vizinhos,PR,2010,0.0815,Sem concentração,-1.0982,0.3468
+410013,Marechal Cândido Rondon,PR,2010,0.0476,Sem concentração,-0.9059,0.5131
+410014,Maringá,PR,2010,0.0451,Pobreza baixa,-2.1911,0.0449
+410015,Campo Mourão,PR,2010,0.1038,Sem concentração,-1.9545,0.0827
+410016,Umuarama,PR,2010,0.0804,Sem concentração,-1.6134,0.1485
+410017,Paranavaí,PR,2010,0.0701,Pobreza baixa,-2.2742,0.0366
+410018,Cianorte,PR,2010,0.056,Sem concentração,-1.6845,0.1292
+410019,Paranacity - Colorado,PR,2010,0.0708,Pobreza baixa,-2.1377,0.0382
+410020,Loanda,PR,2010,0.0978,Sem concentração,-0.9976,0.3915
+410021,Londrina,PR,2010,0.0521,Sem concentração,-1.9193,0.0827
+410022,Santo Antônio da Platina,PR,2010,0.0861,Sem concentração,-2.0576,0.062
+410023,Apucarana,PR,2010,0.0718,Sem concentração,-1.4432,0.1979
+410024,Cornélio Procópio – Bandeirantes,PR,2010,0.0949,Sem concentração,-1.949,0.0766
+410025,Ivaiporã,PR,2010,0.1382,Sem concentração,-1.3203,0.2495
+410026,Ibaiti,PR,2010,0.1211,Sem concentração,-1.1648,0.3073
+410027,Ponta Grossa,PR,2010,0.0862,Sem concentração,-1.4228,0.2054
+410028,Telêmaco Borba,PR,2010,0.1312,Sem concentração,-1.5682,0.1552
+410029,Irati,PR,2010,0.1109,Sem concentração,-0.8535,0.4628
+420001,Florianópolis,SC,2010,0.0288,Pobreza baixa,-2.4357,0.0166
+420002,Criciúma,SC,2010,0.0335,Sem concentração,-1.8648,0.0837
+420003,Tubarão,SC,2010,0.0416,Pobreza baixa,-1.9601,0.0411
+420004,Araranguá,SC,2010,0.0594,Pobreza baixa,-2.1658,0.0371
+420005,Lages,SC,2010,0.082,Pobreza baixa,-2.9292,0.0077
+420006,Curitibanos,SC,2010,0.1056,Pobreza baixa,-2.252,0.0402
+420007,Chapecó,SC,2010,0.0503,Pobreza baixa,-2.3824,0.0288
+420008,Joaçaba - Herval d'Oeste,SC,2010,0.0515,Pobreza baixa,-2.3433,0.0304
+420009,São Miguel do Oeste,SC,2010,0.0648,Sem concentração,-1.9835,0.073
+420010,Concórdia,SC,2010,0.0377,Pobreza baixa,-2.3639,0.0262
+420011,Xanxerê,SC,2010,0.0973,Pobreza baixa,-2.1492,0.0382
+420012,Maravilha,SC,2010,0.0616,Sem concentração,-1.6261,0.1367
+420013,São Lourenço do Oeste,SC,2010,0.0877,Sem concentração,-2.067,0.0665
+420014,Caçador,SC,2010,0.0948,Sem concentração,-1.7632,0.1158
+420015,Videira,SC,2010,0.0595,Sem concentração,-1.2844,0.2773
+420016,Joinville,SC,2010,0.0304,Pobreza baixa,-2.586,0.0052
+420017,Mafra,SC,2010,0.0817,Pobreza baixa,-2.7556,0.0096
+420018,São Bento do Sul - Rio Negrinho,SC,2010,0.0444,Pobreza baixa,-2.4569,0.0144
+420019,Blumenau,SC,2010,0.0222,Pobreza baixa,-3.1519,0.0024
+420020,Itajaí,SC,2010,0.0339,Pobreza baixa,-2.6791,0.0024
+420021,Brusque,SC,2010,0.0325,Pobreza baixa,-2.7212,0.0024
+420022,Rio do Sul,SC,2010,0.0436,Pobreza baixa,-2.603,0.0129
+420023,Ibirama - Presidente Getúlio,SC,2010,0.0383,Pobreza baixa,-1.9732,0.0408
+420024,Ituporanga,SC,2010,0.0731,Pobreza baixa,-2.2903,0.0122
+430001,Porto Alegre,RS,2010,0.0462,Pobreza baixa,-2.4487,0.0253
+430002,Novo Hamburgo - São Leopoldo,RS,2010,0.0449,Pobreza baixa,-2.8027,0.0024
+430003,Tramandaí - Osório,RS,2010,0.0773,Pobreza baixa,-2.2453,0.0244
+430004,Taquara - Parobé - Igrejinha,RS,2010,0.0525,Pobreza baixa,-2.2397,0.0222
+430005,Camaquã,RS,2010,0.1036,Sem concentração,-1.871,0.088
+430006,Charqueadas - Triunfo - São Jerônimo,RS,2010,0.0785,Pobreza baixa,-2.3282,0.0244
+430007,Montenegro,RS,2010,0.041,Pobreza baixa,-2.6134,0.0065
+430008,Torres,RS,2010,0.0729,Sem concentração,-1.8442,0.0687
+430009,Pelotas,RS,2010,0.0758,Sem concentração,-1.7981,0.099
+430010,Bagé,RS,2010,0.0739,Sem concentração,-1.1826,0.32
+430011,Santa Maria,RS,2010,0.0707,Sem concentração,-1.9605,0.0806
+430012,São Gabriel - Caçapava do Sul,RS,2010,0.1079,Sem concentração,-2.0848,0.0616
+430013,Cachoeira do Sul,RS,2010,0.0799,Sem concentração,-1.4734,0.1885
+430014,Santiago,RS,2010,0.0725,Sem concentração,-1.5437,0.1672
+430015,Uruguaiana,RS,2010,0.0799,Sem concentração,-1.2308,0.2998
+430016,Santana do Livramento,RS,2010,0.0876,Sem concentração,-1.5107,0.1824
+430017,São Borja,RS,2010,0.1031,Sem concentração,-1.5352,0.1748
+430018,Ijuí,RS,2010,0.0686,Sem concentração,-1.5779,0.1618
+430019,Santa Rosa,RS,2010,0.0625,Sem concentração,-1.4885,0.2034
+430020,Santo Ângelo,RS,2010,0.0874,Pobreza baixa,-2.2402,0.0336
+430021,Três Passos,RS,2010,0.0991,Sem concentração,-1.7586,0.1204
+430022,São Luiz Gonzaga,RS,2010,0.107,Sem concentração,-1.4845,0.1968
+430023,Três de Maio,RS,2010,0.0563,Sem concentração,-1.606,0.158
+430024,Cerro Largo,RS,2010,0.0791,Sem concentração,-1.2854,0.2859
+430025,Passo Fundo,RS,2010,0.0548,Pobreza baixa,-2.5012,0.0242
+430026,Erechim,RS,2010,0.0463,Pobreza baixa,-2.1879,0.0352
+430027,Cruz Alta,RS,2010,0.0835,Pobreza baixa,-2.3536,0.0371
+430028,Carazinho,RS,2010,0.053,Sem concentração,-1.4355,0.2125
+430029,Frederico Westphalen,RS,2010,0.0996,Pobreza baixa,-2.1413,0.0481
+430030,Marau,RS,2010,0.0327,Pobreza baixa,-2.1782,0.0429
+430031,Soledade,RS,2010,0.105,Pobreza baixa,-2.9996,0.0036
+430032,Tapejara - Sananduva,RS,2010,0.0548,Pobreza baixa,-2.4842,0.0122
+430033,Lagoa Vermelha,RS,2010,0.0814,Pobreza baixa,-2.8022,0.0036
+430034,Palmeira das Missões,RS,2010,0.1122,Sem concentração,-1.7477,0.1171
+430035,Nonoai,RS,2010,0.1134,Sem concentração,-1.9577,0.0689
+430036,Caxias do Sul,RS,2010,0.0282,Pobreza baixa,-3.0377,0.0024
+430037,Bento Gonçalves,RS,2010,0.0196,Pobreza baixa,-3.1475,0.0024
+430038,Nova Prata - Guaporé,RS,2010,0.022,Pobreza baixa,-2.8451,0.0077
+430039,Vacaria,RS,2010,0.0853,Pobreza baixa,-2.9352,0.0036
+430040,Santa Cruz do Sul,RS,2010,0.0641,Sem concentração,-2.0681,0.0621
+430041,Lajeado,RS,2010,0.0366,Pobreza baixa,-2.5546,0.0134
+430042,Sobradinho,RS,2010,0.1003,Sem concentração,-2.0452,0.0686
+430043,Encantado,RS,2010,0.0299,Pobreza baixa,-2.3169,0.0151
+500001,Campo Grande,MS,2010,0.0783,Sem concentração,-0.9917,0.3903
+500002,Três Lagoas,MS,2010,0.0911,Sem concentração,-2.0167,0.0671
+500003,Paranaíba - Chapadão do Sul - Cassilândia,MS,2010,0.0972,Pobreza baixa,-2.2452,0.0426
+500004,Coxim,MS,2010,0.1214,Sem concentração,-1.158,0.312
+500005,Dourados,MS,2010,0.1024,Sem concentração,-0.0705,0.9693
+500006,Naviraí - Mundo Novo,MS,2010,0.1594,Sem concentração,-0.9973,0.3893
+500007,Nova Andradina,MS,2010,0.1215,Sem concentração,-1.9676,0.0836
+500008,Ponta Porã,MS,2010,0.1692,Sem concentração,0.0648,0.921
+500009,Amambai,MS,2010,0.2207,Sem concentração,-0.1886,0.9127
+500010,Corumbá,MS,2010,0.1469,Sem concentração,-0.8025,0.4896
+500011,Jardim,MS,2010,0.1486,Sem concentração,-0.1808,0.9023
+500012,Aquidauana - Anastácio,MS,2010,0.1585,Sem concentração,-0.8183,0.4891
+510001,Cuiabá,MT,2010,0.0872,Sem concentração,-0.9532,0.4099
+510002,Tangará da Serra,MT,2010,0.1116,Sem concentração,-0.0978,0.9468
+510003,Diamantino,MT,2010,0.1473,Sem concentração,-0.8582,0.4735
+510004,Cáceres,MT,2010,0.1366,Sem concentração,-0.6666,0.5776
+510005,Pontes e Lacerda - Comodoro,MT,2010,0.1582,Sem concentração,-0.0485,0.9954
+510006,Mirassol D'oeste,MT,2010,0.1469,Sem concentração,-0.3331,0.8206
+510007,Sinop,MT,2010,0.1148,Sem concentração,0.0659,0.938
+510008,Sorriso,MT,2010,0.0958,Sem concentração,-0.7132,0.5366
+510009,Juína,MT,2010,0.2191,Sem concentração,0.8109,0.4628
+510010,Alta Floresta,MT,2010,0.1666,Sem concentração,1.5879,0.1782
+510011,Peixoto de Azevedo - Guarantã do Norte,MT,2010,0.1743,Sem concentração,1.9779,0.1027
+510012,Juara,MT,2010,0.1554,Sem concentração,-0.2906,0.8288
+510013,Barra do Garças,MT,2010,0.1229,Sem concentração,-0.8852,0.4438
+510014,Confresa - Vila Rica,MT,2010,0.2171,Sem concentração,1.0707,0.3541
+510015,Água Boa,MT,2010,0.168,Sem concentração,-0.2376,0.8527
+510016,Rondonópolis,MT,2010,0.0907,Sem concentração,-1.0365,0.3637
+510017,Primavera do Leste,MT,2010,0.1135,Sem concentração,-1.0344,0.3679
+510018,Jaciara,MT,2010,0.1393,Sem concentração,-1.0569,0.3655
+520001,Goiânia,GO,2010,0.0702,Sem concentração,-0.909,0.4354
+520002,Anápolis,GO,2010,0.0984,Sem concentração,-1.1184,0.3321
+520003,Inhumas - Itaberaí - Anicuns,GO,2010,0.1079,Sem concentração,-1.2298,0.2856
+520004,Catalão,GO,2010,0.0701,Sem concentração,-2.0452,0.0644
+520005,Goiás - Itapuranga,GO,2010,0.131,Sem concentração,-0.6483,0.5776
+520006,Pires do Rio,GO,2010,0.0975,Sem concentração,-1.3163,0.2491
+520007,Itumbiara,GO,2010,0.0841,Sem concentração,-1.9881,0.0721
+520008,Caldas Novas-Morrinhos,GO,2010,0.0763,Sem concentração,-1.6761,0.1349
+520009,Piracanjuba,GO,2010,0.1235,Sem concentração,-1.8001,0.1027
+520010,Rio Verde,GO,2010,0.0879,Sem concentração,-1.9752,0.0827
+520011,Jataí-Mineiros,GO,2010,0.0872,Sem concentração,-1.4121,0.2229
+520012,Quirinópolis,GO,2010,0.0814,Sem concentração,-1.4176,0.2261
+520013,São Luís de Montes Belos,GO,2010,0.0982,Sem concentração,-1.1847,0.3027
+520014,Iporá,GO,2010,0.1283,Sem concentração,-0.959,0.4103
+520015,Palmeiras de Goiás,GO,2010,0.1167,Sem concentração,-1.5263,0.1755
+520016,Porangatu,GO,2010,0.1619,Sem concentração,0.1005,0.9046
+520017,Uruaçu - Niquelândia,GO,2010,0.1324,Sem concentração,0.2428,0.8181
+520018,Ceres - Rialma - Goianésia,GO,2010,0.1256,Sem concentração,-0.6496,0.5773
+520019,Luziânia,GO,2010,0.1293,Sem concentração,-1.6075,0.1556
+520020,Águas Lindas de Goiás,GO,2010,0.1445,Sem concentração,-0.6681,0.5674
+520021,Posse-Campos Belos,GO,2010,0.2059,Sem concentração,1.3633,0.2491
+520022,Flores de Goiás,GO,2010,0.2282,Sem concentração,0.4044,0.7037
+530001,Distrito Federal,DF,2010,0.0481,Sem concentração,-0.2415,0.8796
+110001,Porto Velho,RO,2022,0.1243,Sem concentração,2.2731,0.0713
+110002,Ariquemes,RO,2022,0.1113,Sem concentração,0.7399,0.4967
+110003,Jaru,RO,2022,0.1269,Sem concentração,1.2185,0.2864
+110004,Ji-Paraná,RO,2022,0.0988,Sem concentração,0.5163,0.6184
+110005,Cacoal,RO,2022,0.0823,Sem concentração,-0.2113,0.9144
+110006,Vilhena,RO,2022,0.0563,Sem concentração,-0.2534,0.8924
+120001,Rio Branco,AC,2022,0.107,Pobreza alta,3.1032,0.0206
+120002,Brasiléia,AC,2022,0.1578,Sem concentração,1.732,0.1725
+120003,Sena Madureira,AC,2022,0.2307,Pobreza alta,3.375,0.0172
+120004,Cruzeiro do Sul,AC,2022,0.1889,Pobreza alta,4.9241,0.0035
+120005,Tarauacá,AC,2022,0.2793,Pobreza alta,4.6822,0.0041
+130001,Manaus,AM,2022,0.1084,Pobreza alta,4.0982,0.0041
+130002,São Gabriel da Cachoeira,AM,2022,0.293,Pobreza alta,3.8811,0.0109
+130003,Coari,AM,2022,0.246,Pobreza alta,4.7434,0.0035
+130004,Manacapuru,AM,2022,0.2098,Pobreza alta,3.471,0.0149
+130005,Tefé,AM,2022,0.2209,Pobreza alta,6.0942,0.0035
+130006,Tabatinga,AM,2022,0.2637,Pobreza alta,3.7481,0.0126
+130007,Eirunepé,AM,2022,0.2835,Pobreza alta,5.2532,0.0035
+130008,Lábrea,AM,2022,0.2594,Pobreza alta,5.2512,0.0035
+130009,Manicoré,AM,2022,0.2026,Pobreza alta,3.057,0.0209
+130010,Parintins,AM,2022,0.2035,Pobreza alta,3.0924,0.0213
+130011,Itacoatiara,AM,2022,0.1772,Sem concentração,2.3905,0.0668
+140001,Boa Vista,RR,2022,0.0926,Pobreza alta,3.0033,0.03
+140002,Pacaraima,RR,2022,0.298,Sem concentração,0.048,0.8419
+140003,Rorainópolis,RR,2022,0.1653,Pobreza alta,4.24,0.0035
+140004,Caracaraí,RR,2022,0.1651,Sem concentração,2.4341,0.0713
+150001,Belém,PA,2022,0.1015,Pobreza alta,2.9728,0.0306
+150002,Cametá,PA,2022,0.256,Pobreza alta,4.476,0.0035
+150003,Abaetetuba,PA,2022,0.2075,Pobreza alta,3.3472,0.0168
+150004,Castanhal,PA,2022,0.1647,Sem concentração,2.2275,0.084
+150005,Bragança,PA,2022,0.2266,Pobreza alta,3.0201,0.0226
+150006,Capanema,PA,2022,0.1587,Pobreza alta,3.0823,0.0226
+150007,Paragominas,PA,2022,0.1646,Pobreza alta,3.8922,0.0065
+150008,Capitão Poço,PA,2022,0.2307,Pobreza alta,3.3987,0.0172
+150009,Marabá,PA,2022,0.1577,Sem concentração,2.1079,0.0985
+150010,Parauapebas,PA,2022,0.0845,Sem concentração,1.6301,0.1807
+150011,Tucuruí,PA,2022,0.202,Pobreza alta,4.761,0.0035
+150012,Redenção,PA,2022,0.1434,Sem concentração,0.6241,0.55
+150013,Tucumã - São Félix do Xingu,PA,2022,0.1676,Sem concentração,1.7701,0.1418
+150014,Xinguara,PA,2022,0.1284,Sem concentração,1.3016,0.2637
+150015,Santarém,PA,2022,0.1642,Pobreza alta,3.2707,0.0219
+150016,Itaituba,PA,2022,0.1832,Sem concentração,2.5439,0.0517
+150017,Oriximiná,PA,2022,0.1984,Pobreza alta,3.6557,0.0142
+150018,Altamira,PA,2022,0.1752,Pobreza alta,4.0926,0.0041
+150019,Almeirim - Porto de Moz,PA,2022,0.2387,Pobreza alta,3.98,0.0065
+150020,Breves,PA,2022,0.3263,Pobreza alta,4.4503,0.0035
+150021,Soure-Salvaterra,PA,2022,0.2158,Pobreza alta,4.1208,0.0076
+160001,Macapá,AP,2022,0.1312,Pobreza alta,3.9928,0.0089
+160002,Laranjal do Jari,AP,2022,0.173,Pobreza alta,4.3041,0.0035
+160003,Oiapoque,AP,2022,0.2151,Sem concentração,1.7572,0.1599
+160004,Porto Grande,AP,2022,0.1667,Sem concentração,2.2049,0.0916
+170001,Palmas,TO,2022,0.0359,Sem concentração,1.2072,0.2844
+170002,Porto Nacional,TO,2022,0.087,Sem concentração,-0.2433,0.8791
+170003,Paraíso do Tocantins,TO,2022,0.0822,Sem concentração,0.289,0.7706
+170004,Miracema do Tocantins,TO,2022,0.1031,Sem concentração,-0.4564,0.7359
+170005,Araguaína,TO,2022,0.0867,Sem concentração,1.528,0.1942
+170006,Guaraí,TO,2022,0.0961,Sem concentração,0.2496,0.7958
+170007,Colinas do Tocantins,TO,2022,0.087,Sem concentração,0.4849,0.6489
+170008,Tocantinópolis,TO,2022,0.12,Sem concentração,0.54,0.6101
+170009,Araguatins,TO,2022,0.1435,Sem concentração,0.7921,0.479
+170010,Gurupi,TO,2022,0.0676,Sem concentração,0.0679,0.9091
+170011,Dianópolis,TO,2022,0.123,Sem concentração,-0.1786,0.9103
+210001,São Luís,MA,2022,0.0901,Pobreza alta,5.0301,0.0035
+210002,Pinheiro,MA,2022,0.231,Pobreza alta,3.0134,0.0306
+210003,Chapadinha,MA,2022,0.2483,Pobreza alta,4.1465,0.0035
+210004,Itapecuru Mirim,MA,2022,0.2317,Pobreza alta,3.2346,0.0198
+210005,Viana,MA,2022,0.2242,Pobreza alta,3.0486,0.0259
+210006,Barreirinhas,MA,2022,0.2489,Pobreza alta,2.6159,0.0492
+210007,Tutóia - Araioses,MA,2022,0.232,Pobreza alta,3.5652,0.0116
+210008,Cururupu,MA,2022,0.1786,Sem concentração,2.1275,0.1064
+210009,Santa Inês,MA,2022,0.1734,Pobreza alta,3.9896,0.0065
+210010,Bacabal,MA,2022,0.1724,Pobreza alta,3.9189,0.0041
+210011,Governador Nunes Freire,MA,2022,0.2262,Pobreza alta,3.9882,0.0065
+210012,Pedreiras,MA,2022,0.1476,Pobreza alta,2.8788,0.0346
+210013,Caxias,MA,2022,0.1765,Sem concentração,2.5331,0.0559
+210014,Timon,MA,2022,0.1398,Pobreza alta,2.6779,0.0366
+210015,Codó,MA,2022,0.1869,Pobreza alta,3.7803,0.0054
+210016,Presidente Dutra,MA,2022,0.1743,Pobreza alta,3.3353,0.0161
+210017,São João dos Patos,MA,2022,0.1821,Sem concentração,2.0724,0.0985
+210018,Colinas,MA,2022,0.2175,Pobreza alta,2.6317,0.0489
+210019,Imperatriz,MA,2022,0.1016,Sem concentração,2.4267,0.0543
+210020,Barra do Corda,MA,2022,0.2115,Pobreza alta,2.829,0.0311
+210021,Açailândia,MA,2022,0.1472,Pobreza alta,2.5379,0.0492
+210022,Balsas,MA,2022,0.1326,Sem concentração,2.2753,0.0758
+220001,Teresina,PI,2022,0.079,Menos pobre que as vizinhas,3.1933,0.0206
+220002,Amarante - Água Branca - Regeneração,PI,2022,0.1479,Sem concentração,1.7387,0.1528
+220003,Campo Maior,PI,2022,0.1522,Sem concentração,2.0715,0.1064
+220004,Valença do Piauí,PI,2022,0.1472,Sem concentração,2.0813,0.0993
+220005,Barras,PI,2022,0.1977,Pobreza alta,2.5851,0.0492
+220006,Parnaíba,PI,2022,0.1377,Pobreza alta,3.1915,0.0209
+220007,Piripiri,PI,2022,0.1564,Pobreza alta,2.7566,0.0346
+220008,Esperantina,PI,2022,0.1849,Pobreza alta,3.6026,0.0116
+220009,Picos,PI,2022,0.1447,Pobreza alta,2.9332,0.0305
+220010,Paulistana,PI,2022,0.2078,Sem concentração,2.3975,0.0566
+220011,Oeiras,PI,2022,0.1224,Sem concentração,1.8434,0.1379
+220012,Simplício Mendes,PI,2022,0.1752,Sem concentração,1.9948,0.1152
+220013,São Raimundo Nonato,PI,2022,0.1936,Sem concentração,1.8721,0.1333
+220014,São João do Piauí,PI,2022,0.1655,Pobreza alta,2.7314,0.0404
+220015,Corrente,PI,2022,0.1928,Sem concentração,1.3153,0.2598
+220016,Bom Jesus,PI,2022,0.141,Sem concentração,2.4884,0.0543
+220017,Floriano,PI,2022,0.1059,Pobreza alta,2.5993,0.0464
+220018,Uruçuí,PI,2022,0.1287,Sem concentração,2.3675,0.0687
+220019,Canto do Buriti,PI,2022,0.1594,Sem concentração,1.9563,0.1195
+230001,Fortaleza,CE,2022,0.0763,Sem concentração,2.4311,0.0559
+230002,Itapipoca,CE,2022,0.184,Sem concentração,1.5323,0.2059
+230003,Redenção-Acarape,CE,2022,0.1679,Sem concentração,1.1249,0.3239
+230004,Canindé,CE,2022,0.1758,Sem concentração,1.9189,0.1204
+230005,Itapagé,CE,2022,0.1683,Sem concentração,1.6574,0.1698
+230006,Quixadá,CE,2022,0.1491,Pobreza alta,2.5354,0.0464
+230007,Russas - Limoeiro do Norte,CE,2022,0.113,Sem concentração,1.8718,0.1256
+230008,Aracati,CE,2022,0.1269,Sem concentração,0.1316,0.8563
+230009,Iguatu,CE,2022,0.1426,Sem concentração,1.7593,0.1528
+230010,Icó,CE,2022,0.1607,Sem concentração,1.6743,0.166
+230011,Juazeiro do Norte,CE,2022,0.1262,Pobreza alta,2.5566,0.0492
+230012,Brejo Santo,CE,2022,0.1387,Sem concentração,1.5679,0.1919
+230013,Crateús,CE,2022,0.1466,Pobreza alta,2.8247,0.034
+230014,Tauá,CE,2022,0.1578,Sem concentração,1.9821,0.1152
+230015,Sobral,CE,2022,0.141,Pobreza alta,3.2578,0.0219
+230016,São Benedito - Ipu - Guaraciaba do Norte - Tianguá,CE,2022,0.159,Sem concentração,2.1234,0.0985
+230017,Acaraú,CE,2022,0.1738,Sem concentração,2.1139,0.105
+230018,Camocim,CE,2022,0.184,Sem concentração,1.9167,0.1223
+240001,Natal,RN,2022,0.0831,Sem concentração,2.0124,0.1132
+240002,Santo Antônio - Passa e Fica - Nova Cruz,RN,2022,0.1698,Sem concentração,1.827,0.1383
+240003,Canguaretama,RN,2022,0.1427,Sem concentração,1.2658,0.2794
+240004,Santa Cruz,RN,2022,0.1406,Sem concentração,2.2485,0.0747
+240005,João Câmara,RN,2022,0.1659,Sem concentração,0.7101,0.5258
+240006,São Paulo do Potengi,RN,2022,0.14,Sem concentração,1.5578,0.184
+240007,Caicó,RN,2022,0.0835,Sem concentração,1.6452,0.166
+240008,Currais Novos,RN,2022,0.1016,Sem concentração,1.6415,0.1767
+240009,Mossoró,RN,2022,0.0964,Sem concentração,1.1736,0.2951
+240010,Pau dos Ferros,RN,2022,0.148,Sem concentração,1.165,0.3096
+240011,Açu,RN,2022,0.1285,Sem concentração,0.9462,0.3875
+250001,João Pessoa,PB,2022,0.0827,Sem concentração,2.233,0.0841
+250002,Guarabira,PB,2022,0.1666,Sem concentração,2.0619,0.1031
+250003,Mamanguape - Rio Tinto,PB,2022,0.1613,Sem concentração,1.5612,0.1931
+250004,Itabaiana,PB,2022,0.1842,Sem concentração,1.2643,0.2794
+250005,Campina Grande,PB,2022,0.1211,Pobreza alta,2.6034,0.0382
+250006,Cuité - Nova Floresta,PB,2022,0.1991,Sem concentração,1.1082,0.3218
+250007,Monteiro,PB,2022,0.146,Sem concentração,1.9219,0.1192
+250008,Sumé,PB,2022,0.1345,Sem concentração,1.3302,0.2586
+250009,Patos,PB,2022,0.1196,Sem concentração,1.8061,0.1324
+250010,Itaporanga,PB,2022,0.1517,Sem concentração,1.7137,0.1569
+250011,Catolé do Rocha - São Bento,PB,2022,0.127,Sem concentração,0.8805,0.4326
+250012,Pombal,PB,2022,0.1301,Sem concentração,0.717,0.5175
+250013,Princesa Isabel,PB,2022,0.1814,Sem concentração,1.4593,0.2162
+250014,Sousa,PB,2022,0.1228,Sem concentração,1.8449,0.1294
+250015,Cajazeiras,PB,2022,0.1139,Sem concentração,1.6908,0.166
+260001,Recife,PE,2022,0.0871,Sem concentração,1.5966,0.1807
+260002,Goiana – Timbaúba,PE,2022,0.147,Sem concentração,1.3657,0.2414
+260003,Palmares,PE,2022,0.146,Sem concentração,2.0629,0.0985
+260004,Limoeiro,PE,2022,0.1725,Sem concentração,2.1638,0.084
+260005,Vitória de Santo Antão,PE,2022,0.1246,Sem concentração,1.3634,0.2423
+260006,Carpina,PE,2022,0.1284,Sem concentração,1.3052,0.2645
+260007,Barreiros - Sirinhaém,PE,2022,0.1468,Sem concentração,1.3587,0.2501
+260008,Surubim,PE,2022,0.1748,Sem concentração,1.2773,0.2776
+260009,Caruaru,PE,2022,0.1231,Pobreza alta,2.7473,0.035
+260010,Garanhuns,PE,2022,0.1625,Pobreza alta,3.174,0.0185
+260011,Arcoverde,PE,2022,0.1881,Pobreza alta,2.9131,0.0309
+260012,Belo Jardim – Pesqueira,PE,2022,0.1489,Sem concentração,1.9519,0.1201
+260013,Serra Talhada,PE,2022,0.1421,Pobreza alta,2.7744,0.0311
+260014,Afogados da Ingazeira,PE,2022,0.1327,Sem concentração,2.3269,0.0752
+260015,Petrolina,PE,2022,0.0924,Sem concentração,2.5523,0.0517
+260016,Araripina,PE,2022,0.2013,Sem concentração,1.839,0.1335
+260017,Salgueiro,PE,2022,0.1445,Sem concentração,1.9157,0.1243
+260018,Escada - Ribeirão,PE,2022,0.1386,Sem concentração,1.2043,0.2971
+270001,Maceió,AL,2022,0.0946,Sem concentração,1.6884,0.1688
+270002,Porto Calvo - São Luís do Quitunde,AL,2022,0.1673,Sem concentração,1.2427,0.2819
+270003,Penedo,AL,2022,0.1472,Sem concentração,1.4405,0.23
+270004,São Miguel dos Campos,AL,2022,0.1197,Sem concentração,1.6203,0.1807
+270005,União dos Palmares,AL,2022,0.1335,Sem concentração,1.9261,0.1243
+270006,Atalaia,AL,2022,0.1635,Sem concentração,2.0236,0.1129
+270007,Arapiraca,AL,2022,0.1693,Pobreza alta,2.9416,0.0282
+270008,Palmeira dos Índios,AL,2022,0.1864,Pobreza alta,3.1885,0.0236
+270009,Delmiro Gouveia,AL,2022,0.1724,Pobreza alta,3.1458,0.0206
+270010,Santana do Ipanema,AL,2022,0.2282,Pobreza alta,3.1093,0.0217
+270011,Pão de Açúcar - Olho d'Água das Flores – Batalha,AL,2022,0.1928,Pobreza alta,3.3252,0.0155
+280001,Aracaju,SE,2022,0.0757,Sem concentração,2.0129,0.1129
+280002,Estância,SE,2022,0.166,Sem concentração,0.7494,0.4931
+280003,Propriá,SE,2022,0.1475,Sem concentração,1.5921,0.1849
+280004,Itabaiana,SE,2022,0.1147,Sem concentração,1.9595,0.1132
+280005,Lagarto,SE,2022,0.1372,Sem concentração,1.6328,0.1733
+280006,Nossa Senhora da Glória,SE,2022,0.1766,Sem concentração,2.5102,0.0525
+290001,Salvador,BA,2022,0.063,Sem concentração,1.1058,0.3317
+290002,Alagoinhas,BA,2022,0.1422,Sem concentração,1.4557,0.2199
+290003,Santo Antônio de Jesus,BA,2022,0.1217,Sem concentração,1.5301,0.1951
+290004,Cruz das Almas,BA,2022,0.1166,Sem concentração,0.8142,0.4552
+290005,Valença,BA,2022,0.1351,Sem concentração,0.9955,0.3712
+290006,Nazaré – Maragogipe,BA,2022,0.1363,Sem concentração,0.5654,0.6019
+290007,Ilhéus – Itabuna,BA,2022,0.0972,Sem concentração,1.205,0.2971
+290008,Teixeira de Freitas,BA,2022,0.1006,Sem concentração,0.1682,0.8597
+290009,Eunápolis - Porto Seguro,BA,2022,0.0957,Sem concentração,0.6332,0.5395
+290010,Camacan,BA,2022,0.1426,Sem concentração,0.0999,0.8791
+290011,Vitória da Conquista,BA,2022,0.1248,Sem concentração,1.6452,0.1656
+290012,Jequié,BA,2022,0.123,Sem concentração,1.2421,0.2794
+290013,Brumado,BA,2022,0.1265,Sem concentração,1.5472,0.1931
+290014,Ipiaú,BA,2022,0.1367,Sem concentração,1.0383,0.3532
+290015,Itapetinga,BA,2022,0.0896,Sem concentração,0.8229,0.4549
+290016,Guanambi,BA,2022,0.1369,Sem concentração,1.6587,0.166
+290017,Bom Jesus da Lapa,BA,2022,0.1546,Sem concentração,1.9034,0.1213
+290018,Barreiras,BA,2022,0.1066,Sem concentração,1.7319,0.1569
+290019,Santa Maria da Vitoria,BA,2022,0.1541,Sem concentração,1.1262,0.316
+290020,Irecê,BA,2022,0.1492,Sem concentração,1.9626,0.1188
+290021,Xique-Xique – Barra,BA,2022,0.1734,Sem concentração,2.1812,0.0903
+290022,Juazeiro,BA,2022,0.141,Pobreza alta,3.8136,0.0054
+290023,Senhor do Bonfim,BA,2022,0.1517,Sem concentração,2.0287,0.1155
+290024,Paulo Afonso,BA,2022,0.1218,Pobreza alta,3.0416,0.0204
+290025,Ribeira do Pombal,BA,2022,0.1464,Sem concentração,2.2375,0.0804
+290026,Euclides da Cunha,BA,2022,0.1933,Pobreza alta,2.5749,0.0475
+290027,Cícero Dantas,BA,2022,0.1585,Sem concentração,2.2723,0.0768
+290028,Jeremoabo,BA,2022,0.1898,Sem concentração,2.141,0.0945
+290029,Feira de Santana,BA,2022,0.1115,Sem concentração,1.7285,0.1584
+290030,Jacobina,BA,2022,0.1469,Sem concentração,1.7918,0.1467
+290031,Itaberaba,BA,2022,0.1396,Sem concentração,1.7389,0.1528
+290032,Conceição do Coité,BA,2022,0.1402,Sem concentração,2.1025,0.1016
+290033,Serrinha,BA,2022,0.1476,Sem concentração,1.9206,0.1213
+290034,Seabra,BA,2022,0.1472,Sem concentração,2.02,0.1064
+310001,Belo Horizonte,MG,2022,0.031,Pobreza baixa,-2.2027,0.027
+310002,Sete Lagoas,MG,2022,0.0365,Sem concentração,-1.4468,0.1807
+310003,Santa Bárbara - Ouro Preto,MG,2022,0.0335,Sem concentração,-1.6408,0.1243
+310004,Curvelo,MG,2022,0.0481,Sem concentração,-1.8483,0.0916
+310005,Itabira,MG,2022,0.0421,Sem concentração,-1.6901,0.1192
+310006,Montes Claros,MG,2022,0.0676,Sem concentração,0.244,0.7958
+310007,Janaúba,MG,2022,0.1062,Sem concentração,0.7879,0.4847
+310008,Salinas,MG,2022,0.11,Sem concentração,0.6604,0.5367
+310009,Januária,MG,2022,0.1354,Sem concentração,1.0212,0.362
+310010,Pirapora,MG,2022,0.0688,Sem concentração,-0.7082,0.5502
+310011,São Francisco,MG,2022,0.1331,Sem concentração,0.2703,0.772
+310012,Espinosa,MG,2022,0.1152,Sem concentração,0.8879,0.4232
+310013,Teófilo Otoni,MG,2022,0.0985,Sem concentração,-0.1116,0.9492
+310014,Capelinha,MG,2022,0.0817,Sem concentração,-0.3387,0.7958
+310015,Almenara,MG,2022,0.1091,Sem concentração,0.6331,0.5473
+310016,Diamantina,MG,2022,0.072,Sem concentração,-0.871,0.4529
+310017,Araçuaí,MG,2022,0.1061,Sem concentração,0.2106,0.8183
+310018,Pedra Azul,MG,2022,0.1236,Sem concentração,0.6797,0.5277
+310019,Águas Formosas,MG,2022,0.1055,Sem concentração,0.3618,0.7033
+310020,Governador Valadares,MG,2022,0.0496,Sem concentração,-0.8677,0.451
+310021,Guanhães,MG,2022,0.0899,Sem concentração,-1.3649,0.2126
+310022,Mantena,MG,2022,0.0613,Sem concentração,-0.6386,0.6107
+310023,Aimorés - Resplendor,MG,2022,0.0634,Sem concentração,-0.9537,0.393
+310024,Ipatinga,MG,2022,0.0411,Sem concentração,-1.2059,0.2776
+310025,Caratinga,MG,2022,0.0709,Sem concentração,-1.026,0.3565
+310026,João Monlevade,MG,2022,0.0364,Sem concentração,-1.4463,0.1931
+310027,Juiz de Fora,MG,2022,0.0361,Pobreza baixa,-2.3993,0.0223
+310028,Manhuaçu,MG,2022,0.0755,Sem concentração,-1.0674,0.3317
+310029,Ubá,MG,2022,0.0399,Sem concentração,-1.9216,0.0711
+310030,Ponte Nova,MG,2022,0.0558,Sem concentração,-1.5354,0.1574
+310031,Muriaé,MG,2022,0.0448,Sem concentração,-1.5609,0.1513
+310032,Cataguases,MG,2022,0.035,Sem concentração,-1.7018,0.1182
+310033,Viçosa,MG,2022,0.0559,Sem concentração,-1.3139,0.222
+310034,Carangola,MG,2022,0.0753,Sem concentração,-1.1563,0.2971
+310035,São João Nepomuceno - Bicas,MG,2022,0.0291,Sem concentração,-1.573,0.1418
+310036,Além Paraíba,MG,2022,0.0411,Sem concentração,-1.9264,0.0696
+310037,Barbacena,MG,2022,0.0493,Sem concentração,-1.6104,0.1383
+310038,Conselheiro Lafaiete,MG,2022,0.0406,Sem concentração,-2.0385,0.0555
+310039,São João del Rei,MG,2022,0.0323,Sem concentração,-1.8892,0.0729
+310040,Varginha,MG,2022,0.0258,Sem concentração,-1.7486,0.1016
+310041,Passos,MG,2022,0.0318,Pobreza baixa,-2.6871,0.0035
+310042,Alfenas,MG,2022,0.0367,Pobreza baixa,-2.1917,0.0242
+310043,Lavras,MG,2022,0.0331,Pobreza baixa,-2.0124,0.0427
+310044,Guaxupé,MG,2022,0.0315,Pobreza baixa,-1.994,0.0427
+310045,Três Corações,MG,2022,0.0367,Sem concentração,-1.8663,0.0696
+310046,Três Pontas - Boa Esperança,MG,2022,0.038,Pobreza baixa,-2.1287,0.035
+310047,São Sebastião do Paraíso,MG,2022,0.0319,Pobreza baixa,-2.0889,0.03
+310048,Campo Belo,MG,2022,0.0323,Pobreza baixa,-2.1458,0.0344
+310049,Piumhi,MG,2022,0.0224,Pobreza baixa,-1.8794,0.0431
+310050,Pouso Alegre,MG,2022,0.0348,Pobreza baixa,-2.9056,0.0065
+310051,Poços de Caldas,MG,2022,0.024,Pobreza baixa,-1.9838,0.0432
+310052,Itajubá,MG,2022,0.0411,Sem concentração,-1.9721,0.0513
+310053,São Lourenço,MG,2022,0.0424,Pobreza baixa,-2.375,0.0213
+310054,Caxambu - Baependi,MG,2022,0.0345,Sem concentração,-1.8398,0.084
+310055,Uberaba,MG,2022,0.0259,Pobreza baixa,-2.792,0.0041
+310056,Araxá,MG,2022,0.0265,Pobreza baixa,-2.469,0.0099
+310057,Frutal,MG,2022,0.0406,Pobreza baixa,-2.3924,0.0076
+310058,Iturama,MG,2022,0.0248,Pobreza baixa,-2.79,0.0054
+310059,Uberlândia,MG,2022,0.0269,Pobreza baixa,-2.5436,0.0116
+310060,Ituiutaba,MG,2022,0.0258,Sem concentração,-1.9578,0.0517
+310061,Monte Carmelo,MG,2022,0.0322,Pobreza baixa,-2.0734,0.0295
+310062,Patos de Minas,MG,2022,0.0351,Sem concentração,-2.0401,0.0559
+310063,Unaí,MG,2022,0.064,Sem concentração,-0.2003,0.8941
+310064,Patrocínio,MG,2022,0.0326,Sem concentração,-1.7603,0.0786
+310065,Divinópolis,MG,2022,0.0247,Pobreza baixa,-2.1946,0.03
+310066,Formiga,MG,2022,0.0278,Pobreza baixa,-2.3129,0.0155
+310067,Dores do Indaiá,MG,2022,0.0313,Pobreza baixa,-2.3242,0.0213
+310068,Pará de Minas,MG,2022,0.0265,Sem concentração,-1.8556,0.0693
+310069,Oliveira,MG,2022,0.0403,Pobreza baixa,-2.1703,0.0306
+310070,Abaeté,MG,2022,0.0404,Sem concentração,-1.3634,0.2248
+320001,Vitória,ES,2022,0.0373,Sem concentração,-1.0305,0.3831
+320002,Afonso Cláudio - Venda Nova do Imigrante - Santa Maria de Jetibá,ES,2022,0.0538,Sem concentração,-1.2865,0.2469
+320003,São Mateus,ES,2022,0.0661,Sem concentração,-0.52,0.6773
+320004,Linhares,ES,2022,0.0466,Sem concentração,-1.1238,0.3096
+320005,Colatina,ES,2022,0.0552,Sem concentração,-1.2411,0.2625
+320006,Nova Venécia,ES,2022,0.0722,Sem concentração,-0.6005,0.6245
+320007,Cachoeiro de Itapemirim,ES,2022,0.0516,Sem concentração,-1.0343,0.3532
+320008,Alegre,ES,2022,0.0765,Sem concentração,-1.0152,0.3656
+330001,Rio de Janeiro,RJ,2022,0.0552,Sem concentração,-1.4076,0.1931
+330002,Angra dos Reis,RJ,2022,0.0521,Sem concentração,-1.6044,0.1364
+330003,Rio Bonito,RJ,2022,0.0758,Sem concentração,-1.3411,0.2157
+330004,Volta Redonda - Barra Mansa,RJ,2022,0.0367,Sem concentração,-1.4607,0.1754
+330005,Resende,RJ,2022,0.0324,Sem concentração,-1.6148,0.1392
+330006,Valença,RJ,2022,0.0515,Sem concentração,-1.7994,0.0993
+330007,Petrópolis,RJ,2022,0.0463,Sem concentração,-1.2348,0.2637
+330008,Nova Friburgo,RJ,2022,0.0441,Sem concentração,-1.3888,0.1973
+330009,Três Rios - Paraíba do Sul,RJ,2022,0.0418,Sem concentração,-1.5771,0.1474
+330010,Campos dos Goytacazes,RJ,2022,0.0867,Sem concentração,-1.4497,0.1777
+330011,Itaperuna,RJ,2022,0.0436,Sem concentração,-1.0233,0.3623
+330012,Santo Antônio de Pádua,RJ,2022,0.0415,Sem concentração,-1.5166,0.1554
+330013,Cabo Frio,RJ,2022,0.0506,Sem concentração,-0.7299,0.5315
+330014,Macaé - Rio das Ostras,RJ,2022,0.0544,Sem concentração,-0.7924,0.5025
+350001,São Paulo,SP,2022,0.0365,Pobreza baixa,-2.2153,0.03
+350002,Santos,SP,2022,0.0399,Sem concentração,-1.1888,0.3074
+350003,Sorocaba,SP,2022,0.0297,Pobreza baixa,-2.331,0.0192
+350004,Itapeva,SP,2022,0.0589,Pobreza baixa,-2.2044,0.0359
+350005,Registro,SP,2022,0.054,Pobreza baixa,-2.0331,0.046
+350006,Itapetininga,SP,2022,0.0331,Sem concentração,-1.9271,0.0723
+350007,Avaré,SP,2022,0.03,Pobreza baixa,-2.1018,0.0309
+350008,Tatuí,SP,2022,0.0299,Pobreza baixa,-1.8775,0.0472
+350009,Bauru,SP,2022,0.0231,Pobreza baixa,-2.8093,0.0041
+350010,Jaú,SP,2022,0.0246,Pobreza baixa,-2.2505,0.0099
+350011,Botucatu,SP,2022,0.0267,Pobreza baixa,-2.3322,0.0135
+350012,Lins,SP,2022,0.0282,Pobreza baixa,-2.0364,0.0109
+350013,Marília,SP,2022,0.021,Pobreza baixa,-2.5798,0.0054
+350014,Assis,SP,2022,0.0257,Sem concentração,-1.9365,0.0517
+350015,Ourinhos,SP,2022,0.0247,Pobreza baixa,-2.2787,0.0172
+350016,Tupã,SP,2022,0.0245,Pobreza baixa,-2.0044,0.0185
+350017,Piraju,SP,2022,0.0307,Sem concentração,-1.5917,0.1474
+350018,Presidente Prudente,SP,2022,0.0282,Pobreza baixa,-2.9438,0.0035
+350019,Adamantina - Lucélia,SP,2022,0.022,Pobreza baixa,-2.4323,0.0089
+350020,Dracena,SP,2022,0.0255,Pobreza baixa,-2.0621,0.0364
+350021,Presidente Epitácio-Presidente Venceslau,SP,2022,0.0328,Sem concentração,-1.6509,0.1243
+350022,Araçatuba,SP,2022,0.0246,Pobreza baixa,-2.7033,0.0035
+350023,Birigui - Penápolis,SP,2022,0.0234,Pobreza baixa,-2.4325,0.0041
+350024,Andradina,SP,2022,0.0256,Pobreza baixa,-2.5166,0.0076
+350025,São José do Rio Preto,SP,2022,0.0238,Pobreza baixa,-2.931,0.0035
+350026,Catanduva,SP,2022,0.0193,Pobreza baixa,-2.01,0.0168
+350027,Votuporanga,SP,2022,0.0276,Pobreza baixa,-2.1507,0.0161
+350028,Jales,SP,2022,0.0228,Pobreza baixa,-2.2954,0.0041
+350029,Fernandópolis,SP,2022,0.0198,Pobreza baixa,-1.9649,0.0236
+350030,Santa Fé do Sul,SP,2022,0.0164,Pobreza baixa,-1.8756,0.0464
+350031,Ribeirão Preto,SP,2022,0.0247,Pobreza baixa,-2.9312,0.0041
+350032,Barretos,SP,2022,0.0239,Pobreza baixa,-2.55,0.0041
+350033,Franca,SP,2022,0.0276,Pobreza baixa,-2.3213,0.0126
+350034,São Joaquim da Barra – Orlândia,SP,2022,0.0222,Pobreza baixa,-1.9023,0.0359
+350035,Ituverava,SP,2022,0.0305,Pobreza baixa,-1.9827,0.0223
+350036,Araraquara,SP,2022,0.0245,Pobreza baixa,-2.4989,0.0041
+350037,São Carlos,SP,2022,0.022,Pobreza baixa,-2.8218,0.0035
+350038,Campinas,SP,2022,0.0231,Pobreza baixa,-2.4974,0.0041
+350039,Jundiaí,SP,2022,0.0227,Pobreza baixa,-2.1297,0.0185
+350040,Piracicaba,SP,2022,0.0233,Pobreza baixa,-2.8523,0.0035
+350041,Bragança Paulista,SP,2022,0.0303,Pobreza baixa,-2.0935,0.0246
+350042,Limeira,SP,2022,0.0195,Pobreza baixa,-2.2897,0.0041
+350043,Mogi Guaçu,SP,2022,0.0206,Pobreza baixa,-2.6558,0.0035
+350044,São João da Boa Vista,SP,2022,0.0269,Pobreza baixa,-2.5492,0.0054
+350045,Araras,SP,2022,0.027,Pobreza baixa,-2.3451,0.0041
+350046,Rio Claro,SP,2022,0.0184,Pobreza baixa,-2.0225,0.0142
+350047,São José do Rio Pardo - Mococa,SP,2022,0.0283,Pobreza baixa,-2.1174,0.0246
+350048,Amparo,SP,2022,0.0162,Pobreza baixa,-2.1616,0.0149
+350049,São José dos Campos,SP,2022,0.0293,Sem concentração,-1.9777,0.0517
+350050,Taubaté - Pindamonhangaba,SP,2022,0.0309,Sem concentração,-1.6217,0.136
+350051,Caraguatatuba - Ubatuba - São Sebastião,SP,2022,0.042,Sem concentração,-1.9835,0.0568
+350052,Guaratinguetá,SP,2022,0.0358,Sem concentração,-1.6441,0.1265
+350053,Cruzeiro,SP,2022,0.0424,Sem concentração,-1.823,0.0916
+410001,Curitiba,PR,2022,0.0265,Pobreza baixa,-2.2093,0.0366
+410002,Paranaguá,PR,2022,0.0468,Sem concentração,-1.8231,0.0543
+410003,União da Vitória,PR,2022,0.0474,Pobreza baixa,-2.2512,0.036
+410004,Guarapuava,PR,2022,0.0598,Sem concentração,-1.3614,0.2139
+410005,Pitanga,PR,2022,0.0849,Sem concentração,-1.3093,0.2315
+410006,Cascavel,PR,2022,0.0275,Sem concentração,-1.842,0.0821
+410007,Foz do Iguaçu,PR,2022,0.0342,Sem concentração,-1.6429,0.084
+410008,Toledo,PR,2022,0.0264,Sem concentração,-1.9132,0.0713
+410009,Francisco Beltrão,PR,2022,0.0286,Pobreza baixa,-2.2814,0.0155
+410010,Pato Branco,PR,2022,0.0381,Pobreza baixa,-2.1302,0.0451
+410011,Laranjeiras do Sul - Quedas do Iguaçu,PR,2022,0.0662,Sem concentração,-1.4196,0.1864
+410012,Dois Vizinhos,PR,2022,0.0268,Sem concentração,-1.5078,0.166
+410013,Marechal Cândido Rondon,PR,2022,0.0192,Sem concentração,-0.9573,0.3374
+410014,Maringá,PR,2022,0.0203,Pobreza baixa,-2.1117,0.0395
+410015,Campo Mourão,PR,2022,0.0429,Pobreza baixa,-2.1486,0.0432
+410016,Umuarama,PR,2022,0.0383,Sem concentração,-1.8386,0.0886
+410017,Paranavaí,PR,2022,0.0369,Pobreza baixa,-2.2749,0.0264
+410018,Cianorte,PR,2022,0.0234,Sem concentração,-1.6669,0.1093
+410019,Paranacity - Colorado,PR,2022,0.0352,Pobreza baixa,-1.874,0.0492
+410020,Loanda,PR,2022,0.0417,Sem concentração,-1.2616,0.2559
+410021,Londrina,PR,2022,0.028,Sem concentração,-1.9573,0.0657
+410022,Santo Antônio da Platina,PR,2022,0.0376,Sem concentração,-1.9981,0.0557
+410023,Apucarana,PR,2022,0.033,Sem concentração,-1.6176,0.1324
+410024,Cornélio Procópio – Bandeirantes,PR,2022,0.0511,Sem concentração,-1.9191,0.0713
+410025,Ivaiporã,PR,2022,0.0625,Sem concentração,-1.6423,0.1362
+410026,Ibaiti,PR,2022,0.0567,Sem concentração,-1.3361,0.2315
+410027,Ponta Grossa,PR,2022,0.0376,Sem concentração,-1.7918,0.0969
+410028,Telêmaco Borba,PR,2022,0.0578,Sem concentração,-1.6783,0.1155
+410029,Irati,PR,2022,0.0546,Sem concentração,-1.1109,0.3374
+420001,Florianópolis,SC,2022,0.0199,Pobreza baixa,-2.3546,0.0041
+420002,Criciúma,SC,2022,0.0165,Pobreza baixa,-1.866,0.0427
+420003,Tubarão,SC,2022,0.021,Pobreza baixa,-1.7917,0.0232
+420004,Araranguá,SC,2022,0.024,Pobreza baixa,-2.0231,0.0185
+420005,Lages,SC,2022,0.0282,Pobreza baixa,-2.8759,0.0035
+420006,Curitibanos,SC,2022,0.032,Pobreza baixa,-2.43,0.0041
+420007,Chapecó,SC,2022,0.022,Pobreza baixa,-2.6707,0.0035
+420008,Joaçaba - Herval d'Oeste,SC,2022,0.0194,Pobreza baixa,-2.7269,0.0065
+420009,São Miguel do Oeste,SC,2022,0.0155,Pobreza baixa,-2.2571,0.0204
+420010,Concórdia,SC,2022,0.0112,Pobreza baixa,-2.3272,0.0109
+420011,Xanxerê,SC,2022,0.0439,Pobreza baixa,-2.242,0.0054
+420012,Maravilha,SC,2022,0.0199,Pobreza baixa,-1.8067,0.0209
+420013,São Lourenço do Oeste,SC,2022,0.0284,Pobreza baixa,-2.2902,0.0135
+420014,Caçador,SC,2022,0.033,Pobreza baixa,-2.0364,0.035
+420015,Videira,SC,2022,0.0183,Sem concentração,-1.6115,0.0985
+420016,Joinville,SC,2022,0.0186,Pobreza baixa,-2.1742,0.0116
+420017,Mafra,SC,2022,0.0343,Pobreza baixa,-2.7587,0.0041
+420018,São Bento do Sul - Rio Negrinho,SC,2022,0.0197,Pobreza baixa,-2.1158,0.0198
+420019,Blumenau,SC,2022,0.0108,Pobreza baixa,-2.8093,0.0035
+420020,Itajaí,SC,2022,0.0208,Pobreza baixa,-2.2269,0.0035
+420021,Brusque,SC,2022,0.0156,Pobreza baixa,-2.4536,0.0035
+420022,Rio do Sul,SC,2022,0.0181,Pobreza baixa,-2.7391,0.0035
+420023,Ibirama - Presidente Getúlio,SC,2022,0.0138,Pobreza baixa,-1.8239,0.0172
+420024,Ituporanga,SC,2022,0.0178,Pobreza baixa,-2.093,0.0054
+430001,Porto Alegre,RS,2022,0.0308,Pobreza baixa,-2.1678,0.036
+430002,Novo Hamburgo - São Leopoldo,RS,2022,0.0256,Pobreza baixa,-2.3035,0.0041
+430003,Tramandaí - Osório,RS,2022,0.0357,Pobreza baixa,-1.9641,0.0226
+430004,Taquara - Parobé - Igrejinha,RS,2022,0.0284,Pobreza baixa,-1.892,0.0427
+430005,Camaquã,RS,2022,0.0509,Sem concentração,-1.595,0.1454
+430006,Charqueadas - Triunfo - São Jerônimo,RS,2022,0.0454,Pobreza baixa,-2.0377,0.0408
+430007,Montenegro,RS,2022,0.0242,Pobreza baixa,-2.1886,0.0142
+430008,Torres,RS,2022,0.0254,Pobreza baixa,-1.6891,0.0492
+430009,Pelotas,RS,2022,0.0406,Sem concentração,-1.6536,0.1192
+430010,Bagé,RS,2022,0.041,Sem concentração,-1.1925,0.3038
+430011,Santa Maria,RS,2022,0.0308,Pobreza baixa,-2.0973,0.0464
+430012,São Gabriel - Caçapava do Sul,RS,2022,0.0518,Sem concentração,-1.9671,0.0627
+430013,Cachoeira do Sul,RS,2022,0.0404,Sem concentração,-1.4788,0.1758
+430014,Santiago,RS,2022,0.0231,Sem concentração,-1.767,0.1031
+430015,Uruguaiana,RS,2022,0.0349,Sem concentração,-1.3109,0.25
+430016,Santana do Livramento,RS,2022,0.0413,Sem concentração,-1.5221,0.1656
+430017,São Borja,RS,2022,0.0476,Sem concentração,-1.7318,0.0985
+430018,Ijuí,RS,2022,0.0263,Sem concentração,-1.6905,0.1192
+430019,Santa Rosa,RS,2022,0.0235,Sem concentração,-1.5839,0.1188
+430020,Santo Ângelo,RS,2022,0.0335,Pobreza baixa,-2.411,0.0149
+430021,Três Passos,RS,2022,0.0424,Sem concentração,-1.9078,0.0656
+430022,São Luiz Gonzaga,RS,2022,0.0441,Sem concentração,-1.7202,0.0985
+430023,Três de Maio,RS,2022,0.0253,Sem concentração,-1.7828,0.0763
+430024,Cerro Largo,RS,2022,0.0318,Sem concentração,-1.486,0.1656
+430025,Passo Fundo,RS,2022,0.0293,Pobreza baixa,-2.5377,0.0161
+430026,Erechim,RS,2022,0.0164,Pobreza baixa,-2.0975,0.0206
+430027,Cruz Alta,RS,2022,0.0372,Pobreza baixa,-2.3699,0.0219
+430028,Carazinho,RS,2022,0.0271,Sem concentração,-1.4693,0.1811
+430029,Frederico Westphalen,RS,2022,0.0402,Pobreza baixa,-2.1793,0.0329
+430030,Marau,RS,2022,0.0146,Pobreza baixa,-2.0547,0.0395
+430031,Soledade,RS,2022,0.044,Pobreza baixa,-2.6529,0.0041
+430032,Tapejara - Sananduva,RS,2022,0.0264,Pobreza baixa,-2.3248,0.0041
+430033,Lagoa Vermelha,RS,2022,0.0345,Pobreza baixa,-2.5767,0.0035
+430034,Palmeira das Missões,RS,2022,0.0608,Sem concentração,-1.8678,0.0712
+430035,Nonoai,RS,2022,0.0498,Pobreza baixa,-1.9077,0.035
+430036,Caxias do Sul,RS,2022,0.0173,Pobreza baixa,-2.7936,0.0035
+430037,Bento Gonçalves,RS,2022,0.01,Pobreza baixa,-2.6665,0.0035
+430038,Nova Prata - Guaporé,RS,2022,0.0131,Pobreza baixa,-2.6478,0.0041
+430039,Vacaria,RS,2022,0.0393,Pobreza baixa,-2.7465,0.0035
+430040,Santa Cruz do Sul,RS,2022,0.0313,Sem concentração,-2.0267,0.0541
+430041,Lajeado,RS,2022,0.0161,Pobreza baixa,-2.3139,0.0099
+430042,Sobradinho,RS,2022,0.0533,Pobreza baixa,-2.0362,0.0492
+430043,Encantado,RS,2022,0.0102,Pobreza baixa,-2.0854,0.0076
+500001,Campo Grande,MS,2022,0.0411,Sem concentração,-1.4192,0.1834
+500002,Três Lagoas,MS,2022,0.0387,Sem concentração,-2.0036,0.0517
+500003,Paranaíba - Chapadão do Sul - Cassilândia,MS,2022,0.0381,Pobreza baixa,-2.3338,0.0219
+500004,Coxim,MS,2022,0.0499,Sem concentração,-1.47,0.1727
+500005,Dourados,MS,2022,0.0481,Sem concentração,-0.4722,0.7033
+500006,Naviraí - Mundo Novo,MS,2022,0.0716,Sem concentração,-1.1518,0.2971
+500007,Nova Andradina,MS,2022,0.0494,Pobreza baixa,-2.0661,0.0492
+500008,Ponta Porã,MS,2022,0.0809,Sem concentração,-0.0298,0.9492
+500009,Amambai,MS,2022,0.1484,Sem concentração,-0.6094,0.6112
+500010,Corumbá,MS,2022,0.0644,Sem concentração,-1.1628,0.2945
+500011,Jardim,MS,2022,0.0703,Sem concentração,-0.6051,0.6367
+500012,Aquidauana - Anastácio,MS,2022,0.0842,Sem concentração,-1.1904,0.276
+510001,Cuiabá,MT,2022,0.0455,Sem concentração,-1.5916,0.1467
+510002,Tangará da Serra,MT,2022,0.0467,Sem concentração,-0.9573,0.3935
+510003,Diamantino,MT,2022,0.0618,Sem concentração,-1.3132,0.2394
+510004,Cáceres,MT,2022,0.0716,Sem concentração,-1.0592,0.3402
+510005,Pontes e Lacerda - Comodoro,MT,2022,0.0681,Sem concentração,-0.7738,0.5184
+510006,Mirassol D'oeste,MT,2022,0.0649,Sem concentração,-0.7305,0.5409
+510007,Sinop,MT,2022,0.0457,Sem concentração,-1.1072,0.3171
+510008,Sorriso,MT,2022,0.0323,Sem concentração,-1.2566,0.2592
+510009,Juína,MT,2022,0.0913,Sem concentração,0.0212,0.9492
+510010,Alta Floresta,MT,2022,0.0699,Sem concentração,0.6731,0.5315
+510011,Peixoto de Azevedo - Guarantã do Norte,MT,2022,0.0652,Sem concentração,1.174,0.3055
+510012,Juara,MT,2022,0.0595,Sem concentração,-1.189,0.2794
+510013,Barra do Garças,MT,2022,0.0492,Sem concentração,-1.4718,0.1679
+510014,Confresa - Vila Rica,MT,2022,0.0879,Sem concentração,0.0841,0.898
+510015,Água Boa,MT,2022,0.0721,Sem concentração,-1.211,0.2699
+510016,Rondonópolis,MT,2022,0.0337,Sem concentração,-1.5061,0.1726
+510017,Primavera do Leste,MT,2022,0.0512,Sem concentração,-1.6399,0.1306
+510018,Jaciara,MT,2022,0.0636,Sem concentração,-1.2234,0.295
+520001,Goiânia,GO,2022,0.0407,Sem concentração,-1.3251,0.2327
+520002,Anápolis,GO,2022,0.047,Sem concentração,-1.5362,0.1528
+520003,Inhumas - Itaberaí - Anicuns,GO,2022,0.0464,Sem concentração,-1.6569,0.1188
+520004,Catalão,GO,2022,0.0311,Pobreza baixa,-2.0627,0.0492
+520005,Goiás - Itapuranga,GO,2022,0.0523,Sem concentração,-1.4665,0.1825
+520006,Pires do Rio,GO,2022,0.0414,Sem concentração,-1.5403,0.1599
+520007,Itumbiara,GO,2022,0.0355,Pobreza baixa,-2.0393,0.05
+520008,Caldas Novas-Morrinhos,GO,2022,0.0346,Sem concentração,-1.8051,0.0969
+520009,Piracanjuba,GO,2022,0.0489,Sem concentração,-1.9824,0.0593
+520010,Rio Verde,GO,2022,0.0396,Pobreza baixa,-2.3775,0.0217
+520011,Jataí-Mineiros,GO,2022,0.043,Pobreza baixa,-2.0757,0.0464
+520012,Quirinópolis,GO,2022,0.0359,Sem concentração,-1.4714,0.166
+520013,São Luís de Montes Belos,GO,2022,0.0364,Sem concentração,-1.6892,0.1169
+520014,Iporá,GO,2022,0.0483,Sem concentração,-1.385,0.2139
+520015,Palmeiras de Goiás,GO,2022,0.0431,Sem concentração,-1.7697,0.102
+520016,Porangatu,GO,2022,0.0677,Sem concentração,-0.7432,0.5262
+520017,Uruaçu - Niquelândia,GO,2022,0.0566,Sem concentração,-0.4053,0.7776
+520018,Ceres - Rialma - Goianésia,GO,2022,0.0523,Sem concentração,-1.2697,0.2491
+520019,Luziânia,GO,2022,0.0645,Sem concentração,-1.803,0.0997
+520020,Águas Lindas de Goiás,GO,2022,0.0669,Sem concentração,-1.1073,0.319
+520021,Posse-Campos Belos,GO,2022,0.0932,Sem concentração,0.823,0.4564
+520022,Flores de Goiás,GO,2022,0.1201,Sem concentração,-0.5125,0.6761
+530001,Distrito Federal,DF,2022,0.032,Sem concentração,-0.6565,0.5839

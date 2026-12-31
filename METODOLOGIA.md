@@ -207,7 +207,7 @@ A tese usava os limites 20%, 33% e 50%, com corte de 1/3. Como o score anda em p
 
 A página (`docs/index.html`) lê dois arquivos gerados por `R/processamento/05_pagina.R`: `docs/dados.js`, com essas mesmas tabelas, e `docs/mapas.js`, com os contornos simplificados das regiões imediatas e das UFs. A comparação com a PNAD usa a série publicada do MPI-PNAD, na edição de 23/12/2026 (`config/mpi_pnad.csv`).
 
-As figuras em PNG saem das mesmas tabelas: `R/figuras/graficos.R` grava 20 figuras e 4 anexos em `output/figuras`, sem precisar dos microdados. As curvas de privação acumulada mostram que a pobreza caiu de cada Censo para o seguinte **em qualquer corte**, e não só no de 25%.
+As figuras em PNG saem das mesmas tabelas: `R/figuras/graficos.R` grava 25 figuras e 5 anexos em `output/figuras`, sem precisar dos microdados. As curvas de privação acumulada mostram que a pobreza caiu de cada Censo para o seguinte **em qualquer corte**, e não só no de 25%.
 
 A versão `sem_energia_e_bens` retira esses dois indicadores de todos os anos. Serve para comparar com 2022, que não os mede.
 
@@ -224,6 +224,18 @@ A versão `sem_energia_e_bens` retira esses dois indicadores de todos os anos. S
 - **Os erros-padrão** são agrupados por região imediata. Domicílios com cor não declarada ficam de fora (até 0,5%).
 - **A idade do responsável** não entra. Incluí-la, em faixas de dez anos, mudaria os efeitos de 2022 em até 2,3 pontos (casal com filhos passaria de 10,2 para 7,9), sem inverter nenhuma conclusão.
 
+### Regiões imediatas no tempo e no espaço
+
+`R/modelagem/02_regioes.R` usa o MPI **sem energia e bens em todos os anos**. O Censo de 2022 não mede os dois, e eles pesavam mais nas regiões pobres: comparar com o índice completo criaria uma aproximação falsa.
+
+**Convergência.** Mede se as regiões que começaram mais pobres reduziram a pobreza em proporção maior. Valores negativos indicam aproximação. São três modelos: o simples; o que compara só regiões do mesmo estado; e o que considera que regiões vizinhas têm trajetórias parecidas (SEM, estimado por máxima verossimilhança). O simples deixa muita semelhança entre vizinhas sem explicar (índice de Moran dos resíduos de até 0,69), e por isso não deve ser lido sozinho.
+
+**Tipos de região.** As regiões de todos os Censos são agrupadas juntas (k-means, por 11 indicadores padronizados). Assim, um tipo significa o mesmo em 1980 e em 2022, e a região muda de tipo quando a situação dela muda. Com três grupos, a separação seria um pouco mais nítida (silhueta de 0,33, contra 0,26 com cinco). Cinco foram adotados porque distinguem a pobreza generalizada com moradia precária e a faixa intermediária.
+
+**Concentração (LISA).** Compara a média das vizinhas de cada região com a de vizinhas sorteadas ao acaso, em 9.999 sorteios. Como são 510 testes por ano, os valores-p são corrigidos (Benjamini-Hochberg), para que até 5% das concentrações apontadas sejam falsas. A força, usada no degradê do mapa, é a distância do acaso em desvios-padrão. Ela tem correlação próxima de 1 com o Gi* de Getis e Ord, que por isso não é calculado à parte.
+
+**Componentes principais.** `R/modelagem/03_componentes.R` usa todos os domicílios e os 11 indicadores medidos nos cinco Censos. O primeiro componente resumia 31% da variação em 1980 e resume 19% em 2022: as privações andam menos juntas que antes.
+
 ---
 
 ## 8. Testes
@@ -238,6 +250,7 @@ A versão `sem_energia_e_bens` retira esses dois indicadores de todos os anos. S
 | `tests/06_resultados.R` | Tabelas de `docs/dados` iguais aos índices, coerentes entre si e só com agregados |
 | `tests/07_pagina.R` | A página e o README repetem as tabelas, o mapa está completo e `docs` não traz dado por domicílio nem por município |
 | `tests/08_modelos.R` | Regressões e decomposição iguais às calculadas domicílio a domicílio e por outro caminho |
+| `tests/09_regioes.R` | Convergência, tipos de região, concentração e componentes refeitos por outro caminho |
 
 **Comparação com a versão anterior.** Na revisão de 30/12/2026, o cálculo novo foi rodado com as regras antigas e repetiu o índice anterior em todos os domicílios dos quatro censos. Depois, cada regra foi trocada, uma a uma. O efeito de cada troca está em `output/00_revisao/efeito_das_mudancas.csv`. Os testes que fizeram isso dependiam de arquivos da versão anterior e foram retirados; continuam no histórico do repositório.
 

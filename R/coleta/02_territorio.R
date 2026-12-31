@@ -3,10 +3,11 @@
 #
 #   config/municipio_rim.parquet   município x região imediata (RIM) em cada Censo
 #   config/nomes_rim.csv           nome e UF das 510 RIMs
+#   config/vizinhos_rim.csv        pares de RIMs com divisa
 #   config/municipio_rm.csv        municípios das nove regiões metropolitanas (RMs)
 #   config/mpi_pnad.csv            série publicada do MPI-PNAD, para comparação
 #
-# As quatro já vêm com o projeto, e o cálculo não roda este arquivo. Ele serve para refazê-las:
+# As cinco já vêm com o projeto, e o cálculo não roda este arquivo. Ele serve para refazê-las:
 #   source('R/carregar.R', encoding = 'UTF-8'); gerar_territorio(); atualizar_pnad()
 # Usa a internet e os pacotes geobr, sf e readxl. Fontes públicas: mapas do IBGE (geobr) e a
 # tabela de municípios de 2022 que acompanha o dicionário do censobr.
@@ -75,6 +76,15 @@
 # Instalados depois de 2010: Mojuí dos Campos, Pescaria Brava, Balneário Rincão, Pinto Bandeira e Paraíso das Águas
 .MUNICIPIOS_NOVOS <- c(1504752, 4212650, 4220000, 4314548, 5006275)
 
+# Regiões com divisa. A folga de 200 metros evita que uma falha no desenho do mapa separe vizinhas
+.vizinhos_rim <- function() {
+  m <- geobr::read_immediate_region(year = 2019, showProgress = FALSE); m$rim <- as.integer(m$code_immediate)
+  m <- sf::st_transform(sf::st_make_valid(m[!m$rim %in% .LAGOAS, ]), 5880)
+  v <- sf::st_intersects(sf::st_buffer(m, 200))
+  x <- data.table(rim = rep(m$rim, lengths(v)), vizinha = m$rim[unlist(v)])
+  x[rim != vizinha][order(rim, vizinha)]
+}
+
 .municipio_rm <- function(tabela) {
   chave <- function(s) gsub('[^a-z]', '', tolower(iconv(s, 'UTF-8', 'ASCII//TRANSLIT')))
   lei <- rbindlist(lapply(names(.RMS_LEI), function(r) {
@@ -113,12 +123,14 @@ gerar_territorio <- function(pasta = 'config') {
   rim <- .municipio_rim(tabela)
   nomes <- unique(tabela[!rim %in% .LAGOAS, .(rim, nome = nome_rim)])[order(rim)][, uf := NOMES$uf[as.character(rim %/% 10000)]]
   rm  <- .municipio_rm(tabela)
+  viz <- .vizinhos_rim()
   # Só grava se tudo saiu completo
-  if (anyDuplicated(rim[, .(ano, code_muni)]) || nrow(nomes) != 510 || nrow(rim[ano == 2022]) != 5570 || anyNA(rim) || sum(rm$lista_2022) != 211 || anyNA(rm)) stop('Tabelas de território incompletas: nada foi gravado')
+  if (anyDuplicated(rim[, .(ano, code_muni)]) || nrow(nomes) != 510 || nrow(rim[ano == 2022]) != 5570 || anyNA(rim) || sum(rm$lista_2022) != 211 || uniqueN(viz$rim) != 510 || !fsetequal(viz, viz[, .(rim = vizinha, vizinha = rim)]) || anyNA(rm)) stop('Tabelas de território incompletas: nada foi gravado')
   setindex(rim, NULL)      # sem isso, o arquivo leva junto os índices internos do R
   arrow::write_parquet(as.data.frame(rim), file.path(pasta, 'municipio_rim.parquet'))
   fwrite(nomes, file.path(pasta, 'nomes_rim.csv'), encoding = 'UTF-8')
   fwrite(rm, file.path(pasta, 'municipio_rm.csv'), encoding = 'UTF-8')
+  fwrite(viz, file.path(pasta, 'vizinhos_rim.csv'))
   message('Tabelas de território em ', pasta)
   invisible(TRUE)
 }
