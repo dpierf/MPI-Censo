@@ -134,6 +134,7 @@ A renda é corrigida pelo IPCA (Banco Central, série 433, em `config/ipca.csv`)
 - **Material de moradia.** O censo de 2000 não pergunta sobre material, e a aproximação capta bem menos privação.
 - **Período de referência do trabalho.** São 12 meses em 1980 e 1991, e uma semana em 2000, 2010 e 2022. Afeta emprego e contribuição à previdência.
 - **Censo 2022.** Sem energia nem bens, o score vai no máximo a 23/27, e a pobreza fica levemente subestimada. Nas dimensões de serviços básicos e padrão de vida, compare com 2010 usando a versão com as mesmas lacunas.
+- **Cor amarela em 2010.** Os domicílios com responsável amarelo passaram de 247 mil em 2000 para 714 mil em 2010, e a parcela no Nordeste, de 6% para 27%. Em 2022, voltaram a 362 mil. Com a distribuição regional de 2000, o H de 2010 seria 18,0%, e não 26,7%. A mudança está em quem se declarou amarelo, e o grupo não deve ser comparado no tempo.
 - **Atraso escolar em 2010 e 2022.** Em 2010 ele é aproximado, porque não há anos de estudo. Parte da queda (de 8,0% para 2,4%) pode vir da medida.
 
 ---
@@ -204,6 +205,8 @@ A tese usava os limites 20%, 33% e 50%, com corte de 1/3. Como o score anda em p
 | `decomposicao.csv` | Variação do MPI entre censos, dividida nos efeitos de H e de A (Shapley) |
 | `regioes_imediatas.csv` | H, A e MPI das 510 regiões imediatas |
 
+A página (`docs/index.html`) lê dois arquivos gerados por `R/processamento/05_pagina.R`: `docs/dados.js`, com essas mesmas tabelas, e `docs/mapas.js`, com os contornos simplificados das regiões imediatas e das UFs. A comparação com a PNAD usa a série publicada do MPI-PNAD, na edição de 23/12/2026 (`config/mpi_pnad.csv`).
+
 A versão `sem_energia_e_bens` retira esses dois indicadores de todos os anos. Serve para comparar com 2022, que não os mede.
 
 ---
@@ -218,6 +221,7 @@ A versão `sem_energia_e_bens` retira esses dois indicadores de todos os anos. S
 | `tests/04_lacunas_2022.R` | 2010 calculado com as lacunas de 2022, para separar a queda real da mudança do questionário |
 | `tests/05_regioes_metropolitanas.R` | Composição das nove RMs, resultado refeito a partir dos municípios e sensibilidade ao recorte |
 | `tests/06_resultados.R` | Tabelas de `docs/dados` iguais aos índices, coerentes entre si e só com agregados |
+| `tests/07_pagina.R` | A página repete as tabelas, o mapa está completo e `docs` não traz dado por domicílio nem por município |
 
 O primeiro e o segundo vão até 2010 e dependem de `data/04_output/mpi.parquet`, gerado pelo script antigo, que não roda com a versão 1.0.0 dos dados e ficou só como registro.
 

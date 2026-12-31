@@ -1,0 +1,44 @@
+# ==============================================================================
+# Confere os arquivos da página (docs)
+#
+#   1. docs/dados.js repete as tabelas de docs/dados
+#   2. O mapa tem as 510 regiões imediatas e as 27 UFs
+#   3. A página só chama arquivos que existem, e nada em docs traz dado por domicílio
+#   Rscript tests/07_pagina.R
+# ==============================================================================
+
+source('R/carregar.R', encoding = 'UTF-8')
+FALHAS <- 0
+testar <- function(nome, ok) { if (!isTRUE(ok)) FALHAS <<- FALHAS + 1; cat(if (isTRUE(ok)) '  ok     ' else '  FALHOU ', nome, '\n') }
+ler_js <- function(arquivo) jsonlite::fromJSON(sub(';$', '', sub('^window[.][A-Z]+ = ', '', paste(readLines(arquivo, encoding = 'UTF-8', warn = FALSE), collapse = ''))), simplifyVector = TRUE)
+ler    <- function(n) fread(file.path(PASTA_RESULTADOS, paste0(n, '.csv')), encoding = 'UTF-8', na.strings = '')
+iguais <- function(a, b, tol = 1e-4) { a <- as.numeric(a); b <- as.numeric(b); length(a) == length(b) && identical(is.na(a), is.na(b)) && (all(is.na(a)) || max(abs(a - b), na.rm = TRUE) <= tol) }
+
+P <- ler_js('docs/dados.js'); M <- ler_js('docs/mapas.js')
+m <- ler('medidas')[versao == 'oficial']
+testar('os cinco censos', identical(as.numeric(P$anos), c(1980, 1991, 2000, 2010, 2022)))
+br <- m[recorte == 'brasil'][order(ano)]
+testar('H, A e MPI do Brasil', iguais(P$H, br$H) && iguais(P$A, br$A) && iguais(P$MPI, br$MPI))
+for (r in c('regiao', 'uf', 'rm', 'situacao', 'cor', 'sexo', 'arranjo', 'sexo_arranjo')) {
+  x <- m[recorte == r]
+  testar(sprintf('%s: %d grupos', r, uniqueN(x$grupo)), setequal(names(P[[r]]), x$grupo) &&
+           all(vapply(names(P[[r]]), function(g) iguais(P[[r]][[g]], x[grupo == g][match(P$anos, ano), H]), TRUE)))
+}
+i <- ler('indicadores')[recorte == 'brasil']
+testar('13 indicadores, com energia e bens vazios em 2022', length(P$indicadores) == 13 && all(vapply(names(P$indicadores), function(g) iguais(P$indicadores[[g]], i[indicador == g][match(P$anos, ano), privados]), TRUE)))
+f <- ler('faixas')[esquema == '15-25-50']
+testar('faixas de pobreza', all(vapply(names(P$faixas), function(g) iguais(P$faixas[[g]], f[faixa == g][match(P$anos, ano), parcela]), TRUE)))
+testar('2010 sem energia e bens', iguais(P$H10_sem, ler('medidas')[recorte == 'brasil' & versao == 'sem_energia_e_bens' & ano == 2010, H]))
+r <- ler('regioes_imediatas')
+v <- vapply(names(P$rim), function(g) { x <- r[rim == as.integer(g)]; p <- P$rim[[g]]; p[[1]] == x$nome[1] && p[[2]] == x$uf[1] && iguais(unlist(lapply(p[3:7], function(z) if (is.null(z)) NA else z)), x$H[match(P$anos, x$ano)], 6e-4) }, TRUE)
+testar(sprintf('regiões imediatas: %d', length(v)), length(v) == 510 && all(v))
+testar('mapa com as mesmas 510 regiões e 27 UFs', setequal(names(M$rim), names(P$rim)) && setequal(names(M$uf), names(P$uf)) && setequal(names(M$uf_leve), names(P$uf)) && all(nzchar(unlist(M[c('rim', 'uf', 'uf_leve')]))))
+
+pagina  <- paste(readLines('docs/index.html', encoding = 'UTF-8', warn = FALSE), collapse = '\n')
+locais  <- unique(regmatches(pagina, gregexpr('(?<=href="|src=")(?!http|#)[^"$]+', pagina, perl = TRUE))[[1]])
+testar(sprintf('arquivos chamados pela página existem: %d', length(locais)), length(locais) >= 10 && all(file.exists(file.path('docs', locais))))
+testar('nenhum código carregado de outro site', !grepl('<script[^>]+src="http|<link[^>]+href="http|@import', pagina))
+docs <- list.files('docs', recursive = TRUE)
+testar('só página, dados agregados e mapas em docs', all(grepl('^(index[.]html|dados[.]js|mapas[.]js|dados/[a-z_]+[.]csv|[.]nojekyll)$', docs)))
+testar('nenhum código de município em docs', !any(vapply(file.path('docs', docs), function(a) grepl('code_muni|V0300|\\b(3550308|3304557|5300108)\\b', paste(readLines(a, warn = FALSE), collapse = '')), TRUE)))
+if (FALHAS > 0) { cat(FALHAS, 'falha(s)\n'); quit(status = 1) }

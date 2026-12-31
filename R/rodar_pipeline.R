@@ -16,6 +16,7 @@ for (ano in ANOS) calcular_indice(ano, con)
 base_rim(con)
 base_rm(con)
 gerar_resultados(con)      # tabelas de docs/dados, para as figuras e a página
+gerar_pagina()             # dados e mapas de docs/index.html
 amostra_modelos(con)
 print(medidas(con, sprintf("read_parquet([%s])", paste(sprintf("'%s'", arquivo_indice(ANOS)), collapse = ', '))))
 conferir_referencia(con)
