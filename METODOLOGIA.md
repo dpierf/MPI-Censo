@@ -159,7 +159,23 @@ O nível muda, mas a queda de 1980 a 2010 aparece com qualquer regra. Tabela com
 - **Amostra dos modelos:** até 250 domicílios por grupo de ano, UF, situação, sexo, cor e arranjo, com sorteio repetível. O peso é corrigido para que os sorteados representem todo o grupo. O original fica em `peso_original`.
 - **Estrato:** área de ponderação em 2000, 2010 e 2022. Em 1980 e 1991, que não a trazem, usa-se município × urbano ou rural, como aproximação.
 - **Regiões imediatas:** 510, com o mesmo recorte em todos os anos. Em 2022, valem as de 2010, e os cinco municípios novos seguem a tabela do IBGE.
+- **Regiões metropolitanas:** as nove criadas pelas [Leis Complementares 14/1973](https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp14.htm) e [20/1974](https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp20.htm): São Paulo, Rio de Janeiro, Belo Horizonte, Porto Alegre, Curitiba, Recife, Salvador, Fortaleza e Belém. Os resultados saem para cada uma e para o agregado. Ver abaixo.
 - **PSU:** não há. O sorteio do Censo é feito dentro do setor censitário, que não é divulgado nestas bases.
+
+**Por que só nove regiões metropolitanas.** Hoje, os estados é que criam as RMs, e o país tem mais de 80, muitas sem dinâmica metropolitana. As nove têm base legal anterior a 1980 e estão entre as 15 metrópoles que o IBGE identifica pela influência sobre outras cidades.
+
+**Composição.** Vale a lista de 2022 (211 municípios) em todos os anos. A leitura é: como evoluiu a pobreza no território que hoje forma cada metrópole. A lista está em `config/municipio_rm.csv` e não muda sozinha se uma lei estadual mudar.
+
+- Os municípios que não existiam em 1980 saíram de outros que já estão na lista, o que foi conferido sobrepondo os mapas de 1980 e 2020.
+- Em Porto Alegre, 17 municípios se separaram e ficaram fora da RM. Por isso, a área de 1980 é 24% maior que a atual. Mantê-los em todos os anos mudaria o H em no máximo 0,2 ponto.
+- Com o território original das leis, o H das nove juntas seria até 1,0 ponto menor. A maior diferença é a de Belém em 2010 (3,8 pontos).
+
+| H (%), nove RMs | 1980 | 1991 | 2000 | 2010 | 2022 |
+|---|---|---|---|---|---|
+| **Lista de 2022** | 42,4 | 43,3 | 31,3 | 19,9 | 15,4 |
+| Território das leis | 41,3 | 42,4 | 30,4 | 19,3 | 15,0 |
+
+Resultados em `output/01_descriptive/mpi_rms.csv` e comparação dos recortes em `output/00_revisao/rms_recortes.csv`.
 
 ---
 
@@ -171,6 +187,7 @@ O nível muda, mas a queda de 1980 a 2010 aparece com qualquer regra. Tabela com
 | `tests/02_efeito_das_mudancas.R` | Efeito de cada mudança, uma a uma, e sensibilidade dos bens |
 | `tests/03_regras.R` | Regras refeitas de forma independente em 2% dos domicílios; código desconhecido ou coluna ausente interrompe |
 | `tests/04_lacunas_2022.R` | 2010 calculado com as lacunas de 2022, para separar a queda real da mudança do questionário |
+| `tests/05_regioes_metropolitanas.R` | Composição das nove RMs, resultado refeito a partir dos municípios e sensibilidade ao recorte |
 
 O primeiro e o segundo vão até 2010 e dependem de `data/04_output/mpi.parquet`, gerado pelo script antigo, que não roda com a versão 1.0.0 dos dados e ficou só como registro.
 
@@ -208,7 +225,7 @@ Sem essa pasta, o projeto roda normalmente de 1980 a 2010.
 |---|---|
 | Os arquivos do IBGE | O código |
 | As colunas extraídas (`dom_2022`, `pes_2022`) | Totais do Brasil e das UFs |
-| O índice por domicílio (`mpi_2022`) | Médias por região imediata (mínimo de 100 domicílios na amostra) |
+| O índice por domicílio (`mpi_2022`) | Médias por região imediata e metropolitana (mínimo de 100 domicílios na amostra) |
 | A amostra dos modelos (`mpi_amostra_2022`) | |
 
 O código recusa uma pasta que esteja dentro do projeto, que o Windows registre como de nuvem ou que tenha o nome de um serviço conhecido (OneDrive, Google Drive, Dropbox, iCloud, Box, MEGA e outros). O `.gitignore` bloqueia os arquivos de 2022 pelo nome. **Nada disso detecta programas de backup em nuvem que copiam pastas comuns:** não inclua a pasta controlada neles.
