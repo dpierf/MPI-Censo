@@ -1,12 +1,13 @@
 # ==============================================================================
 # MPI-Censo: índice por domicílio, um arquivo por censo em data/05_indice
+# (2022: só na pasta controlada)
 # ==============================================================================
 
 calcular_indice <- function(ano, con) {
   conferir_codigos(con, ano)
   dir.create(PASTA_INDICE, recursive = TRUE, showWarnings = FALSE)
   destino    <- arquivo_indice(ano)
-  provisorio <- sub('mpi_', 'provisorio_mpi_', destino, fixed = TRUE)
+  provisorio <- file.path(dirname(destino), paste0('provisorio_', basename(destino)))
   DBI::dbExecute(con, sprintf("COPY (%s) TO '%s' (FORMAT parquet, COMPRESSION zstd)", sql_indice(ano), provisorio))
 
   # Só substitui o resultado anterior se o cálculo terminou e está íntegro

@@ -1,5 +1,5 @@
 # ==============================================================================
-# MPI-Censo: download dos microdados, pelo pacote censobr
+# MPI-Censo: download dos microdados, pelo pacote censobr (2022: leitura do arquivo do IBGE)
 #
 # Só baixa o que falta. Se o dicionário ganhar uma variável nova, baixa apenas ela e a
 # grava em um arquivo de complemento, sem mexer no que já existe.
@@ -44,7 +44,42 @@
     paste(validas, collapse = ', '), paste(sprintf('coalesce(%s, 0)', validas), collapse = ' + '), pessoas))
 }
 
+# 2022 não é baixado aqui: cada pessoa pede o seu arquivo ao IBGE e põe o zip em CSV, sem
+# descompactar, em PASTA_CONTROLADA. Daqui saem só as colunas do dicionário, para a mesma pasta
+.preparar_2022 <- function() {
+  conferir_pasta_controlada()
+  colunas  <- dicionario(2022)$colunas
+  destinos <- c(dom = arquivo_bruto('dom', 2022), pes = arquivo_bruto('pes', 2022))
+  completo <- function(tipo) file.exists(destinos[[tipo]]) && all(colunas[[tipo]] %in% names(arrow::open_dataset(destinos[[tipo]])))
+  faltam   <- Filter(Negate(completo), names(destinos))
+  if (length(faltam) == 0) return(invisible(TRUE))
+
+  zip <- list.files(PASTA_CONTROLADA, '^microdados_censo_amostra_2022_csv_.*[.]zip$', full.names = TRUE)
+  if (length(zip) != 1) stop('Deixe um (e só um) zip em CSV do Censo 2022 em ', PASTA_CONTROLADA, call. = FALSE)
+  dentro <- utils::unzip(zip, list = TRUE)$Name
+  partes <- file.path(PASTA_CONTROLADA, paste0('partes_', Sys.getpid())); dir.create(partes)
+  con <- conectar(); on.exit({ desconectar(con); unlink(partes, recursive = TRUE) })
+
+  for (tipo in faltam) {
+    arquivos <- grep(c(dom = '/Domicilios_', pes = '/Pessoas_')[[tipo]], dentro, value = TRUE)
+    if (length(arquivos) != 27) stop('O zip de 2022 não tem as 27 UFs em ', tipo, call. = FALSE)
+    message('Censo 2022: lendo ', zip, ' (', tipo, ')')
+    v   <- colunas[[tipo]]
+    id  <- if (tipo == 'dom') 'D0020::BIGINT * 100000000 + D0100::BIGINT' else 'P0020::BIGINT * 100000000 + P0100::BIGINT'
+    lista <- paste(sprintf('%1$s::%2$s AS %1$s', v, ifelse(v == 'D0111', 'DOUBLE', ifelse(v %in% c('D0090', 'D0100', 'P0100', 'D0350'), 'BIGINT', 'INT'))), collapse = ', ')
+    for (a in arquivos) {      # uma UF por vez, para ocupar pouco disco
+      csv <- utils::unzip(zip, a, exdir = partes, junkpaths = TRUE)
+      DBI::dbExecute(con, sprintf("COPY (SELECT %s AS V0300, %s FROM read_csv('%s', delim = ';', header = true, all_varchar = true, nullstr = '') %s) TO '%s/%s_%s.parquet' (FORMAT parquet)",
+        id, lista, csv, if (tipo == 'dom') 'WHERE D0130::INT IN (1, 5)' else '', partes, tipo, dirname(a)))   # particulares ocupados
+      unlink(csv)
+    }
+    DBI::dbExecute(con, sprintf("COPY (FROM read_parquet('%s/%s_*.parquet')) TO '%s' (FORMAT parquet, COMPRESSION zstd)", partes, tipo, destinos[[tipo]]))
+  }
+  invisible(TRUE)
+}
+
 baixar_censo <- function(ano) {
+  if (ano == 2022) return(.preparar_2022())
   dir.create(PASTA_BRUTOS, recursive = TRUE, showWarnings = FALSE)
   for (tipo in c('dom', 'pes')) {
     colunas <- dicionario(ano)$colunas[[tipo]]

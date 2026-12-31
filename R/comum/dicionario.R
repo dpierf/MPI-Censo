@@ -6,13 +6,14 @@
 #
 #   colunas: o que baixar            codigos: valores aceitos (outro valor interrompe)
 #   dom, pes: conceitos, em SQL, usados pelas regras de comum.R
+#   ausentes: indicadores que o censo não permite medir      entrada: idade de entrada na escola, se não for 7
 #
 # Para incluir um censo: novo bloco abaixo, o ano em ANOS e o mês da renda em comum.R.
 # ==============================================================================
 
 dicionario <- function(ano) {
   switch(as.character(ano),
-         '1980' = .dic_1980(), '1991' = .dic_1991(), '2000' = .dic_2000(), '2010' = .dic_2010(),
+         '1980' = .dic_1980(), '1991' = .dic_1991(), '2000' = .dic_2000(), '2010' = .dic_2010(), '2022' = .dic_2022(),
          stop('Censo sem dicionário: ', ano, call. = FALSE))
 }
 
@@ -22,10 +23,10 @@ dicionario <- function(ano) {
 # 'posicao' = papel no domicílio. 'externo' (pensionista, empregado doméstico e parente dele)
 # não conta na renda por pessoa nem como companhia. O IBGE já o exclui da renda do domicílio.
 
-# Mínimo de anos de estudo: 4 para quem tem 60 anos ou mais, 8 para os demais
+# Mínimo de anos de estudo: 4 para quem tem 60 anos ou mais, 8 para os demais (em 2022, com nove anos: 5 e 9)
 .estudo <- function(v) sprintf('CASE %1$s WHEN 20 THEN NULL WHEN 30 THEN 0 ELSE %1$s END', v)   # 20 = não determinado, 30 = alfabetização
-.abaixo_do_minimo <- function(estudo, idade) {
-  sprintf('(%s) < CASE WHEN %s >= 60 THEN 4 ELSE 8 END', estudo, idade)
+.abaixo_do_minimo <- function(estudo, idade, idosos = 4, demais = 8) {
+  sprintf('(%s) < CASE WHEN %s >= 60 THEN %d ELSE %d END', estudo, idade, as.integer(idosos), as.integer(demais))
 }
 
 
@@ -224,4 +225,40 @@ dicionario <- function(ano) {
     # Também aqui, não se pergunta a quem tem carteira, é militar ou servidor (V0648 = 1 a 3)
     protegido = "CASE WHEN V0648 IN ('1', '2', '3') OR V0650 < '3' OR V0656 = '1' THEN true
                  WHEN V0650 IS NULL AND coalesce(V0656, '9') = '9' THEN NULL ELSE false END")
+)
+
+
+# 2022, acesso controlado ------------------------------------------------------
+# V0300 = UF e número de controle, criado em coleta/01_censo.R
+.dic_2022 <- function() list(
+  colunas = list(
+    dom = c('D0020', 'D0080', 'D0090', 'D0100', 'D0111', 'D0130', 'D0140', 'D0150', 'D0190', 'D0210', 'D0220',
+            'D0250', 'D0260', 'D0270', 'D0300', 'D0350'),
+    pes = c('P0020', 'P0100', 'P0160', 'P0170', 'P0181', 'P0210', 'P0650', 'P0790', 'P0940', 'P0960', 'P1020', 'P1090', 'P1100')),
+  codigos = list(
+    dom = list(D0130 = c(1, 5), D0140 = 1:2, D0190 = 1:7, D0210 = 1:7, D0250 = c(1:7, 9), D0260 = 1:8, D0270 = 1:7, D0300 = 1:3),
+    pes = list(P0160 = 1:2, P0170 = 1:20, P0210 = c(1:5, 9), P0650 = 1:3, P0940 = 0:1, P0960 = 0:1, P1020 = 1:10, P1090 = c(1, 2, 9))),
+  # Não pergunta sobre energia. Dos bens, só máquina de lavar e internet, fora da lista comum
+  ausentes = c('d23', 'd32'),
+  entrada = 6,                                                        # fundamental de nove anos
+  dom = c(
+    code_muni = 'D0080', peso = 'D0111', area = 'D0090', urbano = 'D0140', local = 'D0140',
+    precario = 'D0210 NOT IN (1, 2, 4) OR D0210 IS NULL',             # só paredes
+    pessoas_comodo = 'D0150 / nullif(D0220, 0)',
+    posse_segura = 'D0190 <= 3',
+    # Poço profundo, poço raso ou nascente: canalizado se chega encanado dentro de casa
+    agua = 'CASE WHEN D0260 = 1 THEN 1 WHEN D0260 IN (2, 3, 4) AND D0300 = 1 THEN 2 WHEN D0260 IN (2, 3, 4) THEN 3 ELSE 4 END',
+    esgoto = 'CASE WHEN D0250 = 1 THEN 1 WHEN D0250 IN (2, 3) THEN 2 WHEN D0250 = 4 THEN 3 ELSE 4 END',
+    banheiro_exclusivo = 'D0270 <= 4',
+    renda_domicilio = 'D0350', moradores = 'D0150'),
+  pes = c(
+    posicao = "CASE WHEN P0170 = 1 THEN 'responsavel' WHEN P0170 IN (2, 3) THEN 'conjuge'
+               WHEN P0170 IN (4, 5, 6) THEN 'filho' WHEN P0170 IN (17, 18, 19) THEN 'externo' ELSE 'outro' END",
+    idade = 'P0181', sexo = 'P0160', raca = 'nullif(P0210, 9)',
+    frequenta = 'P0650 = 1',
+    estudo = 'P0790', baixa_escolaridade = .abaixo_do_minimo('P0790', 'P0181', 5, 9),   # anos concluídos, em nove séries
+    sem_trabalho = 'P0960 = 0', sem_remuneracao = 'P1020 = 10',       # semana de referência
+    # Aposentadoria e pensão vêm somadas a Bolsa Família, BPC e aluguel. Contam a partir de um salário
+    # mínimo de 2022 (R$ 1.212), que é o piso da aposentadoria
+    protegido = 'coalesce(P0940 = 1, false) OR coalesce(P1090 = 1 AND P1100 >= 1212, false)')
 )

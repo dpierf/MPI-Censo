@@ -7,6 +7,7 @@
 # ==============================================================================
 
 source('R/carregar.R', encoding = 'UTF-8')
+ANOS <- ANOS[ANOS <= 2010]   # a versão anterior não tinha 2022
 
 ETAPAS <- c('Atraso escolar: mais de 2 anos' = 'd42', 'Proteção: contribuição, aposentadoria ou pensão' = 'd52',
             'Escolaridade: ninguém atingiu' = 'd43', 'Emprego: igual ao MPI-PNAD' = 'd51',

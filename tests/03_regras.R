@@ -5,6 +5,7 @@
 #      do IBGE, sem consultar dicionario.R: se alguém errar um código lá, o teste acusa
 #   2. Repete o cálculo com os códigos em texto ('01') no lugar de número (1), como vinham antes
 #      da versão 1.0.0 do censobr
+#      (2022 não passa por isso: o arquivo do IBGE é sempre convertido em número)
 #   3. Confere que coluna ausente e código desconhecido interrompem a execução
 #   Rscript tests/03_regras.R [ano]
 # ==============================================================================
@@ -16,18 +17,19 @@ testar <- function(nome, ok) { if (!isTRUE(ok)) FALHAS <<- FALHAS + 1; cat(if (i
 erra   <- function(expr) inherits(try(expr, silent = TRUE), 'try-error')
 em     <- function(x, codigos) !is.na(x) & x %in% codigos       # sem resposta = falso
 
-originais <- PASTA_BRUTOS
+originais <- c(PASTA_BRUTOS, PASTA_CONTROLADA)
 con <- conectar()
 
 for (a in anos) {
   cat('Censo', a, '\n')
-  pasta <- file.path(tempdir(), paste0('parte_', a)); dir.create(pasta, showWarnings = FALSE)
+  # A parte de 2022 também não sai da pasta controlada
+  pasta <- file.path(if (a == 2022) originais[2] else tempdir(), paste0('parte_', a)); dir.create(pasta, showWarnings = FALSE)
   # Um em cada 50 domicílios
   parte <- function(tipo) DBI::dbGetQuery(con, sprintf('SELECT * REPLACE (V0300::BIGINT AS V0300) FROM %s WHERE V0300::BIGINT %% 50 = 7', .fonte(tipo, a)))
-  PASTA_BRUTOS <- originais
+  PASTA_BRUTOS <- originais[1]; PASTA_CONTROLADA <- originais[2]
   d <- parte('dom'); p <- parte('pes')
   gravar <- function(d, p) { arrow::write_parquet(d, file.path(pasta, basename(arquivo_bruto('dom', a)))); arrow::write_parquet(p, file.path(pasta, basename(arquivo_bruto('pes', a)))) }
-  gravar(d, p); PASTA_BRUTOS <- pasta
+  gravar(d, p); PASTA_BRUTOS <- PASTA_CONTROLADA <- pasta
   conferir_codigos(con, a)
   x <- DBI::dbGetQuery(con, paste(sql_indice(a), 'ORDER BY V0300'))
 
@@ -52,7 +54,11 @@ for (a in anos) {
     '2010' = with(D, { ur <- V1006 == 1; list(
       d11 = !em(V0202, 1:4), d13 = !em(V0201, 1:3), d23 = !em(V0211, 1:2),
       d21 = !(em(V0208, 1) | (!ur & em(V0208, c(2, 3, 9, 10)) & em(V0209, 1))), d22 = !(em(V0207, 1:2) & em(V0205, 1:9)),
-      bens = em(V0216, 1) + (em(V0222, 1) | em(V0221, 1)) + (em(V0218, 1) | em(V0217, 1)) + em(V0214, 1)) }))
+      bens = em(V0216, 1) + (em(V0222, 1) | em(V0221, 1)) + (em(V0218, 1) | em(V0217, 1)) + em(V0214, 1)) }),
+    # Sem pergunta sobre energia nem sobre os quatro bens: os dois indicadores têm de sair vazios
+    '2022' = with(D, { ur <- D0140 == 1; nada <- rep(NA_integer_, length(D0140)); list(
+      d11 = !em(D0210, c(1, 2, 4)), d12 = is.na(D0220) | D0220 == 0 | D0150 >= 3 * D0220, d13 = !em(D0190, 1:3), d23 = nada,
+      d21 = !(em(D0260, 1) | (!ur & em(D0260, 2:4) & em(D0300, 1))), d22 = !(em(D0250, 1:3) & em(D0270, 1:4)), bens = nada) }))
   g$d32 <- g$bens <= 1
 
   # Moradores: anos de estudo concluídos, emprego, previdência e papel no domicílio
@@ -82,26 +88,33 @@ for (a in anos) {
                  sem = !(em(V0641, 1) | em(V0642, 1)) | em(V0648, 7),
                  prot = em(V0648, 1:3) | em(V0650, 1:2) | em(V0656, 1), vale = !(is.na(V0650) & !em(V0656, 0:1)),
                  conj = em(V0502, 2:3), filho = em(V0502, 4:6), outro = em(V0502, 7:16),
-                 baixa = ifelse(V6036 >= 60 & !is.na(V0633), em(V0633, c(1, 2, 5)) | (em(V0633, 3) & !em(V0634, 1)), em(V6400, 1)))))
-  if (a != 2010) m[, baixa := is.na(estudo) | estudo < ifelse(idade >= 60, 4, 8)]
-  m[, atraso := idade %in% 6:17 & (is.na(estudo) | idade - 7 - estudo > 2)]
+                 baixa = ifelse(V6036 >= 60 & !is.na(V0633), em(V0633, c(1, 2, 5)) | (em(V0633, 3) & !em(V0634, 1)), em(V6400, 1)))),
+    '2022' = with(pn, data.table(id = V0300, idade = P0181, estudo = P0790, sem = !em(P0960, 1) | em(P1020, 10), fora = !em(P0650, 1),
+                 prot = em(P0940, 1) | (em(P1090, 1) & !is.na(P1100) & P1100 >= 1212), vale = TRUE,
+                 conj = em(P0170, 2:3), filho = em(P0170, 4:6), outro = em(P0170, 7:16))))
+  # Em 2022, entrada aos 6 anos e nove anos de fundamental: um ano a mais em cada mínimo
+  nove <- as.integer(a == 2022)
+  if (a != 2010) m[, baixa := is.na(estudo) | estudo < ifelse(idade >= 60, 4, 8) + nove]
+  m[, atraso := idade %in% 6:17 & (is.na(estudo) | idade - 7 + nove - estudo > 2)]
   casa <- m[, .(d42 = any(atraso), d43 = any(idade >= 20, na.rm = TRUE) && all(baixa[which(idade >= 20)]), d51 = any(sem & idade %in% 15:65),
                 d52 = any(vale | prot) && !any(prot),
                 tipo = if (any(conj) || any(filho)) paste0(if (any(conj)) 'S' else 'N', if (any(filho)) 'S' else 'N') else if (any(outro)) 'OU' else 'NN'), by = id]
   casa <- casa[match(x$V0300, id)]
   for (i in c('d42', 'd43', 'd51', 'd52')) g[[i]] <- casa[[i]]
+  if (a == 2022) g$d41 <- m[, .(d41 = any(fora & idade %in% 6:17)), by = id][match(x$V0300, id), d41]
   testar(paste('domicílios:', nrow(x)), nrow(x) > 50000 && nrow(x) == nrow(d))
   for (i in setdiff(names(g), 'bens')) testar(i, identical(as.integer(g[[i]]), x[[i]]))
   # Renda por pessoa, sem pensionistas, empregados domésticos e parentes deles
-  papel  <- switch(as.character(a), '1980' = em(pn$V503, 7:9), '1991' = em(pn$V0302, 14:16), '2000' = em(pn$V0402, 9:11), '2010' = em(pn$V0502, 17:19))
+  papel  <- switch(as.character(a), '1980' = em(pn$V503, 7:9), '1991' = em(pn$V0302, 14:16), '2000' = em(pn$V0402, 9:11), '2010' = em(pn$V0502, 17:19), '2022' = em(pn$P0170, 17:19))
   gente  <- data.table(id = pn$V0300, dentro = !papel)[, .(n = sum(dentro)), by = id]
   total  <- switch(as.character(a), '1980' = D$V002M, '1991' = ifelse(D$V2012 < 999999998, D$V2012, NA),
-                   '2000' = ifelse(D$V7616 < 999998, D$V7616, NA), '2010' = ifelse(D$V6529 < 9999998, D$V6529, NA))
+                   '2000' = ifelse(D$V7616 < 999998, D$V7616, NA), '2010' = ifelse(D$V6529 < 9999998, D$V6529, NA), '2022' = D$D0350)
   testar('renda por pessoa', isTRUE(all.equal(total / gente$n[match(x$V0300, gente$id)], x$rpc)))
   testar('abaixo da linha', identical(as.integer(x$rpc * fator_real(a) < 403.8856), x$d31))
   testar('arranjo', identical(casa$tipo, x$arranjo2))
-  testar('número de bens', all(g$bens == x$n_bens))
-  testar('score', all(abs(x$score - as.matrix(x[names(PESOS)]) %*% PESOS / 27) < 1e-12, na.rm = TRUE))
+  testar('número de bens', if (a == 2022) all(is.na(x$n_bens)) else all(g$bens == x$n_bens))
+  pontos <- as.matrix(x[names(PESOS)]); if (a == 2022) pontos[, c('d23', 'd32')] <- 0   # não contam, e os pesos não mudam
+  testar('score', all(abs(x$score - pontos %*% PESOS / 27) < 1e-12, na.rm = TRUE) && (a != 2022 || !anyNA(x$score)))
 
   # Só as variáveis de código; as de dois dígitos ganham o zero à esquerda
   texto <- function(t, codigos) {
@@ -109,6 +122,7 @@ for (a in anos) {
     t
   }
   # Em pessoas, 1991 e 2000 sempre vieram em número
+  if (a != 2022) {
   dt <- texto(dn, dicionario(a)$codigos$dom)
   pt <- if (a %in% c(1980, 2010)) texto(pn, dicionario(a)$codigos$pes) else pn
   stopifnot(is.character(dt[[names(dicionario(a)$codigos$dom)[1]]]))
@@ -116,10 +130,24 @@ for (a in anos) {
   conferir_codigos(con, a)
   y <- DBI::dbGetQuery(con, paste(sql_indice(a), 'ORDER BY V0300'))
   testar('códigos em número ou em texto dão o mesmo resultado', isTRUE(all.equal(x[c(names(PESOS), 'arranjo', 'raca', 'score')], y[c(names(PESOS), 'arranjo', 'raca', 'score')])))
+  }
 
   v <- names(dicionario(a)$codigos$dom)[1]
   ruim <- d; ruim[[v]][1] <- '77'; gravar(ruim, p); testar('código desconhecido interrompe', erra(conferir_codigos(con, a)))
   ruim <- d; ruim[[v]] <- NULL;    gravar(ruim, p); testar('coluna ausente interrompe', erra(conferir_codigos(con, a)))
+  if (a == 2022) {
+    # Sem as pastas registradas, para provar cada nome, e não o que está instalado nesta máquina
+    recusa <- function(p, registradas = character(0)) erra(conferir_pasta_controlada(p, registradas))
+    testar('recusa a pasta do projeto', recusa(getwd()) && recusa(file.path(getwd(), 'data')))
+    for (p in c('D:/OneDrive', 'D:/OneDrive - Empresa', 'D:/Dropbox', 'D:/Google Drive', 'D:/GoogleDrive', 'G:/Meu Drive', 'G:/My Drive', 'G:/Drives compartilhados',
+                'G:/Shared drives', 'D:/iCloudDrive', 'D:/Box', 'D:/Box Sync', 'D:/MEGA', 'D:/MEGAsync', 'D:/pCloud Drive', 'D:/Nextcloud', 'D:/ownCloud', 'D:/Proton Drive', 'D:/Sync')) {
+      testar(paste('recusa', p), recusa(p) && recusa(file.path(p, 'IBGE')))
+    }
+    testar('recusa nuvem registrada no Windows com outro nome', recusa('D:/Arquivos/IBGE', 'D:\\Arquivos') && !recusa('D:/Arquivos2/IBGE', 'D:\\Arquivos'))
+    testar('aceita pastas comuns de nome parecido', !any(vapply(c('D:/Dados_Controlados/IBGE_Censo2022', 'D:/Caixa_box/x', 'D:/Omega/x', 'D:/Sincronia/x', 'D:/sync_dados/x'), recusa, TRUE)))
+    testar('arquivos de 2022 fora do projeto', all(startsWith(c(arquivo_bruto('dom', a), arquivo_bruto('pes', a), arquivo_indice(a), arquivo_amostra(a)), PASTA_CONTROLADA)))
+  }
+  unlink(pasta, recursive = TRUE)
 }
 desconectar(con)
 if (FALHAS > 0) { cat(FALHAS, 'falha(s)\n'); quit(status = 1) }

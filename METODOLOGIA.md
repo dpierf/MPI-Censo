@@ -1,6 +1,6 @@
 # MPI-Censo: metodologia
 
-Como o MPI-LA é calculado com os Censos Demográficos de 1980, 1991, 2000 e 2010, e por que cada escolha foi feita. As regras estão em `R/comum/comum.R`, e as variáveis de cada censo, em `R/comum/dicionario.R`.
+Como o MPI-LA é calculado com os Censos Demográficos de 1980, 1991, 2000, 2010 e 2022, e por que cada escolha foi feita. As regras estão em `R/comum/comum.R`, e as variáveis de cada censo, em `R/comum/dicionario.R`.
 
 ---
 
@@ -30,7 +30,7 @@ A unidade é o **domicílio** particular ocupado, como no MPI-PNAD. Sem resposta
 | | Bens (d32) | 2/27 | O domicílio tem no máximo um de quatro bens |
 | **Educação** (2/9) | Frequência (d41) | 2/27 | Alguém de 6 a 17 anos está fora da escola |
 | | Atraso (d42) | 2/27 | Alguém de 6 a 17 anos tem mais de dois anos de atraso escolar |
-| | Escolaridade (d43) | 2/27 | Ninguém de 20 anos ou mais atingiu o mínimo: 8 anos de estudo, ou 4 para quem tem 60 anos ou mais |
+| | Escolaridade (d43) | 2/27 | Ninguém de 20 anos ou mais atingiu o mínimo: 8 anos de estudo, ou 4 para quem tem 60 anos ou mais (em 2022, 9 e 5) |
 | **Emprego e proteção social** (1/9) | Emprego (d51) | 2/27 | Alguém de 15 a 65 anos está inativo, desempregado ou trabalha sem remuneração |
 | | Proteção (d52) | 1/27 | Ninguém contribui para a previdência nem recebe aposentadoria ou pensão |
 
@@ -49,10 +49,11 @@ Os censos não fazem as mesmas perguntas. Quando não há comparação plena, us
 | 1980, 1991 | Paredes e cobertura | Taipa não revestida, material aproveitado, palha ou outro |
 | 2000 | Espécie e tipo do domicílio: não há pergunta sobre material | Improvisado ou cômodo |
 | 2010 | Paredes | Taipa não revestida, madeira aproveitada, palha, outro ou sem parede |
+| 2022 | Paredes | Taipa não revestida, madeira aproveitada, outro ou sem parede |
 
 Por isso, a privação de 2000 (1,8%) não deve ser comparada diretamente com a dos outros anos. A taipa revestida não é precária: o Censo de 2022 a reúne à alvenaria revestida.
 
-**Bens.** São quatro, os únicos presentes em todos os censos: geladeira, locomoção, telefone e televisão. A regra é a mesma em todos os anos.
+**Bens.** São quatro, os únicos presentes em todos os censos até 2010: geladeira, locomoção, telefone e televisão. A regra é a mesma nesses anos. Em 2022, o indicador não é medido (ver "Lacunas de 2022").
 
 | Bem | 1980 | 1991 | 2000 | 2010 |
 |---|---|---|---|---|
@@ -63,7 +64,7 @@ Por isso, a privação de 2000 (1,8%) não deve ser comparada diretamente com a 
 
 A máquina de lavar não é perguntada em 1980, e o fogão só tem pergunta própria nesse ano. Trocar um pelo outro distorcia a comparação: 91% tinham fogão em 1980, e 26% tinham máquina em 1991. O corte não muda em 2010, quando quase todos já têm esses bens, porque a privação é absoluta: com um corte só daquele ano, parte da queda sumiria por causa da régua.
 
-**Água.** Em 1980 e 1991, a resposta reúne fonte e canalização. Em 2000 e 2010, há uma pergunta para cada. Só conta o poço ou a nascente com água encanada até pelo menos um cômodo. No rural de 1980 e 1991, quem tinha poço sem canalização somava privações, nos outros indicadores, quase como quem usava rio, açude ou carro-pipa:
+**Água.** Em 1980 e 1991, a resposta reúne fonte e canalização. Em 2000, 2010 e 2022, há uma pergunta para cada. Só conta o poço ou a nascente com água encanada até pelo menos um cômodo. No rural de 1980 e 1991, quem tinha poço sem canalização somava privações, nos outros indicadores, quase como quem usava rio, açude ou carro-pipa:
 
 | Água no rural | Score sem o item água, 1980 | 1991 |
 |---|---|---|
@@ -74,26 +75,47 @@ A máquina de lavar não é perguntada em 1980, e o fogão só tem pergunta pró
 
 Os scores acima usam as regras da versão anterior. O poço dentro ou fora da propriedade só é separado em 2010, e por isso a localização não entra.
 
-**Saneamento.** O uso exclusivo do banheiro é perguntado em 1980 e 1991. Em 2010, conta o número de banheiros exclusivos. Em 2000, que não pergunta sobre compartilhamento, basta haver banheiro. A fossa rudimentar é sempre privação, também no rural, como no Quadro 3 da tese e no MPI-PNAD. Com isso, mais de 80% do rural é privado em todos os anos, e o indicador distingue pouco dentro dele.
+**Saneamento.** O uso exclusivo do banheiro é perguntado em 1980 e 1991. Em 2010 e 2022, conta o número de banheiros exclusivos. Em 2000, que não pergunta sobre compartilhamento, basta haver banheiro. A fossa rudimentar é sempre privação, também no rural, como no Quadro 3 da tese e no MPI-PNAD. Com isso, mais de 80% do rural é privado em todos os anos, e o indicador distingue pouco dentro dele.
 
-**Emprego.** Todos os inativos contam, como no MPI-PNAD, porque a inatividade traz desalento e insegurança financeira de médio prazo. Emprego sem carteira não conta aqui: a informalidade aparece em parte na proteção social. Em 1980 e 1991, a referência são os últimos 12 meses; em 2000 e 2010, a semana da pesquisa. **A comparação entre os dois pares de anos exige cautela.**
+**Emprego.** Todos os inativos contam, como no MPI-PNAD, porque a inatividade traz desalento e insegurança financeira de médio prazo. Emprego sem carteira não conta aqui: a informalidade aparece em parte na proteção social. Em 1980 e 1991, a referência são os últimos 12 meses; em 2000, 2010 e 2022, a semana da pesquisa. **A comparação entre os dois períodos exige cautela.**
 
-**Proteção social.** Contam contribuição à previdência, aposentadoria e pensão. Bolsa Família e outras transferências não contam, porque não são contribuição social. Em 2000 e 2010, a contribuição não é perguntada a quem tem carteira assinada, é militar ou servidor. Nesses vínculos ela é automática, e o morador conta como contribuinte. Em 1980, a renda de aposentadoria ou pensão também é usada.
+**Proteção social.** Contam contribuição à previdência, aposentadoria e pensão. Bolsa Família e outras transferências não contam, porque não são contribuição social. Em 2000 e 2010, a contribuição não é perguntada a quem tem carteira assinada, é militar ou servidor. Nesses vínculos ela é automática, e o morador conta como contribuinte. Em 1980, a renda de aposentadoria ou pensão também é usada. Em 2022, a regra é aproximada (ver "Lacunas de 2022").
 
-**Anos de estudo.** Contam os anos **concluídos**, no padrão de oito séries, com entrada aos 7 anos. Quem está na 3ª série tem dois. A entrada aos 7 anos era a regra da Lei 5.692/1971. A entrada aos 6, com nove anos de fundamental, veio com a Lei 11.274/2006, com prazo até 2010. Naquele ano, os dois sistemas conviviam, e o Censo reúne 1ª série e 2º ano na mesma resposta. Pré-escola e alfabetização valem zero, e curso sem série definida conta como sem resposta, ou seja, privação.
+**Anos de estudo.** Contam os anos **concluídos**, no padrão de oito séries, com entrada aos 7 anos. Quem está na 3ª série tem dois. A entrada aos 7 anos era a regra da Lei 5.692/1971. A entrada aos 6, com nove anos de fundamental, veio com a Lei 11.274/2006, com prazo até 2010. Naquele ano, os dois sistemas conviviam, e o Censo reúne 1ª série e 2º ano na mesma resposta. Pré-escola e alfabetização valem zero, e curso sem série definida conta como sem resposta, ou seja, privação. Em 2022, a transição já tinha terminado: a entrada é aos 6 anos, o fundamental tem nove, e os mínimos passam a 9 e 5 anos. O IBGE já converte os cursos antigos para essa escala.
 
 | Censo | Atraso escolar (6 a 17 anos) | Escolaridade (20 anos ou mais) |
 |---|---|---|
 | 1980 | Calculados pela série e pelo grau, frequentados ou concluídos | Igual |
 | 1991, 2000 | Variável pronta do IBGE | Igual |
 | 2010 | Calculados pela série que frequenta. O 2º ano equivale à antiga 1ª série. Para quem saiu da escola, só se sabe o curso, e usa-se o meio da faixa | Até 59 anos: fundamental completo. Com 60 ou mais: 4ª série, antigo primário concluído ou curso acima |
+| 2022 | Variável pronta do IBGE, com a idade exata | Igual |
 
-- **Atraso** = idade − 7 − anos de estudo. Há privação quando passa de dois.
+- **Atraso** = idade − 7 − anos de estudo (em 2022, idade − 6). Há privação quando passa de dois.
 - Em 2010, o meio da faixa pesa pouco: nos dois extremos possíveis, o atraso iria de 7,7% a 8,3%. O valor adotado dá 8,0%.
 
 **Arranjo domiciliar.** Quem mora sem cônjuge nem filhos, mas com outros parentes ou agregados, fica em "Outros" (`OU`), separado de "Unipessoal" (`NN`), como no MPI-PNAD. Pensionistas e empregados domésticos não contam como companhia.
 
-**Idade ignorada.** Em 1980, o código 999 é tratado como sem idade.
+**Idade ignorada.** Em 1980, o código 999 é tratado como sem idade. Em 2022, usa-se a idade entregue pelo IBGE. Há 110 pessoas com mais de 110 anos na amostra, e tratá-las como sem idade não muda o resultado.
+
+**Lacunas de 2022.** O questionário não traz tudo o que o índice usa. Os pesos e o corte continuam os mesmos.
+
+| Indicador | O que há em 2022 | Tratamento |
+|---|---|---|
+| Energia (d23) | Não é perguntada | Fica vazio e não soma pontos |
+| Bens (d32) | Só máquina de lavar e internet, fora da lista comum | Fica vazio e não soma pontos |
+| Proteção (d52) | Contribuição existe. Aposentadoria e pensão vêm somadas a Bolsa Família, BPC e aluguel | Protegido se alguém contribui ou recebe R$ 1.212 ou mais nessa soma |
+
+O corte de R$ 1.212 é o salário mínimo de 2022, piso da aposentadoria. Ele erra em alguns casos: conta como protegido quem recebe BPC ou aluguel desse valor, e deixa de fora quem divide uma pensão. Aplicada a 2010, a regra dá a mesma resposta da oficial em 97% dos domicílios.
+
+A queda não vem dessas lacunas. Com 2010 calculado do mesmo jeito (`tests/04_lacunas_2022.R`):
+
+| | H (%) | A (%) | MPI |
+|---|---|---|---|
+| 2010, oficial | 29,7 | 38,3 | 0,114 |
+| 2010, com as lacunas de 2022 | 29,2 | 37,2 | 0,109 |
+| **2022** | **20,0** | **33,4** | **0,067** |
+
+Outras leituras da proteção levariam o H de 2022 a 22,0% (só contribuição) ou 16,8% (qualquer benefício). Tabela em `output/00_revisao/lacunas_2022.csv`.
 
 ---
 
@@ -101,17 +123,18 @@ Os scores acima usam as regras da versão anterior. O poço dentro ou fora da pr
 
 A linha é **metade do salário mínimo real médio de 2012 a 2019**: R$ 403,89 por pessoa, a preços de setembro de 2015. É a mesma do MPI-PNAD, que a expressa a preços de dezembro de 2025 (R$ 684,21), e é igual em termos reais em todos os anos.
 
-A renda por pessoa segue o MPI-PNAD: pensionistas, empregados domésticos e parentes deles ficam fora da soma da renda e da contagem de moradores. Em 1991, 2000 e 2010, a renda do domicílio publicada pelo IBGE já os exclui, o que foi confirmado somando a renda dos moradores. Em 1980, a soma é feita aqui.
+A renda por pessoa segue o MPI-PNAD: pensionistas, empregados domésticos e parentes deles ficam fora da soma da renda e da contagem de moradores. Em 1991, 2000 e 2010, a renda do domicílio publicada pelo IBGE já os exclui, o que foi confirmado somando a renda dos moradores. Em 2022, usa-se também a renda do domicílio publicada. Em 1980, a soma é feita aqui.
 
-A renda é corrigida pelo IPCA (Banco Central, série 433, em `config/ipca.csv`), com referência em setembro de 1980, setembro de 1991, agosto de 2000 e agosto de 2010.
+A renda é corrigida pelo IPCA (Banco Central, série 433, em `config/ipca.csv`), com referência em setembro de 1980, setembro de 1991, agosto de 2000, agosto de 2010 e julho de 2022. Usar agosto em 2022 mudaria o H em menos de 0,01 ponto.
 
 ---
 
 ## 5. Limites da comparação e pontos em aberto
 
 - **Material de moradia.** O censo de 2000 não pergunta sobre material, e a aproximação capta bem menos privação.
-- **Período de referência do trabalho.** São 12 meses em 1980 e 1991, e uma semana em 2000 e 2010. Afeta emprego e contribuição à previdência.
-- **Censo 2022.** Os bens se resumem a máquina de lavar e internet, e a versão pública só identifica a UF.
+- **Período de referência do trabalho.** São 12 meses em 1980 e 1991, e uma semana em 2000, 2010 e 2022. Afeta emprego e contribuição à previdência.
+- **Censo 2022.** Sem energia nem bens, o score vai no máximo a 23/27, e a pobreza fica levemente subestimada. Nas dimensões de serviços básicos e padrão de vida, compare com 2010 usando a versão com as mesmas lacunas.
+- **Atraso escolar em 2010 e 2022.** Em 2010 ele é aproximado, porque não há anos de estudo. Parte da queda (de 8,0% para 2,4%) pode vir da medida.
 
 ---
 
@@ -134,7 +157,8 @@ O nível muda, mas a queda de 1980 a 2010 aparece com qualquer regra. Tabela com
 ## 7. Amostra, estratos e pesos
 
 - **Amostra dos modelos:** até 250 domicílios por grupo de ano, UF, situação, sexo, cor e arranjo, com sorteio repetível. O peso é corrigido para que os sorteados representem todo o grupo. O original fica em `peso_original`.
-- **Estrato:** área de ponderação em 2000 e 2010. Em 1980 e 1991, que não a trazem, usa-se município × urbano ou rural, como aproximação.
+- **Estrato:** área de ponderação em 2000, 2010 e 2022. Em 1980 e 1991, que não a trazem, usa-se município × urbano ou rural, como aproximação.
+- **Regiões imediatas:** 510, com o mesmo recorte em todos os anos. Em 2022, valem as de 2010, e os cinco municípios novos seguem a tabela do IBGE.
 - **PSU:** não há. O sorteio do Censo é feito dentro do setor censitário, que não é divulgado nestas bases.
 
 ---
@@ -146,14 +170,15 @@ O nível muda, mas a queda de 1980 a 2010 aparece com qualquer regra. Tabela com
 | `tests/01_equivalencia.R` | Com as regras antigas, o código novo repete a versão anterior, domicílio a domicílio |
 | `tests/02_efeito_das_mudancas.R` | Efeito de cada mudança, uma a uma, e sensibilidade dos bens |
 | `tests/03_regras.R` | Regras refeitas de forma independente em 2% dos domicílios; código desconhecido ou coluna ausente interrompe |
+| `tests/04_lacunas_2022.R` | 2010 calculado com as lacunas de 2022, para separar a queda real da mudança do questionário |
 
-O primeiro e o segundo dependem de `data/04_output/mpi.parquet`, gerado pelo script antigo, que não roda com a versão 1.0.0 dos dados e ficou só como registro.
+O primeiro e o segundo vão até 2010 e dependem de `data/04_output/mpi.parquet`, gerado pelo script antigo, que não roda com a versão 1.0.0 dos dados e ficou só como registro.
 
 ---
 
 ## 9. Dados, versões e validação
 
-Os microdados vêm do IBGE, pelo pacote `censobr`, do Ipea. Todos os arquivos são da **versão 1.0.0** do pacote e dos dados, publicada em 16/09/2026 e **baixada em 30/12/2026**. Outras versões podem funcionar, mas não foram testadas.
+Os microdados de 1980 a 2010 vêm do IBGE, pelo pacote `censobr`, do Ipea. Todos os arquivos são da **versão 1.0.0** do pacote e dos dados, publicada em 16/09/2026 e **baixada em 30/12/2026**. Outras versões podem funcionar, mas não foram testadas.
 
 O índice anterior a esta revisão usou uma versão mais antiga dos dados, baixada em 07/06/2026. As duas foram comparadas e dão o mesmo índice em todos os domicílios. Entre elas, mudaram o formato dos códigos (de texto para número), o código de renda sem declaração em 1991 e uma pessoa a menos em 2000. O cálculo aceita os dois formatos.
 
@@ -162,7 +187,28 @@ O registro fica em arquivos que o próprio código usa:
 | Arquivo | O que guarda | O que acontece se mudar |
 |---|---|---|
 | `config/pacotes.csv` | Versões do R e dos pacotes usados no cálculo do índice | Aviso ao carregar o projeto |
-| `config/dados.csv` | Endereço, tamanho, data e SHA-256 dos oito arquivos de origem | Permite provar que um arquivo é o mesmo |
+| `config/dados.csv` | Endereço, tamanho, data e SHA-256 dos arquivos de origem | Permite provar que um arquivo é o mesmo |
 | `config/referencia.csv` | Resultado esperado: H, A, MPI, domicílios e soma dos pesos de cada censo | Aviso ao fim do cálculo |
 
 O SHA-256 é uma impressão digital: muda se um único byte do arquivo mudar. Cada novo download também é anotado, com data e versão, em `data/01_raw/registro_downloads.csv`.
+
+### Censo 2022: dados de acesso controlado
+
+A versão pública do Censo 2022 só identifica a UF e traz a idade em faixas. O índice usa a versão de **acesso controlado**, com município, área de ponderação e idade exata. O termo do IBGE proíbe repassar os arquivos e usá-los com fim comercial. Por isso, eles **não estão neste repositório**, e cada pessoa precisa pedir o próprio acesso.
+
+Para reproduzir 2022:
+
+1. Peça os microdados na página de [acesso controlado do IBGE](https://microdados.ibge.gov.br/acesso/acesso-controlado) e baixe o arquivo em CSV.
+2. Ponha o zip, sem descompactar nem renomear, em `D:/Dados_Controlados/IBGE_Censo2022`. Para usar outra pasta, defina a variável de ambiente `MPI_CENSO_2022`.
+3. Rode `R/rodar_pipeline.R`.
+
+Sem essa pasta, o projeto roda normalmente de 1980 a 2010.
+
+| Fica só na pasta controlada | Vai para o projeto |
+|---|---|
+| Os arquivos do IBGE | O código |
+| As colunas extraídas (`dom_2022`, `pes_2022`) | Totais do Brasil e das UFs |
+| O índice por domicílio (`mpi_2022`) | Médias por região imediata (mínimo de 100 domicílios na amostra) |
+| A amostra dos modelos (`mpi_amostra_2022`) | |
+
+O código recusa uma pasta que esteja dentro do projeto, que o Windows registre como de nuvem ou que tenha o nome de um serviço conhecido (OneDrive, Google Drive, Dropbox, iCloud, Box, MEGA e outros). O `.gitignore` bloqueia os arquivos de 2022 pelo nome. **Nada disso detecta programas de backup em nuvem que copiam pastas comuns:** não inclua a pasta controlada neles.

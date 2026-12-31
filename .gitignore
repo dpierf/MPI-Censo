@@ -1,6 +1,11 @@
 # Dados (brutos, processados e finais): grandes demais para o GitHub
 /data/
 
+# Censo 2022: dados controlados do IBGE nunca entram no repositório
+*_2022.parquet
+microdados_censo_amostra_2022*
+*_controlado.*
+
 # Modelos estimados
 /output/03_regressions/rds/
 

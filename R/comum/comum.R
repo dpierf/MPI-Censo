@@ -10,7 +10,38 @@
 # As variáveis e os códigos de cada censo ficam em dicionario.R, e só lá.
 # ==============================================================================
 
-ANOS <- c(1980, 1991, 2000, 2010)
+# O Censo 2022 vem do acesso controlado do IBGE: cada pessoa pede o seu, e o termo proíbe repassar
+# os arquivos. Eles, e tudo que tenha uma linha por domicílio ou pessoa, ficam só nesta pasta, fora do
+# projeto e da nuvem. Para usar outra, defina MPI_CENSO_2022. Sem a pasta, o projeto roda até 2010
+PASTA_CONTROLADA <- gsub('\\\\', '/', Sys.getenv('MPI_CENSO_2022', 'D:/Dados_Controlados/IBGE_Censo2022'))
+TEM_2022 <- dir.exists(PASTA_CONTROLADA)
+
+# Pastas que os serviços de nuvem registram no Windows, qualquer que seja o nome delas
+.nuvens_registradas <- function() {
+  pastas <- Sys.getenv(c('OneDrive', 'OneDriveConsumer', 'OneDriveCommercial'))
+  if (.Platform$OS.type == 'windows') {
+    chave  <- 'SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Explorer\\SyncRootManager'
+    lista  <- tryCatch(utils::readRegistry(chave, 'HLM', maxdepth = 3), error = function(e) list())
+    pastas <- c(pastas, unlist(lapply(lista, function(x) if (is.list(x)) x[['UserSyncRoots']])))
+  }
+  unique(Filter(nzchar, as.character(pastas)))
+}
+
+# Nomes usuais. Os curtos só valem para a pasta inteira: 'Box' é nuvem, 'Caixa_box' não
+.NOMES_NUVEM <- paste0('onedrive|dropbox|google ?drive|icloud|nextcloud|owncloud|pcloud|proton ?drive|megasync|',
+                       '/(meu drive|my drive|drives compartilhados|shared drives|box|box sync|mega|sync)/')
+
+# Não percebe programas de backup que copiam pastas comuns: não inclua esta pasta em nenhum
+conferir_pasta_controlada <- function(pasta = PASTA_CONTROLADA, registradas = .nuvens_registradas()) {
+  limpar <- function(x) paste0(tolower(sub('/+$', '', normalizePath(x, winslash = '/', mustWork = FALSE))), '/')
+  if (any(startsWith(limpar(pasta), limpar(c(getwd(), registradas)))) || grepl(.NOMES_NUVEM, limpar(pasta))) {
+    stop('Os dados controlados não podem ficar no projeto nem em pasta de nuvem: ', pasta, call. = FALSE)
+  }
+  invisible(TRUE)
+}
+if (TEM_2022) conferir_pasta_controlada()
+
+ANOS <- c(1980, 1991, 2000, 2010, if (TEM_2022) 2022)
 
 
 # 1. PASTAS E CONEXÃO ----------------------------------------------------------
@@ -19,19 +50,27 @@ PASTA_BRUTOS <- 'data/01_raw'
 PASTA_INDICE <- 'data/05_indice'
 PASTA_REVISAO <- 'output/00_revisao'
 
-arquivo_bruto  <- function(tipo, ano) file.path(PASTA_BRUTOS, paste0(tipo, '_', ano, '.parquet'))
-arquivo_indice <- function(ano) file.path(PASTA_INDICE, paste0('mpi_', ano, '.parquet'))
+# 2022 nunca vai para a pasta do projeto, que está na nuvem
+.pasta <- function(ano, pasta) ifelse(ano == 2022, PASTA_CONTROLADA, pasta)
+arquivo_bruto   <- function(tipo, ano) file.path(.pasta(ano, PASTA_BRUTOS), paste0(tipo, '_', ano, '.parquet'))
+arquivo_indice  <- function(ano) file.path(.pasta(ano, PASTA_INDICE), paste0('mpi_', ano, '.parquet'))
+arquivo_amostra <- function(ano) file.path(.pasta(ano, PASTA_INDICE), paste0('mpi_amostra_', ano, '.parquet'))
 
 # O DuckDB lê os arquivos por partes: o Censo inteiro não precisa caber na memória
 conectar <- function(memoria = '3GB', nucleos = max(1, parallel::detectCores() - 2)) {
   con <- DBI::dbConnect(duckdb::duckdb())
-  temporaria <- gsub('\\\\', '/', file.path(tempdir(), 'duckdb'))
+  # O que não cabe na memória passa pelo disco: com 2022, só na pasta controlada
+  temporaria <- gsub('\\\\', '/', file.path(if (TEM_2022) PASTA_CONTROLADA else tempdir(), paste0('duckdb_', Sys.getpid())))
   DBI::dbExecute(con, sprintf("SET memory_limit = '%s'", memoria))
   DBI::dbExecute(con, sprintf('SET threads = %d', as.integer(nucleos)))
   DBI::dbExecute(con, sprintf("SET temp_directory = '%s'", temporaria))
   con
 }
-desconectar <- function(con) DBI::dbDisconnect(con, shutdown = TRUE)
+desconectar <- function(con) {
+  temporaria <- DBI::dbGetQuery(con, "SELECT current_setting('temp_directory') AS x")$x
+  DBI::dbDisconnect(con, shutdown = TRUE)
+  if (startsWith(basename(temporaria), 'duckdb_')) unlink(temporaria, recursive = TRUE)
+}
 
 
 # 2. PESOS, CORTES E LINHA DE RENDA --------------------------------------------
@@ -65,9 +104,9 @@ PRECOS_DE <- '2015-09'
 
 # Mês da renda em cada censo e quantas unidades da moeda da época valem um real
 .renda_censo <- data.frame(
-  ano   = c(1980, 1991, 2000, 2010),
-  mes   = c('1980-09', '1991-09', '2000-08', '2010-08'),
-  moeda = c(2.75e12, 2.75e6, 1, 1)
+  ano   = c(1980, 1991, 2000, 2010, 2022),
+  mes   = c('1980-09', '1991-09', '2000-08', '2010-08', '2022-07'),
+  moeda = c(2.75e12, 2.75e6, 1, 1, 1)
 )
 
 .inflacao <- function(mes) {
@@ -110,11 +149,11 @@ regras_domicilio <- function(poco_canalizado = EXIGE_POCO_CANALIZADO, maximo_ben
   d32 = sprintf('n_bens <= %d', as.integer(maximo_bens))
 )
 
-# Atraso: mais de dois anos em relação à entrada aos 7 anos.
+# Atraso: mais de dois anos em relação à idade de entrada, que é 7 anos até 2010 e 6 em 2022.
 # 'alguém' = max; 'ninguém atingiu' = min. Sem morador na faixa de idade, não há privação
 REGRAS_MORADORES <- c(
   d41 = 'coalesce(max(case when idade between 6 and 17 then (not coalesce(frequenta, false))::int end), 0)',
-  d42 = 'coalesce(max(case when idade between 6 and 17 then coalesce(idade - 7 - estudo > 2, true)::int end), 0)',
+  d42 = 'coalesce(max(case when idade between 6 and 17 then coalesce(idade - entrada - estudo > 2, true)::int end), 0)',
   d43 = 'coalesce(min(case when idade >= 20 then coalesce(baixa_escolaridade, true)::int end), 0)',
   d51 = 'coalesce(max(case when idade between 15 and 65 then (coalesce(sem_trabalho, true) or coalesce(sem_remuneracao, false))::int end), 0)',
   d52 = 'coalesce(min((not protegido)::int), 0)'
@@ -147,8 +186,13 @@ conferir_codigos <- function(con, ano, dic = dicionario(ano)) {
 
 # Consulta que calcula um censo inteiro, com uma linha por domicílio
 sql_indice <- function(ano, dic = dicionario(ano), domicilio = regras_domicilio(), moradores = REGRAS_MORADORES) {
+  # Indicador que o censo não permite medir: fica vazio e não soma pontos. Os pesos não mudam
+  domicilio[dic$ausentes] <- 'NULL'
+  dic$pes[['entrada']] <- if (is.null(dic$entrada)) '7' else as.character(dic$entrada)
+  n_bens <- if ('d32' %in% dic$ausentes) 'NULL::INT' else
+    paste(sprintf('coalesce(%s, false)::int', c('geladeira', 'locomocao', 'telefone', 'televisao')), collapse = ' + ')
   indicadores <- c(names(domicilio), names(moradores))
-  soma  <- function(nomes) paste(sprintf('%g * %s', PESOS[nomes], nomes), collapse = ' + ')
+  soma  <- function(nomes, usar = setdiff(nomes, dic$ausentes)) paste(sprintf('%g * %s', PESOS[usar], usar), collapse = ' + ')
   dims  <- vapply(DIMENSOES, function(i) sprintf('(%s) / %g', soma(i), sum(PESOS[i])), '')
   cortes <- vapply(CORTES, function(k) sprintf('(pontos * %g >= 27 * %g)::int', k[2], k[1]), '')
   names(cortes) <- paste0('pobre_', names(CORTES))
@@ -157,9 +201,7 @@ sql_indice <- function(ano, dic = dicionario(ano), domicilio = regras_domicilio(
 WITH dom AS (
   SELECT V0300::BIGINT AS id,\n  %s\n  FROM %s
 ), dom2 AS (
-  SELECT *, coalesce(geladeira, false)::int + coalesce(locomocao, false)::int + coalesce(telefone, false)::int
-           + coalesce(televisao, false)::int AS n_bens
-  FROM dom
+  SELECT *, %s AS n_bens FROM dom
 ), pes AS (
   SELECT V0300::BIGINT AS id,\n  %s\n  FROM %s
 ), mor AS (
@@ -193,7 +235,7 @@ SELECT * EXCLUDE (pontos), substr(arranjo, 2, 2) AS arranjo2, uf // 10 AS regiao
   pontos::int AS pontos, pontos / 27 AS score, %s,
   CASE WHEN pobre_%s = 1 THEN pontos / 27 WHEN pontos IS NOT NULL THEN 0 END AS score_c
 FROM pts",
-    .lista(dic$dom), .fonte('dom', ano),
+    .lista(dic$dom), .fonte('dom', ano), n_bens,
     .lista(dic$pes), .fonte('pes', ano), .lista(moradores), fator_real(ano),
     as.integer(ano), if (ano == 1980) 10000L else 100000L,
     paste(sprintf('(%s)::int AS %s', domicilio, names(domicilio)), collapse = ',\n  '),

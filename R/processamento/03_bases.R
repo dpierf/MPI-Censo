@@ -1,10 +1,13 @@
 # ==============================================================================
 # MPI-Censo: base por região imediata (RIM) e amostra para os modelos
+#
+# A base por RIM só tem médias regionais e pode ficar no projeto. A amostra tem uma linha por
+# domicílio, e a de 2022 fica na pasta controlada.
 # ==============================================================================
 
-.CORRESPONDENCIA <- 'config/municipio_rim.parquet'   # município x RIM em cada censo, gerado por 02_crosswalk.R
+.CORRESPONDENCIA <- 'config/municipio_rim.parquet'   # município x RIM em cada censo, gerado por 02_crosswalk.R (2022: como 2010, mais os cinco municípios novos)
 
-# Todos os censos com a RIM e o estrato: área de ponderação em 2000 e 2010; em 1980 e
+# Todos os censos com a RIM e o estrato: área de ponderação em 2000, 2010 e 2022; em 1980 e
 # 1991, que não a trazem, município x situação urbana ou rural, como aproximação
 .com_rim <- function(anos = ANOS) {
   arquivos <- paste(sprintf("'%s'", arquivo_indice(anos)), collapse = ', ')
@@ -40,7 +43,7 @@ amostra_modelos <- function(con, anos = ANOS, n = 250, semente = 20180101) {
       FROM (SELECT *, row_number() OVER (PARTITION BY %1$s ORDER BY md5(V0300 || '-%2$d'), V0300) AS ordem, sum(peso) OVER (PARTITION BY %1$s) AS total
             FROM %3$s WHERE score IS NOT NULL AND sexo IS NOT NULL AND raca IS NOT NULL AND arranjo2 IS NOT NULL AND peso > 0)
       WHERE ordem <= %4$d)
-    TO '%5$s/mpi_amostra_%6$s.parquet' (FORMAT parquet)", grupo, as.integer(semente), '%s', as.integer(n), PASTA_INDICE, '%s')
-  for (a in anos) DBI::dbExecute(con, sprintf(sql, .com_rim(a), a))   # um censo por vez, para poupar memória
+    TO '%5$s' (FORMAT parquet)", grupo, as.integer(semente), '%s', as.integer(n), '%s')
+  for (a in anos) DBI::dbExecute(con, sprintf(sql, .com_rim(a), arquivo_amostra(a)))   # um censo por vez, para poupar memória
   invisible(TRUE)
 }

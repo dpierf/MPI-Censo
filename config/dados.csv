@@ -7,3 +7,4 @@ ano,base,arquivo,endereco,bytes,sha256,baixado_em
 2000,pessoas,2000_population_v1.0.0.parquet,https://github.com/ipea/censobr_prep_data/releases/download/v1.0.0/2000_population_v1.0.0.parquet,613821135,cf8537972036cfd441e4709df994e9c21750ecd03b5d51f303d09914a4e9db97,2026-12-30
 2010,domicilios,2010_households_v1.0.0.parquet,https://github.com/ipea/censobr_prep_data/releases/download/v1.0.0/2010_households_v1.0.0.parquet,148231695,cf0376a7182ad0b3ad870dcc72075db97cd31e98497df2de657ee07453249777,2026-12-30
 2010,pessoas,2010_population_v1.0.0.parquet,https://github.com/ipea/censobr_prep_data/releases/download/v1.0.0/2010_population_v1.0.0.parquet,822446295,3e1381ccfa28b9685cbf48d888b94ef04a8d7a8f9da4df24f5c534423843ec36,2026-12-30
+2022,domicilios e pessoas,microdados_censo_amostra_2022_csv_20261231_111734.zip,https://microdados.ibge.gov.br/acesso/acesso-controlado,1342282280,a03dfc355ceb901bfba26c12ad2a8a4076ba224b419efe6d099713e52137f9d1,2026-12-31

@@ -7,6 +7,7 @@
 # ==============================================================================
 
 source('R/carregar.R', encoding = 'UTF-8')
+ANOS <- ANOS[ANOS <= 2010]   # a versão anterior não tinha 2022
 source('tests/regras_anteriores.R', encoding = 'UTF-8')
 
 anos <- as.numeric(commandArgs(TRUE)); if (length(anos) == 0) anos <- ANOS

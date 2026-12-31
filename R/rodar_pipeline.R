@@ -8,6 +8,7 @@
 
 source('R/carregar.R', encoding = 'UTF-8')
 
+if (!TEM_2022) message('Censo 2022 fora do cálculo: a pasta ', PASTA_CONTROLADA, ' não existe (ver METODOLOGIA.md, seção 9)')
 for (ano in ANOS) baixar_censo(ano)
 
 con <- conectar()
