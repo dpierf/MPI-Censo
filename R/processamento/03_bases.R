@@ -5,7 +5,7 @@
 # domicílio, e a de 2022 fica na pasta controlada.
 # ==============================================================================
 
-.CORRESPONDENCIA <- 'config/municipio_rim.parquet'   # município x RIM em cada censo, gerado por 02_crosswalk.R (2022: como 2010, mais os cinco municípios novos)
+.CORRESPONDENCIA <- 'config/municipio_rim.parquet'   # município x RIM em cada censo, gerado por coleta/02_territorio.R
 
 # Todos os censos com a RIM e o estrato: área de ponderação em 2000, 2010 e 2022; em 1980 e
 # 1991, que não a trazem, município x situação urbana ou rural, como aproximação

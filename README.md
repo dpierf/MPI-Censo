@@ -25,7 +25,7 @@ MPI-Censo/
 ├── config/                      # Inflação mensal (IPCA) e tabela município x Região Imediata
 ├── output/                      # Resultados gráficos esperados
 │   ├── 00_revisao/              # Efeito das mudanças e sensibilidade da regra de bens
-│   ├── 01_descriptive/          # Gráficos do código `04_graficos.R`
+│   ├── 01_descriptive/          # Gráficos da versão anterior; os atuais saem de `R/figuras/graficos.R`
 │   ├── 02_ml/                   # Gráficos do código `05_modelagem1.R`
 │   ├── 03_regressions/          # Gráficos do código `06_modelagem2.R`
 │   ├── 04_decomposition/        # Gráficos do código `07_decomposicao.R`
@@ -36,12 +36,13 @@ MPI-Censo/
 │   ├── comum/comum.R            # Pesos, cortes, linha de renda e regras dos indicadores
 │   ├── comum/dicionario.R       # Variáveis e códigos de cada censo
 │   ├── coleta/01_censo.R        # Download dos microdados
+│   ├── coleta/02_territorio.R   # Regiões Imediatas, regiões metropolitanas e série do MPI-PNAD
 │   ├── processamento/02_indice.R  # Índice por domicílio
-│   ├── processamento/03_bases.R   # Base por Região Imediata e amostra para modelos
-│   ├── 01_tratamento.R          # Versão anterior do cálculo
-│   ├── 02_crosswalk.R           # Município x Região Imediata
-│   ├── 03_bases.R               # Versão anterior das bases
-│   └── 04 a 08                  # Gráficos e modelos, ainda com a versão anterior do índice
+│   ├── processamento/03_bases.R   # Base por Região Imediata e metropolitana e amostra para modelos
+│   ├── processamento/04_resultados.R  # Tabelas de resultados (docs/dados)
+│   ├── processamento/05_pagina.R  # Dados e mapas da página (docs)
+│   ├── figuras/graficos.R       # Figuras em PNG, a partir das tabelas de resultados
+│   └── 00 e 05 a 08             # Modelos da versão anterior do índice, a refazer
 ├── tests/                       # Testes
 ├── METODOLOGIA.md               # Regras, adaptações e pontos em aberto
 ├── LICENSE

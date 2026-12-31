@@ -6,7 +6,7 @@
 microdados_censo_amostra_2022*
 *_controlado.*
 
-# Figuras: quem baixa o projeto as gera com R/04_graficos.R
+# Figuras: quem baixa o projeto as gera com R/figuras/graficos.R
 /output/figuras/
 
 # Modelos estimados

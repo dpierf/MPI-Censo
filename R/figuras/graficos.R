@@ -3,7 +3,7 @@
 #
 # Lê as mesmas tabelas da página (docs/dados), que já vêm com o projeto: não é preciso baixar
 # os Censos nem ter os dados controlados de 2022. Rode na pasta principal do projeto:
-#   source('R/04_graficos.R', encoding = 'UTF-8')
+#   source('R/figuras/graficos.R', encoding = 'UTF-8')
 #
 # Grava em output/figuras, que fica fora do GitHub. As figuras 'anexo' são mais técnicas.
 # ==============================================================================
