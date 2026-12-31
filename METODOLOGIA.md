@@ -217,20 +217,58 @@ A versão `sem_energia_e_bens` retira esses dois indicadores de todos os anos. S
 
 **Quem é mais pobre, com as demais características iguais?** Uma regressão logística (ser pobre) e uma fracionária (parte das privações) usam região, situação, sexo e cor do responsável e arranjo. O resultado é o efeito médio: quanto mudaria a % de domicílios pobres se todos passassem da referência para a categoria, com o resto como é. As referências são Sudeste, urbano, homem, branca e casal sem filhos.
 
-**De onde vem a diferença entre dois grupos?** A decomposição de Oaxaca-Blinder separa a diferença em duas partes: a das características (os grupos vivem em regiões ou arranjos diferentes, por exemplo) e a que permanece entre domicílios parecidos. A segunda parte não mede, sozinha, discriminação: ela reúne tudo o que não foi observado.
+**De onde vem a diferença entre dois grupos?** A decomposição de Oaxaca-Blinder separa a diferença na % de domicílios pobres em duas partes: a das características (os grupos vivem em regiões ou arranjos diferentes, por exemplo) e a que permanece entre domicílios parecidos. A segunda parte não mede, sozinha, discriminação: ela reúne tudo o que não foi observado. São cinco comparações: negros e brancos; rural e urbano; responsável mulher e homem; monoparental e casal com filhos; e casal com filhos e sem filhos. A mesma conta para a parte das privações está na tabela, na coluna `modelo`.
 
 - **A renda não entra.** Ela faz parte do índice e pesa mais que qualquer outro indicador. Em 2022, eram pobres 81% dos domicílios abaixo da linha e 3% dos demais. Com a renda no modelo, a desvantagem que passa por ela sumiria: famílias monoparentais apareceriam como *menos* pobres.
 - **O Censo inteiro é usado**, e não a amostra. Como todas as variáveis são categorias, somar os domicílios de cada combinação dá os mesmos coeficientes e erros-padrão.
 - **Os erros-padrão** são agrupados por região imediata. Domicílios com cor não declarada ficam de fora (até 0,5%).
 - **A idade do responsável** não entra. Incluí-la, em faixas de dez anos, mudaria os efeitos de 2022 em até 2,3 pontos (casal com filhos passaria de 10,2 para 7,9), sem inverter nenhuma conclusão.
 
+### Painel
+
+`docs/painel` lê `painel_dados.js`, gerado por `R/processamento/06_painel.R`. As abas Comparar e Regiões repetem as tabelas de `docs/dados`. A aba Explorar cruza local, área e **uma** característica por vez, para sete cortes.
+
+- **Mínimo de 200 domicílios na amostra.** Com 200 a 400, a margem de erro típica do H é de 7 pontos; com 400 a 1.000, de 4. Recortes menores não aparecem.
+- **Sigilo de 2022.** Quando só um recorte de um grupo está oculto, ele poderia ser achado subtraindo os demais do total. Nesses casos, o menor dos outros também é oculto, e a conferência se repete até não sobrar nenhum. São 199 recortes a mais.
+- **O arquivo só traz o que aparece.** Os recortes ocultos são retirados antes da gravação, e o número de domicílios é arredondado para a centena.
+- **Uma característica por vez.** Com quatro ao mesmo tempo, a mesma proteção esconderia quase metade dos recortes de 2022. Com uma, aparecem 89%.
+- **Fora do painel:** renda e escolaridade, que fazem parte do índice, e filtros por região imediata, em que os grupos ficariam pequenos demais.
+
 ### Regiões imediatas no tempo e no espaço
 
-`R/modelagem/02_regioes.R` usa o MPI **sem energia e bens em todos os anos**. O Censo de 2022 não mede os dois, e eles pesavam mais nas regiões pobres: comparar com o índice completo criaria uma aproximação falsa.
+`R/modelagem/02_regioes.R` usa o MPI **sem energia e bens em todos os anos**. O Censo de 2022 não mede os dois, e eles pesavam mais nas regiões pobres: comparar com o índice completo criaria uma aproximação falsa. No painel, ele se chama **MPI comparável**.
+
+| Brasil | 1980 | 1991 | 2000 | 2010 | 2022 |
+|---|---|---|---|---|---|
+| MPI completo | 0,368 | 0,302 | 0,203 | 0,114 | 0,067 |
+| MPI comparável | 0,302 | 0,263 | 0,182 | 0,109 | 0,067 |
+
+A ordem das regiões quase não muda entre os dois (correlação de 0,997 ou mais em todos os anos).
 
 **Convergência.** Mede se as regiões que começaram mais pobres reduziram a pobreza em proporção maior. Valores negativos indicam aproximação. São três modelos: o simples; o que compara só regiões do mesmo estado; e o que considera que regiões vizinhas têm trajetórias parecidas (SEM, estimado por máxima verossimilhança). O simples deixa muita semelhança entre vizinhas sem explicar (índice de Moran dos resíduos de até 0,69), e por isso não deve ser lido sozinho.
 
-**Tipos de região.** As regiões de todos os Censos são agrupadas juntas (k-means, por 11 indicadores padronizados). Assim, um tipo significa o mesmo em 1980 e em 2022, e a região muda de tipo quando a situação dela muda. Com três grupos, a separação seria um pouco mais nítida (silhueta de 0,33, contra 0,26 com cinco). Cinco foram adotados porque distinguem a pobreza generalizada com moradia precária e a faixa intermediária.
+**Quanto as regiões mais pobres avançaram?** Para quem não usa o teste de convergência, o painel acompanha dois grupos fixos: as 20% de regiões mais pobres e as 20% menos pobres em 1980. Cada região conta igual na média. Os valores estão em `desigualdade_regional.csv`.
+
+| MPI comparável médio | 1980 | 1991 | 2000 | 2010 | 2022 |
+|---|---|---|---|---|---|
+| 20% mais pobres em 1980 | 0,551 | 0,495 | 0,388 | 0,272 | 0,174 |
+| 20% menos pobres em 1980 | 0,226 | 0,195 | 0,110 | 0,052 | 0,029 |
+
+A distância caiu de 0,325 para 0,145, mas a proporção subiu de 2,4 para 6,0 vezes: as mais pobres melhoraram, em ritmo mais lento.
+
+**Tipos de região.** Sete tipos, definidos por uma regra fixa. Por isso, um tipo significa o mesmo em 1980 e em 2022, e a região muda de tipo quando a situação dela muda.
+
+| Tipo | Domicílios pobres | Regiões em 1980 | Em 2022 |
+|---|---|---|---|
+| Extrema | 80% ou mais, e um terço ou mais com paredes ou cobertura precárias | 125 | 0 |
+| Crítica | 80% ou mais, com moradia melhor | 166 | 0 |
+| Severa | 60% a menos de 80% | 142 | 17 |
+| Acentuada | 45% a menos de 60% | 48 | 69 |
+| Intermediária | 30% a menos de 45% | 22 | 111 |
+| Atenuada | 15% a menos de 30% | 2 | 99 |
+| Residual | Menos de 15% | 0 | 214 |
+
+Antes, os tipos vinham de um agrupamento por semelhança (k-means, com 11 indicadores). A regra foi preferida porque qualquer pessoa consegue conferir em que tipo a região está. O agrupamento já separava as regiões quase só pelo nível de pobreza e pela moradia, que são os dois números da regra.
 
 **Concentração (LISA).** Compara a média das vizinhas de cada região com a de vizinhas sorteadas ao acaso, em 9.999 sorteios. Como são 510 testes por ano, os valores-p são corrigidos (Benjamini-Hochberg), para que até 5% das concentrações apontadas sejam falsas. A força, usada no degradê do mapa, é a distância do acaso em desvios-padrão. Ela tem correlação próxima de 1 com o Gi* de Getis e Ord, que por isso não é calculado à parte.
 
@@ -251,6 +289,7 @@ A versão `sem_energia_e_bens` retira esses dois indicadores de todos os anos. S
 | `tests/07_pagina.R` | A página e o README repetem as tabelas, o mapa está completo e `docs` não traz dado por domicílio nem por município |
 | `tests/08_modelos.R` | Regressões e decomposição iguais às calculadas domicílio a domicílio e por outro caminho |
 | `tests/09_regioes.R` | Convergência, tipos de região, concentração e componentes refeitos por outro caminho |
+| `tests/10_painel.R` | Recortes do painel iguais aos refeitos direto do índice; nenhum recorte pequeno aparece nem se descobre por subtração |
 
 **Comparação com a versão anterior.** Na revisão de 30/12/2026, o cálculo novo foi rodado com as regras antigas e repetiu o índice anterior em todos os domicílios dos quatro censos. Depois, cada regra foi trocada, uma a uma. O efeito de cada troca está em `output/00_revisao/efeito_das_mudancas.csv`. Os testes que fizeram isso dependiam de arquivos da versão anterior e foram retirados; continuam no histórico do repositório.
 

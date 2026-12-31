@@ -4,7 +4,7 @@
 #   1. docs/dados.js repete as tabelas de docs/dados
 #   2. O mapa tem as 510 regiões imediatas e as 27 UFs
 #   3. Os números e os links do README e da metodologia estão em dia
-#   4. A página só chama arquivos que existem, e nada em docs traz dado por domicílio
+#   4. A página e o painel só chamam arquivos que existem, e nada em docs traz dado por domicílio
 #   Rscript tests/07_pagina.R
 # ==============================================================================
 
@@ -46,11 +46,13 @@ faltam <- Filter(function(a) !file.exists(a), unique(c(citados('README.md'), cit
 testar(paste(c('arquivos citados no README e na metodologia existem', faltam), collapse = ' | '), length(faltam) == 0)
 testar('todos os testes aparecem no README', all(vapply(list.files('tests'), function(a) any(grepl(a, leia, fixed = TRUE)), TRUE)))
 
-pagina  <- paste(readLines('docs/index.html', encoding = 'UTF-8', warn = FALSE), collapse = '\n')
-locais  <- unique(regmatches(pagina, gregexpr('(?<=href="|src=")(?!http|#)[^"$]+', pagina, perl = TRUE))[[1]])
-testar(sprintf('arquivos chamados pela página existem: %d', length(locais)), length(locais) >= 10 && all(file.exists(file.path('docs', locais))))
-testar('nenhum código carregado de outro site', !grepl('<script[^>]+src="http|<link[^>]+href="http|@import', pagina))
+for (p in list(c('docs', 10), c('docs/painel', 5))) {
+  pagina <- paste(readLines(file.path(p[1], 'index.html'), encoding = 'UTF-8', warn = FALSE), collapse = '\n')
+  locais <- unique(regmatches(pagina, gregexpr('(?<=href="|src=")(?!http|#)[^"$]+', pagina, perl = TRUE))[[1]])
+  testar(sprintf('%s: arquivos chamados existem (%d)', p[1], length(locais)), length(locais) >= as.integer(p[2]) && all(file.exists(sub('/$', '', file.path(p[1], locais)))))
+  testar(paste0(p[1], ': nenhum código carregado de outro site'), !grepl('<script[^>]+src="http|<link[^>]+href="http|@import', pagina))
+}
 docs <- list.files('docs', recursive = TRUE)
-testar('só página, dados agregados e mapas em docs', all(grepl('^(index[.]html|dados[.]js|mapas[.]js|dados/[a-z_]+[.]csv|[.]nojekyll)$', docs)))
+testar('só página, dados agregados e mapas em docs', all(grepl('^(index[.]html|dados[.]js|mapas[.]js|dados/[a-z_]+[.]csv|painel/(index[.]html|painel[.]js|painel_dados[.]js)|[.]nojekyll)$', docs)))
 testar('nenhum código de município em docs', !any(vapply(file.path('docs', docs), function(a) grepl('code_muni|V0300|\\b(3550308|3304557|5300108)\\b', paste(readLines(a, warn = FALSE), collapse = '')), TRUE)))
 if (FALHAS > 0) { cat(FALHAS, 'falha(s)\n'); quit(status = 1) }

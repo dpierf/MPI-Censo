@@ -105,7 +105,7 @@ mapa <- function(formas, valores, titulo, subtitulo, nota, borda, limites = NULL
   v <- valores[CJ(id = unique(formas$id), ano = ANOS), on = .(id, ano)][, classe := classe(H)]
   z <- merge(formas[, ordem := .I], v[, .(id, ano, classe)], by = 'id', allow.cartesian = TRUE)[order(ano, ordem)]
   g <- ggplot(z, aes(x, y)) + geom_polygon(aes(group = id, subgroup = anel, fill = classe), colour = 'white', linewidth = borda)
-  if (!is.null(limites)) g <- g + geom_polygon(data = limites, aes(group = id, subgroup = anel), fill = NA, colour = 'white', linewidth = .35)
+  if (!is.null(limites)) g <- g + geom_polygon(data = limites, aes(group = id, subgroup = anel), fill = NA, colour = 'black', linewidth = .25)
   g + facet_wrap(~ano, ncol = 3) + coord_equal() + scale_fill_manual(values = cores(CLASSES, c(AZUIS, '#dedede')), drop = TRUE) +
     guides(fill = guide_legend(nrow = 1)) + textos(titulo, subtitulo, nota) + theme(axis.text = element_blank(), panel.grid = element_blank())
 }
@@ -230,12 +230,12 @@ figura('19_modelo_quem_e_mais_pobre', ggplot(e, aes(ano, efeito, group = categor
   textos('Quem é mais pobre, com as demais características iguais', 'Diferença na % de domicílios pobres em relação à referência, em pontos percentuais',
          'Referências: Sudeste, urbano, homem, branca e casal sem filhos. Faixa: intervalo de 95%. A renda não entra, porque faz parte do índice.'), 11, 10)
 
-o <- melt(ler('modelos_diferencas'), id.vars = c('ano', 'comparacao', 'diferenca'), measure.vars = c('composicao', 'nao_explicado'))
+o <- melt(ler('modelos_diferencas')[modelo == 'Ser pobre'], id.vars = c('ano', 'comparacao', 'diferenca'), measure.vars = c('composicao', 'nao_explicado'))
 o[, `:=`(comparacao = factor(comparacao, unique(comparacao)), variable = factor(variable, c('nao_explicado', 'composicao'), c('Entre domicílios parecidos', 'Características diferentes')))]
 figura('20_diferencas_entre_grupos', ggplot(o, aes(factor(ano), 100 * value, fill = variable)) + geom_col(width = .7, colour = 'white') + geom_hline(yintercept = 0, colour = 'grey50', linewidth = .4) +
   geom_point(data = unique(o[, .(ano, comparacao, diferenca)]), aes(factor(ano), 100 * diferenca), inherit.aes = FALSE, size = 2.4) + facet_wrap(~comparacao, scales = 'free_y') +
   scale_fill_manual(values = cores(c('Entre domicílios parecidos', 'Características diferentes'))) + scale_y_continuous(labels = decimal(0)) +
-  textos('De onde vem a diferença entre os grupos', 'Diferença na parte das privações, em pontos. Ponto preto: diferença total',
+  textos('De onde vem a diferença entre os grupos', 'Diferença na % de domicílios pobres, em pontos. Ponto preto: diferença total',
          'Características: região, situação, sexo do responsável, cor e arranjo, menos a que define os grupos (Oaxaca-Blinder).'), 10, 7)
 
 
@@ -257,21 +257,22 @@ figura('22_convergencia', ggplot(k, aes(periodo, beta, colour = modelo)) + geom_
   textos('As regiões mais pobres se aproximam das demais?', 'Abaixo de zero: aproximação relativa. Acima: afastamento. Barras: intervalo de 95%',
          'Variação anual do MPI (%) para cada 1% a mais de MPI no início do período, × 100. MPI sem energia e bens em todos os anos.'), 9.5, 6)
 
-NOMES_GRUPOS <- c('1. Pobreza generalizada e moradia precária', '2. Pobreza generalizada', '3. Pobreza alta', '4. Pobreza intermediária', '5. Pobreza baixa')
-COR_GRUPOS <- c('#7a1f5c', AZUIS[c(5, 4, 2)], '#cfe2fa')
-z <- ler('grupos_regioes')[, .(id = as.character(rim), ano, valor = factor(NOMES_GRUPOS[grupo], NOMES_GRUPOS))]
+TIPOS <- c('Extrema', 'Crítica', 'Severa', 'Acentuada', 'Intermediária', 'Atenuada', 'Residual')
+COR_TIPOS <- c('#7d3df3', '#9b5896', '#ca2c23', '#eeb97b', '#9dddff', '#57a1ea', '#194292')
+z <- ler('grupos_regioes')[, .(id = as.character(rim), ano, valor = factor(tipo, TIPOS))]
 rims <- contornos(mapas$rim)[, ordem := .I]
 juntar <- function(v) merge(rims, v[CJ(id = unique(rims$id), ano = ANOS), on = .(id, ano)], by = 'id', allow.cartesian = TRUE)[order(ano, ordem)]
-em_mapa <- list(geom_polygon(data = ufs, aes(x, y, group = id, subgroup = anel), inherit.aes = FALSE, fill = NA, colour = 'white', linewidth = .35), facet_wrap(~ano, ncol = 3), coord_equal(),
+em_mapa <- list(geom_polygon(data = ufs, aes(x, y, group = id, subgroup = anel), inherit.aes = FALSE, fill = NA, colour = 'black', linewidth = .25), facet_wrap(~ano, ncol = 3), coord_equal(),
                 theme(axis.text = element_blank(), panel.grid = element_blank()))
-z <- juntar(z)[, valor := factor(fifelse(is.na(valor), 'sem dado', as.character(valor)), c(NOMES_GRUPOS, 'sem dado'))]
+z <- juntar(z)[, valor := factor(fifelse(is.na(valor), 'sem dado', as.character(valor)), c(TIPOS, 'sem dado'))]
 figura('23_grupos_de_regioes', ggplot(z, aes(x, y, group = id, subgroup = anel, fill = valor)) + geom_polygon(colour = 'white', linewidth = .08) + em_mapa +
-  scale_fill_manual(values = cores(c(NOMES_GRUPOS, 'sem dado'), c(COR_GRUPOS, '#dedede'))) + guides(fill = guide_legend(nrow = 2)) +
-  textos('Cinco tipos de região', 'Regiões imediatas com privações parecidas. Os tipos são os mesmos em todos os anos', 'Agrupamento (k-means) por 11 indicadores, com os cinco Censos juntos. MPI sem energia e bens.'), 11, 8.8)
+  scale_fill_manual(values = cores(c(TIPOS, 'sem dado'), c(COR_TIPOS, '#dedede'))) + guides(fill = guide_legend(nrow = 1)) +
+  textos('Sete tipos de região', 'Pela % de domicílios pobres e pela qualidade da moradia. A regra é a mesma em todos os anos',
+         'Extrema: 80% ou mais de pobres e um terço ou mais com moradia precária. Crítica: 80% ou mais, com moradia melhor. As demais: a partir de 60%, 45%, 30%, 15% e menos de 15%.\nSem energia e bens em todos os anos.'), 11, 8.8)
 
-z <- ler('grupos_perfil')[, `:=`(tipo = factor(sub('[.] ', '.\n', NOMES_GRUPOS)[grupo], sub('[.] ', '.\n', NOMES_GRUPOS)), indicador = factor(indicador, rev(unique(indicador))))]
+z <- ler('grupos_perfil')[, `:=`(tipo = factor(tipo, TIPOS), indicador = factor(indicador, rev(unique(indicador))))]
 figura('24_perfil_dos_grupos', ggplot(z, aes(tipo, indicador, fill = privados)) + geom_tile(colour = 'white', linewidth = .8) + geom_text(aes(label = pct()(privados), colour = privados > .45), size = 3.4) +
-  scale_fill_gradient(low = '#eaf3fd', high = AZUIS[5], guide = 'none') + scale_colour_manual(values = c('FALSE' = 'grey10', 'TRUE' = 'white'), guide = 'none') + scale_x_discrete(position = 'top', labels = function(x) gsub(' e ', ' e\n', x)) + theme(panel.grid = element_blank()) +
+  scale_fill_gradient(low = '#eaf3fd', high = AZUIS[5], guide = 'none') + scale_colour_manual(values = c('FALSE' = 'grey10', 'TRUE' = 'white'), guide = 'none') + scale_x_discrete(position = 'top') + theme(panel.grid = element_blank()) +
   textos('O que distingue cada tipo de região', '% dos domicílios com privação em cada indicador, com os cinco Censos juntos'), 9.5, 6.5)
 
 # Degradê: quanto mais forte a cor, mais distante do acaso está o bloco de vizinhas

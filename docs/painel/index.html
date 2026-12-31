@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MPI-Censo: painel da pobreza multidimensional no Brasil</title>
+<meta name="description" content="Painel do MPI-Censo: pobreza multidimensional no Brasil de 1980 a 2022 por estado, metrópole e perfil do domicílio, comparação entre grupos e tipos de região.">
+<script>
+// Antes de desenhar, para a página não piscar na cor errada
+try { const t = localStorage.getItem('mpi-tema'); if (t) document.documentElement.dataset.tema = t; } catch (e) {}
+</script>
+<style>
+:root {
+  color-scheme: light;
+  --plano: #f9f9f9; --sup: #ffffff; --tinta: #191919; --tinta2: #666666;
+  --grade: #e7e7e7; --eixo: #c2c2c2; --borda: rgba(11,11,11,.10); --lavagem: rgba(11,11,11,.05);
+  --s1: #257de0; --s2: #f47230; --mais: #ec4647; --menos: #257de0; --fundo: #a3a3a3;
+  --m1: #84b9f3; --m2: #519ced; --m3: #257de0; --m4: #1b64be; --m5: #0e3d7e; --vazio: #dedede;
+  --t1: #191919; --t3: #ffffff; --t5: #ffffff;
+  --c1: #257de0; --c2: #f47230; --c3: #00b894; --c4: #f2a600; --c5: #ee7fac;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-tema="claro"]) {
+    color-scheme: dark;
+    --plano: #0b0b0b; --sup: #191919; --tinta: #efefef; --tinta2: #9c9c9c;
+    --grade: #303030; --eixo: #474747; --borda: rgba(255,255,255,.10); --lavagem: rgba(255,255,255,.07);
+    --s1: #338ced; --s2: #e76624; --mais: #eb6263; --menos: #338ced; --fundo: #7a7a7a;
+    --m1: #1757ac; --m2: #2370cd; --m3: #338ced; --m4: #6aabf1; --m5: #b6d5f8; --vazio: #3a3a3a;
+  --t1: #ffffff; --t3: #0b0b0b; --t5: #0b0b0b;
+  --c1: #338ced; --c2: #e76624; --c3: #00a888; --c4: #d28e05; --c5: #e24d8b;
+  }
+}
+:root[data-tema="escuro"] {
+  color-scheme: dark;
+  --plano: #0b0b0b; --sup: #191919; --tinta: #efefef; --tinta2: #9c9c9c;
+  --grade: #303030; --eixo: #474747; --borda: rgba(255,255,255,.10); --lavagem: rgba(255,255,255,.07);
+  --s1: #338ced; --s2: #e76624; --mais: #eb6263; --menos: #338ced; --fundo: #7a7a7a;
+  --m1: #1757ac; --m2: #2370cd; --m3: #338ced; --m4: #6aabf1; --m5: #b6d5f8; --vazio: #3a3a3a;
+  --t1: #ffffff; --t3: #0b0b0b; --t5: #0b0b0b;
+  --c1: #338ced; --c2: #e76624; --c3: #00a888; --c4: #d28e05; --c5: #e24d8b;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--plano); color: var(--tinta); font: 16px/1.55 system-ui, -apple-system, "Segoe UI", sans-serif; }
+main, header, footer { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
+header { padding-top: 40px; margin-bottom: 40px; }
+h1 { font-size: 20px; font-weight: 600; margin: 0; }
+.topo { display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; }
+.menu { display: inline-flex; margin: 18px 0 0; border: 1px solid var(--tinta); border-radius: 8px; overflow: hidden; background: var(--sup); }
+.menu a { display: flex; align-items: center; min-height: 44px; padding: 8px 22px; font-size: 16px; font-weight: 600; text-decoration: none; color: var(--tinta); }
+.menu a:hover { background: var(--lavagem); }
+.menu a[aria-current] { background: var(--tinta); color: var(--sup); }
+.menu a:focus-visible { outline-offset: -4px; }
+h2 { font-size: 20px; font-weight: 600; line-height: 1.3; margin: 0 0 4px; }
+h3 { font-size: 15px; font-weight: 600; margin: 0; }
+p { margin: 0 0 12px; max-width: 68ch; }
+a { color: inherit; text-underline-offset: 3px; }
+.sec { color: var(--tinta2); font-size: 14px; }
+.cartao .sec { max-width: 100ch; }
+.cartao { background: var(--sup); border: 1px solid var(--borda); border-radius: 8px; padding: 20px; }
+:focus-visible { outline: 2px solid var(--s1); outline-offset: 2px; }
+section { margin: 0 0 16px; }
+.legenda { display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: 14px; color: var(--tinta2); margin: 12px 0 4px; }
+.legenda span { display: inline-flex; align-items: center; gap: 7px; }
+.traco { width: 16px; height: 2px; border-radius: 2px; display: inline-block; flex: none; }
+.quad { width: 13px; height: 13px; border-radius: 3px; display: inline-block; flex: none; }
+.graf { position: relative; width: 100%; }
+.graf svg { display: block; width: 100%; touch-action: pan-y; }
+.graf text { font: 12px system-ui, -apple-system, "Segoe UI", sans-serif; fill: var(--tinta2); font-variant-numeric: tabular-nums; }
+.graf text.fim { fill: var(--tinta); font-weight: 600; font-variant-numeric: normal; }
+.dica { position: fixed; z-index: 9; pointer-events: none; background: var(--sup); border: 1px solid var(--eixo); border-radius: 8px; padding: 9px 12px; font-size: 13px; box-shadow: 0 4px 14px rgba(0,0,0,.14); max-width: 280px; display: none; }
+.dica .t { color: var(--tinta2); margin-bottom: 3px; }
+.dica .l { display: flex; align-items: center; gap: 7px; }
+.dica b { font-weight: 600; font-variant-numeric: tabular-nums; }
+.mini { display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 22px 26px; margin-top: 16px; }
+.inds { margin-top: 14px; display: grid; grid-template-columns: 1fr 1fr; gap: 6px 40px; }
+.inds h3 { margin: 12px 0 2px; }
+.ind { display: grid; grid-template-columns: 116px 1fr 92px; gap: 12px; align-items: center; min-height: 32px; border-radius: 6px; font-size: 14px; }
+.ind:hover { background: var(--lavagem); }
+.ind > span:last-child { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; color: var(--tinta2); }
+.ind > span:last-child b { color: var(--tinta); font-weight: 600; }
+.pista { position: relative; height: 12px; }
+.pista::before { content: ""; position: absolute; left: 0; right: 0; top: 5.5px; height: 1px; background: var(--grade); }
+.pista i { position: absolute; }
+details { margin-top: 8px; }
+summary { cursor: pointer; font-weight: 600; font-size: 14px; min-height: 40px; display: flex; align-items: center; }
+summary::before { content: "+"; width: 18px; color: var(--tinta2); }
+details[open] > summary::before { content: "–"; }
+.rolagem { overflow: auto; max-height: 460px; }
+table { border-collapse: collapse; width: 100%; font-size: 14px; font-variant-numeric: tabular-nums; }
+th, td { text-align: right; padding: 7px 10px; border-bottom: 1px solid var(--grade); white-space: nowrap; }
+th { position: sticky; top: 0; background: var(--sup); font-weight: 600; color: var(--tinta2); }
+th:first-child, td:first-child { text-align: left; }
+.botoes { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 12px; }
+.botao { display: inline-flex; align-items: center; min-height: 40px; padding: 8px 14px; border: 1px solid var(--eixo); border-radius: 8px; background: var(--sup); color: var(--tinta); text-decoration: none; font: inherit; font-size: 14px; white-space: nowrap; cursor: pointer; }
+.botao:hover { background: var(--lavagem); }
+footer { padding: 24px 20px 48px; border-top: 1px solid var(--grade); margin-top: 24px; }
+.anos { display: inline-flex; border: 1px solid var(--eixo); border-radius: 8px; overflow: hidden; }
+.anos button { min-height: 40px; padding: 8px 14px; border: 0; background: var(--sup); color: var(--tinta); font: inherit; font-size: 14px; cursor: pointer; }
+.anos button:hover { background: var(--lavagem); }
+.anos button[aria-pressed="true"] { background: var(--tinta); color: var(--sup); font-weight: 600; }
+.anos button:focus-visible { outline-offset: -4px; }
+.mapao { display: grid; grid-template-columns: minmax(0, 1.75fr) minmax(0, 1fr); gap: 28px; margin-top: 12px; }
+.mapao svg { display: block; width: 100%; height: auto; }
+.ficha { border-bottom: 1px solid var(--grade); padding-bottom: 8px; }
+.ficha p { margin: 2px 0 6px; }
+.item { display: flex; justify-content: space-between; gap: 12px; width: 100%; min-height: 32px; align-items: center; padding: 4px 8px; margin: 0 -8px; border: 0; border-radius: 6px; background: none; color: var(--tinta); font: inherit; font-size: 14px; text-align: left; cursor: pointer; }
+.item b { font-variant-numeric: tabular-nums; font-weight: 600; }
+.item:hover { background: var(--lavagem); }
+
+/* Cores dos mapas: p = MPI e % de pobres, do menor ao maior; g = tipos de região */
+:root { --p1:#cfe3fb; --p2:#9cc7f6; --p3:#5da3ee; --p4:#2a7cdb; --p5:#1c58a8; --p6:#12346c; --g1:#7d3df3; --g2:#9b5896; --g3:#ca2c23; --g4:#eeb97b; --g5:#9dddff; --g6:#57a1ea; --g7:#194292; --alta:#c8372d; --baixa:#1b64be; --roxo:#8a5cc4; }
+:root[data-tema="escuro"] { --p1:#17427f; --p2:#1f5fb4; --p3:#2f83e2; --p4:#67a8f1; --p5:#a5ccf8; --p6:#e3f0fe; --g1:#bda9fe; --g2:#b05899; --g3:#db2d27; --g4:#eeba7e; --g5:#c1e3fc; --g6:#3686e8; --g7:#004296; --alta:#f0705f; --baixa:#5aa2f2; --roxo:#b48ae6; }
+@media (prefers-color-scheme: dark) { :root:not([data-tema="claro"]) { --p1:#17427f; --p2:#1f5fb4; --p3:#2f83e2; --p4:#67a8f1; --p5:#a5ccf8; --p6:#e3f0fe; --g1:#bda9fe; --g2:#b05899; --g3:#db2d27; --g4:#eeba7e; --g5:#c1e3fc; --g6:#3686e8; --g7:#004296; --alta:#f0705f; --baixa:#5aa2f2; --roxo:#b48ae6; } }
+
+[hidden] { display: none !important; }
+header { margin-bottom: 0; }
+.menu { display: inline-flex; margin: 18px 0 0; border: 1px solid var(--tinta); border-radius: 8px; overflow: hidden; background: var(--sup); }
+.menu a { display: flex; align-items: center; min-height: 44px; padding: 8px 22px; font-size: 16px; font-weight: 600; text-decoration: none; color: var(--tinta); }
+.menu a:hover { background: var(--lavagem); }
+.menu a[aria-current] { background: var(--tinta); color: var(--sup); }
+.menu a:focus-visible { outline-offset: -4px; }
+.abas { display: flex; flex-wrap: wrap; gap: 4px 22px; margin: 10px 0 22px; border-bottom: 1px solid var(--grade); }
+.abas button { font: inherit; background: none; border: 0; border-bottom: 2px solid transparent; color: var(--tinta2); padding: 8px 0; min-height: 40px; cursor: pointer; margin-bottom: -1px; }
+.abas button:hover { color: var(--tinta); }
+.abas button[aria-selected="true"] { color: var(--tinta); font-weight: 600; border-bottom-color: var(--tinta); }
+
+/* Comentários: 14px, cinza, linhas de até 100 caracteres, como na página de resultados */
+main .sec, .leia { max-width: 100ch; }
+.leia { font-size: 14px; color: var(--tinta2); margin: 14px 0 6px; }
+.leia p { max-width: none; margin: 0 0 4px; }
+.leia ul { margin: 0 0 6px; padding-left: 20px; }
+.leia li { margin-bottom: 3px; }
+
+select, .controles input { font: inherit; font-size: 15px; color: var(--tinta); background: var(--sup); border: 1px solid var(--eixo); border-radius: 8px; min-height: 40px; padding: 6px 10px; }
+.controles { display: flex; flex-wrap: wrap; gap: 12px 24px; align-items: center; margin: 6px 0 14px; }
+.controles label { font-size: 13px; color: var(--tinta2); display: inline-flex; gap: 8px; align-items: center; }
+.controles input { width: 210px; }
+.filtros { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px 16px; margin-top: 12px; }
+.filtros label { font-size: 13px; color: var(--tinta2); display: grid; gap: 3px; min-width: 0; }
+.filtros select { width: 100%; }
+.filtros select:disabled { opacity: .5; }
+.segunda { border-top: 1px solid var(--grade); padding-top: 12px; }
+.apagado { opacity: .6; }
+#e-nota { margin: 10px 0 0; }
+.filtros ~ .controles { margin-top: 16px; }
+
+/* Explorar */
+.trio { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; margin-top: 12px; }
+.trio > div { border: 1px solid var(--grade); border-radius: 8px; padding: 12px 16px; }
+.trio .valor { font-size: 26px; font-weight: 600; line-height: 1.25; margin: 2px 0; }
+.rot { font-size: 13px; color: var(--tinta2); }
+#e-mapa path { stroke: #000; stroke-width: 1.2; cursor: pointer; }
+#e-mapa path.realce { fill: none; stroke: var(--tinta); stroke-width: 4; pointer-events: none; }
+#e-gru { grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr)); gap: 22px 40px; }
+.gru { display: grid; grid-template-columns: 138px 1fr 54px; gap: 12px; align-items: center; min-height: 30px; font-size: 14px; }
+.gru i { display: block; height: 16px; border-radius: 0 4px 4px 0; background: var(--s1); }
+.gru > :last-child { text-align: right; font-variant-numeric: tabular-nums; font-weight: 600; }
+.gru > .rot { font-weight: 400; }
+.pista { height: 16px; }
+.pista::before { top: 7.5px; }
+.pista .bar { left: 0; top: 0; height: 16px; border-radius: 0 4px 4px 0; background: var(--s1); }
+.pista .marca { top: -3px; width: 2px; height: 22px; margin-left: -1px; background: var(--tinta); }
+
+/* Comparar */
+.tres { display: grid; gap: 12px; margin: 18px 0 4px; }
+.lin { display: grid; grid-template-columns: 270px 1fr; gap: 16px; align-items: center; font-size: 14px; }
+.lin small { display: block; color: var(--tinta2); font-size: 13px; line-height: 1.35; }
+.tri { display: flex; align-items: center; gap: 10px; }
+.tri i { height: 30px; border-radius: 0 4px 4px 0; display: block; }
+.tri span { font-weight: 600; font-size: 16px; white-space: nowrap; }
+.larga { flex-wrap: wrap; }
+
+/* Regiões */
+#r-mapa path { stroke: var(--sup); stroke-width: .5; cursor: pointer; }
+#r-mapa path.uf { fill: none; stroke: #000; stroke-width: 1.5; pointer-events: none; }
+#r-mapa path.realce { fill: none; stroke: var(--tinta); stroke-width: 2.8; pointer-events: none; }
+#r-lado h3 { margin: 14px 0 4px; }
+#r-lado .ficha h3 { margin-top: 0; }
+div.item { cursor: default; }
+.regua { margin: 6px 0 12px; }
+.regua th, .regua td { font-size: 13px; padding: 4px 6px; }
+.faixa { display: flex; gap: 6px; margin: 6px 0 10px; }
+.faixa div { flex: 1; text-align: center; }
+.faixa span { display: block; border-radius: 6px; padding: 5px 0; font-weight: 600; font-size: 14px; color: #fff; }
+.faixa .q4, .faixa .q5, :root[data-tema="escuro"] .faixa .q1 { color: #191919; }
+.faixa .q0 { color: var(--tinta); }
+.faixa small { color: var(--tinta2); font-size: 12px; }
+.tipos { list-style: none; padding: 0; margin: 14px 0 6px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 330px), 1fr)); gap: 3px 24px; }
+.tipos li { display: flex; gap: 9px; }
+.tipos .quad { margin-top: 4px; }
+.calor { table-layout: fixed; min-width: 800px; }
+.calor th:first-child { width: 150px; }
+.calor td, .calor th { text-align: center; padding: 6px 8px; }
+.calor td:first-child { text-align: left; }
+
+@media (max-width: 760px) {
+  .mapao, .inds, .lin { grid-template-columns: minmax(0, 1fr); }
+  .lin { gap: 4px; }
+  .cartao { padding: 16px 14px; }
+  .anos button { padding: 8px 11px; }
+  .ind { grid-template-columns: 100px 1fr 86px; gap: 8px; font-size: 13px; }
+  .gru { grid-template-columns: 118px 1fr 50px; gap: 8px; font-size: 13px; }
+  .controles label { flex-wrap: wrap; }
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="topo">
+    <h1>Pobreza multidimensional no Brasil (MPI-Censo)</h1>
+    <button type="button" class="botao" id="tema">Modo escuro</button>
+  </div>
+  <nav class="menu" aria-label="Páginas"><a href="../">Resultados</a><a href="./" aria-current="page">Painel</a></nav>
+  <div class="abas" role="tablist">
+    <button type="button" role="tab" data-aba="explorar">Explorar</button>
+    <button type="button" role="tab" data-aba="comparar">Comparar</button>
+    <button type="button" role="tab" data-aba="regioes">Regiões</button>
+  </div>
+</header>
+
+<main>
+  <div data-painel="explorar" hidden>
+    <section class="cartao">
+      <h2>Escolha o recorte</h2><p class="sec">Local, área e corte valem sempre. Se quiser, veja também uma característica do domicílio ou do responsável.</p>
+      <div class="filtros"><label>Local <select id="e-l"></select></label><label>Área <select id="e-s"></select></label><label>É pobre quem tem ao menos <select id="e-k"></select></label></div>
+      <div class="filtros segunda"><label>Ver também por <select id="e-t"></select></label><label id="e-crot"><span id="e-cnome">Categoria</span> <select id="e-c"></select></label></div>
+      <p class="sec" id="e-nota" hidden></p>
+      <div class="controles"><div class="anos" id="e-ano"></div><div class="anos" id="e-med"></div></div>
+      <div class="botoes"><button type="button" class="botao" id="e-limpar">Limpar filtros</button><button type="button" class="botao" id="e-link">Copiar link</button><button type="button" class="botao" id="e-csv">Baixar CSV</button></div>
+    </section>
+    <section class="cartao"><h2 id="e-titulo"></h2><p class="sec" id="e-sub"></p><div class="trio" id="e-num"></div><div class="leia" id="e-frase"></div></section>
+    <section class="cartao"><h2 id="e-t1"></h2><p class="sec" id="e-s1"></p><div class="legenda" id="e-leg"></div><div class="graf" id="e-evo"></div>
+      <details><summary>Ver a tabela</summary><div class="rolagem"><table id="e-tab"></table></div></details>
+      <p class="sec" id="e-lacuna"></p></section>
+    <section class="cartao"><h2 id="e-t2"></h2><p class="sec">Com os mesmos filtros, menos o local. Clique em um estado para escolhê-lo.</p><div class="legenda" id="e-mleg"></div><div class="mapao"><div id="e-mapa"></div><div id="e-lado"></div></div></section>
+    <section class="cartao"><h2 id="e-t3"></h2><p class="sec">Todas as características, uma por quadro, no mesmo local, área e ano. O grupo escolhido fica em cor cheia.</p><div class="mini" id="e-gru"></div></section>
+    <section class="cartao"><h2 id="e-t4"></h2><p class="sec">% dos domicílios do recorte com cada privação, sejam pobres ou não. O traço vertical marca o Brasil no mesmo ano.</p><div class="inds" id="e-ind"></div></section>
+    <section class="cartao"><h2>E se a régua fosse outra?</h2><p class="sec">% de domicílios pobres conforme o mínimo de privações exigido. A linha tracejada é o corte escolhido.</p><div class="legenda" id="e-kleg"></div><div class="graf" id="e-cor"></div></section>
+    <p class="sec">Recortes com menos de 200 domicílios na amostra não aparecem. Em 2022, por sigilo, alguns maiores também ficam ocultos, para que ninguém descubra os pequenos por subtração.</p>
+  </div>
+
+  <div data-painel="comparar">
+    <p class="sec">Um grupo pode ser mais pobre por viver em outra região ou em outro tipo de arranjo. Aqui, a diferença <b>observada</b> aparece ao lado da diferença entre domicílios <b>com o resto igual</b>.</p>
+    <div class="controles"><label>Característica <select id="c-var"></select></label></div>
+    <section class="cartao">
+      <h2 id="c-titulo"></h2><p class="sec" id="c-sub"></p>
+      <div class="legenda"><span><i class="traco" style="background:var(--fundo)"></i>Diferença observada</span><span><i class="traco" style="background:var(--s1)"></i>Com o resto igual</span></div>
+      <div class="mini" id="c-graf"></div><div class="leia" id="c-frase"></div>
+      <details><summary>Ver a tabela</summary><div class="rolagem"><table id="c-tab"></table></div></details>
+    </section>
+    <section class="cartao">
+      <h2>E se os dois grupos tivessem o mesmo perfil?</h2>
+      <p class="sec">% de domicílios pobres (H). Perfil: região, área urbana ou rural, cor e sexo do responsável e arranjo, menos a característica que define os grupos.</p>
+      <div class="controles"><div class="anos larga" id="d-op"></div><div class="anos" id="d-ano"></div></div>
+      <div class="tres" id="d-barras"></div>
+      <div class="leia" id="d-frase"></div>
+      <h3 style="margin-top:24px">Nos cinco Censos</h3><div class="legenda" id="d-leg"></div><div class="graf" id="d-graf"></div>
+      <details><summary>Ver a tabela</summary><div class="rolagem"><table id="d-tab"></table></div></details>
+    </section>
+    <p class="sec">A renda não entra nas comparações porque faz parte do índice. Se entrasse, a desvantagem que passa por ela sumiria.</p>
+  </div>
+
+  <div data-painel="regioes" hidden>
+    <section class="cartao">
+      <div class="controles">
+        <div class="anos" id="r-vista"></div><div class="anos" id="r-ano"></div>
+        <label>Procurar região <input id="r-busca" list="r-lista" placeholder="Ex.: Campinas"><datalist id="r-lista"></datalist></label>
+      </div>
+      <h2 id="r-titulo" style="margin-top:18px"></h2><p class="sec" id="r-sub"></p>
+      <div class="legenda" id="r-leg"></div>
+      <div class="mapao"><div id="r-mapa"></div><div id="r-lado"></div></div>
+      <ul class="leia tipos" id="r-desc"></ul>
+      <p class="sec" id="r-nota">Para comparar os cinco Censos com a mesma régua, os mapas não contam energia e bens, que o Censo de 2022 não mediu. Por isso, até 2010, os valores podem ser menores que os da página de resultados. Em 2022, são iguais.</p>
+    </section>
+    <div>
+      <section class="cartao"><h2>O que distingue cada tipo de região</h2><p class="sec">% dos domicílios com privação em cada tipo, com os cinco Censos juntos.</p><div class="rolagem" style="max-height:none"><table class="calor" id="r-perfil"></table></div><div class="leia" id="r-perfil-ler"></div></section>
+      <section class="cartao"><h2>As regiões mais pobres alcançaram as outras?</h2><p class="sec">MPI comparável médio de dois grupos fixos, formados em 1980 e acompanhados até 2022.</p>
+        <div class="legenda"><span><i class="traco" style="background:var(--c2)"></i>20% de regiões mais pobres em 1980</span><span><i class="traco" style="background:var(--c1)"></i>20% menos pobres em 1980</span></div>
+        <div class="graf" id="r-conv"></div>
+        <div class="leia" id="r-conv-ler"></div>
+        <details><summary>Ver a tabela</summary><div class="rolagem"><table id="r-conv-tab"></table></div></details></section>
+    </div>
+  </div>
+</main>
+
+<footer class="sec">
+  <p>Pier Francesco De Maria. Edição de <span id="edicao"></span>. Fonte: Censos Demográficos de 1980, 1991, 2000, 2010 e 2022, IBGE. Elaboração própria. <a href="https://github.com/dpierf/MPI-Censo/blob/main/METODOLOGIA.md">Metodologia</a>.</p>
+</footer>
+<div class="dica" id="dica" role="status"></div>
+
+<script src="../mapas.js"></script>
+<script src="painel_dados.js"></script>
+<script src="painel.js"></script>
+</body>
+</html>

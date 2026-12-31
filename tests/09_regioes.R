@@ -1,5 +1,5 @@
 # ==============================================================================
-# Confere a convergência, os grupos, a concentração e os componentes (R/modelagem/02 e 03)
+# Confere a convergência, os tipos de região, a concentração e os componentes (R/modelagem/02 e 03)
 # por caminhos independentes, e se as tabelas gravadas estão em dia
 #   Rscript tests/09_regioes.R
 # ==============================================================================
@@ -33,11 +33,14 @@ testar(sprintf('SEM recupera valores conhecidos: beta %.2f (0,50) e lambda %.2f 
 z <- x$inicial - mean(x$inicial); d <- 0; for (i in seq_len(n)) { k <- which(W[i, ] > 0); d <- d + z[i] * mean(z[k]) }
 testar('índice de Moran refeito região a região', perto(.moran(x$inicial, W, 9)[['I']], d / sum(z^2)))
 
-# 3. Grupos
-g <- agrupar_regioes(r); K <- scale(as.matrix(r[, INDICADORES_COMUNS, with = FALSE])); centro <- rowsum(K, g$grupo) / as.vector(table(g$grupo))
-perto_de <- apply(sapply(seq_len(N_GRUPOS), function(k) rowSums(sweep(K, 2, centro[k, ])^2)), 1, which.min)
-testar('cada região está no grupo mais próximo', mean(perto_de == g$grupo) > .999)
-testar('grupos em ordem de pobreza, e tabela em dia', all(diff(tapply(g$MPI, g$grupo, mean)) < 0) && identical(as.integer(ler('grupos_regioes')[order(ano, rim), grupo]), as.integer(g[order(ano, rim), grupo])))
+# 3. Tipos: a regra escrita de novo, por extenso
+g <- ler('grupos_regioes')[order(ano, rim)]; r <- r[order(ano, rim)]
+esperado <- r[, fcase(H >= .80 & d11 >= 1 / 3, 'Extrema', H >= .80, 'Crítica', H >= .60, 'Severa', H >= .45, 'Acentuada', H >= .30, 'Intermediária', H >= .15, 'Atenuada', default = 'Residual')]
+testar('tipos iguais à regra, em todas as regiões e anos', identical(g$tipo, esperado) && identical(g$grupo, match(esperado, TIPOS_REGIAO)))
+testar('limites exatos ficam no tipo de cima', identical(tipo_regiao(c(.8, .8, .6, .45, .3, .15, .1499), c(1 / 3, .33, 0, 0, 0, 0, 0)), 1:7))
+testar('perfil dos tipos em dia', perto(ler('grupos_perfil')[indicador == 'Renda'][order(grupo), privados], r[, .(v = weighted.mean(d31, w)), keyby = match(esperado, TIPOS_REGIAO)]$v, 2e-5))
+q <- r[ano == 1980][order(MPI)]; ponta <- list(menos_pobres_1980 = q$rim[1:101], mais_pobres_1980 = tail(q$rim, 101)); a <- ler('desigualdade_regional')[order(ano)]
+testar('grupos fixos de 1980 iguais aos refeitos', all(vapply(names(ponta), function(k) perto(a[[k]], r[rim %in% ponta[[k]], mean(MPI), keyby = ano]$V1, 2e-5), TRUE)))
 
 # 4. Concentração: compara com o Gi* de Getis e Ord, em fórmula fechada
 q <- ler('concentracao'); testar('uma linha por região e ano', nrow(q) == nrow(r) && !anyDuplicated(q[, .(rim, ano)]))

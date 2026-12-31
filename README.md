@@ -1,6 +1,6 @@
 # MPI-Censo: pobreza multidimensional no Brasil
 
-**[Resultados](https://dpierf.github.io/MPI-Censo/)** · **[Metodologia](METODOLOGIA.md)** · **[Como rodar](#como-rodar)** · **[Dados](#dados)** · **[Como citar](#como-citar)**
+**[Resultados](https://dpierf.github.io/MPI-Censo/)** · **[Painel](https://dpierf.github.io/MPI-Censo/painel/)** · **[Metodologia](METODOLOGIA.md)** · **[Como rodar](#como-rodar)** · **[Dados](#dados)** · **[Como citar](#como-citar)**
 
 Calcula a pobreza multidimensional nos domicílios brasileiros em 1980, 1991, 2000, 2010 e 2022, com os microdados da amostra dos Censos Demográficos, do IBGE. O índice é o **MPI-LA** (Santos *et al.*, 2015), adaptado para que os cinco Censos sejam comparáveis.
 
@@ -11,6 +11,12 @@ Enquanto a PNAD acompanha o país ano a ano, o Censo permite ver o território d
 ## Resultados
 
 **[dpierf.github.io/MPI-Censo](https://dpierf.github.io/MPI-Censo/)**: evolução, motivos da queda, faixas de pobreza, dimensões e indicadores, mapas por estado e por região imediata, metrópoles, urbano e rural, cor ou raça, sexo do responsável, arranjos, análise de sensibilidade, comparação com a PNAD e dados para baixar.
+
+**[Painel](https://dpierf.github.io/MPI-Censo/painel/)**, em três abas:
+
+- **Explorar:** H, A e MPI por local, área urbana ou rural e corte, e por uma característica à escolha (sexo, cor ou raça e idade do responsável, arranjo ou número de moradores).
+- **Comparar:** quem é mais pobre com as demais características iguais, e o que mudaria se dois grupos tivessem o mesmo perfil.
+- **Regiões:** mapas das 510 regiões imediatas, com o MPI comparável, sete tipos de região e a concentração da pobreza.
 
 | | 1980 | 1991 | 2000 | 2010 | 2022 |
 |---|---|---|---|---|---|
@@ -111,6 +117,7 @@ A pasta precisa ficar **fora do projeto e da nuvem**: o código recusa OneDrive,
 | Modelos | `gerar_regressoes()` | Quem é mais pobre, com as demais características iguais, e de onde vêm as diferenças entre grupos |
 | Regiões | `gerar_regioes()`, `gerar_componentes()` | Convergência, tipos de região e concentração da pobreza nas 510 regiões imediatas |
 | Página | `gerar_pagina()` | Dados e mapas da página |
+| Painel | `gerar_painel()` | Dados do painel, com os recortes pequenos ocultos |
 | Conferência | `conferir_referencia()` | Compara com o resultado esperado e avisa se algo mudou |
 
 Um código que não está no dicionário de um Censo **interrompe o cálculo**, em vez de virar privação sem ninguém perceber.
@@ -122,6 +129,8 @@ Um código que não está no dicionário de um Censo **interrompe o cálculo**, 
 | Pesos, cortes, linha de renda e regras dos indicadores | `R/comum/comum.R` |
 | Variáveis e códigos de cada Censo | `R/comum/dicionario.R` |
 | Faixas de pobreza e recortes das tabelas | `R/processamento/04_resultados.R` |
+| Tipos de região | `R/modelagem/02_regioes.R` |
+| Características e tamanho mínimo dos recortes do painel | `R/processamento/06_painel.R` |
 | Regiões imediatas, metrópoles e série do MPI-PNAD | `R/coleta/02_territorio.R` |
 
 Depois de uma mudança proposital, rode `gravar_referencia(con)` e registre o motivo no histórico.
@@ -143,6 +152,7 @@ Cada arquivo roda sozinho, na pasta principal. Exemplo: `Rscript tests/01_regras
 | `07_pagina.R` | Página e README iguais às tabelas; nenhum dado por domicílio em `docs` | Pacotes do pipeline |
 | `08_modelos.R` | Regressões e decomposição refeitas por outro caminho | Índice |
 | `09_regioes.R` | Convergência, tipos de região, concentração e componentes refeitos por outro caminho | Índice |
+| `10_painel.R` | Recortes do painel refeitos direto do índice; nenhum recorte pequeno aparece nem se descobre por subtração | Índice |
 
 ---
 
@@ -170,13 +180,13 @@ MPI-Censo/
 │   ├── carregar.R                 # carrega as funções e confere os pacotes
 │   ├── comum/                     # regras do índice, dicionário dos Censos, versões e referência
 │   ├── coleta/                    # 01 e 02: Censos e território
-│   ├── processamento/             # 02 a 05: índice, bases, tabelas e página
+│   ├── processamento/             # 02 a 06: índice, bases, tabelas, página e painel
 │   ├── modelagem/                 # 01 a 03: regressões, regiões e componentes
 │   ├── figuras/graficos.R         # figuras em PNG
 │   └── 00 e 08                    # migração, da versão anterior, em revisão (ver abaixo)
 ├── config/                        # inflação, território, versões e resultado de referência
-├── tests/                         # 01 a 09
-├── docs/                          # página de resultados e, em dados/, as tabelas em CSV
+├── tests/                         # 01 a 10
+├── docs/                          # página de resultados, painel/ e, em dados/, as tabelas em CSV
 ├── output/00_revisao/             # análises de sensibilidade e efeito da revisão do índice
 ├── METODOLOGIA.md
 └── data/, output/figuras/, output/resultados/   # criadas pelo código, fora do repositório
@@ -195,6 +205,8 @@ O repositório traz só código e resultados agregados.
 - **Censo 2022 incluído**, com os microdados de acesso controlado. Energia e bens não são medidos, e a proteção social é aproximada.
 - **Nove regiões metropolitanas**, com a mesma composição em todos os anos. Em 1980, o território do Tocantins aparece separado do de Goiás.
 - **Novas faixas:** vulnerável (15% a menos de 25%), pobre (25% a menos de 50%) e extremamente pobre (50% ou mais).
+- **Painel** com filtros, comparação entre grupos e mapas das regiões imediatas. Recortes com menos de 200 domicílios na amostra não aparecem.
+- **Sete tipos de região**, definidos por uma regra fixa, no lugar dos cinco grupos por semelhança.
 - **Página de resultados** e tabelas agregadas. As figuras passaram a ser geradas por quem roda o projeto.
 - **Erros corrigidos nas figuras:** a decomposição do MPI contava uma parte duas vezes; as curvas de dominância de 1991 incluíam domicílios sem renda informada; a escala de cores dos mapas era irregular.
 - **Modelos refeitos:** regressões e diferenças entre grupos com o Censo inteiro e sem a renda, que faz parte do índice; convergência, tipos de região e concentração até 2022. Saíram *random forest*, regressão quantílica, *hotspots* e modelos espaciais de 2010.
@@ -259,7 +271,7 @@ O autor é usuário da Plataforma Lattes e, por isso, está entre os agentes a q
 | Revisão | Comparação do código com a metodologia do MPI-LA, com a tese e com os dicionários do IBGE, e correção de erros |
 | Concepção | Medição de alternativas metodológicas, com decisão do autor |
 | Análise | Reescrita do cálculo, inclusão do Censo 2022, tabelas, figuras e testes automáticos |
-| Divulgação | Página de resultados e mapas |
+| Divulgação | Página de resultados, painel e mapas |
 | Redação | *README* e metodologia |
 
 ### Participação e responsabilidade do autor

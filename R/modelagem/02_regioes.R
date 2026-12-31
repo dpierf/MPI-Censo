@@ -2,7 +2,7 @@
 # MPI-Censo: as 510 regiões imediatas no tempo e no espaço
 #
 #   1. Convergência: as regiões mais pobres se aproximam das demais?
-#   2. Grupos: regiões com privações parecidas, com os mesmos grupos em todos os anos
+#   2. Tipos: sete tipos de região, pela % de domicílios pobres e pela moradia, com a mesma regra em todos os anos
 #   3. Concentração (LISA): onde a pobreza alta ou baixa forma blocos de regiões vizinhas
 #
 # Tudo usa o MPI sem energia e bens, em todos os anos. O Censo de 2022 não mede os dois, e eles
@@ -72,23 +72,30 @@ convergencia <- function(r, periodos) {
   }))
 }
 
-# Distância entre as regiões em cada ano, e quanto dela está entre estados. Cada região vale um
-desigualdade_regional <- function(r) r[, {
+# Distância entre as regiões em cada ano, e quanto dela está entre estados. Cada região vale um.
+# As duas últimas colunas acompanham grupos fixos: as 20% mais pobres e as 20% menos pobres em 1980
+desigualdade_regional <- function(r) {
+  q <- r[ano == min(ano), .(rim, quinto = ceiling(5 * frank(MPI, ties.method = 'first') / .N))]
+  grupo <- function(k, nome) r[rim %in% q[quinto == k, rim], stats::setNames(list(mean(MPI)), nome), keyby = ano]
+  .desigualdade(r)[grupo(5, 'mais_pobres_1980'), on = 'ano'][grupo(1, 'menos_pobres_1980'), on = 'ano']
+}
+.desigualdade <- function(r) r[, {
   l <- log(MPI); uf <- rim %/% 10000; entre <- stats::ave(l, uf)
   .(regioes = .N, media = mean(MPI), desvio_em_pontos = 100 * stats::sd(MPI), variancia_log = mean((l - mean(l))^2), entre_estados = mean((entre - mean(l))^2) / mean((l - mean(l))^2), moran = .moran(MPI, .vizinhanca(rim))[['I']])
 }, by = ano]
 
 
-# 2. GRUPOS --------------------------------------------------------------------
+# 2. TIPOS --------------------------------------------------------------------
 
-N_GRUPOS <- 5
-# k-means com todas as regiões de todos os Censos juntas: um grupo significa o mesmo em 1980 e em
-# 2022, e a região muda de grupo quando a situação dela muda. Grupo 1 = mais pobre
-agrupar_regioes <- function(r, k = N_GRUPOS) {
-  X <- scale(as.matrix(r[, INDICADORES_COMUNS, with = FALSE]))
-  set.seed(2026); m <- stats::kmeans(X, k, nstart = 50, iter.max = 100)
-  ordem <- order(-tapply(r$MPI, m$cluster, mean))
-  copy(r)[, grupo := match(m$cluster, ordem)][]
+# A regra usa dois números: a % de domicílios pobres e a % com moradia de material precário. Como ela
+# não muda, um tipo significa o mesmo em 1980 e em 2022, e a região muda de tipo quando melhora
+TIPOS_REGIAO <- c('Extrema', 'Crítica', 'Severa', 'Acentuada', 'Intermediária', 'Atenuada', 'Residual')
+LIMITES_TIPO <- c(.80, .60, .45, .30, .15)
+MORADIA_PRECARIA <- 1 / 3        # separa Extrema de Crítica, as duas com 80% ou mais de pobres
+
+tipo_regiao <- function(H, precaria) {
+  k <- 7L - findInterval(H, rev(LIMITES_TIPO))     # 2 = 80% ou mais, ..., 7 = menos de 15%
+  ifelse(k == 2L & precaria >= MORADIA_PRECARIA, 1L, k)
 }
 
 
@@ -123,12 +130,12 @@ gerar_regioes <- function(con, anos = ANOS, pasta = PASTA_RESULTADOS) {
   gravar(desigualdade_regional(r), 'desigualdade_regional')
 
   nomes <- fread('config/nomes_rim.csv', encoding = 'UTF-8')
-  g <- agrupar_regioes(r)
-  gravar(g[nomes, on = 'rim', `:=`(nome = i.nome, uf = i.uf)][, .(rim, nome, uf, ano, grupo)], 'grupos_regioes')
+  g <- copy(r)[, grupo := tipo_regiao(H, d11)]
+  gravar(g[nomes, on = 'rim', `:=`(nome = i.nome, uf = i.uf)][, .(rim, nome, uf, ano, grupo, tipo = TIPOS_REGIAO[grupo], H, MPI)], 'grupos_regioes')
   perfil <- melt(g, id.vars = c('grupo', 'w', 'MPI', 'H'), measure.vars = INDICADORES_COMUNS, variable.name = 'indicador')
-  gravar(perfil[, .(privados = stats::weighted.mean(value, w), MPI = stats::weighted.mean(MPI, w), H = stats::weighted.mean(H, w)), keyby = .(grupo, indicador = factor(NOMES_INDICADORES[as.character(indicador)], NOMES_INDICADORES))], 'grupos_perfil')
+  gravar(perfil[, .(privados = stats::weighted.mean(value, w), MPI = stats::weighted.mean(MPI, w), H = stats::weighted.mean(H, w)), keyby = .(grupo, tipo = TIPOS_REGIAO[grupo], indicador = factor(NOMES_INDICADORES[as.character(indicador)], NOMES_INDICADORES))], 'grupos_perfil')
 
   gravar(lisa(r)[nomes, on = 'rim', `:=`(nome = i.nome, uf = i.uf)][, .(rim, nome, uf, ano, MPI, tipo, forca, p_corrigido)], 'concentracao', 4)
-  message('Convergência, grupos e concentração em ', pasta)
+  message('Convergência, tipos e concentração em ', pasta)
   invisible(r)
 }

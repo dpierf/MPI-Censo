@@ -37,14 +37,16 @@ testar('efeitos médios iguais aos refeitos', perto(r$efeito, unlist(lapply(name
 
 # 3. Tabelas gravadas
 e <- fread(file.path(PASTA_RESULTADOS, 'modelos_efeitos.csv'), encoding = 'UTF-8'); o <- fread(file.path(PASTA_RESULTADOS, 'modelos_diferencas.csv'), encoding = 'UTF-8')
-testar('composição e parte que sobra somam a diferença', perto(o$composicao + o$nao_explicado, o$diferenca, 3e-5) && perto(o$score_a - o$score_b, o$diferenca, 3e-5))
+testar('composição e parte que sobra somam a diferença', perto(o$composicao + o$nao_explicado, o$diferenca, 3e-5) && perto(o$media_a - o$media_b, o$diferenca, 3e-5))
 testar('as características somam a composição', perto(rowSums(o[, grep('^composicao_', names(o)), with = FALSE], na.rm = TRUE), o$composicao, 5e-5))
 d <- grupos_modelo(con, ano); desconectar(con)
+p <- d[cor %in% c('Preta', 'Parda'), sum(w * (regiao %in% c('Norte', 'Nordeste'))) / sum(w)]
+testar('perfil dos grupos igual ao refeito', perto(o[ano == max(ANOS) & modelo == 'Ser pobre' & comparacao == 'Negros e brancos', perfil_a_regiao], p, 1e-5))
 r <- regressao(d, 'pobre')
 testar('efeitos gravados estão em dia', perto(e[ano == max(ANOS) & modelo == 'Ser pobre', efeito], r$efeito, 2e-5))
 m <- fread(file.path(PASTA_RESULTADOS, 'medidas.csv'), encoding = 'UTF-8')[versao == 'oficial']
 x <- e[modelo == 'Ser pobre' & variavel == 'Sexo do responsável', .(ano, diferenca_observada)]; y <- dcast(m[recorte == 'sexo'], ano ~ grupo, value.var = 'H')[, d := Mulher - Homem]
 testar('diferença observada por sexo igual à da página', perto(x$diferenca_observada, y[match(x$ano, ano), d], 2e-3))    # aqui, sem os de cor ignorada
-testar('cinco censos, dois modelos, quatro comparações', uniqueN(e$ano) == length(ANOS) && uniqueN(e$modelo) == 2 && nrow(o) == 4 * length(ANOS))
+testar('cinco censos, dois modelos, cinco comparações', uniqueN(e$ano) == length(ANOS) && uniqueN(e$modelo) == 2 && nrow(o) == 5 * 2 * length(ANOS))
 testar('a renda não está entre as variáveis', !any(grepl('renda|rpc', c(names(VARIAVEIS_MODELO), names(d)), ignore.case = TRUE)))
 if (FALHAS > 0) { cat(FALHAS, 'falha(s)\n'); quit(status = 1) }

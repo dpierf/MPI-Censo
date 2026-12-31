@@ -67,7 +67,8 @@ regressao <- function(d, resposta, variaveis = names(VARIAVEIS_MODELO)) {
   }))))
 }
 
-# Diferença média do score entre dois grupos = parte da composição + parte que sobra.
+# Diferença média entre dois grupos = parte da composição + parte que sobra. A resposta é ser
+# pobre (o que o painel mostra) ou a parte das privações.
 # Os pesos de cada característica vêm da regressão com os dois grupos juntos e um indicador do
 # grupo. A parte que sobra é o coeficiente desse indicador: a distância entre domicílios com as
 # mesmas características observadas. Não mede, sozinha, discriminação
@@ -75,23 +76,28 @@ COMPARACOES <- list(
   list(nome = 'Negros e brancos',                      variavel = 'cor',      a = c('Preta', 'Parda'),   b = 'Branca'),
   list(nome = 'Rural e urbano',                        variavel = 'situacao', a = 'Rural',               b = 'Urbano'),
   list(nome = 'Responsável mulher e homem',            variavel = 'sexo',     a = 'Mulher',              b = 'Homem'),
-  list(nome = 'Monoparental e casal com filhos',       variavel = 'arranjo',  a = 'Monoparental',        b = 'Casal com filhos'))
+  list(nome = 'Monoparental e casal com filhos',       variavel = 'arranjo',  a = 'Monoparental',        b = 'Casal com filhos'),
+  list(nome = 'Casal com filhos e sem filhos',         variavel = 'arranjo',  a = 'Casal com filhos',    b = 'Casal sem filhos'))
 
-oaxaca_blinder <- function(d, comp) {
+# Resumo do perfil de cada grupo: % dos domicílios em cada situação
+PERFIL <- list(regiao = c('Norte', 'Nordeste'), situacao = 'Rural', sexo = 'Mulher', cor = c('Preta', 'Parda'), arranjo = c('Casal com filhos', 'Monoparental'))
+
+oaxaca_blinder <- function(d, comp, resposta = 'pobre') {
   x <- d[get(comp$variavel) %in% c(comp$a, comp$b)][, grupo := as.integer(get(comp$variavel) %in% comp$a)]
   outras <- setdiff(names(VARIAVEIS_MODELO), comp$variavel)
   for (v in outras) x[, (v) := droplevels(get(v))]
-  f  <- stats::as.formula(paste('score ~ grupo +', paste(outras, collapse = ' + ')))
+  f  <- stats::as.formula(paste(resposta, '~ grupo +', paste(outras, collapse = ' + ')))
   m  <- fixest::feols(f, x, weights = ~w, vcov = ~rim, ssc = .CORRECAO(), notes = FALSE)
-  t  <- fixest::feols(score ~ grupo, x, weights = ~w, vcov = ~rim, ssc = .CORRECAO(), notes = FALSE)
+  t  <- fixest::feols(stats::as.formula(paste(resposta, '~ grupo')), x, weights = ~w, vcov = ~rim, ssc = .CORRECAO(), notes = FALSE)
   X  <- stats::model.matrix(f, x); b <- stats::coef(m)
   A  <- x$grupo == 1
   medias <- colSums(X[A, ] * x$w[A]) / sum(x$w[A]) - colSums(X[!A, ] * x$w[!A]) / sum(x$w[!A])
   parte  <- vapply(outras, function(v) { k <- grep(paste0('^', v), names(b), value = TRUE); sum(medias[k] * b[k]) }, 0)
-  r <- data.table(comparacao = comp$nome, score_a = stats::weighted.mean(x$score[A], x$w[A]), score_b = stats::weighted.mean(x$score[!A], x$w[!A]),
+  r <- data.table(comparacao = comp$nome, media_a = stats::weighted.mean(x[[resposta]][A], x$w[A]), media_b = stats::weighted.mean(x[[resposta]][!A], x$w[!A]),
                   diferenca = stats::coef(t)[['grupo']], dif_inferior = stats::coef(t)[['grupo']] - 1.96 * fixest::se(t)[['grupo']], dif_superior = stats::coef(t)[['grupo']] + 1.96 * fixest::se(t)[['grupo']],
                   composicao = sum(parte), nao_explicado = b[['grupo']], ne_inferior = b[['grupo']] - 1.96 * fixest::se(m)[['grupo']], ne_superior = b[['grupo']] + 1.96 * fixest::se(m)[['grupo']])
   for (v in names(VARIAVEIS_MODELO)) r[, paste0('composicao_', v) := if (v %in% outras) parte[[v]] else NA_real_]
+  for (g in c('a', 'b')) for (v in names(PERFIL)) { z <- if (g == 'a') A else !A; r[, paste0('perfil_', g, '_', v) := sum(x$w[z & x[[v]] %in% PERFIL[[v]]]) / sum(x$w[z])] }
   r[]
 }
 
@@ -102,7 +108,8 @@ gerar_regressoes <- function(con, anos = ANOS, pasta = PASTA_RESULTADOS) {
     d <- grupos_modelo(con, a)
     efeitos[[length(efeitos) + 1]] <- cbind(ano = a, modelo = 'Ser pobre', regressao(d, 'pobre'))
     efeitos[[length(efeitos) + 1]] <- cbind(ano = a, modelo = 'Parte das privações', regressao(d, 'score'))
-    diferencas[[length(diferencas) + 1]] <- cbind(ano = a, rbindlist(lapply(COMPARACOES, function(k) oaxaca_blinder(d, k))))
+    diferencas[[length(diferencas) + 1]] <- cbind(ano = a, modelo = 'Ser pobre', rbindlist(lapply(COMPARACOES, function(k) oaxaca_blinder(d, k, 'pobre'))))
+    diferencas[[length(diferencas) + 1]] <- cbind(ano = a, modelo = 'Parte das privações', rbindlist(lapply(COMPARACOES, function(k) oaxaca_blinder(d, k, 'score'))))
     message('Modelos de ', a, ': ', format(sum(d$n), big.mark = '.', decimal.mark = ','), ' domicílios em ', format(nrow(d), big.mark = '.', decimal.mark = ','), ' grupos')
   }
   gravar <- function(x, nome) {

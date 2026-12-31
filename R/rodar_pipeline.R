@@ -18,9 +18,10 @@ base_rm(con)
 if (TEM_2022) {
   gerar_resultados(con)    # tabelas de docs/dados, para as figuras e a página
   gerar_regressoes(con)    # quem é mais pobre, com as demais características iguais
-  gerar_regioes(con)       # convergência, grupos e concentração das regiões imediatas
+  gerar_regioes(con)       # convergência, tipos e concentração das regiões imediatas
   gerar_componentes(con)   # as privações andam juntas?
   gerar_pagina()           # dados e mapas de docs/index.html
+  gerar_painel(con)        # dados de docs/painel, com os recortes pequenos ocultos
 } else {
   # Sem 2022, as tabelas vão para outra pasta: as publicadas em docs, com 2022, ficam como estão
   gerar_resultados(con, pasta = 'output/resultados')
