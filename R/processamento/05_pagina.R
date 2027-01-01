@@ -23,7 +23,8 @@ gerar_pagina <- function(pasta = PASTA_RESULTADOS, edicao = Sys.Date()) {
   r  <- ler('regioes_imediatas')
   p  <- fread('config/mpi_pnad.csv')
   z  <- ler('medidas')[recorte == 'brasil' & versao == 'dez_indicadores'][order(ano)]
-  l  <- ler('limites'); e <- ler('escolaridade'); q <- fread('config/pobreza_renda.csv', encoding = 'UTF-8')
+  l  <- ler('limites'); e <- ler('escolaridade'); n <- ler('renda_censos')[order(ano)]; q <- fread('config/pobreza_renda.csv', encoding = 'UTF-8')
+  o <- fread('config/pobreza_renda_pof.csv', encoding = 'UTF-8'); j <- ler('deflator')[correcao == 'do Ipea'][order(ano)]
   # De cada grupo, o valor medido e o do limite, em H e em MPI
   limite <- function(g, a, v) { x <- l[grupo == g & ano == a]; round(x[[v]][order(x$cenario != 'medido')], 4) }
 
@@ -43,7 +44,9 @@ gerar_pagina <- function(pasta = PASTA_RESULTADOS, edicao = Sys.Date()) {
     dez = list(H = round(z$H, 4), MPI = round(z$MPI, 4)),
     limites = lapply(stats::setNames(nm = unique(l$grupo)), function(g) list(H1970 = limite(g, 1970, 'H'), MPI1970 = limite(g, 1970, 'MPI'), H2022 = limite(g, 2022, 'H'), MPI2022 = limite(g, 2022, 'MPI'))),
     escolaridade = lapply(list(indice = 'do índice', epoca = 'da época'), function(r) list(privados = round(e[regra == r][order(ano), privados], 4), H = round(e[regra == r][order(ano), H], 4))),
-    renda = lapply(split(q, factor(q$codigo, unique(q$codigo))), function(x) list(anos = x$ano, pobres = round(x$pobres / 100, 4))))
+    renda = lapply(split(q, factor(q$codigo, unique(q$codigo))), function(x) list(anos = x$ano, pobres = round(x$pobres / 100, 4))),
+    renda_propria = n$pobres, pof = list(anos = o$ano, edicoes = o$edicao, pobres = round(o$pobres / 100, 4)),
+    deflator = list(H = j$H, MPI = j$MPI, privados = j$privados_renda, pobres = j$pobres_renda))
   json <- jsonlite::toJSON(dados, auto_unbox = TRUE, digits = 8, na = 'null')
   .escrever_js('docs/dados.js', 'CENSO', json)
   if (!file.exists('docs/mapas.js')) gerar_mapas()

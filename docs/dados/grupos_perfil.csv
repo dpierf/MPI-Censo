@@ -1,70 +1,70 @@
 grupo,tipo,indicador,privados,MPI,H
-1,Extrema,Material,0.53088,0.5279,0.95222
-1,Extrema,Espaço,0.06956,0.5279,0.95222
-1,Extrema,Posse,0.20198,0.5279,0.95222
-1,Extrema,Água,0.84248,0.5279,0.95222
-1,Extrema,Saneamento,0.93249,0.5279,0.95222
-1,Extrema,Renda,0.922,0.5279,0.95222
-1,Extrema,Frequência escolar,0.45644,0.5279,0.95222
-1,Extrema,Atraso escolar,0.46138,0.5279,0.95222
-1,Extrema,Escolaridade,0.90308,0.5279,0.95222
-1,Extrema,Emprego,0.84249,0.5279,0.95222
-1,Extrema,Proteção social,0.63628,0.5279,0.95222
-2,Crítica,Material,0.1428,0.43881,0.88639
-2,Crítica,Espaço,0.0339,0.43881,0.88639
-2,Crítica,Posse,0.20343,0.43881,0.88639
-2,Crítica,Água,0.62239,0.43881,0.88639
-2,Crítica,Saneamento,0.86938,0.43881,0.88639
-2,Crítica,Renda,0.87173,0.43881,0.88639
-2,Crítica,Frequência escolar,0.33368,0.43881,0.88639
-2,Crítica,Atraso escolar,0.38144,0.43881,0.88639
-2,Crítica,Escolaridade,0.8108,0.43881,0.88639
-2,Crítica,Emprego,0.8214,0.43881,0.88639
-2,Crítica,Proteção social,0.51742,0.43881,0.88639
-3,Severa,Material,0.07659,0.3006,0.69236
-3,Severa,Espaço,0.0322,0.3006,0.69236
-3,Severa,Posse,0.14693,0.3006,0.69236
-3,Severa,Água,0.33394,0.3006,0.69236
-3,Severa,Saneamento,0.6746,0.3006,0.69236
-3,Severa,Renda,0.6983,0.3006,0.69236
-3,Severa,Frequência escolar,0.18684,0.3006,0.69236
-3,Severa,Atraso escolar,0.24048,0.3006,0.69236
-3,Severa,Escolaridade,0.602,0.3006,0.69236
-3,Severa,Emprego,0.76302,0.3006,0.69236
-3,Severa,Proteção social,0.35226,0.3006,0.69236
-4,Acentuada,Material,0.03667,0.20793,0.52185
-4,Acentuada,Espaço,0.02438,0.20793,0.52185
-4,Acentuada,Posse,0.11234,0.20793,0.52185
-4,Acentuada,Água,0.22167,0.20793,0.52185
-4,Acentuada,Saneamento,0.50199,0.20793,0.52185
-4,Acentuada,Renda,0.54179,0.20793,0.52185
-4,Acentuada,Frequência escolar,0.11678,0.20793,0.52185
-4,Acentuada,Atraso escolar,0.15428,0.20793,0.52185
-4,Acentuada,Escolaridade,0.48185,0.20793,0.52185
-4,Acentuada,Emprego,0.7192,0.20793,0.52185
-4,Acentuada,Proteção social,0.29984,0.20793,0.52185
-5,Intermediária,Material,0.0183,0.13596,0.36916
-5,Intermediária,Espaço,0.01322,0.13596,0.36916
-5,Intermediária,Posse,0.09658,0.13596,0.36916
-5,Intermediária,Água,0.1403,0.13596,0.36916
-5,Intermediária,Saneamento,0.3566,0.13596,0.36916
-5,Intermediária,Renda,0.40305,0.13596,0.36916
-5,Intermediária,Frequência escolar,0.07829,0.13596,0.36916
-5,Intermediária,Atraso escolar,0.09959,0.13596,0.36916
-5,Intermediária,Escolaridade,0.35886,0.13596,0.36916
-5,Intermediária,Emprego,0.6578,0.13596,0.36916
-5,Intermediária,Proteção social,0.23784,0.13596,0.36916
-6,Atenuada,Material,0.01207,0.07629,0.22126
-6,Atenuada,Espaço,0.00754,0.07629,0.22126
-6,Atenuada,Posse,0.0822,0.07629,0.22126
-6,Atenuada,Água,0.081,0.07629,0.22126
-6,Atenuada,Saneamento,0.19908,0.07629,0.22126
-6,Atenuada,Renda,0.25274,0.07629,0.22126
-6,Atenuada,Frequência escolar,0.04129,0.07629,0.22126
-6,Atenuada,Atraso escolar,0.05828,0.07629,0.22126
-6,Atenuada,Escolaridade,0.25411,0.07629,0.22126
-6,Atenuada,Emprego,0.58283,0.07629,0.22126
-6,Atenuada,Proteção social,0.20994,0.07629,0.22126
+1,Extrema,Material,0.53088,0.52654,0.95061
+1,Extrema,Espaço,0.06956,0.52654,0.95061
+1,Extrema,Posse,0.20198,0.52654,0.95061
+1,Extrema,Água,0.84248,0.52654,0.95061
+1,Extrema,Saneamento,0.93249,0.52654,0.95061
+1,Extrema,Renda,0.91434,0.52654,0.95061
+1,Extrema,Frequência escolar,0.45644,0.52654,0.95061
+1,Extrema,Atraso escolar,0.46138,0.52654,0.95061
+1,Extrema,Escolaridade,0.90308,0.52654,0.95061
+1,Extrema,Emprego,0.84249,0.52654,0.95061
+1,Extrema,Proteção social,0.63628,0.52654,0.95061
+2,Crítica,Material,0.14566,0.43904,0.88526
+2,Crítica,Espaço,0.034,0.43904,0.88526
+2,Crítica,Posse,0.2034,0.43904,0.88526
+2,Crítica,Água,0.63052,0.43904,0.88526
+2,Crítica,Saneamento,0.87182,0.43904,0.88526
+2,Crítica,Renda,0.86381,0.43904,0.88526
+2,Crítica,Frequência escolar,0.33505,0.43904,0.88526
+2,Crítica,Atraso escolar,0.38426,0.43904,0.88526
+2,Crítica,Escolaridade,0.81403,0.43904,0.88526
+2,Crítica,Emprego,0.82236,0.43904,0.88526
+2,Crítica,Proteção social,0.52254,0.43904,0.88526
+3,Severa,Material,0.07849,0.30222,0.69319
+3,Severa,Espaço,0.03199,0.30222,0.69319
+3,Severa,Posse,0.14876,0.30222,0.69319
+3,Severa,Água,0.34197,0.30222,0.69319
+3,Severa,Saneamento,0.68559,0.30222,0.69319
+3,Severa,Renda,0.68751,0.30222,0.69319
+3,Severa,Frequência escolar,0.18879,0.30222,0.69319
+3,Severa,Atraso escolar,0.24263,0.30222,0.69319
+3,Severa,Escolaridade,0.60931,0.30222,0.69319
+3,Severa,Emprego,0.7658,0.30222,0.69319
+3,Severa,Proteção social,0.36271,0.30222,0.69319
+4,Acentuada,Material,0.03874,0.21071,0.52614
+4,Acentuada,Espaço,0.02546,0.21071,0.52614
+4,Acentuada,Posse,0.11259,0.21071,0.52614
+4,Acentuada,Água,0.23134,0.21071,0.52614
+4,Acentuada,Saneamento,0.52259,0.21071,0.52614
+4,Acentuada,Renda,0.5352,0.21071,0.52614
+4,Acentuada,Frequência escolar,0.11731,0.21071,0.52614
+4,Acentuada,Atraso escolar,0.15738,0.21071,0.52614
+4,Acentuada,Escolaridade,0.48352,0.21071,0.52614
+4,Acentuada,Emprego,0.722,0.21071,0.52614
+4,Acentuada,Proteção social,0.31192,0.21071,0.52614
+5,Intermediária,Material,0.01837,0.1375,0.37185
+5,Intermediária,Espaço,0.0128,0.1375,0.37185
+5,Intermediária,Posse,0.09865,0.1375,0.37185
+5,Intermediária,Água,0.14779,0.1375,0.37185
+5,Intermediária,Saneamento,0.36721,0.1375,0.37185
+5,Intermediária,Renda,0.39824,0.1375,0.37185
+5,Intermediária,Frequência escolar,0.07907,0.1375,0.37185
+5,Intermediária,Atraso escolar,0.10127,0.1375,0.37185
+5,Intermediária,Escolaridade,0.36399,0.1375,0.37185
+5,Intermediária,Emprego,0.65817,0.1375,0.37185
+5,Intermediária,Proteção social,0.24167,0.1375,0.37185
+6,Atenuada,Material,0.01226,0.07785,0.22453
+6,Atenuada,Espaço,0.00838,0.07785,0.22453
+6,Atenuada,Posse,0.08305,0.07785,0.22453
+6,Atenuada,Água,0.07878,0.07785,0.22453
+6,Atenuada,Saneamento,0.19919,0.07785,0.22453
+6,Atenuada,Renda,0.25485,0.07785,0.22453
+6,Atenuada,Frequência escolar,0.04667,0.07785,0.22453
+6,Atenuada,Atraso escolar,0.06255,0.07785,0.22453
+6,Atenuada,Escolaridade,0.26267,0.07785,0.22453
+6,Atenuada,Emprego,0.58857,0.07785,0.22453
+6,Atenuada,Proteção social,0.20471,0.07785,0.22453
 7,Residual,Material,0.00762,0.03383,0.10742
 7,Residual,Espaço,0.00126,0.03383,0.10742
 7,Residual,Posse,0.06906,0.03383,0.10742

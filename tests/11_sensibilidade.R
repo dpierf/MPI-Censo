@@ -1,9 +1,10 @@
 # ==============================================================================
-# Confere os limites, a escolaridade pela lei da época, os preços de 1970 e a renda de 1970
+# Confere os limites, a escolaridade pela lei da época, a renda e a outra correção da inflação
 #
 #   1. Limites de 1970 refeitos no índice; cenário de 2022 com as taxas pedidas e a mesma população
 #   2. Escolaridade da época refeita em R, morador a morador, em 2% dos domicílios de 1970
 #   3. A renda de 1970 repete a taxa de pobreza que o Ipea calculou com o mesmo Censo
+#   4. Mês da renda e correção de preços do Ipea refeitos por outro caminho; 1991 comparado com o Atlas de 2013
 #   Rscript tests/11_sensibilidade.R
 # ==============================================================================
 
@@ -40,8 +41,24 @@ testar(sprintf('escolaridade da época refeita em %s domicílios de 1970', nrow(
 testar('idade do mínimo menor em cada censo', identical(vapply(c(1970, 1980, 1991, 2000, 2010, 2022), .idade_da_epoca, 0L), c(20L, 24L, 35L, 44L, 54L, 66L)))
 
 # 3. Renda: meio salário mínimo de setembro de 1991 por pessoa, a linha da série P0 do Ipeadata
-linha <- 21000 * fator_real(1991); ipea <- fread('config/pobreza_renda.csv', encoding = 'UTF-8')[codigo == 'P0']
+linha <- 21000 * .inflacao('1991-09') / 2.75e6; ipea <- fread('config/pobreza_renda.csv', encoding = 'UTF-8')[codigo == 'P0']
 n <- vapply(ipea$ano, function(a) q("SELECT 100 * sum(peso * moradores * (rpcr < %f)::INT) / sum(peso * moradores) AS x FROM '%s' WHERE rpcr IS NOT NULL", linha, arquivo_indice(a))$x, 0)
 testar(sprintf('pobreza de renda com a linha do Ipea: %s', paste(sprintf('%d: %.1f e %.1f', ipea$ano, n, ipea$pobres), collapse = '; ')), abs(n - ipea$pobres)[ipea$ano == 1970] < 1 && all(abs(n - ipea$pobres) < 6))
+i <- fread('config/ipca.csv'); linha <- 140.005 * prod(1 + i[mes > '2010-08' & mes <= '2015-09', variacao] / 100)      # meio centavo de folga: muitos declararam R$ 140
+n <- ler('renda_censos')[order(ano)]; x <- vapply(n$ano, function(a) q("SELECT sum(peso * moradores * (rpcr <= %f)::INT) / sum(peso * moradores) AS x FROM '%s' WHERE rpcr IS NOT NULL", linha, arquivo_indice(a))$x, 0)
+testar('pobreza de renda com a linha do Atlas, refeita', identical(as.numeric(n$ano), as.numeric(ANOS)) && perto(n$pobres, x, 2e-5))
+
+# 4. Preços: a renda é a do mês anterior à data de referência de cada Censo (1º de setembro até 1991, 1º de agosto depois)
+testar('mês da renda em cada censo', identical(.renda_censo$mes, paste0(.renda_censo$ano, ifelse(.renda_censo$ano <= 1991, '-08', '-07'))))
+k <- ler('deflator'); p <- rbind(fread('config/precos_1970_1979.csv'), i); acumulada <- function(de) prod(1 + p[mes > de & mes <= '2015-09', variacao] / 100) / prod(1 + p[mes > '2015-09' & mes <= de, variacao] / 100)      # 2022 volta a 2015
+for (a in ANOS) { m0 <- paste0(a, if (a <= 1991) '-08' else '-07'); m1 <- paste0(a, if (a <= 1991) '-09' else '-08')
+  f <- sqrt(acumulada(m0) * acumulada(m1)) / .renda_censo$moeda[.renda_censo$ano == a] * if (a < 1994) 1.2225 else 1
+  # A renda em moeda da época contra a linha; em 4/27 pesa a renda, e o pobre tem 6,75 pontos ou mais
+  x <- q("SELECT sum(peso * (rpc * %1$.15g < %2$.10f)::INT) / sum(peso) AS r, sum(peso * ((pontos - 4 * d31 + CASE WHEN rpc * %1$.15g < %2$.10f THEN 4 ELSE 0 END) >= 6.75)::INT) / sum(peso) AS h FROM '%3$s' WHERE pontos IS NOT NULL", f, linha_renda(), arquivo_indice(a))
+  testar(sprintf('correção do Ipea, %d: H de %.1f%%', as.integer(a), 100 * x$h), perto(c(x$r, x$h), unlist(k[ano == a & correcao == 'do Ipea', .(privados_renda, H)]))) }
+testar('correção do índice igual às tabelas', perto(k[correcao == 'do índice'][order(ano), H], m[recorte == 'brasil'][order(ano), H]) && perto(k[correcao == 'do índice'][order(ano), pobres_renda], n$pobres))
+# R$ 140 de agosto de 2010 em cruzeiros de 1991, pelo INPC (IBGE), com os preços do dia 1º e o ajuste de 1994
+x <- q("SELECT 100 * sum(peso * moradores * (rpc <= 14890)::INT) / sum(peso * moradores) AS x FROM '%s' WHERE rpc IS NOT NULL", arquivo_indice(1991))$x; atlas <- fread('config/pobreza_renda.csv', encoding = 'UTF-8')[codigo == 'ADH_PMPOB' & ano == 1991, pobres]
+testar(sprintf('1991 com o método do Ipea e o INPC: %.1f%%, e %.1f%% no Atlas de 2013', x, atlas), abs(x - atlas) < .5)
 desconectar(con)
 if (FALHAS > 0) { cat(FALHAS, 'falha(s)\n'); quit(status = 1) }

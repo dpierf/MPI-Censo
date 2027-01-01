@@ -3,8 +3,10 @@
 #
 #   limites.csv        1970 com todos privados de proteção social, e 2022 no cenário pessimista
 #   escolaridade.csv   o índice com o mínimo de estudo que a lei de cada época exigia
+#   deflator.csv       o índice com a correção de preços sugerida pelo Ipea
+#   renda_censos.csv   % de pessoas pobres pela renda, com a linha do Atlas do Desenvolvimento Humano
 #
-# As duas tabelas vão para docs/dados, só com agregados.
+# As tabelas vão para docs/dados, só com agregados.
 # ==============================================================================
 
 # 1. LIMITES -------------------------------------------------------------------
@@ -78,5 +80,45 @@ gerar_escolaridade <- function(con, anos = ANOS, pasta = PASTA_RESULTADOS) {
   x <- rbindlist(lapply(anos, function(a) { r <- .escolaridade_da_epoca(con, a)
     data.table(ano = a, regra = c('do índice', 'da época'), idade_do_minimo_menor = c(60L, .idade_da_epoca(a)), privados = round(c(r$p_indice, r$p_epoca), 5), H = round(c(r$H_indice, r$H_epoca), 5)) }))
   fwrite(x, file.path(pasta, 'escolaridade.csv'), encoding = 'UTF-8')
+  invisible(x)
+}
+
+
+# 3. POBREZA DE RENDA NOS CENSOS -----------------------------------------------
+
+# A linha do Atlas do Desenvolvimento Humano: R$ 140 por pessoa, a preços de agosto de 2010. As séries
+# publicadas vão até 2010; esta conta, com a renda do índice, leva a mesma linha até 2022
+LINHA_ATLAS <- 140
+
+gerar_renda <- function(con, anos = ANOS, pasta = PASTA_RESULTADOS) {
+  # Meio centavo de folga: muita gente declarou exatamente R$ 140 em 2010, e a linha inclui quem tem esse valor
+  x <- rbindlist(lapply(anos, function(a) data.table(ano = a, pobres = round(DBI::dbGetQuery(con, sprintf(
+    "SELECT sum(peso * moradores * (rpcr <= %.10f)::INT) / sum(peso * moradores) AS p FROM '%s' WHERE rpcr IS NOT NULL", (LINHA_ATLAS + .005) * .inflacao('2010-08'), arquivo_indice(a)))$p, 5))))
+  fwrite(x, file.path(pasta, 'renda_censos.csv'))
+  invisible(x)
+}
+
+
+# 4. OUTRA CORREÇÃO DE PREÇOS --------------------------------------------------
+
+# Corseuil e Foguel (2002) sugerem duas mudanças. Os preços são os do dia 1º do mês seguinte ao da renda,
+# quando os salários costumam ser pagos: a média geométrica dos dois meses. E a inflação de julho de 1994
+# ganha 22,25%, que os índices não captaram na passagem para o real. Aqui, com o IPCA
+AJUSTE_1994 <- 1.2225
+.fator_ipea <- function(ano) {
+  r <- .renda_censo[match(ano, .renda_censo$ano), ]; k <- match(r$mes, names(.ipca))
+  .ipca[[PRECOS_DE]] / sqrt(.ipca[[k]] * .ipca[[k + 1]]) / r$moeda * if (ano < 1994) AJUSTE_1994 else 1
+}
+
+# A linha de renda e a do Atlas não mudam: só a renda de cada Censo
+gerar_deflator <- function(con, anos = ANOS, pasta = PASTA_RESULTADOS) {
+  x <- rbindlist(lapply(anos, function(a) rbindlist(lapply(c('do índice', 'do Ipea'), function(d) data.table(ano = a, correcao = d, DBI::dbGetQuery(con, sprintf("
+    WITH z AS (SELECT peso, moradores, rpcr * %1$.17g AS renda, d31, pontos FROM '%2$s' WHERE pontos IS NOT NULL),
+         b AS (SELECT *, (renda < %3$.10f)::INT AS novo, pontos + %4$g * ((renda < %3$.10f)::INT - d31) AS p FROM z)
+    SELECT sum(peso * novo) / sum(peso) AS privados_renda, sum(peso * (p * 4 >= 27)::INT) / sum(peso) AS H, sum(peso * p * (p * 4 >= 27)::INT) / 27 / sum(peso) AS MPI,
+      sum(peso * moradores * (renda <= %5$.10f)::INT) / sum(peso * moradores) AS pobres_renda FROM b",
+    if (d == 'do Ipea') .fator_ipea(a) / fator_real(a) else 1, arquivo_indice(a), linha_renda(), PESOS[['d31']], (LINHA_ATLAS + .005) * .inflacao('2010-08'))))))))
+  x[, c('privados_renda', 'H', 'MPI', 'pobres_renda') := lapply(.SD, round, 5), .SDcols = c('privados_renda', 'H', 'MPI', 'pobres_renda')]
+  fwrite(x, file.path(pasta, 'deflator.csv'), encoding = 'UTF-8')
   invisible(x)
 }

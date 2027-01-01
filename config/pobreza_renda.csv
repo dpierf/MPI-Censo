@@ -1,13 +1,16 @@
 codigo,serie,ano,pobres
-P0,"Censos",1970,67.9
-P0,"Censos",1980,39.47
-P0,"Censos",1991,45.46
+P0,"Censos, Atlas de 1998",1970,67.9
+P0,"Censos, Atlas de 1998",1980,39.47
+P0,"Censos, Atlas de 1998",1991,45.46
+ADH_PMPOB,"Censos, Atlas de 2013",1991,38.16
+ADH_PMPOB,"Censos, Atlas de 2013",2000,27.9
+ADH_PMPOB,"Censos, Atlas de 2013",2010,15.2
 DISOC_PPY,"PNAD, cesta de alimentos",1976,42.12
 DISOC_PPY,"PNAD, cesta de alimentos",1977,39.06
 DISOC_PPY,"PNAD, cesta de alimentos",1978,42.74
 DISOC_PPY,"PNAD, cesta de alimentos",1979,38.74
 DISOC_PPY,"PNAD, cesta de alimentos",1981,40.79
-DISOC_PPY,"PNAD, cesta de alimentos",1982,41.0
+DISOC_PPY,"PNAD, cesta de alimentos",1982,41
 DISOC_PPY,"PNAD, cesta de alimentos",1983,48.73
 DISOC_PPY,"PNAD, cesta de alimentos",1984,48.3
 DISOC_PPY,"PNAD, cesta de alimentos",1985,42.01

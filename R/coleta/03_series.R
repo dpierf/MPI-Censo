@@ -20,13 +20,14 @@
   x[, indice := valor.x / valor.y][, .(mes, variacao = round(100 * (indice / shift(indice, fill = indice[1]) - 1), 6))]
 }
 
-# Três séries, com linhas de pobreza diferentes: servem para comparar trajetórias, e não níveis
-SERIES_RENDA <- c(P0 = 'Censos', DISOC_PPY = 'PNAD, cesta de alimentos', PNADS_PERCPOBRE830 = 'PNAD, US$ 8,30')
+# Séries com linhas de pobreza diferentes: servem para comparar trajetórias, e não níveis. As duas dos Censos
+# têm linhas quase iguais, perto de R$ 140 de agosto de 2010, mas foram calculadas em épocas e com métodos diferentes
+SERIES_RENDA <- c(P0 = 'Censos, Atlas de 1998', ADH_PMPOB = 'Censos, Atlas de 2013', DISOC_PPY = 'PNAD, cesta de alimentos', PNADS_PERCPOBRE830 = 'PNAD, US$ 8,30')
 .pobreza_renda <- function() rbindlist(lapply(names(SERIES_RENDA), function(k) .ipeadata(k)[, .(codigo = k, serie = SERIES_RENDA[[k]], ano = as.integer(substr(mes, 1, 4)), pobres = round(valor, 2))]))
 
 atualizar_series <- function(pasta = 'config') {
   p <- .precos_1970(); r <- .pobreza_renda()
-  if (nrow(p) != 113 || anyNA(p) || anyNA(r) || uniqueN(r$codigo) != 3) stop('Séries do Ipeadata incompletas: nada foi gravado')
+  if (nrow(p) != 113 || anyNA(p) || anyNA(r) || uniqueN(r$codigo) != length(SERIES_RENDA)) stop('Séries do Ipeadata incompletas: nada foi gravado')
   fwrite(p, file.path(pasta, 'precos_1970_1979.csv')); fwrite(r, file.path(pasta, 'pobreza_renda.csv'), encoding = 'UTF-8')
   invisible(TRUE)
 }

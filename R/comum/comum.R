@@ -103,10 +103,11 @@ CORTES <- list('10' = c(1, 10), '20' = c(1, 5), '25' = c(1, 4), '33' = c(1, 3),
 
 PRECOS_DE <- '2015-09'
 
-# Mês da renda em cada censo e quantas unidades da moeda da época valem um real
+# Mês da renda em cada censo (sempre o anterior à data de referência) e quantas unidades da moeda da
+# época valem um real
 .renda_censo <- data.frame(
   ano   = c(1970, 1980, 1991, 2000, 2010, 2022),
-  mes   = c('1970-08', '1980-09', '1991-09', '2000-08', '2010-08', '2022-07'),
+  mes   = c('1970-08', '1980-08', '1991-08', '2000-07', '2010-07', '2022-07'),
   moeda = c(2.75e12, 2.75e12, 2.75e6, 1, 1, 1)
 )
 

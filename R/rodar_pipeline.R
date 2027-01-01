@@ -22,6 +22,8 @@ if (TEM_2022) {
   gerar_componentes(con)   # as privações andam juntas?
   gerar_limites(con)       # até onde o que 1970 e 2022 não mediram levaria o resultado
   gerar_escolaridade(con)  # o índice com o mínimo de estudo da lei de cada época
+  gerar_renda(con)         # pobreza de renda com a linha do Atlas, para comparar com as séries publicadas
+  gerar_deflator(con)      # o índice com a correção de preços sugerida pelo Ipea
   gerar_pagina()           # dados e mapas de docs/index.html
   gerar_painel(con)        # dados de docs/painel, com os recortes pequenos ocultos
 } else {

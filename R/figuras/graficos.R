@@ -308,13 +308,14 @@ figura('26_medido_e_ajustado', ggplot(z, aes(ano, MPI, colour = serie)) + geom_e
   textos('O índice com a mesma régua nos seis Censos', 'Ajustado: só os dez indicadores presentes em todos, sem energia, bens e proteção social',
          'Hastes: em 1970, todos privados de proteção social; em 2022, privação de energia e de bens no dobro da de 2010.'))
 
-q <- fread('config/pobreza_renda.csv', encoding = 'UTF-8')[, .(ano, H = pobres / 100, serie = c(P0 = 'Renda, Censos', DISOC_PPY = 'Renda, PNAD (cesta de alimentos)', PNADS_PERCPOBRE830 = 'Renda, PNAD (US$ 8,30 por dia)')[codigo])]
-q <- rbind(oficial[recorte == 'brasil', .(ano, H, serie = 'MPI-Censo (H)')], q); SERIES <- c('MPI-Censo (H)', 'Renda, Censos', 'Renda, PNAD (cesta de alimentos)', 'Renda, PNAD (US$ 8,30 por dia)'); q[, serie := factor(serie, SERIES)]
-figura('27_renda', ggplot(q, aes(ano, H, colour = serie)) + geom_line(data = q[serie %in% SERIES[3:4]], linewidth = .9) + geom_point(data = q[serie %in% SERIES[1:2]], size = 3) +
-  geom_text(data = q[serie == SERIES[1]], aes(label = pct()(H)), vjust = -1.1, size = 3.4, colour = 'grey20') + scale_colour_manual(values = cores(SERIES, CORES[c(2, 3, 1, 4)])) + guides(colour = guide_legend(nrow = 2)) +
+q <- fread('config/pobreza_renda.csv', encoding = 'UTF-8')[, .(ano, H = pobres / 100, serie = c(P0 = 'Renda, Censos (Atlas de 1998)', ADH_PMPOB = 'Renda, Censos (Atlas de 2013; 2022: cálculo próprio)', DISOC_PPY = 'Renda, PNAD (cesta de alimentos)', PNADS_PERCPOBRE830 = 'Renda, PNAD (US$ 8,30 por dia)')[codigo])]
+q <- rbind(oficial[recorte == 'brasil', .(ano, H, serie = 'MPI-Censo (H)')], q, fread('config/pobreza_renda_pof.csv', encoding = 'UTF-8')[, .(ano, H = pobres / 100, serie = 'Renda em dinheiro, POF (cálculo próprio)')],
+           ler('renda_censos')[ano == 2022, .(ano, H = pobres, serie = 'Renda, Censos (Atlas de 2013; 2022: cálculo próprio)')]); SERIES <- c('MPI-Censo (H)', 'Renda, Censos (Atlas de 1998)', 'Renda, Censos (Atlas de 2013; 2022: cálculo próprio)', 'Renda em dinheiro, POF (cálculo próprio)', 'Renda, PNAD (cesta de alimentos)', 'Renda, PNAD (US$ 8,30 por dia)'); q[, serie := factor(serie, SERIES)]
+figura('27_renda', ggplot(q, aes(ano, H, colour = serie)) + geom_line(data = q[serie %in% SERIES[5:6]], linewidth = .9) + geom_line(data = q[serie %in% SERIES[1:4]], linewidth = .7, linetype = 'dashed') + geom_point(data = q[serie %in% SERIES[1:4]], size = 3) +
+  geom_text(data = q[serie == SERIES[1]], aes(label = pct()(H)), vjust = -1.1, size = 3.4, colour = 'grey20') + scale_colour_manual(values = cores(SERIES, c(CORES[c(2, 3, 5)], '#9a6bdc', CORES[c(1, 4)]))) + guides(colour = guide_legend(nrow = 3)) +
   scale_x_continuous(breaks = seq(1970, 2020, 10)) + scale_y_continuous(labels = pct(), limits = c(0, 1), expand = c(0, 0)) +
   textos('Pobreza multidimensional e pobreza de renda', '% de domicílios pobres no MPI-Censo e % de pessoas pobres pela renda',
-         'As linhas de pobreza são diferentes: compare as trajetórias, e não os níveis. Renda: séries P0, DISOC_PPY e PNADS_PERCPOBRE830, do Ipeadata.'))
+         'As linhas de pobreza são diferentes: compare as trajetórias, e não os níveis.\nRenda: séries P0, ADH_PMPOB, DISOC_PPY e PNADS_PERCPOBRE830, do Ipeadata; POF: microdados do IBGE, linha de R$ 140.\nTracejado: ligação entre Censos ou entre edições da POF, sem dado no meio.'))
 
 e <- melt(ler('escolaridade'), id.vars = c('ano', 'regra'), measure.vars = c('privados', 'H'))[, `:=`(variable = factor(variable, c('privados', 'H'), c('Privados em escolaridade', 'Domicílios pobres (H)')), regra = factor(paste('Regra', regra), paste('Regra', c('do índice', 'da época'))))]
 figura('28_escolaridade', ggplot(e, aes(ano, value, colour = regra)) + serie_anos(.9, 2.4) + facet_wrap(~variable) + scale_colour_manual(values = cores(levels(e$regra))) + eixo_anos() +
