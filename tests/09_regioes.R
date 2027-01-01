@@ -39,7 +39,7 @@ esperado <- r[, fcase(H >= .80 & d11 >= 1 / 3, 'Extrema', H >= .80, 'Crítica', 
 testar('tipos iguais à regra, em todas as regiões e anos', identical(g$tipo, esperado) && identical(g$grupo, match(esperado, TIPOS_REGIAO)))
 testar('limites exatos ficam no tipo de cima', identical(tipo_regiao(c(.8, .8, .6, .45, .3, .15, .1499), c(1 / 3, .33, 0, 0, 0, 0, 0)), 1:7))
 testar('perfil dos tipos em dia', perto(ler('grupos_perfil')[indicador == 'Renda'][order(grupo), privados], r[, .(v = weighted.mean(d31, w)), keyby = match(esperado, TIPOS_REGIAO)]$v, 2e-5))
-q <- r[ano == 1980][order(MPI)]; ponta <- list(menos_pobres_1980 = q$rim[1:101], mais_pobres_1980 = tail(q$rim, 101)); a <- ler('desigualdade_regional')[order(ano)]
+q <- r[ano == 1980][order(MPI)]; n <- nrow(q); ponta <- list(menos_pobres_1980 = q$rim[seq_len(n %/% 5)], mais_pobres_1980 = tail(q$rim, n - (4 * n) %/% 5)); a <- ler('desigualdade_regional')[order(ano)]
 testar('grupos fixos de 1980 iguais aos refeitos', all(vapply(names(ponta), function(k) perto(a[[k]], r[rim %in% ponta[[k]], mean(MPI), keyby = ano]$V1, 2e-5), TRUE)))
 
 # 4. Concentração: compara com o Gi* de Getis e Ord, em fórmula fechada

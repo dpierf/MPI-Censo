@@ -159,9 +159,18 @@ O nível muda, mas a queda de 1980 a 2010 aparece com qualquer regra. Tabela com
 
 - **Amostra dos modelos:** até 250 domicílios por grupo de ano, UF, situação, sexo, cor e arranjo, com sorteio repetível. O peso é corrigido para que os sorteados representem todo o grupo. O original fica em `peso_original`.
 - **Estrato:** área de ponderação em 2000, 2010 e 2022. Em 1980 e 1991, que não a trazem, usa-se município × urbano ou rural, como aproximação.
-- **Regiões imediatas:** 510, com o mesmo recorte em todos os anos. Em 2022, valem as de 2010, e os cinco municípios novos seguem a tabela do IBGE.
+- **Regiões imediatas:** 510, com o mesmo recorte em todos os anos. Cada município fica na região em que está hoje, pela tabela do IBGE. Ver abaixo.
 - **Regiões metropolitanas:** as nove criadas pelas [Leis Complementares 14/1973](https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp14.htm) e [20/1974](https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp20.htm): São Paulo, Rio de Janeiro, Belo Horizonte, Porto Alegre, Curitiba, Recife, Salvador, Fortaleza e Belém. Os resultados saem para cada uma e para o agregado. Ver abaixo.
 - **PSU:** não há. O sorteio do Censo é feito dentro do setor censitário, que não é divulgado nestas bases.
+
+**Como cada município entra em uma região imediata.** As regiões imediatas foram criadas pelo IBGE em 2017, e os Censos anteriores não as trazem. O município é ligado à região atual pelo código do IBGE, que acompanha a sede mesmo quando o território muda.
+
+- **Por que não pelo mapa.** Até 31/12/2026, valia a região em que caía um ponto no interior do município. Isso erra nos municípios muito extensos que depois se dividiram. O ponto de Boa Vista em 1991 caía na região de Pacaraima: a da capital aparecia com 93,6% de pobres, e o valor correto é 72,4%.
+- **Qual acerta mais.** Nos municípios de 1980 em que os dois métodos divergem, 70% dos domicílios do território antigo estavam, em 2000, na região escolhida pela sede, e 24% na escolhida pelo ponto. Em todos os municípios, são 98,5% e 97,7%.
+- **Limite.** Quando um município antigo se dividiu entre regiões, todos os seus moradores ficam na região da sede.
+- **Regiões sem dado.** Dez em 1980, porque os municípios que as formam ainda não existiam, e Porto Grande (AP) em 1991, com menos de 100 domicílios na amostra.
+
+O ponto no mapa só vale para códigos que não existem mais.
 
 **Por que só nove regiões metropolitanas.** Hoje, os estados é que criam as RMs, e o país tem mais de 80, muitas sem dinâmica metropolitana. As nove têm base legal anterior a 1980 e estão entre as 15 metrópoles que o IBGE identifica pela influência sobre outras cidades.
 
@@ -178,7 +187,7 @@ O nível muda, mas a queda de 1980 a 2010 aparece com qualquer regra. Tabela com
 
 Resultados em `docs/dados/medidas.csv` e comparação dos recortes em `output/00_revisao/rms_recortes.csv`.
 
-**Território em 1980.** Nas tabelas por UF e por região, vale o território atual. Os 53 municípios que hoje formam o Tocantins, criado em 1988, saem de Goiás e do Centro-Oeste e entram no Norte. Fernando de Noronha entra em Pernambuco.
+**Território em 1980.** Nas tabelas por UF e por região, vale o território atual. Os 52 municípios de então que hoje formam o Tocantins, criado em 1988, saem de Goiás e do Centro-Oeste e entram no Norte. Fernando de Noronha entra em Pernambuco.
 
 ### Faixas de pobreza
 
@@ -245,14 +254,14 @@ A versão `sem_energia_e_bens` retira esses dois indicadores de todos os anos. S
 
 A ordem das regiões quase não muda entre os dois (correlação de 0,997 ou mais em todos os anos).
 
-**Convergência.** Mede se as regiões que começaram mais pobres reduziram a pobreza em proporção maior. Valores negativos indicam aproximação. São três modelos: o simples; o que compara só regiões do mesmo estado; e o que considera que regiões vizinhas têm trajetórias parecidas (SEM, estimado por máxima verossimilhança). O simples deixa muita semelhança entre vizinhas sem explicar (índice de Moran dos resíduos de até 0,69), e por isso não deve ser lido sozinho.
+**Convergência.** Mede se as regiões que começaram mais pobres reduziram a pobreza em proporção maior. Valores negativos indicam aproximação. São três modelos: o simples; o que compara só regiões do mesmo estado; e o que considera que regiões vizinhas têm trajetórias parecidas (SEM, estimado por máxima verossimilhança). O simples deixa muita semelhança entre vizinhas sem explicar (índice de Moran dos resíduos de até 0,71), e por isso não deve ser lido sozinho.
 
 **Quanto as regiões mais pobres avançaram?** Para quem não usa o teste de convergência, o painel acompanha dois grupos fixos: as 20% de regiões mais pobres e as 20% menos pobres em 1980. Cada região conta igual na média. Os valores estão em `desigualdade_regional.csv`.
 
 | MPI comparável médio | 1980 | 1991 | 2000 | 2010 | 2022 |
 |---|---|---|---|---|---|
-| 20% mais pobres em 1980 | 0,551 | 0,495 | 0,388 | 0,272 | 0,174 |
-| 20% menos pobres em 1980 | 0,226 | 0,195 | 0,110 | 0,052 | 0,029 |
+| 20% mais pobres em 1980 | 0,551 | 0,495 | 0,389 | 0,273 | 0,174 |
+| 20% menos pobres em 1980 | 0,226 | 0,194 | 0,110 | 0,052 | 0,029 |
 
 A distância caiu de 0,325 para 0,145, mas a proporção subiu de 2,4 para 6,0 vezes: as mais pobres melhoraram, em ritmo mais lento.
 
@@ -260,10 +269,10 @@ A distância caiu de 0,325 para 0,145, mas a proporção subiu de 2,4 para 6,0 v
 
 | Tipo | Domicílios pobres | Regiões em 1980 | Em 2022 |
 |---|---|---|---|
-| Extrema | 80% ou mais, e um terço ou mais com paredes ou cobertura precárias | 125 | 0 |
-| Crítica | 80% ou mais, com moradia melhor | 166 | 0 |
+| Extrema | 80% ou mais, e um terço ou mais com paredes ou cobertura precárias | 118 | 0 |
+| Crítica | 80% ou mais, com moradia melhor | 167 | 0 |
 | Severa | 60% a menos de 80% | 142 | 17 |
-| Acentuada | 45% a menos de 60% | 48 | 69 |
+| Acentuada | 45% a menos de 60% | 49 | 69 |
 | Intermediária | 30% a menos de 45% | 22 | 111 |
 | Atenuada | 15% a menos de 30% | 2 | 99 |
 | Residual | Menos de 15% | 0 | 214 |

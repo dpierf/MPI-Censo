@@ -163,7 +163,7 @@ Cada arquivo roda sozinho, na pasta principal. Exemplo: `Rscript tests/01_regras
 | Censos de 1980 a 2010 | IBGE, pelo pacote [censobr](https://github.com/ipeaGIT/censobr), do Ipea | 1.0.0, baixada em 30/12/2026 |
 | Censo 2022 | IBGE, acesso controlado | Arquivo recebido em 31/12/2026 |
 | Inflação (IPCA) | Banco Central, série 433 | `config/ipca.csv` |
-| Regiões imediatas e municípios | IBGE, pelo pacote `geobr` | Mapas de 1980 a 2020 |
+| Regiões imediatas e municípios | IBGE: tabela de municípios de 2022, que acompanha o dicionário do `censobr`, e mapas do pacote `geobr` | Mapas de 1980 a 2020 |
 | Regiões metropolitanas | Leis Complementares [14/1973](https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp14.htm) e [20/1974](https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp20.htm); composição de 2022 | `config/municipio_rm.csv` |
 | Série da PNAD | [MPI-PNAD](https://dpierf.github.io/MPI-PNAD/) | Edição de 23/12/2026 |
 
@@ -199,6 +199,12 @@ O repositório traz só código e resultados agregados.
 ---
 
 ## Histórico
+
+**01/01/2027: municípios ligados à região imediata atual**
+
+- **Erro corrigido:** alguns municípios muito extensos estavam na região imediata errada, sobretudo em 1980 e 1991, porque a ligação usava um ponto no mapa. Agora vale a região em que o município está hoje, pela tabela do IBGE. Os casos maiores são Boa Vista e Macapá, contadas em regiões vizinhas.
+- **Efeito:** em 1991, a pobreza da região de Boa Vista passa de 93,6% para 72,4%, e a da região de Macapá, de 86,0% para 72,3%. Os totais do Brasil não mudam. Em 1980, Campos Belos (GO) sai do Tocantins, com efeito de até 0,1 ponto nos dois estados.
+- **Regiões sem dado:** passam de cinco para dez em 1980, e de nenhuma para uma em 1991.
 
 **31/12/2026: Censo 2022, território e página**
 
@@ -264,7 +270,7 @@ O autor é usuário da Plataforma Lattes e, por isso, está entre os agentes a q
 | Análise | Primeiras versões do índice, dos gráficos, dos modelos e da análise espacial |
 | Redação | Documentação da primeira versão |
 
-**Claude Opus 5.6**, por meio do Claude Code (29/12/2026 a 31/12/2026)
+**Claude Opus 5.6**, por meio do Claude Code (29/12/2026 a 01/01/2027)
 
 | Fase | Finalidade |
 |---|---|

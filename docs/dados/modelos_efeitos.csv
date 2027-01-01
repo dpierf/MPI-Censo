@@ -1,110 +1,110 @@
 ano,modelo,variavel,categoria,referencia,diferenca_observada,efeito,ic_inferior,ic_superior,razao_de_chances,rc_inferior,rc_superior
-1980,Ser pobre,Região,Norte,Sudeste,0.35695,0.15045,0.0638,0.23709,2.43051,1.41535,4.1738
-1980,Ser pobre,Região,Nordeste,Sudeste,0.37586,0.1928,0.12753,0.25807,3.22018,2.11556,4.90156
-1980,Ser pobre,Região,Sul,Sudeste,0.1488,0.08282,0.02261,0.14303,1.6108,1.13595,2.28414
-1980,Ser pobre,Região,Centro-Oeste,Sudeste,0.24414,0.14195,0.04254,0.24136,2.30336,1.24561,4.25933
-1980,Ser pobre,Situação,Rural,Urbano,0.43846,0.38909,0.3621,0.41608,18.72961,16.13685,21.73894
-1980,Ser pobre,Sexo do responsável,Mulher,Homem,-0.01859,0.02341,0.00924,0.03757,1.15863,1.06189,1.2642
-1980,Ser pobre,Cor ou raça,Preta,Branca,0.2912,0.23007,0.2151,0.24504,4.11896,3.7401,4.5362
-1980,Ser pobre,Cor ou raça,Parda,Branca,0.29737,0.18188,0.16676,0.19701,2.93318,2.69699,3.19006
-1980,Ser pobre,Cor ou raça,Amarela,Branca,-0.28195,-0.21076,-0.23833,-0.18319,0.27015,0.21644,0.33718
-1980,Ser pobre,Arranjo,Casal com filhos,Casal sem filhos,0.13978,0.10271,0.08936,0.11605,1.88469,1.7164,2.06947
-1980,Ser pobre,Arranjo,Monoparental,Casal sem filhos,0.15034,0.10982,0.09247,0.12716,1.97058,1.74369,2.22699
-1980,Ser pobre,Arranjo,Unipessoal,Casal sem filhos,0.05094,0.02841,0.02251,0.03431,1.19136,1.14466,1.23997
-1980,Ser pobre,Arranjo,Outros,Casal sem filhos,-0.00376,0.00027,-0.0122,0.01274,1.00165,0.92724,1.08203
-1980,Parte das privações,Região,Norte,Sudeste,0.25698,0.10414,0.05614,0.15215,1.61871,1.29822,2.01833
-1980,Parte das privações,Região,Nordeste,Sudeste,0.26398,0.12129,0.08997,0.15261,1.74746,1.50638,2.02712
-1980,Parte das privações,Região,Sul,Sudeste,0.07968,0.04101,0.00674,0.07528,1.21452,1.03067,1.43116
-1980,Parte das privações,Região,Centro-Oeste,Sudeste,0.15089,0.09618,0.04123,0.15112,1.5619,1.21413,2.00929
-1980,Parte das privações,Situação,Rural,Urbano,0.34329,0.28581,0.27328,0.29834,3.44935,3.24712,3.66418
-1980,Parte das privações,Sexo do responsável,Mulher,Homem,-0.03457,0.0208,0.01037,0.03123,1.10439,1.05347,1.15777
-1980,Parte das privações,Cor ou raça,Preta,Branca,0.17743,0.13646,0.12796,0.14495,1.87575,1.79292,1.9624
-1980,Parte das privações,Cor ou raça,Parda,Branca,0.19414,0.10088,0.09242,0.10935,1.59894,1.52835,1.6728
-1980,Parte das privações,Cor ou raça,Amarela,Branca,-0.13664,-0.11551,-0.13669,-0.09433,0.54102,0.47288,0.61897
-1980,Parte das privações,Arranjo,Casal com filhos,Casal sem filhos,0.09709,0.07669,0.07166,0.08172,1.45064,1.40172,1.50127
-1980,Parte das privações,Arranjo,Monoparental,Casal sem filhos,0.0836,0.0654,0.05341,0.07738,1.37539,1.28579,1.47122
-1980,Parte das privações,Arranjo,Unipessoal,Casal sem filhos,-0.01101,-0.02319,-0.03385,-0.01254,0.88796,0.84392,0.93429
-1980,Parte das privações,Arranjo,Outros,Casal sem filhos,-0.0121,-0.00731,-0.01464,2e-05,0.96362,0.92944,0.99905
-1991,Ser pobre,Região,Norte,Sudeste,0.33115,0.15913,0.06966,0.2486,2.29412,1.39741,3.76624
-1991,Ser pobre,Região,Nordeste,Sudeste,0.3537,0.20503,0.14072,0.26933,2.99905,2.07991,4.32439
-1991,Ser pobre,Região,Sul,Sudeste,0.10163,0.07898,0.02114,0.13681,1.49414,1.11192,2.00775
-1991,Ser pobre,Região,Centro-Oeste,Sudeste,0.20545,0.1295,0.03744,0.22156,1.94944,1.19309,3.18528
-1991,Ser pobre,Situação,Rural,Urbano,0.41048,0.3659,0.34147,0.39032,11.38705,9.17974,14.12512
-1991,Ser pobre,Sexo do responsável,Mulher,Homem,-0.03309,0.008,-0.00215,0.01814,1.04513,0.98781,1.10576
-1991,Ser pobre,Cor ou raça,Preta,Branca,0.27678,0.22188,0.20918,0.23458,3.28546,3.03694,3.55432
-1991,Ser pobre,Cor ou raça,Parda,Branca,0.28183,0.18171,0.17242,0.19101,2.58611,2.47014,2.70753
-1991,Ser pobre,Cor ou raça,Amarela,Branca,-0.29218,-0.21891,-0.23986,-0.19795,0.29912,0.2576,0.34734
-1991,Ser pobre,Cor ou raça,Indígena,Branca,0.38509,0.20062,0.16189,0.23936,2.88742,2.29624,3.6308
-1991,Ser pobre,Arranjo,Casal com filhos,Casal sem filhos,0.14425,0.10946,0.09889,0.12002,1.80829,1.69264,1.93184
-1991,Ser pobre,Arranjo,Monoparental,Casal sem filhos,0.13855,0.11706,0.10447,0.12965,1.88582,1.75447,2.027
-1991,Ser pobre,Arranjo,Unipessoal,Casal sem filhos,0.01744,0.0161,0.00927,0.02293,1.09079,1.05064,1.13247
-1991,Ser pobre,Arranjo,Outros,Casal sem filhos,0.00664,0.00572,-0.00435,0.01579,1.03137,0.97677,1.08902
-1991,Parte das privações,Região,Norte,Sudeste,0.22868,0.11238,0.06212,0.16264,1.70351,1.35321,2.1445
-1991,Parte das privações,Região,Nordeste,Sudeste,0.22125,0.11633,0.08742,0.14524,1.73368,1.50937,1.99133
+1980,Ser pobre,Região,Norte,Sudeste,0.35687,0.15025,0.06343,0.23707,2.42747,1.41222,4.1726
+1980,Ser pobre,Região,Nordeste,Sudeste,0.37586,0.1928,0.12752,0.25807,3.22011,2.11548,4.90154
+1980,Ser pobre,Região,Sul,Sudeste,0.1488,0.08282,0.02261,0.14303,1.61081,1.13597,2.28413
+1980,Ser pobre,Região,Centro-Oeste,Sudeste,0.24435,0.14206,0.04271,0.24141,2.305,1.24682,4.26128
+1980,Ser pobre,Situação,Rural,Urbano,0.43846,0.3891,0.36211,0.41609,18.73016,16.14681,21.72683
+1980,Ser pobre,Sexo do responsável,Mulher,Homem,-0.01859,0.02341,0.00924,0.03757,1.15864,1.0619,1.2642
+1980,Ser pobre,Cor ou raça,Preta,Branca,0.2912,0.23007,0.2151,0.24504,4.11907,3.74025,4.53626
+1980,Ser pobre,Cor ou raça,Parda,Branca,0.29737,0.1819,0.16676,0.19703,2.93338,2.69709,3.19038
+1980,Ser pobre,Cor ou raça,Amarela,Branca,-0.28195,-0.21076,-0.23833,-0.18319,0.27015,0.21645,0.33718
+1980,Ser pobre,Arranjo,Casal com filhos,Casal sem filhos,0.13978,0.10271,0.08936,0.11606,1.88469,1.71641,2.06948
+1980,Ser pobre,Arranjo,Monoparental,Casal sem filhos,0.15034,0.10982,0.09247,0.12716,1.97058,1.74372,2.22697
+1980,Ser pobre,Arranjo,Unipessoal,Casal sem filhos,0.05094,0.02841,0.0225,0.03432,1.19135,1.14458,1.24004
+1980,Ser pobre,Arranjo,Outros,Casal sem filhos,-0.00376,0.00027,-0.0122,0.01274,1.00165,0.92723,1.08204
+1980,Parte das privações,Região,Norte,Sudeste,0.25693,0.10402,0.05602,0.15201,1.61779,1.29751,2.01712
+1980,Parte das privações,Região,Nordeste,Sudeste,0.26398,0.12128,0.08995,0.15261,1.74742,1.50632,2.02712
+1980,Parte das privações,Região,Sul,Sudeste,0.07968,0.04101,0.00675,0.07527,1.21452,1.03073,1.43109
+1980,Parte das privações,Região,Centro-Oeste,Sudeste,0.15107,0.09628,0.04138,0.15119,1.56266,1.21497,2.00984
+1980,Parte das privações,Situação,Rural,Urbano,0.34329,0.28582,0.27329,0.29834,3.44944,3.24722,3.66424
+1980,Parte das privações,Sexo do responsável,Mulher,Homem,-0.03457,0.0208,0.01037,0.03124,1.10439,1.05347,1.15778
+1980,Parte das privações,Cor ou raça,Preta,Branca,0.17743,0.13646,0.12796,0.14496,1.87579,1.7929,1.96251
+1980,Parte das privações,Cor ou raça,Parda,Branca,0.19414,0.10089,0.09242,0.10937,1.59902,1.52837,1.67293
+1980,Parte das privações,Cor ou raça,Amarela,Branca,-0.13664,-0.11551,-0.13669,-0.09434,0.54102,0.47289,0.61897
+1980,Parte das privações,Arranjo,Casal com filhos,Casal sem filhos,0.09709,0.07669,0.07166,0.08172,1.45065,1.40173,1.50127
+1980,Parte das privações,Arranjo,Monoparental,Casal sem filhos,0.0836,0.0654,0.05341,0.07738,1.37538,1.28579,1.47123
+1980,Parte das privações,Arranjo,Unipessoal,Casal sem filhos,-0.01101,-0.0232,-0.03386,-0.01254,0.88795,0.84389,0.93431
+1980,Parte das privações,Arranjo,Outros,Casal sem filhos,-0.0121,-0.00731,-0.01464,2e-05,0.96361,0.92944,0.99904
+1991,Ser pobre,Região,Norte,Sudeste,0.33102,0.15886,0.0697,0.24802,2.29067,1.39802,3.75331
+1991,Ser pobre,Região,Nordeste,Sudeste,0.3537,0.20502,0.14072,0.26932,2.99898,2.07984,4.32433
+1991,Ser pobre,Região,Sul,Sudeste,0.10163,0.07898,0.02114,0.13682,1.49416,1.11188,2.00787
+1991,Ser pobre,Região,Centro-Oeste,Sudeste,0.20574,0.1297,0.03761,0.22179,1.95154,1.19407,3.18952
+1991,Ser pobre,Situação,Rural,Urbano,0.41048,0.36591,0.34148,0.39033,11.38775,9.18241,14.12275
+1991,Ser pobre,Sexo do responsável,Mulher,Homem,-0.03309,0.008,-0.00215,0.01814,1.04513,0.98781,1.10579
+1991,Ser pobre,Cor ou raça,Preta,Branca,0.27678,0.22189,0.20919,0.23459,3.28555,3.037,3.55445
+1991,Ser pobre,Cor ou raça,Parda,Branca,0.28183,0.18173,0.17243,0.19102,2.58633,2.47038,2.70772
+1991,Ser pobre,Cor ou raça,Amarela,Branca,-0.29218,-0.21891,-0.23987,-0.19794,0.29912,0.25759,0.34734
+1991,Ser pobre,Cor ou raça,Indígena,Branca,0.38509,0.20065,0.16192,0.23938,2.88783,2.29653,3.63138
+1991,Ser pobre,Arranjo,Casal com filhos,Casal sem filhos,0.14425,0.10946,0.0989,0.12002,1.80831,1.69267,1.93185
+1991,Ser pobre,Arranjo,Monoparental,Casal sem filhos,0.13855,0.11706,0.10447,0.12965,1.88584,1.75449,2.02703
+1991,Ser pobre,Arranjo,Unipessoal,Casal sem filhos,0.01744,0.0161,0.00926,0.02294,1.09079,1.05059,1.13252
+1991,Ser pobre,Arranjo,Outros,Casal sem filhos,0.00664,0.00572,-0.00436,0.01579,1.03138,0.97674,1.08908
+1991,Parte das privações,Região,Norte,Sudeste,0.22868,0.11229,0.06213,0.16246,1.70288,1.35325,2.14283
+1991,Parte das privações,Região,Nordeste,Sudeste,0.22125,0.11632,0.08741,0.14524,1.73365,1.50935,1.99127
 1991,Parte das privações,Região,Sul,Sudeste,0.04238,0.02921,0.00236,0.05606,1.15772,1.01053,1.32635
-1991,Parte das privações,Região,Centro-Oeste,Sudeste,0.10682,0.07239,0.02936,0.11543,1.42123,1.15836,1.74375
-1991,Parte das privações,Situação,Rural,Urbano,0.30478,0.24926,0.23571,0.2628,2.99176,2.81547,3.17909
-1991,Parte das privações,Sexo do responsável,Mulher,Homem,-0.03467,-0.00256,-0.00682,0.0017,0.98747,0.96686,1.00851
-1991,Parte das privações,Cor ou raça,Preta,Branca,0.15339,0.11692,0.11004,0.12379,1.74111,1.68236,1.80191
-1991,Parte das privações,Cor ou raça,Parda,Branca,0.1612,0.08888,0.08344,0.09432,1.53442,1.48401,1.58654
-1991,Parte das privações,Cor ou raça,Amarela,Branca,-0.12466,-0.10285,-0.1154,-0.0903,0.54994,0.50014,0.60469
-1991,Parte das privações,Cor ou raça,Indígena,Branca,0.32707,0.14805,0.1231,0.173,1.99767,1.79653,2.22132
-1991,Parte das privações,Arranjo,Casal com filhos,Casal sem filhos,0.0803,0.06131,0.05663,0.06599,1.36186,1.32117,1.4038
-1991,Parte das privações,Arranjo,Monoparental,Casal sem filhos,0.06294,0.06596,0.05954,0.07239,1.39265,1.34013,1.44723
-1991,Parte das privações,Arranjo,Unipessoal,Casal sem filhos,-0.00917,-0.00658,-0.01056,-0.0026,0.96554,0.94595,0.98554
-1991,Parte das privações,Arranjo,Outros,Casal sem filhos,-0.00128,0.00461,0.00041,0.00881,1.0246,1.00228,1.04742
+1991,Parte das privações,Região,Centro-Oeste,Sudeste,0.10699,0.07252,0.0295,0.11553,1.42204,1.15912,1.7446
+1991,Parte das privações,Situação,Rural,Urbano,0.30478,0.24926,0.23571,0.26281,2.99183,2.81551,3.1792
+1991,Parte das privações,Sexo do responsável,Mulher,Homem,-0.03467,-0.00256,-0.00682,0.0017,0.98747,0.96688,1.0085
+1991,Parte das privações,Cor ou raça,Preta,Branca,0.15339,0.11692,0.11003,0.12381,1.74114,1.68236,1.80198
+1991,Parte das privações,Cor ou raça,Parda,Branca,0.1612,0.08889,0.08345,0.09433,1.53449,1.48408,1.58661
+1991,Parte das privações,Cor ou raça,Amarela,Branca,-0.12466,-0.10285,-0.1154,-0.0903,0.54993,0.50014,0.60468
+1991,Parte das privações,Cor ou raça,Indígena,Branca,0.32707,0.14806,0.12315,0.17296,1.99774,1.79697,2.22095
+1991,Parte das privações,Arranjo,Casal com filhos,Casal sem filhos,0.0803,0.06131,0.05663,0.06599,1.36187,1.32118,1.40381
+1991,Parte das privações,Arranjo,Monoparental,Casal sem filhos,0.06294,0.06596,0.05954,0.07239,1.39266,1.34014,1.44724
+1991,Parte das privações,Arranjo,Unipessoal,Casal sem filhos,-0.00917,-0.00658,-0.01056,-0.0026,0.96554,0.94594,0.98555
+1991,Parte das privações,Arranjo,Outros,Casal sem filhos,-0.00128,0.00461,0.00041,0.00881,1.0246,1.00227,1.04742
 2000,Ser pobre,Região,Norte,Sudeste,0.38264,0.24574,0.18671,0.30477,3.2501,2.43915,4.33067
-2000,Ser pobre,Região,Nordeste,Sudeste,0.3864,0.25672,0.20241,0.31103,3.42777,2.63088,4.46602
-2000,Ser pobre,Região,Sul,Sudeste,0.04753,0.04255,0.00294,0.08217,1.23901,1.01563,1.51151
-2000,Ser pobre,Região,Centro-Oeste,Sudeste,0.1938,0.14561,0.06839,0.22284,2.02584,1.40624,2.91845
-2000,Ser pobre,Situação,Rural,Urbano,0.45949,0.39801,0.37401,0.42201,7.70085,6.85337,8.65314
-2000,Ser pobre,Sexo do responsável,Mulher,Homem,-0.04092,-0.01372,-0.01798,-0.00945,0.93051,0.9103,0.95116
-2000,Ser pobre,Cor ou raça,Preta,Branca,0.25756,0.19204,0.17396,0.21012,2.57886,2.35703,2.82157
-2000,Ser pobre,Cor ou raça,Parda,Branca,0.27546,0.16528,0.1589,0.17165,2.26525,2.18475,2.34871
-2000,Ser pobre,Cor ou raça,Amarela,Branca,-0.18294,-0.14276,-0.17969,-0.10583,0.43173,0.33196,0.56148
-2000,Ser pobre,Cor ou raça,Indígena,Branca,0.3055,0.16313,0.14537,0.18089,2.24187,2.04579,2.45673
-2000,Ser pobre,Arranjo,Casal com filhos,Casal sem filhos,0.14433,0.10961,0.10351,0.1157,1.79696,1.72558,1.8713
-2000,Ser pobre,Arranjo,Monoparental,Casal sem filhos,0.12845,0.13269,0.12656,0.13882,2.02251,1.93966,2.1089
+2000,Ser pobre,Região,Nordeste,Sudeste,0.3864,0.25672,0.2024,0.31104,3.42777,2.63076,4.46623
+2000,Ser pobre,Região,Sul,Sudeste,0.04753,0.04255,0.00294,0.08216,1.23901,1.01564,1.5115
+2000,Ser pobre,Região,Centro-Oeste,Sudeste,0.1938,0.14561,0.06839,0.22283,2.02584,1.40627,2.91838
+2000,Ser pobre,Situação,Rural,Urbano,0.45949,0.39801,0.37401,0.42201,7.70085,6.85345,8.65304
+2000,Ser pobre,Sexo do responsável,Mulher,Homem,-0.04092,-0.01372,-0.01798,-0.00945,0.93051,0.9103,0.95117
+2000,Ser pobre,Cor ou raça,Preta,Branca,0.25756,0.19204,0.17396,0.21012,2.57886,2.35702,2.82157
+2000,Ser pobre,Cor ou raça,Parda,Branca,0.27546,0.16528,0.1589,0.17166,2.26525,2.18474,2.34872
+2000,Ser pobre,Cor ou raça,Amarela,Branca,-0.18294,-0.14276,-0.17968,-0.10583,0.43173,0.33196,0.56148
+2000,Ser pobre,Cor ou raça,Indígena,Branca,0.3055,0.16313,0.14537,0.18089,2.24187,2.04576,2.45676
+2000,Ser pobre,Arranjo,Casal com filhos,Casal sem filhos,0.14433,0.10961,0.10351,0.1157,1.79696,1.72557,1.8713
+2000,Ser pobre,Arranjo,Monoparental,Casal sem filhos,0.12845,0.13269,0.12656,0.13882,2.02251,1.93967,2.10889
 2000,Ser pobre,Arranjo,Unipessoal,Casal sem filhos,0.0323,0.04968,0.04584,0.05351,1.31306,1.28238,1.34447
-2000,Ser pobre,Arranjo,Outros,Casal sem filhos,0.023,0.03223,0.02373,0.04074,1.19521,1.14296,1.24984
+2000,Ser pobre,Arranjo,Outros,Casal sem filhos,0.023,0.03223,0.02373,0.04074,1.19521,1.14295,1.24985
 2000,Parte das privações,Região,Norte,Sudeste,0.20213,0.12876,0.10399,0.15353,1.99781,1.76129,2.26611
-2000,Parte das privações,Região,Nordeste,Sudeste,0.18417,0.11463,0.09354,0.13571,1.8677,1.6706,2.08805
+2000,Parte das privações,Região,Nordeste,Sudeste,0.18417,0.11463,0.09354,0.13571,1.8677,1.67058,2.08809
 2000,Parte das privações,Região,Sul,Sudeste,0.02144,0.01881,0.00124,0.03637,1.12265,1.00762,1.25082
-2000,Parte das privações,Região,Centro-Oeste,Sudeste,0.08638,0.06955,0.03684,0.10227,1.4899,1.24909,1.77712
-2000,Parte das privações,Situação,Rural,Urbano,0.25557,0.20309,0.1916,0.21459,2.69836,2.56933,2.83387
+2000,Parte das privações,Região,Centro-Oeste,Sudeste,0.08638,0.06955,0.03684,0.10227,1.4899,1.24911,1.7771
+2000,Parte das privações,Situação,Rural,Urbano,0.25557,0.20309,0.1916,0.21459,2.69836,2.56934,2.83386
 2000,Parte das privações,Sexo do responsável,Mulher,Homem,-0.02973,-0.01144,-0.01324,-0.00964,0.93648,0.92652,0.94654
-2000,Parte das privações,Cor ou raça,Preta,Branca,0.11865,0.08568,0.07811,0.09326,1.60281,1.54484,1.66295
-2000,Parte das privações,Cor ou raça,Parda,Branca,0.12553,0.06942,0.0654,0.07344,1.47547,1.43671,1.51527
+2000,Parte das privações,Cor ou raça,Preta,Branca,0.11865,0.08568,0.07811,0.09326,1.60281,1.54484,1.66296
+2000,Parte das privações,Cor ou raça,Parda,Branca,0.12553,0.06942,0.0654,0.07344,1.47547,1.43671,1.51528
 2000,Parte das privações,Cor ou raça,Amarela,Branca,-0.0715,-0.05622,-0.07454,-0.03789,0.68259,0.58993,0.78979
-2000,Parte das privações,Cor ou raça,Indígena,Branca,0.1797,0.09293,0.08118,0.10468,1.66174,1.57087,1.75787
-2000,Parte das privações,Arranjo,Casal com filhos,Casal sem filhos,0.06655,0.04969,0.04598,0.0534,1.34293,1.307,1.37985
+2000,Parte das privações,Cor ou raça,Indígena,Branca,0.1797,0.09293,0.08118,0.10468,1.66174,1.57085,1.75789
+2000,Parte das privações,Arranjo,Casal com filhos,Casal sem filhos,0.06655,0.04969,0.04598,0.0534,1.34293,1.30699,1.37986
 2000,Parte das privações,Arranjo,Monoparental,Casal sem filhos,0.05013,0.06097,0.05697,0.06498,1.42875,1.38701,1.47176
 2000,Parte das privações,Arranjo,Unipessoal,Casal sem filhos,0.00304,0.01264,0.01087,0.01442,1.08217,1.06976,1.09472
 2000,Parte das privações,Arranjo,Outros,Casal sem filhos,0.00437,0.01263,0.00943,0.01583,1.08211,1.06203,1.10257
 2010,Ser pobre,Região,Norte,Sudeste,0.34622,0.22989,0.19035,0.26943,3.36914,2.79368,4.06314
 2010,Ser pobre,Região,Nordeste,Sudeste,0.31618,0.20824,0.17253,0.24396,3.04899,2.57226,3.61408
 2010,Ser pobre,Região,Sul,Sudeste,-0.01442,-0.01799,-0.0355,-0.00048,0.88442,0.7837,0.99808
-2010,Ser pobre,Região,Centro-Oeste,Sudeste,0.08407,0.05749,0.01707,0.09792,1.42217,1.12665,1.7952
+2010,Ser pobre,Região,Centro-Oeste,Sudeste,0.08407,0.05749,0.01708,0.09791,1.42217,1.12673,1.79508
 2010,Ser pobre,Situação,Rural,Urbano,0.42606,0.34524,0.327,0.36348,5.52599,5.11982,5.96439
 2010,Ser pobre,Sexo do responsável,Mulher,Homem,-0.00158,0.01564,0.01216,0.01912,1.09894,1.07595,1.12242
 2010,Ser pobre,Cor ou raça,Preta,Branca,0.17492,0.11068,0.09375,0.12761,1.91819,1.75875,2.09208
 2010,Ser pobre,Cor ou raça,Parda,Branca,0.2047,0.10381,0.09798,0.10964,1.84897,1.79747,1.90195
-2010,Ser pobre,Cor ou raça,Amarela,Branca,0.07054,0.03172,0.00796,0.05548,1.22423,1.05848,1.41594
-2010,Ser pobre,Cor ou raça,Indígena,Branca,0.40191,0.17685,0.14885,0.20485,2.69165,2.34485,3.08975
+2010,Ser pobre,Cor ou raça,Amarela,Branca,0.07054,0.03172,0.00796,0.05548,1.22423,1.05847,1.41595
+2010,Ser pobre,Cor ou raça,Indígena,Branca,0.40191,0.17685,0.14886,0.20485,2.69165,2.3449,3.08968
 2010,Ser pobre,Arranjo,Casal com filhos,Casal sem filhos,0.14579,0.12332,0.11762,0.12903,2.19211,2.13305,2.25281
-2010,Ser pobre,Arranjo,Monoparental,Casal sem filhos,0.14546,0.13464,0.12948,0.1398,2.33387,2.28552,2.38323
+2010,Ser pobre,Arranjo,Monoparental,Casal sem filhos,0.14546,0.13464,0.12948,0.1398,2.33387,2.28551,2.38325
 2010,Ser pobre,Arranjo,Unipessoal,Casal sem filhos,0.00014,0.00782,0.00066,0.01498,1.05928,1.00564,1.11578
-2010,Ser pobre,Arranjo,Outros,Casal sem filhos,0.04938,0.05482,0.04976,0.05988,1.45824,1.41734,1.50032
+2010,Ser pobre,Arranjo,Outros,Casal sem filhos,0.04938,0.05482,0.04976,0.05988,1.45824,1.41733,1.50032
 2010,Parte das privações,Região,Norte,Sudeste,0.16124,0.10883,0.0918,0.12587,2.08092,1.88329,2.29928
 2010,Parte das privações,Região,Nordeste,Sudeste,0.12905,0.08278,0.06885,0.09671,1.79133,1.63924,1.95754
 2010,Parte das privações,Região,Sul,Sudeste,0.00289,0.00272,-0.00641,0.01185,1.02326,0.94743,1.10516
-2010,Parte das privações,Região,Centro-Oeste,Sudeste,0.04578,0.0355,0.01481,0.05618,1.31738,1.13474,1.52941
-2010,Parte das privações,Situação,Rural,Urbano,0.19341,0.1494,0.14146,0.15734,2.4702,2.35284,2.59342
+2010,Parte das privações,Região,Centro-Oeste,Sudeste,0.04578,0.0355,0.01482,0.05617,1.31738,1.13478,1.52935
+2010,Parte das privações,Situação,Rural,Urbano,0.19341,0.1494,0.14146,0.15734,2.4702,2.35285,2.59341
 2010,Parte das privações,Sexo do responsável,Mulher,Homem,-0.0061,0.00294,0.00164,0.00424,1.02171,1.01181,1.03171
 2010,Parte das privações,Cor ou raça,Preta,Branca,0.07165,0.04734,0.04064,0.05404,1.41233,1.35319,1.47405
 2010,Parte das privações,Cor ou raça,Parda,Branca,0.08486,0.04382,0.04062,0.04702,1.37969,1.34754,1.41261
 2010,Parte das privações,Cor ou raça,Amarela,Branca,0.02672,0.01183,0.00064,0.02303,1.09783,1.00867,1.19487
-2010,Parte das privações,Cor ou raça,Indígena,Branca,0.21799,0.09823,0.08251,0.11395,1.92463,1.76637,2.09706
+2010,Parte das privações,Cor ou raça,Indígena,Branca,0.21799,0.09823,0.08252,0.11395,1.92463,1.76641,2.09701
 2010,Parte das privações,Arranjo,Casal com filhos,Casal sem filhos,0.05739,0.04712,0.04492,0.04933,1.43446,1.40638,1.46309
 2010,Parte das privações,Arranjo,Monoparental,Casal sem filhos,0.05253,0.05201,0.04904,0.05497,1.48306,1.44644,1.5206
 2010,Parte das privações,Arranjo,Unipessoal,Casal sem filhos,-0.00281,0.00103,-0.00046,0.00252,1.00885,0.99604,1.02182
@@ -112,27 +112,27 @@ ano,modelo,variavel,categoria,referencia,diferenca_observada,efeito,ic_inferior,
 2022,Ser pobre,Região,Norte,Sudeste,0.25656,0.17583,0.1455,0.20616,3.01109,2.47096,3.66928
 2022,Ser pobre,Região,Nordeste,Sudeste,0.22089,0.14798,0.12218,0.17378,2.61027,2.17408,3.13398
 2022,Ser pobre,Região,Sul,Sudeste,-0.03703,-0.03818,-0.05715,-0.01921,0.69407,0.58664,0.82117
-2022,Ser pobre,Região,Centro-Oeste,Sudeste,0.01614,0.00252,-0.01993,0.02497,1.02149,0.84458,1.23546
-2022,Ser pobre,Situação,Rural,Urbano,0.30128,0.23227,0.2212,0.24335,3.80471,3.56495,4.0606
+2022,Ser pobre,Região,Centro-Oeste,Sudeste,0.01614,0.00252,-0.01993,0.02496,1.02149,0.84459,1.23545
+2022,Ser pobre,Situação,Rural,Urbano,0.30128,0.23227,0.2212,0.24335,3.80471,3.56495,4.06061
 2022,Ser pobre,Sexo do responsável,Mulher,Homem,0.04279,0.03551,0.03308,0.03793,1.29772,1.27917,1.31653
 2022,Ser pobre,Cor ou raça,Preta,Branca,0.1184,0.06728,0.05478,0.07978,1.64703,1.53321,1.7693
 2022,Ser pobre,Cor ou raça,Parda,Branca,0.13652,0.06578,0.05925,0.0723,1.63077,1.57843,1.68485
 2022,Ser pobre,Cor ou raça,Amarela,Branca,-0.03422,-0.0243,-0.04512,-0.00348,0.80301,0.65844,0.97932
-2022,Ser pobre,Cor ou raça,Indígena,Branca,0.3958,0.16646,0.13624,0.19668,2.94379,2.5117,3.45021
+2022,Ser pobre,Cor ou raça,Indígena,Branca,0.3958,0.16646,0.13625,0.19668,2.94379,2.51172,3.45018
 2022,Ser pobre,Arranjo,Casal com filhos,Casal sem filhos,0.11702,0.10227,0.09637,0.10816,2.22321,2.14553,2.3037
-2022,Ser pobre,Arranjo,Monoparental,Casal sem filhos,0.15065,0.12697,0.11972,0.13423,2.59436,2.53001,2.66034
+2022,Ser pobre,Arranjo,Monoparental,Casal sem filhos,0.15065,0.12697,0.11972,0.13423,2.59436,2.53,2.66035
 2022,Ser pobre,Arranjo,Unipessoal,Casal sem filhos,0.01628,0.022,0.01668,0.02732,1.22531,1.17125,1.28187
 2022,Ser pobre,Arranjo,Outros,Casal sem filhos,0.03533,0.0382,0.03273,0.04368,1.40366,1.35132,1.45803
 2022,Parte das privações,Região,Norte,Sudeste,0.11408,0.08039,0.06875,0.09204,1.96973,1.78594,2.17243
 2022,Parte das privações,Região,Nordeste,Sudeste,0.08958,0.06019,0.0497,0.07068,1.70667,1.55213,1.8766
 2022,Parte das privações,Região,Sul,Sudeste,-0.00848,-0.00794,-0.01528,-6e-04,0.91458,0.84335,0.99182
-2022,Parte das privações,Região,Centro-Oeste,Sudeste,0.01892,0.01307,0.00151,0.02462,1.14432,1.01719,1.28733
+2022,Parte das privações,Região,Centro-Oeste,Sudeste,0.01892,0.01307,0.00151,0.02462,1.14432,1.01724,1.28727
 2022,Parte das privações,Situação,Rural,Urbano,0.13372,0.10242,0.09749,0.10736,2.17951,2.09538,2.26703
 2022,Parte das privações,Sexo do responsável,Mulher,Homem,0.01025,0.00952,0.00886,0.01018,1.09255,1.08634,1.09879
 2022,Parte das privações,Cor ou raça,Preta,Branca,0.04788,0.02827,0.02326,0.03327,1.30587,1.25324,1.36071
-2022,Parte das privações,Cor ou raça,Parda,Branca,0.05598,0.02749,0.02436,0.03061,1.2971,1.26241,1.33275
+2022,Parte das privações,Cor ou raça,Parda,Branca,0.05598,0.02749,0.02436,0.03061,1.2971,1.26241,1.33276
 2022,Parte das privações,Cor ou raça,Amarela,Branca,-0.02091,-0.01597,-0.02477,-0.00717,0.8373,0.75267,0.93145
-2022,Parte das privações,Cor ou raça,Indígena,Branca,0.16827,0.06312,0.05333,0.07292,1.71733,1.60255,1.84034
+2022,Parte das privações,Cor ou raça,Indígena,Branca,0.16827,0.06312,0.05333,0.07292,1.71733,1.60255,1.84033
 2022,Parte das privações,Arranjo,Casal com filhos,Casal sem filhos,0.04449,0.0379,0.03612,0.03968,1.43893,1.4145,1.46379
 2022,Parte das privações,Arranjo,Monoparental,Casal sem filhos,0.05005,0.04431,0.04108,0.04755,1.51781,1.47378,1.56316
 2022,Parte das privações,Arranjo,Unipessoal,Casal sem filhos,-0.00067,0.00203,0.00074,0.00333,1.02242,1.00788,1.03718

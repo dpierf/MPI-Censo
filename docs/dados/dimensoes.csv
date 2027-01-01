@@ -49,21 +49,21 @@ brasil,Brasil,2022,sem_energia_e_bens,Serviços básicos,0.11045,0.01117,0.1671
 brasil,Brasil,2022,sem_energia_e_bens,Padrão de vida,0.14493,0.02603,0.38939
 brasil,Brasil,2022,sem_energia_e_bens,Educação,0.07351,0.0077,0.11524
 brasil,Brasil,2022,sem_energia_e_bens,Emprego e proteção,0.44022,0.0192,0.28721
-regiao,Centro-Oeste,1980,oficial,Moradia,0.12963,0.02665,0.06319
-regiao,Centro-Oeste,1980,oficial,Serviços básicos,0.56485,0.11596,0.27501
-regiao,Centro-Oeste,1980,oficial,Padrão de vida,0.59528,0.12915,0.30629
-regiao,Centro-Oeste,1980,oficial,Educação,0.44067,0.09111,0.21607
-regiao,Centro-Oeste,1980,oficial,Emprego e proteção,0.64255,0.05879,0.13943
+regiao,Centro-Oeste,1980,oficial,Moradia,0.12964,0.02665,0.06318
+regiao,Centro-Oeste,1980,oficial,Serviços básicos,0.56511,0.11603,0.27504
+regiao,Centro-Oeste,1980,oficial,Padrão de vida,0.59558,0.12921,0.3063
+regiao,Centro-Oeste,1980,oficial,Educação,0.44084,0.09115,0.21607
+regiao,Centro-Oeste,1980,oficial,Emprego e proteção,0.64268,0.05881,0.13942
 regiao,Nordeste,1980,oficial,Moradia,0.1701,0.03737,0.06769
 regiao,Nordeste,1980,oficial,Serviços básicos,0.68984,0.14962,0.27102
 regiao,Nordeste,1980,oficial,Padrão de vida,0.80668,0.17678,0.32023
 regiao,Nordeste,1980,oficial,Educação,0.54921,0.11813,0.21399
 regiao,Nordeste,1980,oficial,Emprego e proteção,0.68837,0.07015,0.12707
-regiao,Norte,1980,oficial,Moradia,0.21995,0.04769,0.08796
-regiao,Norte,1980,oficial,Serviços básicos,0.67939,0.14685,0.27082
-regiao,Norte,1980,oficial,Padrão de vida,0.72373,0.15827,0.29189
-regiao,Norte,1980,oficial,Educação,0.54254,0.11598,0.21389
-regiao,Norte,1980,oficial,Emprego e proteção,0.72814,0.07344,0.13545
+regiao,Norte,1980,oficial,Moradia,0.22007,0.04772,0.08801
+regiao,Norte,1980,oficial,Serviços básicos,0.67926,0.14681,0.27079
+regiao,Norte,1980,oficial,Padrão de vida,0.72357,0.15824,0.29186
+regiao,Norte,1980,oficial,Educação,0.5425,0.11597,0.21389
+regiao,Norte,1980,oficial,Emprego e proteção,0.72813,0.07344,0.13545
 regiao,Sudeste,1980,oficial,Moradia,0.07637,0.01468,0.05959
 regiao,Sudeste,1980,oficial,Serviços básicos,0.26747,0.05198,0.21096
 regiao,Sudeste,1980,oficial,Padrão de vida,0.39084,0.08154,0.33089
@@ -174,21 +174,21 @@ regiao,Sul,2022,oficial,Serviços básicos,0.06944,0.00314,0.10894
 regiao,Sul,2022,oficial,Padrão de vida,0.07055,0.0117,0.40582
 regiao,Sul,2022,oficial,Educação,0.05912,0.00378,0.13126
 regiao,Sul,2022,oficial,Emprego e proteção,0.34408,0.00874,0.303
-regiao,Centro-Oeste,1980,sem_energia_e_bens,Moradia,0.12963,0.02629,0.07658
-regiao,Centro-Oeste,1980,sem_energia_e_bens,Serviços básicos,0.436,0.08452,0.24623
-regiao,Centro-Oeste,1980,sem_energia_e_bens,Padrão de vida,0.39202,0.08552,0.24916
-regiao,Centro-Oeste,1980,sem_energia_e_bens,Educação,0.44067,0.08943,0.26054
-regiao,Centro-Oeste,1980,sem_energia_e_bens,Emprego e proteção,0.64255,0.05749,0.16749
+regiao,Centro-Oeste,1980,sem_energia_e_bens,Moradia,0.12964,0.02629,0.07657
+regiao,Centro-Oeste,1980,sem_energia_e_bens,Serviços básicos,0.43609,0.08455,0.24622
+regiao,Centro-Oeste,1980,sem_energia_e_bens,Padrão de vida,0.39219,0.08556,0.24916
+regiao,Centro-Oeste,1980,sem_energia_e_bens,Educação,0.44084,0.08947,0.26055
+regiao,Centro-Oeste,1980,sem_energia_e_bens,Emprego e proteção,0.64268,0.05751,0.1675
 regiao,Nordeste,1980,sem_energia_e_bens,Moradia,0.1701,0.03723,0.08277
 regiao,Nordeste,1980,sem_energia_e_bens,Serviços básicos,0.5018,0.10654,0.23689
 regiao,Nordeste,1980,sem_energia_e_bens,Padrão de vida,0.54652,0.11927,0.26519
 regiao,Nordeste,1980,sem_energia_e_bens,Educação,0.54921,0.11721,0.26062
 regiao,Nordeste,1980,sem_energia_e_bens,Emprego e proteção,0.68837,0.0695,0.15453
-regiao,Norte,1980,sem_energia_e_bens,Moradia,0.21995,0.04731,0.10711
-regiao,Norte,1980,sem_energia_e_bens,Serviços básicos,0.48719,0.10236,0.23172
-regiao,Norte,1980,sem_energia_e_bens,Padrão de vida,0.47886,0.10461,0.2368
-regiao,Norte,1980,sem_energia_e_bens,Educação,0.54254,0.11487,0.26002
-regiao,Norte,1980,sem_energia_e_bens,Emprego e proteção,0.72814,0.0726,0.16435
+regiao,Norte,1980,sem_energia_e_bens,Moradia,0.22007,0.04734,0.10717
+regiao,Norte,1980,sem_energia_e_bens,Serviços básicos,0.48717,0.10235,0.2317
+regiao,Norte,1980,sem_energia_e_bens,Padrão de vida,0.4788,0.10459,0.23678
+regiao,Norte,1980,sem_energia_e_bens,Educação,0.5425,0.11486,0.26001
+regiao,Norte,1980,sem_energia_e_bens,Emprego e proteção,0.72813,0.07259,0.16434
 regiao,Sudeste,1980,sem_energia_e_bens,Moradia,0.07637,0.0143,0.06953
 regiao,Sudeste,1980,sem_energia_e_bens,Serviços básicos,0.21866,0.03943,0.19171
 regiao,Sudeste,1980,sem_energia_e_bens,Padrão de vida,0.27261,0.05722,0.27822
@@ -339,11 +339,11 @@ uf,ES,1980,oficial,Serviços básicos,0.41964,0.08748,0.22679
 uf,ES,1980,oficial,Padrão de vida,0.60787,0.12989,0.33675
 uf,ES,1980,oficial,Educação,0.43485,0.08773,0.22744
 uf,ES,1980,oficial,Emprego e proteção,0.65146,0.05688,0.14746
-uf,GO,1980,oficial,Moradia,0.11966,0.02583,0.05604
-uf,GO,1980,oficial,Serviços básicos,0.64029,0.13196,0.2863
-uf,GO,1980,oficial,Padrão de vida,0.64785,0.14169,0.30739
-uf,GO,1980,oficial,Educação,0.464,0.09809,0.21281
-uf,GO,1980,oficial,Emprego e proteção,0.66147,0.06336,0.13746
+uf,GO,1980,oficial,Moradia,0.11973,0.02585,0.05603
+uf,GO,1980,oficial,Serviços básicos,0.64063,0.13206,0.28631
+uf,GO,1980,oficial,Padrão de vida,0.64835,0.14179,0.3074
+uf,GO,1980,oficial,Educação,0.46431,0.09816,0.21281
+uf,GO,1980,oficial,Emprego e proteção,0.66168,0.0634,0.13745
 uf,MA,1980,oficial,Moradia,0.29246,0.06479,0.09853
 uf,MA,1980,oficial,Serviços básicos,0.82984,0.18351,0.27909
 uf,MA,1980,oficial,Padrão de vida,0.8959,0.19736,0.30015
@@ -429,11 +429,11 @@ uf,SP,1980,oficial,Serviços básicos,0.18724,0.03371,0.17904
 uf,SP,1980,oficial,Padrão de vida,0.29753,0.06084,0.32311
 uf,SP,1980,oficial,Educação,0.33335,0.05154,0.27375
 uf,SP,1980,oficial,Emprego e proteção,0.54328,0.02949,0.1566
-uf,TO,1980,oficial,Moradia,0.27793,0.06161,0.09201
-uf,TO,1980,oficial,Serviços básicos,0.89885,0.19712,0.29441
-uf,TO,1980,oficial,Padrão de vida,0.85661,0.18974,0.28339
-uf,TO,1980,oficial,Educação,0.60745,0.1338,0.19984
-uf,TO,1980,oficial,Emprego e proteção,0.80163,0.08728,0.13035
+uf,TO,1980,oficial,Moradia,0.27976,0.06202,0.09245
+uf,TO,1980,oficial,Serviços básicos,0.90074,0.19753,0.29447
+uf,TO,1980,oficial,Padrão de vida,0.85704,0.18989,0.28308
+uf,TO,1980,oficial,Educação,0.60794,0.13395,0.19969
+uf,TO,1980,oficial,Emprego e proteção,0.80249,0.08741,0.13031
 uf,AC,1991,oficial,Moradia,0.14936,0.03239,0.07073
 uf,AC,1991,oficial,Serviços básicos,0.53964,0.11391,0.24878
 uf,AC,1991,oficial,Padrão de vida,0.7097,0.15092,0.32961
@@ -1014,11 +1014,11 @@ uf,ES,1980,sem_energia_e_bens,Serviços básicos,0.31403,0.06254,0.19707
 uf,ES,1980,sem_energia_e_bens,Padrão de vida,0.42438,0.08972,0.28274
 uf,ES,1980,sem_energia_e_bens,Educação,0.43485,0.08607,0.27124
 uf,ES,1980,sem_energia_e_bens,Emprego e proteção,0.65146,0.05552,0.17497
-uf,GO,1980,sem_energia_e_bens,Moradia,0.11966,0.02562,0.06826
-uf,GO,1980,sem_energia_e_bens,Serviços básicos,0.49995,0.09759,0.26002
-uf,GO,1980,sem_energia_e_bens,Padrão de vida,0.42622,0.09353,0.24921
-uf,GO,1980,sem_energia_e_bens,Educação,0.464,0.09648,0.25707
-uf,GO,1980,sem_energia_e_bens,Emprego e proteção,0.66147,0.06209,0.16545
+uf,GO,1980,sem_energia_e_bens,Moradia,0.11973,0.02563,0.06826
+uf,GO,1980,sem_energia_e_bens,Serviços básicos,0.49996,0.09762,0.25996
+uf,GO,1980,sem_energia_e_bens,Padrão de vida,0.42648,0.09359,0.24922
+uf,GO,1980,sem_energia_e_bens,Educação,0.46431,0.09655,0.25711
+uf,GO,1980,sem_energia_e_bens,Emprego e proteção,0.66168,0.06213,0.16546
 uf,MA,1980,sem_energia_e_bens,Moradia,0.29246,0.06466,0.12129
 uf,MA,1980,sem_energia_e_bens,Serviços básicos,0.57425,0.12617,0.23667
 uf,MA,1980,sem_energia_e_bens,Padrão de vida,0.59815,0.13115,0.24601
@@ -1104,11 +1104,11 @@ uf,SP,1980,sem_energia_e_bens,Serviços básicos,0.16722,0.02759,0.17232
 uf,SP,1980,sem_energia_e_bens,Padrão de vida,0.20622,0.04306,0.26894
 uf,SP,1980,sem_energia_e_bens,Educação,0.33335,0.04913,0.30683
 uf,SP,1980,sem_energia_e_bens,Emprego e proteção,0.54328,0.02808,0.17536
-uf,TO,1980,sem_energia_e_bens,Moradia,0.27793,0.06144,0.11463
-uf,TO,1980,sem_energia_e_bens,Serviços básicos,0.61799,0.13292,0.24799
-uf,TO,1980,sem_energia_e_bens,Padrão de vida,0.54972,0.1219,0.22743
-uf,TO,1980,sem_energia_e_bens,Educação,0.60745,0.13308,0.24829
-uf,TO,1980,sem_energia_e_bens,Emprego e proteção,0.80163,0.08665,0.16166
+uf,TO,1980,sem_energia_e_bens,Moradia,0.27976,0.06186,0.11516
+uf,TO,1980,sem_energia_e_bens,Serviços básicos,0.61953,0.13324,0.24806
+uf,TO,1980,sem_energia_e_bens,Padrão de vida,0.55016,0.12201,0.22715
+uf,TO,1980,sem_energia_e_bens,Educação,0.60794,0.13325,0.24806
+uf,TO,1980,sem_energia_e_bens,Emprego e proteção,0.80249,0.08679,0.16158
 uf,AC,1991,sem_energia_e_bens,Moradia,0.14936,0.03222,0.08229
 uf,AC,1991,sem_energia_e_bens,Serviços básicos,0.43062,0.08887,0.22697
 uf,AC,1991,sem_energia_e_bens,Padrão de vida,0.52662,0.11048,0.28216

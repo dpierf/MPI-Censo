@@ -46,7 +46,10 @@
   stop('A tabela de municípios não foi encontrada em ', .TABELA_2022)
 }
 
-# Município x RIM: a região em que cai o ponto de cada município, nos limites de cada Censo
+# Município x RIM: a região em que o município está hoje, na tabela do IBGE. O código acompanha a sede, e
+# é nela que mora a maior parte das pessoas. Um ponto no mapa erra nos municípios muito extensos que depois
+# se dividiram: o de Boa Vista em 1991 cai na região de Pacaraima. O ponto só vale para códigos que não
+# existem mais. Limite do método: os moradores de um município antigo ficam todos na região da sede
 .municipio_rim <- function(tabela) {
   regioes <- geobr::read_immediate_region(year = 2019, showProgress = FALSE)
   regioes <- sf::st_transform(regioes['code_immediate'], 5880)
@@ -67,7 +70,10 @@
   # O mapa de 2000 tem erro no Espírito Santo: vale o de 2010
   es <- x[ano == 2010 & code_muni %/% 100000 == 32][, ano := 2000]
   x  <- rbind(x[!(ano == 2000 & code_muni %/% 100000 == 32)], es)
-  # 2022: a mesma região de 2010; nos municípios novos, a da tabela do IBGE
+  # Pelos seis primeiros dígitos do código, porque o Censo de 1980 não traz o último
+  hoje <- tabela$rim[match(x[, fifelse(ano == 1980, code_muni, code_muni %/% 10L)], tabela$muni %/% 10L)]
+  x[!is.na(hoje), rim := hoje[!is.na(hoje)]]
+  # 2022: os municípios de 2010 e os criados depois
   novo <- x[ano == 2010][, ano := 2022]
   # A tabela traz também as lagoas e outros códigos sem moradores
   criados <- tabela[!muni %in% novo$code_muni & !rim %in% .LAGOAS & muni %in% .MUNICIPIOS_NOVOS]

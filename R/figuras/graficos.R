@@ -113,7 +113,7 @@ ufs <- contornos(mapas$uf)
 figura('04_mapa_uf', mapa(ufs, oficial[recorte == 'uf', .(id = grupo, ano, H)], 'Domicílios pobres por estado', '% dos domicílios com pelo menos 25% das privações',
   'Em 1980, o território do Tocantins, então em Goiás, aparece separado.', .25), 11, 8.5)
 figura('05_mapa_regioes_imediatas', mapa(contornos(mapas$rim), ler('regioes_imediatas')[, .(id = as.character(rim), ano, H)], 'Domicílios pobres nas 510 regiões imediatas',
-  '% dos domicílios com pelo menos 25% das privações', 'Cinco regiões não têm dado em 1980.', .08, ufs), 11, 8.5)
+  '% dos domicílios com pelo menos 25% das privações', 'Dez regiões não têm dado em 1980, e uma, em 1991.', .08, ufs), 11, 8.5)
 
 m <- oficial[recorte == 'rm']
 ordem <- m[ano == max(ANOS) & grupo != 'Nove RMs'][order(-H), grupo]
