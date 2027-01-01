@@ -67,7 +67,7 @@ amostra_modelos <- function(con, anos = ANOS, n = 250, semente = 20180101) {
   sql <- sprintf("COPY (
       SELECT * EXCLUDE (ordem, peso, total), peso AS peso_original, peso * total / sum(peso) OVER (PARTITION BY %1$s) AS peso
       FROM (SELECT *, row_number() OVER (PARTITION BY %1$s ORDER BY md5(V0300 || '-%2$d'), V0300) AS ordem, sum(peso) OVER (PARTITION BY %1$s) AS total
-            FROM %3$s WHERE score IS NOT NULL AND sexo IS NOT NULL AND raca IS NOT NULL AND arranjo2 IS NOT NULL AND peso > 0)
+            FROM %3$s WHERE score IS NOT NULL AND sexo IS NOT NULL AND (raca IS NOT NULL OR ano = 1970) AND arranjo2 IS NOT NULL AND peso > 0)
       WHERE ordem <= %4$d)
     TO '%5$s' (FORMAT parquet)", grupo, as.integer(semente), '%s', as.integer(n), '%s')
   for (a in anos) DBI::dbExecute(con, sprintf(sql, .com_rim(a), arquivo_amostra(a)))   # um censo por vez, para poupar memória

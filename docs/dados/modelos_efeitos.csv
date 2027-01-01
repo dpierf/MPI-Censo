@@ -1,4 +1,24 @@
 ano,modelo,variavel,categoria,referencia,diferenca_observada,efeito,ic_inferior,ic_superior,razao_de_chances,rc_inferior,rc_superior
+1970,Ser pobre,Região,Norte,Sudeste,0.22373,0.14412,0.09188,0.19635,4.35564,2.29107,8.28069
+1970,Ser pobre,Região,Nordeste,Sudeste,0.22977,0.15489,0.10976,0.20001,5.28713,3.17549,8.80296
+1970,Ser pobre,Região,Sul,Sudeste,0.14372,0.05665,0.00096,0.11234,1.57253,1.00074,2.47102
+1970,Ser pobre,Região,Centro-Oeste,Sudeste,0.17871,0.1062,0.05174,0.16065,2.58302,1.52818,4.36598
+1970,Ser pobre,Situação,Rural,Urbano,0.26632,0.23598,0.20435,0.2676,39.92935,34.26058,46.53608
+1970,Ser pobre,Sexo do responsável,Mulher,Homem,-0.01093,0.02071,0.00334,0.03809,1.21495,1.01466,1.45477
+1970,Ser pobre,Arranjo,Casal com filhos,Casal sem filhos,0.11085,0.09274,0.07953,0.10594,2.1706,2.00122,2.35431
+1970,Ser pobre,Arranjo,Monoparental,Casal sem filhos,0.11974,0.09728,0.07713,0.11743,2.26915,1.9694,2.61454
+1970,Ser pobre,Arranjo,Unipessoal,Casal sem filhos,0.01478,0.00235,-0.01114,0.01584,1.01787,0.91953,1.12672
+1970,Ser pobre,Arranjo,Outros,Casal sem filhos,0.01236,0.01544,0.00284,0.02804,1.1248,1.02188,1.23808
+1970,Parte das privações,Região,Norte,Sudeste,0.21034,0.12685,0.09118,0.16252,1.73408,1.48022,2.03149
+1970,Parte das privações,Região,Nordeste,Sudeste,0.20091,0.12127,0.09158,0.15096,1.69133,1.48383,1.92785
+1970,Parte das privações,Região,Sul,Sudeste,0.11154,0.0405,0.00425,0.07676,1.18949,1.01743,1.39065
+1970,Parte das privações,Região,Centro-Oeste,Sudeste,0.15987,0.1011,0.06592,0.13628,1.54676,1.32531,1.80522
+1970,Parte das privações,Situação,Rural,Urbano,0.27096,0.23825,0.21976,0.25674,2.73724,2.52584,2.96634
+1970,Parte das privações,Sexo do responsável,Mulher,Homem,-0.02988,0.02554,0.01614,0.03494,1.1199,1.07557,1.16605
+1970,Parte das privações,Arranjo,Casal com filhos,Casal sem filhos,0.098,0.08711,0.07799,0.09624,1.46442,1.39842,1.53353
+1970,Parte das privações,Arranjo,Monoparental,Casal sem filhos,0.09013,0.07541,0.05872,0.09211,1.39085,1.28528,1.50511
+1970,Parte das privações,Arranjo,Unipessoal,Casal sem filhos,-0.0402,-0.04767,-0.06011,-0.03523,0.81,0.77049,0.85154
+1970,Parte das privações,Arranjo,Outros,Casal sem filhos,-0.0046,0.00091,-0.00672,0.00855,1.00401,0.97088,1.03827
 1980,Ser pobre,Região,Norte,Sudeste,0.35687,0.15025,0.06343,0.23707,2.42747,1.41222,4.1726
 1980,Ser pobre,Região,Nordeste,Sudeste,0.37586,0.1928,0.12752,0.25807,3.22011,2.11548,4.90154
 1980,Ser pobre,Região,Sul,Sudeste,0.1488,0.08282,0.02261,0.14303,1.61081,1.13597,2.28413

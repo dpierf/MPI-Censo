@@ -7,6 +7,7 @@
 #
 # Tudo usa o MPI sem energia e bens, em todos os anos. O Censo de 2022 não mede os dois, e eles
 # pesavam mais nas regiões pobres: comparar com o índice completo criaria uma aproximação falsa.
+# Em 1970, falta também a proteção social, que fica sem somar pontos.
 #
 # Saída: convergencia, desigualdade_regional, grupos_regioes, grupos_perfil e concentracao,
 # em docs/dados.
@@ -16,7 +17,7 @@ INDICADORES_COMUNS <- setdiff(names(PESOS), c('d23', 'd32'))
 
 # MPI comparável e privações de cada região em cada Censo
 .regioes_comparaveis <- function(con, anos = ANOS) {
-  pontos <- paste(sprintf('%g * %s', PESOS[INDICADORES_COMUNS], INDICADORES_COMUNS), collapse = ' + ')
+  pontos <- paste(sprintf('%g * coalesce(%s, 0)', PESOS[INDICADORES_COMUNS], INDICADORES_COMUNS), collapse = ' + ')
   as.data.table(DBI::dbGetQuery(con, sprintf("
     SELECT rim, ano, sum(peso * p * (p * 4 >= 27)::int) / 27 / sum(peso) AS MPI, sum(peso * (p * 4 >= 27)::int) / sum(peso) AS H, sum(peso) AS w, %s
     FROM (SELECT c.rim, m.*, %s AS p FROM read_parquet([%s]) m JOIN '%s' c USING (ano, code_muni) WHERE score IS NOT NULL)
@@ -75,7 +76,7 @@ convergencia <- function(r, periodos) {
 # Distância entre as regiões em cada ano, e quanto dela está entre estados. Cada região vale um.
 # As duas últimas colunas acompanham grupos fixos: as 20% mais pobres e as 20% menos pobres em 1980
 desigualdade_regional <- function(r) {
-  q <- r[ano == min(ano), .(rim, quinto = ceiling(5 * frank(MPI, ties.method = 'first') / .N))]
+  q <- r[ano == 1980, .(rim, quinto = ceiling(5 * frank(MPI, ties.method = 'first') / .N))]
   grupo <- function(k, nome) r[rim %in% q[quinto == k, rim], stats::setNames(list(mean(MPI)), nome), keyby = ano]
   .desigualdade(r)[grupo(5, 'mais_pobres_1980'), on = 'ano'][grupo(1, 'menos_pobres_1980'), on = 'ano']
 }
@@ -133,7 +134,7 @@ gerar_regioes <- function(con, anos = ANOS, pasta = PASTA_RESULTADOS) {
   g <- copy(r)[, grupo := tipo_regiao(H, d11)]
   gravar(g[nomes, on = 'rim', `:=`(nome = i.nome, uf = i.uf)][, .(rim, nome, uf, ano, grupo, tipo = TIPOS_REGIAO[grupo], H, MPI)], 'grupos_regioes')
   perfil <- melt(g, id.vars = c('grupo', 'w', 'MPI', 'H'), measure.vars = INDICADORES_COMUNS, variable.name = 'indicador')
-  gravar(perfil[, .(privados = stats::weighted.mean(value, w), MPI = stats::weighted.mean(MPI, w), H = stats::weighted.mean(H, w)), keyby = .(grupo, tipo = TIPOS_REGIAO[grupo], indicador = factor(NOMES_INDICADORES[as.character(indicador)], NOMES_INDICADORES))], 'grupos_perfil')
+  gravar(perfil[, .(privados = sum((value * w)[!is.na(value)]) / sum(w[!is.na(value)]), MPI = stats::weighted.mean(MPI, w), H = stats::weighted.mean(H, w)), keyby = .(grupo, tipo = TIPOS_REGIAO[grupo], indicador = factor(NOMES_INDICADORES[as.character(indicador)], NOMES_INDICADORES))], 'grupos_perfil')
 
   gravar(lisa(r)[nomes, on = 'rim', `:=`(nome = i.nome, uf = i.uf)][, .(rim, nome, uf, ano, MPI, tipo, forca, p_corrigido)], 'concentracao', 4)
   message('Convergência, tipos e concentração em ', pasta)

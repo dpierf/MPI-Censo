@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>MPI-Censo: pobreza multidimensional no Brasil</title>
-<meta name="description" content="Pobreza multidimensional no Brasil de 1980 a 2022, medida pelo MPI-LA com os Censos Demográficos do IBGE: estados, metrópoles e 510 regiões imediatas.">
+<meta name="description" content="Pobreza multidimensional no Brasil de 1970 a 2022, medida pelo MPI-LA com os Censos Demográficos do IBGE: estados, metrópoles e 510 regiões imediatas.">
 <script>
 // Antes de desenhar, para a página não piscar na cor errada
 try { const t = localStorage.getItem('mpi-tema'); if (t) document.documentElement.dataset.tema = t; } catch (e) {}
@@ -82,7 +82,7 @@ section { margin: 0 0 16px; }
 .nota { margin-top: 16px; }
 .bloco { margin-top: 28px; }
 .mini { display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 22px 26px; margin-top: 16px; }
-.mapas { display: grid; grid-template-columns: repeat(5, 1fr); gap: 18px; margin-top: 16px; }
+.mapas { display: grid; grid-template-columns: repeat(6, 1fr); gap: 14px; margin-top: 16px; }
 .mapas svg { display: block; width: 100%; height: auto; }
 .mapas path { stroke: #000; stroke-width: 2; }
 .mapas path:hover { stroke: var(--tinta); stroke-width: 7; }
@@ -173,7 +173,7 @@ footer { padding: 24px 20px 48px; border-top: 1px solid var(--grade); margin-top
   <div class="duas">
     <section class="cartao">
       <h2>Domicílios pobres</h2>
-      <p class="sec">% dos domicílios com pelo menos 25% das privações, em cada Censo.</p>
+      <p class="sec">% dos domicílios com pelo menos 25% das privações, em cada Censo. O círculo vazio, em 1970, é aproximado. A haste de 1970 vai até o valor que teríamos se todos fossem privados de proteção social.</p>
       <div class="graf" id="g-h"></div>
     </section>
     <section class="cartao">
@@ -193,6 +193,32 @@ footer { padding: 24px 20px 48px; border-top: 1px solid var(--grade); margin-top
   </section>
 
   <section class="cartao">
+    <h2>O que os Censos não mediram</h2>
+    <p class="sec">Até onde o que falta poderia levar o resultado. O primeiro valor de cada ano é o usado na página, em que ninguém é privado do que o Censo não mediu.</p>
+    <div class="rolagem"><table id="t-lim"></table></div>
+    <p class="sec nota"><b>1970:</b> não há proteção social. O máximo supõe que todos os domicílios sejam privados dela.</p>
+    <p class="sec"><b>2022:</b> não há energia nem bens. Em 2010, 1,4% dos domicílios não tinha energia, e 4,8% eram privados de bens. O cenário pessimista supõe que essas taxas, em vez de cair, tenham dobrado em cada região. As privações vão para os domicílios parecidos com os que as tinham em 2010: mesma região, mesma área e mesmas outras privações.</p>
+    <p class="sec">O máximo e o cenário pessimista não são intervalos de confiança.</p>
+  </section>
+
+  <section class="cartao">
+    <h2>O índice com a mesma régua nos seis Censos</h2>
+    <p class="sec">MPI medido com tudo o que cada Censo traz e MPI ajustado, só com os dez indicadores presentes nos seis: ficam fora energia, bens e proteção social. A haste de 1970 é o limite com todos privados de proteção social.</p>
+    <div class="legenda" id="l-adj"></div><div class="graf" id="g-adj"></div>
+    <p class="sec nota" id="s-adj"></p>
+    <details><summary>Ver a tabela</summary><div class="rolagem"><table id="t-adj"></table></div></details>
+  </section>
+
+  <section class="cartao">
+    <h2>Pobreza multidimensional e pobreza de renda</h2>
+    <p class="sec">% de domicílios pobres no MPI-Censo e % de pessoas pobres pela renda, em três séries do Ipea. As linhas de pobreza são diferentes: compare as trajetórias, e não os níveis.</p>
+    <div class="legenda" id="l-fgt"></div><div class="graf" id="g-fgt"></div>
+    <p class="sec nota" id="s-fgt"></p>
+    <details><summary>Ver a tabela</summary><div class="rolagem"><table id="t-fgt"></table></div></details>
+    <p class="sec">Fontes: Ipeadata, séries P0 (Censos; renda familiar por pessoa abaixo de meio salário mínimo de setembro de 1991), DISOC_PPY (PNAD; dobro do custo de uma cesta de alimentos) e PNADS_PERCPOBRE830 (PNAD e PNAD Contínua; US$ 8,30 por dia, linha que o IBGE usa como nacional).</p>
+  </section>
+
+  <section class="cartao">
     <h2>As faixas de pobreza</h2>
     <p class="sec">% dos domicílios em cada faixa, conforme a parte das privações que acumulam.</p>
     <div class="legenda" id="l-fx"></div>
@@ -205,13 +231,13 @@ footer { padding: 24px 20px 48px; border-top: 1px solid var(--grade); margin-top
     <h2>As cinco dimensões</h2>
     <p class="sec">Privação média de todos os domicílios, em % do máximo possível em cada dimensão, na mesma escala. O último quadro mostra quanto cada uma pesa no índice.</p>
     <div class="mini" id="g-dim"></div>
-    <p class="sec nota">O Censo de 2022 não perguntou sobre energia nem sobre os bens usados no índice. Nas duas dimensões afetadas, o círculo vazio mostra 2010 sem esses itens: a comparação com 2022 é a da linha pontilhada.</p>
+    <p class="sec nota">O Censo de 2022 não perguntou sobre energia nem sobre os bens usados no índice. Nas duas dimensões afetadas, o círculo vazio mostra 2010 sem esses itens: a comparação com 2022 é a da linha pontilhada. O de 1970 não perguntou sobre a contribuição à previdência: em Emprego e proteção, o valor conta só o emprego, e a alta até 1980 não é real.</p>
     <details><summary>Ver a tabela</summary><div class="rolagem"><table id="t-dim"></table></div></details>
   </section>
 
   <section class="cartao">
     <h2>Os 13 indicadores</h2>
-    <p class="sec">% dos domicílios com privação em cada indicador, no primeiro e no último Censo. Energia e bens vão só até 2010.</p>
+    <p class="sec">% dos domicílios com privação em cada indicador, no primeiro e no último Censo. Energia e bens vão só até 2010, e proteção social começa em 1980. Em 1970, bens não incluem telefone, e material é o tipo “rústico” de domicílio.</p>
     <div class="legenda" id="l-ind"></div>
     <div class="inds" id="g-ind"></div>
     <details><summary>Ver a tabela</summary><div class="rolagem"><table id="t-ind"></table></div></details>
@@ -227,7 +253,7 @@ footer { padding: 24px 20px 48px; border-top: 1px solid var(--grade); margin-top
       <h3>Por região</h3>
       <div class="legenda" id="l-reg"></div>
       <div class="graf" id="g-reg"></div>
-      <p class="sec nota">Em 1980, o Tocantins ainda fazia parte de Goiás. Aqui, o território dele já aparece separado, e no Norte.</p>
+      <p class="sec nota">Os estados são os de hoje em todos os anos. Em 1970, Mato Grosso do Sul era parte de Mato Grosso, e a Guanabara ainda existia; até 1980, o Tocantins era parte de Goiás.</p>
     </div>
     <details><summary>Ver a tabela das regiões</summary><div class="rolagem"><table id="t-reg"></table></div></details>
   </section>
@@ -263,7 +289,7 @@ footer { padding: 24px 20px 48px; border-top: 1px solid var(--grade); margin-top
     </section>
     <section class="cartao">
       <h2>Cor ou raça</h2>
-      <p class="sec">% de domicílios pobres, pela cor ou raça do responsável.</p>
+      <p class="sec">% de domicílios pobres, pela cor ou raça do responsável. O Censo de 1970 não traz essa informação.</p>
       <div class="legenda" id="l-cor"></div>
       <div class="graf" id="g-cor"></div>
       <p class="sec nota" id="s-cor"></p>
@@ -297,6 +323,15 @@ footer { padding: 24px 20px 48px; border-top: 1px solid var(--grade); margin-top
   </div>
 
   <section class="cartao">
+    <h2>E se a escolaridade seguisse a lei de cada época?</h2>
+    <p class="sec">O índice pede o mesmo mínimo de estudo em todos os anos. Aqui, quem estudou antes da lei de 1971 é avaliado pelo mínimo daquele tempo.</p>
+    <div class="rolagem"><table id="t-esc"></table></div>
+    <p class="sec nota"><b>Regra do índice:</b> há privação quando nenhum adulto de 20 anos ou mais tem 8 anos de estudo, ou 4, se tiver 60 anos ou mais. Em 2022, são 9 e 5, pelo ensino fundamental de nove anos.</p>
+    <p class="sec"><b>Regra da época:</b> bastam 4 anos (5 em 2022) para quem nasceu até 1956. Essas pessoas já tinham completado 14 anos em 1970 e não foram alcançadas pelos oito anos obrigatórios. São todos os adultos em 1970 e quem tinha ao menos 24 anos em 1980, 35 em 1991, 44 em 2000, 54 em 2010 e 66 em 2022. Para os demais, valem 8 anos (9 em 2022).</p>
+    <p class="sec"><b>As normas:</b> <a href="https://www2.camara.leg.br/legin/fed/lei/1960-1969/lei-4024-20-dezembro-1961-353722-publicacaooriginal-1-pl.html">Lei 4.024/1961</a>, arts. 26 e 27 (primário obrigatório a partir dos 7 anos, com ao menos quatro séries); <a href="https://www2.camara.leg.br/legin/fed/consti/1960-1969/constituicao-1967-24-janeiro-1967-365194-publicacaooriginal-1-pl.html">Constituição de 1967</a>, art. 168 (ensino obrigatório dos 7 aos 14 anos); <a href="https://www2.camara.leg.br/legin/fed/lei/1970-1979/lei-5692-11-agosto-1971-357752-publicacaooriginal-1-pl.html">Lei 5.692/1971</a>, arts. 18 e 20 (1º grau de oito anos, obrigatório dos 7 aos 14); e <a href="https://www2.camara.leg.br/legin/fed/lei/2006/lei-11274-6-fevereiro-2006-540875-publicacaooriginal-42341-pl.html">Lei 11.274/2006</a>, art. 3º (fundamental de nove anos, a partir dos 6).</p>
+  </section>
+
+  <section class="cartao">
     <h2>Baixar os dados</h2>
     <p class="sec">Resultados agregados, em CSV. Ao citar um número, informe a data da edição.</p>
     <div class="botoes">
@@ -308,22 +343,25 @@ footer { padding: 24px 20px 48px; border-top: 1px solid var(--grade); margin-top
       <a class="botao" href="dados/score.csv" download>Distribuição do score</a>
       <a class="botao" href="dados/cortes.csv" download>Cortes</a>
       <a class="botao" href="dados/decomposicao.csv" download>Decomposição</a>
+      <a class="botao" href="dados/limites.csv" download>Limites de 1970 e 2022</a>
+      <a class="botao" href="dados/escolaridade.csv" download>Escolaridade pela lei da época</a>
     </div>
   </section>
 
   <div class="texto">
     <h2>O que o índice mede</h2>
     <p>Pobreza não é só falta de renda. O índice olha, em cada domicílio, para 13 privações em moradia, serviços básicos, padrão de vida, educação, emprego e proteção social. Cada privação tem um peso, e um domicílio é pobre quando a soma chega a 25% do total.</p>
-    <p>O método é o do índice multidimensional para a América Latina (MPI-LA), de <a href="https://www.ophi.org.uk/sites/default/files/2024-01/OPHIWP079_0.pdf">Santos e colaboradores (2015)</a>, aplicado aos Censos Demográficos. Este trabalho revisita e atualiza a minha tese de doutorado.</p>
+    <p>O método é o do índice multidimensional para a América Latina (MPI-LA), de <a href="https://www.ophi.org.uk/sites/default/files/2024-01/OPHIWP079_0.pdf">Santos e colaboradores (2015)</a>, aplicado aos Censos Demográficos. Este trabalho revisita e atualiza a minha <a href="https://doi.org/10.47749/T/UNICAMP.2018.1043475">tese de doutorado</a>, de 2018.</p>
     <h2>As 13 privações</h2>
     <div class="rolagem" style="max-height:none"><table class="regras" id="t-regras"></table></div>
     <h2>O que levar em conta</h2>
     <ul>
       <li><strong>A unidade é o domicílio</strong>, e não a pessoa: “20%” quer dizer 20% dos domicílios.</li>
       <li><strong>Os dados são de amostra.</strong> O índice usa o questionário mais longo do Censo, respondido por uma parte dos domicílios: <span id="amostra"></span> milhões em 2022.</li>
+      <li><strong>1970 é aproximado, e tende a subestimar a pobreza.</strong> Aquele Censo não perguntou sobre telefone nem sobre contribuição à previdência. O índice mantém os pesos e deixa a proteção social vazia, sem somar pontos. Se todos os domicílios fossem privados dela, a pobreza seria de 88%, e não de 84%. A falta do telefone quase não pesa: sem ele, a pobreza de 1980 mudaria 0,03 ponto. A renda usa os índices de preços adotados pelo Ipeadata para o salário mínimo, e o IPCA a partir de 1980.</li>
       <li><strong>2022 tem lacunas.</strong> Sem energia e bens, a pobreza fica levemente subestimada. Calculada do mesmo jeito, a de 2010 seria de <span id="h10sem"></span>, em vez de <span id="h10"></span>: a queda não vem da mudança no questionário. Aposentadoria e pensão vêm somadas a outros benefícios, e contam a partir de um salário mínimo.</li>
-      <li><strong>O território é o mesmo em todos os anos</strong> nas regiões imediatas, nas metrópoles e no Tocantins. Cada município fica na região imediata em que está hoje, pela tabela do IBGE. Por isso, dez regiões não têm dado em 1980: os municípios que as formam ainda não existiam, e seus moradores aparecem na região do município de origem. Em 1991, falta só Porto Grande (AP), pela amostra pequena.</li>
-      <li><strong>Emprego muda de referência.</strong> Em 1980 e 1991, vale o trabalho nos últimos 12 meses; de 2000 em diante, o da semana da pesquisa.</li>
+      <li><strong>O território é o mesmo em todos os anos</strong> nas regiões imediatas, nas metrópoles e no Tocantins. Cada município fica na região imediata em que está hoje, pela tabela do IBGE. Por isso, faltam 19 regiões em 1970, 10 em 1980 e uma em 1991 (Porto Grande, no Amapá): os municípios que as formam ainda não tinham sido criados, e seus moradores aparecem na região do município de origem. Em duas delas, Porto Grande e Juara (1970), já havia um município, mas com menos de 100 domicílios na amostra.</li>
+      <li><strong>Emprego muda de referência.</strong> Em 1970, vale a ocupação habitual; em 1980 e 1991, o trabalho nos últimos 12 meses; de 2000 em diante, o da semana da pesquisa.</li>
       <li><strong>Material da moradia em 2000:</strong> aquele Censo não perguntou sobre as paredes. Usa-se o tipo de domicílio, que capta menos privação.</li>
       <li><strong>Amarelos em 2010:</strong> o número de domicílios quase triplicou em relação a 2000 e caiu pela metade em 2022. A mudança está em quem se declarou amarelo, e não na pobreza. Evite comparar esse grupo no tempo.</li>
       <li><strong>A linha de renda é fixa:</strong> metade do salário mínimo real médio de 2012 a 2019, ou <span id="linha"></span> por pessoa, a preços de setembro de 2015. Ela não considera diferenças de custo de vida entre regiões.</li>
@@ -333,7 +371,7 @@ footer { padding: 24px 20px 48px; border-top: 1px solid var(--grade); margin-top
 </main>
 
 <footer class="sec">
-  <p>Pier Francesco De Maria. Edição de <span id="edicao"></span>. Fonte: Censos Demográficos de 1980, 1991, 2000, 2010 e 2022, IBGE. Elaboração própria.</p>
+  <p>Pier Francesco De Maria. Edição de <span id="edicao"></span>. Fonte: Censos Demográficos de 1970, 1980, 1991, 2000, 2010 e 2022, IBGE. Elaboração própria.</p>
 </footer>
 <div class="dica" id="dica" role="status"></div>
 
@@ -357,7 +395,7 @@ footer { padding: 24px 20px 48px; border-top: 1px solid var(--grade); margin-top
 (() => {
 const D = window.CENSO, MAPA = window.MAPAS;
 if (!D || !MAPA) { document.getElementById('manchete').textContent = 'Os dados não carregaram. Recarregue a página.'; return; }
-const ANOS = D.anos, U = ANOS.length - 1, A0 = ANOS[0], A1 = ANOS[U], I10 = ANOS.indexOf(2010);
+const ANOS = D.anos, U = ANOS.length - 1, A0 = ANOS[0], A1 = ANOS[U], I10 = ANOS.indexOf(2010), I80 = ANOS.indexOf(1980);
 const $ = id => document.getElementById(id);
 const el = (tag, props = {}, ...filhos) => { const e = document.createElement(tag); Object.assign(e, props); e.append(...filhos); return e; };
 const NS = 'http://www.w3.org/2000/svg';
@@ -429,7 +467,8 @@ function linhas(caixa, series, op) {
     if (!r.pontos) r.dados.forEach((v, i) => {
       if (v == null) return;
       const p = x(anos[i]).toFixed(1) + ' ' + y(v).toFixed(1);
-      if (r.quebra && i === ult) tracejado += `M${x(anos[i - 1])} ${y(r.quebra)}L${p}`;                       // 2010 sem energia e bens
+      if (i === 1 && anos[0] === 1970 && !op.anual && antes === 0) { tracejado += `M${x(anos[0])} ${y(r.dados[0])}L${p}`; cheio += 'M' + p; }   // 1970 é um piso
+      else if (r.quebra && i === ult) tracejado += `M${x(anos[i - 1])} ${y(r.quebra)}L${p}`;                       // 2010 sem energia e bens
       else if (antes == null) cheio += 'M' + p;
       else if (op.anual && anos[i] - anos[antes] > 1) { tracejado += `M${x(anos[antes])} ${y(r.dados[antes])}L${p}`; cheio += 'M' + p; }
       else cheio += 'L' + p;
@@ -440,10 +479,12 @@ function linhas(caixa, series, op) {
       sv('path', { d: cheio, fill: 'none', stroke: r.cor, 'stroke-width': larg, 'stroke-linejoin': 'round', 'stroke-linecap': 'round' }));
   });
   series.forEach(r => {
-    if (!r.fina && (!op.anual || r.pontos)) r.dados.forEach((v, i) => { if (v != null) s.append(bola(i, v, r)); });
+    if (!r.fina && (!op.anual || r.pontos)) r.dados.forEach((v, i) => { if (v != null) s.append(bola(i, v, r, anos[i] === 1970)); });
     if (r.quebra) s.append(bola(ult - 1, r.quebra, r, true));
-    if (r.pontos) r.dados.forEach((v, i) => { if (v != null) texto(x(anos[i]) + (i ? 0 : 6), y(v) - 10, pct(v, 0), { 'text-anchor': i ? 'middle' : 'start', class: 'nome fim' }); });
+    if (r.pontos && !r.semRotulo) r.dados.forEach((v, i) => { if (v != null) texto(x(anos[i]) + (i ? 0 : 6), y(v) - 10, pct(v, 0), { 'text-anchor': i ? 'middle' : 'start', class: 'nome fim' }); });
   });
+  // Hastes: do valor medido ao valor com todos privados do que o Censo nao mediu
+  series.forEach(r => { if (r.teto) r.teto.forEach((v, i) => { if (v == null || y(r.dados[i]) - y(v) < 9) return; const px = x(anos[i]), g = sv('path', { d: `M${px} ${y(r.dados[i]) - 5}V${y(v)}M${px - 5} ${y(v)}H${px + 5}`, stroke: r.cor, 'stroke-width': 1.5, fill: 'none' }); s.append(g); }); });
   // Nomes no fim das linhas, de baixo para cima, sem um cobrir o outro
   let chao = Infinity;
   series.filter(r => r.nomeNaLinha).sort((a, b) => a.dados[ult] - b.dados[ult]).forEach(r => { chao = Math.min(y(r.dados[ult]) + 4, chao - 12); texto(L - m.r + 8, chao, r.nomeNaLinha, { class: r.fina ? '' : 'fim' }); });
@@ -455,7 +496,7 @@ function linhas(caixa, series, op) {
   let atual = null;
   const ir = (i, px, py) => {
     atual = i; guia.setAttribute('x1', x(anos[i])); guia.setAttribute('x2', x(anos[i])); guia.setAttribute('visibility', 'visible');
-    mostrarDica(px, py, String(anos[i]), series.flatMap(r => r.dados[i] == null ? [] : [[(r.fmt || pct)(r.dados[i]), r.nome, r.cor], ...(r.quebra && i === ult - 1 ? [[pct(r.quebra), 'sem energia e bens, como em 2022', r.cor]] : [])]));
+    mostrarDica(px, py, String(anos[i]), series.flatMap(r => r.dados[i] == null ? [] : [[(r.fmt || pct)(r.dados[i]), r.nome, r.cor], ...(r.teto && r.teto[i] != null ? [[(r.fmt || pct)(r.teto[i]), i ? 'no cenário pessimista' : 'se todos fossem privados de proteção social', r.cor]] : []), ...(r.quebra && i === ult - 1 ? [[pct(r.quebra), 'sem energia e bens, como em 2022', r.cor]] : [])]));
   };
   const sair = () => { atual = null; guia.setAttribute('visibility', 'hidden'); esconderDica(); };
   const mover = e => { const px = e.clientX - s.getBoundingClientRect().left; ir(anos.reduce((k, a, i) => Math.abs(x(a) - px) < Math.abs(x(anos[k]) - px) ? i : k, 0), e.clientX, e.clientY); };
@@ -488,7 +529,7 @@ const porAno = f => ANOS.map((a, i) => [a, ...f(i)]).reverse();
 
 /* ---------- Textos ---------- */
 $('manchete').textContent = `${pct(D.H[U], 0)} dos domicílios brasileiros viviam em pobreza multidimensional em ${A1}`;
-$('resumo').textContent = `Em ${A0}, eram ${pct(D.H[0], 0)}. O índice reúne moradia, serviços básicos, padrão de vida, educação, emprego e proteção social, e não só a renda.`;
+$('resumo').textContent = `Em ${A0}, eram cerca de ${pct(D.H[0], 0)}; em 1980, ${pct(D.H[I80], 0)}. O índice reúne moradia, serviços básicos, padrão de vida, educação, emprego e proteção social, e não só a renda.`;
 const cartao = (rot, valor, sub) => el('div', { className: 'cartao' }, el('div', { className: 'rot', textContent: rot }), el('div', { className: 'valor', textContent: valor }), el('div', { className: 'rot', textContent: sub }));
 $('leituras').append(
   cartao('Domicílios pobres (H)', pct(D.H[U]), `queda de ${num(100 * (D.H[I10] - D.H[U]))} pontos desde 2010`),
@@ -497,14 +538,25 @@ $('leituras').append(
 );
 $('edicao').textContent = D.edicao.split('-').reverse().join('/');
 $('linha').textContent = 'R$ ' + num(D.linha_renda, 2); $('amostra').textContent = num(D.n[U] / 1e6); $('h10').textContent = pct(D.H[I10]); $('h10sem').textContent = pct(D.H10_sem);
-const d0 = D.decomposicao[0], pobres = i => D.H[i] * D.domicilios[i] / 1e6;
-$('s-dec').textContent = `De 1980 a 1991, ${pct(d0.A / d0.total, 0)} da queda veio de os pobres acumularem menos privações. Desde então, a maior parte vem de haver menos pobres. Os intervalos entre os Censos variam de 9 a 12 anos.`;
+tabela('t-lim', ['', '1970, H', '1970, MPI', '2022, H', 'pessimista', '2022, MPI', 'pessimista'], ['Brasil', ...REG].map(g => { const l = D.limites[g]; return [g, `${pct(l.H1970[0])} a ${pct(l.H1970[1])}`, `${num(l.MPI1970[0], 3)} a ${num(l.MPI1970[1], 3)}`, pct(l.H2022[0]), pct(l.H2022[1]), num(l.MPI2022[0], 3), num(l.MPI2022[1], 3)]; }));
+const esc = D.escolaridade;
+tabela('t-esc', ['', ...ANOS], [['Privação, regra do índice', esc.indice.privados], ['Privação, regra da época', esc.epoca.privados], ['Pobres (H), regra do índice', esc.indice.H], ['Pobres (H), regra da época', esc.epoca.H]].map(([n, v]) => [n, ...v.map(x => pct(x))]));
+const queda = v => pct(1 - v[U] / v[0], 0);
+$('s-adj').textContent = `As duas linhas contam a mesma história. De ${A0} a ${A1}, o MPI medido caiu ${queda(D.MPI)}, e o ajustado, ${queda(D.dez.MPI)}. O ajustado é sempre menor porque soma menos privações, com os mesmos pesos e o mesmo corte.`;
+tabela('t-adj', ['Ano', 'MPI medido', 'MPI ajustado', 'H medido', 'H ajustado'], porAno(i => [num(D.MPI[i], 3), num(D.dez.MPI[i], 3), pct(D.H[i]), pct(D.dez.H[i])]));
+// Pobreza de renda: as três séries do Ipeadata, pelo código
+const RENDA = { censo: 'P0', pnad: 'DISOC_PPY', ppc: 'PNADS_PERCPOBRE830' }, em = (k, a) => D.renda[RENDA[k]].pobres[D.renda[RENDA[k]].anos.indexOf(a)] ?? null;
+const FGT = [...new Set([...ANOS, ...Object.values(D.renda).flatMap(s => s.anos)])].sort((a, b) => a - b);
+$('s-fgt').textContent = `Nos anos 1970, as duas caem muito, e a de renda cai mais: de ${pct(em('censo', 1970), 0)} para ${pct(em('censo', 1980), 0)}. De 1980 a 1991, elas se separam: a pobreza de renda sobe para ${pct(em('censo', 1991), 0)}, e a multidimensional cai um pouco. A renda oscila com a economia; as condições de vida mudam mais devagar.`;
+tabela('t-fgt', ['Ano', 'MPI-Censo (H)', 'Renda, Censos', 'Renda, PNAD', 'Renda, US$ 8,30'], FGT.map(a => [a, pct(ANOS.includes(a) ? D.H[ANOS.indexOf(a)] : null), pct(em('censo', a)), pct(em('pnad', a)), pct(em('ppc', a))]).reverse());
+const d7 = D.decomposicao[0], d0 = D.decomposicao[1], pobres = i => D.H[i] * D.domicilios[i] / 1e6;
+$('s-dec').textContent = `De 1970 a 1980, o índice teve a maior queda, e ${pct(d7.H / d7.total, 0)} dela veio de haver menos pobres. Como 1970 tende a subestimar a pobreza, a queda real deve ter sido maior. De 1980 a 1991, ${pct(d0.A / d0.total, 0)} da queda veio de os pobres acumularem menos privações. Desde 1991, a maior parte vem de haver menos pobres. Os intervalos entre os Censos variam de 9 a 12 anos.`;
 $('s-fx').textContent = `Vulnerável: de 15% a menos de 25% das privações. Pobre: de 25% a menos de 50%. Extremamente pobre: 50% ou mais. A pobreza extrema caiu de ${pct(D.faixas['Extremamente pobre'][0])} para ${pct(D.faixas['Extremamente pobre'][U])} dos domicílios.`;
 const vezes = i => num(D.cor.Parda[i] / D.cor.Branca[i], 1);
-$('s-cor').textContent = `Em ${A1}, a pobreza entre pardos era ${vezes(U)} vezes a dos brancos; em ${A0}, ${vezes(0)}. Amarelos e indígenas são grupos pequenos e estão na tabela.`;
+$('s-cor').textContent = `Em ${A1}, a pobreza entre pardos era ${vezes(U)} vezes a dos brancos; em 1980, ${vezes(I80)}. Amarelos e indígenas são grupos pequenos e estão na tabela.`;
 $('s-arr').textContent = `Em ${A0}, a pobreza era um pouco menor nos domicílios com responsável mulher (${pct(D.sexo.Mulher[0])} contra ${pct(D.sexo.Homem[0])}). Em ${A1}, é maior: ${pct(D.sexo.Mulher[U])} contra ${pct(D.sexo.Homem[U])}. Isso não quer dizer que as mulheres empobreceram: elas eram ${pct(D.responsavel_mulher[0], 0)} dos responsáveis em ${A0} e são ${pct(D.responsavel_mulher[U], 0)} em ${A1}, sobretudo porque mais casais passaram a declarar a mulher.`;
 const rj = D.rm['Rio de Janeiro'];
-$('s-rm').textContent = `Entre 1980 e 1991, a pobreza não caiu no conjunto das nove. No Rio de Janeiro, foi de ${pct(rj[0])} para ${pct(rj[1])}, e é onde ela menos caiu depois de 2010.`;
+$('s-rm').textContent = `Entre 1980 e 1991, a pobreza não caiu no conjunto das nove. No Rio de Janeiro, foi de ${pct(rj[I80])} para ${pct(rj[I80 + 1])}, e é onde ela menos caiu depois de 2010.`;
 
 /* ---------- Tabelas ---------- */
 tabela('t-h', ['Ano', 'Pobres (H)', 'Intensidade (A)', 'MPI', 'Domicílios pobres (milhões)', 'Domicílios na amostra'], porAno(i => [pct(D.H[i]), pct(D.A[i]), num(D.MPI[i], 3), num(pobres(i)), inteiro(D.n[i])]));
@@ -584,14 +636,14 @@ $('busca-rim').addEventListener('input', e => {
 $('d-rim').addEventListener('toggle', () => { if (!$('t-rim').children.length) tabela('t-rim', ['Região imediata', 'UF', ...ANOS], [...IDS].sort((a, b) => valRim(b, U) - valRim(a, U)).map(r => [RIM[r][0], RIM[r][1], ...ANOS.map((_, i) => pct(valRim(r, i)))])); });
 
 /* ---------- Indicadores ---------- */
-legenda('l-ind', [[A0, 'var(--fundo)'], [A1 + ' (energia e bens: 2010)', 'var(--s1)']], 'bola');
+legenda('l-ind', [[A0 + ' (proteção social: 1980)', 'var(--fundo)'], [A1 + ' (energia e bens: 2010)', 'var(--s1)']], 'bola');
 $('g-ind').replaceChildren(...DIMS.map(d => el('div', {}, el('h3', { textContent: d }), ...REGRAS.filter(r => r[0] === d).map(([, nome, t]) => {
-  const s = D.indicadores[nome], f = s[U] == null ? I10 : U, v0 = s[0], v1 = s[f];
+  const s = D.indicadores[nome], f = s[U] == null ? I10 : U, f0 = s[0] == null ? I80 : 0, v0 = s[f0], v1 = s[f];
   const liga = el('i', { className: 'liga' }), p0 = el('i', { className: 'pt' }), p1 = el('i', { className: 'pt' });
   liga.style.left = 100 * Math.min(v0, v1) + '%'; liga.style.width = 100 * Math.abs(v1 - v0) + '%';
   p0.style.left = 100 * v0 + '%'; p1.style.left = 100 * v1 + '%'; p0.style.background = 'var(--fundo)'; p1.style.background = 'var(--s1)';
-  const l = el('div', { className: 'ind', tabIndex: 0 }, el('span', { textContent: nome + (f === U ? '' : '*') }), el('div', { className: 'pista' }, liga, p0, p1), el('span', {}, pct(v0, 0) + ' → ', el('b', { textContent: pct(v1, 0) })));
-  comDica(l, t, [[pct(v0), `em ${A0}`], [pct(v1), `em ${ANOS[f]}`], [pct(D.pesos[nome] / 27), 'do peso do índice']]);
+  const l = el('div', { className: 'ind', tabIndex: 0 }, el('span', { textContent: nome + (f === U && !f0 ? '' : '*') }), el('div', { className: 'pista' }, liga, p0, p1), el('span', {}, pct(v0, 0) + ' → ', el('b', { textContent: pct(v1, 0) })));
+  comDica(l, t, [[pct(v0), `em ${ANOS[f0]}`], [pct(v1), `em ${ANOS[f]}`], [pct(D.pesos[nome] / 27), 'do peso do índice']]);
   return l;
 }))));
 
@@ -601,17 +653,24 @@ function painel(id, itens, series, op) {
   $(id).replaceChildren(...caixas.map(c => c[2]));
   caixas.forEach(([n, g]) => linhas(g, series(n), { ...op, rotulo: `${n}, por ano.` }));
 }
+const TETO = k => ANOS.map(a => a === 1970 || a === 2022 ? D.limites.Brasil[k + a][1] : null);      // o que o Censo não mediu
 const FXCOR = [['var(--vazio)', 'var(--tinta)'], ['var(--m1)', 'var(--t1)'], ['var(--m3)', 'var(--t3)'], ['var(--m5)', 'var(--t5)']];
 const DECCOR = [['var(--c1)', 'var(--t3)'], ['var(--c2)', '#191919']], DECNOME = ['menos domicílios pobres (H)', 'pobres com menos privações (A)'];
 function desenhar() {
-  linhas($('g-h'), [{ nome: 'dos domicílios eram pobres', cor: 'var(--s1)', dados: D.H }], { altura: 270, max: .8, passo: .2, rotulo: 'Domicílios pobres, por ano.' });
+  linhas($('g-h'), [{ nome: 'dos domicílios eram pobres', cor: 'var(--s1)', dados: D.H, teto: TETO('H') }], { altura: 270, max: 1, passo: .2, rotulo: 'Domicílios pobres, por ano.' });
   legenda('l-a', [['Intensidade (A)', 'var(--s1)'], ['Índice (MPI)', 'var(--s2)']], 'traco');
   linhas($('g-a'), [{ nome: 'de intensidade (A)', cor: 'var(--s1)', dados: D.A }, { nome: 'de índice (MPI)', cor: 'var(--s2)', dados: D.MPI, fmt: v => num(v, 3) }], { altura: 240, max: .8, passo: .2, marca: v => num(v, 1), rotulo: 'Intensidade da pobreza e MPI, por ano.' });
+  legenda('l-adj', [['MPI medido', 'var(--s2)'], ['MPI ajustado', 'var(--s1)']], 'traco');
+  linhas($('g-adj'), [{ nome: 'de MPI medido', cor: 'var(--s2)', dados: D.MPI, teto: TETO('MPI'), fmt: v => num(v, 3) }, { nome: 'de MPI ajustado', cor: 'var(--s1)', dados: D.dez.MPI, fmt: v => num(v, 3) }], { altura: 300, max: .6, passo: .1, marca: v => num(v, 1), rotulo: 'MPI medido e MPI ajustado, por ano.' });
+  legenda('l-fgt', [['MPI-Censo (H)', 'var(--c2)'], ['Renda, Censos', 'var(--c3)'], ['Renda, PNAD (linha por cesta de alimentos)', 'var(--c1)'], ['Renda, PNAD (US$ 8,30 por dia)', 'var(--c4)']], 'bola');
+  const na = k => FGT.map(a => em(k, a));
+  linhas($('g-fgt'), [{ nome: 'pela renda, na PNAD (cesta)', cor: 'var(--c1)', dados: na('pnad') }, { nome: 'pela renda, a US$ 8,30', cor: 'var(--c4)', dados: na('ppc') }, { nome: 'pela renda, nos Censos', cor: 'var(--c3)', pontos: true, semRotulo: true, dados: na('censo') }, { nome: 'dos domicílios, no MPI-Censo', cor: 'var(--c2)', pontos: true, dados: FGT.map(a => ANOS.includes(a) ? D.H[ANOS.indexOf(a)] : null) }],
+    { anos: FGT, anual: true, marcas: [1970, 1980, 1990, 2000, 2010, 2020], altura: 340, max: 1, passo: .2, rotulo: 'Pobreza multidimensional e pobreza de renda, por ano.' });
   legenda('l-dec', DECNOME.map((n, i) => [n[0].toUpperCase() + n.slice(1), DECCOR[i][0]]), 'quad');
   pilhas($('g-dec'), D.decomposicao.map(d => ({ nome: d.periodo.replace('-', '–'), partes: [-100 * d.H, -100 * d.A], fim: num(100 * d.total) })), DECNOME, DECCOR, { max: 100 * Math.max(...D.decomposicao.map(d => -d.total)), fmt: v => num(-v) });
   legenda('l-fx', FX.map((n, i) => [n, FXCOR[i][0]]), 'quad');
   pilhas($('g-fx'), ANOS.map((a, i) => ({ nome: a, partes: FX.map(f => D.faixas[f][i]) })), FX.map(n => n.toLowerCase()), FXCOR, { max: 1, minimo: 7, fmt: v => pct(v, v < .01 ? 1 : 0) });
-  painel('g-dim', DIMS, d => [{ nome: 'do máximo possível', cor: COR[DIMS.indexOf(d)], dados: D.dimensoes[d], quebra: ['Serviços básicos', 'Padrão de vida'].includes(d) ? D.dimensoes_sem[d][I10] : null }], { altura: 170, max: .8, passo: .2 });
+  painel('g-dim', DIMS, d => [{ nome: 'do máximo possível', cor: COR[DIMS.indexOf(d)], dados: D.dimensoes[d], quebra: ['Serviços básicos', 'Padrão de vida'].includes(d) ? D.dimensoes_sem[d][I10] : null }], { altura: 170, max: 1, passo: .2 });
   const g = el('div', { className: 'pilhas' }), l = el('div', { className: 'legenda' }, ...DIMS.map((n, i) => { const t = el('i', { className: 'quad' }); t.style.background = COR[i]; return el('span', {}, t, n); }));
   $('g-dim').append(el('div', {}, el('h3', { textContent: 'Peso de cada uma no índice' }), g, l));
   pilhas(g, ANOS.map((a, i) => ({ nome: a, partes: DIMS.map(d => D.parcelas[d][i]) })), DIMS.map(n => n.toLowerCase()), COR.map(c => [c, '#191919']), { max: 1, minimo: 12, fmt: v => pct(v, 0) });
@@ -619,17 +678,17 @@ function desenhar() {
   linhas($('g-reg'), REG.map((n, i) => ({ nome: n, cor: COR[i], dados: D.regiao[n] })), { altura: 320, max: 1, passo: .2, rotulo: 'Domicílios pobres por região, por ano.' });
   painel('g-rm', ['As nove juntas', ...RMS], n => n === 'As nove juntas'
     ? [{ nome: 'no Brasil', cor: 'var(--fundo)', fina: true, dados: D.H }, { nome: 'nas nove metrópoles', cor: 'var(--s1)', dados: D.rm[AGR] }]
-    : [{ nome: 'nas nove metrópoles', cor: 'var(--fundo)', fina: true, dados: D.rm[AGR] }, { nome: 'em ' + n, cor: 'var(--s1)', dados: D.rm[n] }], { altura: 170, max: .8, passo: .2 });
+    : [{ nome: 'nas nove metrópoles', cor: 'var(--fundo)', fina: true, dados: D.rm[AGR] }, { nome: 'em ' + n, cor: 'var(--s1)', dados: D.rm[n] }], { altura: 170, max: 1, passo: .2 });
   const grupo = (g, l, nomes, dados, rotulo) => { legenda(l, nomes.map((n, i) => [n, COR[i]]), 'traco'); linhas($(g), nomes.map((n, i) => ({ nome: n.toLowerCase(), cor: COR[i], dados: dados[n] })), { altura: 270, max: 1, passo: .2, rotulo }); };
   grupo('g-set', 'l-set', ['Urbano', 'Rural'], D.situacao, 'Domicílios pobres nas áreas urbana e rural, por ano.');
   grupo('g-cor', 'l-cor', ['Branca', 'Preta', 'Parda'], D.cor, 'Domicílios pobres por cor ou raça, por ano.');
   legenda('l-arr', [['Responsável homem', 'var(--s1)'], ['Responsável mulher', 'var(--s2)']], 'traco');
-  painel('g-arr', ['Todos os arranjos', ...ARR], n => ['Homem', 'Mulher'].map((s, i) => ({ nome: s.toLowerCase(), cor: `var(--s${i + 1})`, dados: n === 'Todos os arranjos' ? D.sexo[s] : D.sexo_arranjo[`${s} | ${n}`] })), { altura: 180, max: .8, passo: .2 });
+  painel('g-arr', ['Todos os arranjos', ...ARR], n => ['Homem', 'Mulher'].map((s, i) => ({ nome: s.toLowerCase(), cor: `var(--s${i + 1})`, dados: n === 'Todos os arranjos' ? D.sexo[s] : D.sexo_arranjo[`${s} | ${n}`] })), { altura: 180, max: 1, passo: .2 });
   linhas($('g-k'), cortes.map(k => ({ nome: `com corte de ${k}%`, cor: k === '25' ? 'var(--s1)' : 'var(--fundo)', fina: k !== '25', dados: D.cortes[k], nomeNaLinha: k + '%' })), { altura: 340, max: 1, passo: .2, rotulo: 'Domicílios pobres em cada corte, por ano.' });
   const todos = [...new Set([...ANOS, ...D.pnad.anos])].sort((a, b) => a - b);
   legenda('l-pnad', [['Censo', 'var(--s2)'], ['PNAD', 'var(--s1)']], 'bola');
   linhas($('g-pnad'), [{ nome: 'na PNAD', cor: 'var(--s1)', dados: todos.map(a => D.pnad.H[D.pnad.anos.indexOf(a)] ?? null) }, { nome: 'no Censo', cor: 'var(--s2)', pontos: true, dados: todos.map(a => D.H[ANOS.indexOf(a)] ?? null) }],
-    { anos: todos, anual: true, marcas: [1980, 1990, 2000, 2010, 2020], altura: 300, max: .8, passo: .2, rotulo: 'Domicílios pobres no Censo e na PNAD, por ano.' });
+    { anos: todos, anual: true, marcas: [1970, 1980, 1990, 2000, 2010, 2020], altura: 300, max: 1, passo: .2, rotulo: 'Domicílios pobres no Censo e na PNAD, por ano.' });
   lado();
 }
 pintar();

@@ -22,6 +22,10 @@ gerar_pagina <- function(pasta = PASTA_RESULTADOS, edicao = Sys.Date()) {
   v  <- ler('decomposicao')[recorte == 'brasil' & versao == 'oficial']
   r  <- ler('regioes_imediatas')
   p  <- fread('config/mpi_pnad.csv')
+  z  <- ler('medidas')[recorte == 'brasil' & versao == 'dez_indicadores'][order(ano)]
+  l  <- ler('limites'); e <- ler('escolaridade'); q <- fread('config/pobreza_renda.csv', encoding = 'UTF-8')
+  # De cada grupo, o valor medido e o do limite, em H e em MPI
+  limite <- function(g, a, v) { x <- l[grupo == g & ano == a]; round(x[[v]][order(x$cenario != 'medido')], 4) }
 
   dados <- list(
     edicao = format(edicao), anos = anos, linha_renda = round(linha_renda(), 2),
@@ -35,7 +39,11 @@ gerar_pagina <- function(pasta = PASTA_RESULTADOS, edicao = Sys.Date()) {
     arranjo = de('arranjo'), sexo_arranjo = de('sexo_arranjo'), responsavel_mulher = m[recorte == 'sexo', .(p = round(domicilios[grupo == 'Mulher'] / sum(domicilios), 4)), keyby = ano]$p,
     cortes = serie(k, 'H'),
     rim = lapply(split(r, r$rim), function(g) c(list(g$nome[1], g$uf[1]), as.list(round(g$H[match(anos, g$ano)], 3)))),
-    pnad = list(anos = p$ano, H = p$H))
+    pnad = list(anos = p$ano, H = p$H),
+    dez = list(H = round(z$H, 4), MPI = round(z$MPI, 4)),
+    limites = lapply(stats::setNames(nm = unique(l$grupo)), function(g) list(H1970 = limite(g, 1970, 'H'), MPI1970 = limite(g, 1970, 'MPI'), H2022 = limite(g, 2022, 'H'), MPI2022 = limite(g, 2022, 'MPI'))),
+    escolaridade = lapply(list(indice = 'do índice', epoca = 'da época'), function(r) list(privados = round(e[regra == r][order(ano), privados], 4), H = round(e[regra == r][order(ano), H], 4))),
+    renda = lapply(split(q, factor(q$codigo, unique(q$codigo))), function(x) list(anos = x$ano, pobres = round(x$pobres / 100, 4))))
   json <- jsonlite::toJSON(dados, auto_unbox = TRUE, digits = 8, na = 'null')
   .escrever_js('docs/dados.js', 'CENSO', json)
   if (!file.exists('docs/mapas.js')) gerar_mapas()

@@ -41,7 +41,7 @@ conferir_pasta_controlada <- function(pasta = PASTA_CONTROLADA, registradas = .n
 }
 if (TEM_2022) conferir_pasta_controlada()
 
-ANOS <- c(1980, 1991, 2000, 2010, if (TEM_2022) 2022)
+ANOS <- c(1970, 1980, 1991, 2000, 2010, if (TEM_2022) 2022)
 
 
 # 1. PASTAS E CONEXÃO ----------------------------------------------------------
@@ -94,9 +94,10 @@ CORTE  <- 25
 CORTES <- list('10' = c(1, 10), '20' = c(1, 5), '25' = c(1, 4), '33' = c(1, 3),
                '40' = c(2, 5),  '50' = c(1, 2), '67' = c(2, 3))
 
-# IPCA mensal (Banco Central, série 433)
+# IPCA mensal (Banco Central, série 433), que começa em 1980. De agosto de 1970 a dezembro de 1979, os
+# preços implícitos no salário mínimo real do Ipeadata: IGPC até março de 1979 e INPC depois
 .ipca <- local({
-  x <- utils::read.csv('config/ipca.csv', colClasses = c(mes = 'character'))
+  x <- do.call(rbind, lapply(c('config/precos_1970_1979.csv', 'config/ipca.csv'), utils::read.csv, colClasses = c(mes = 'character')))
   stats::setNames(cumprod(1 + x$variacao / 100), x$mes)
 })
 
@@ -104,9 +105,9 @@ PRECOS_DE <- '2015-09'
 
 # Mês da renda em cada censo e quantas unidades da moeda da época valem um real
 .renda_censo <- data.frame(
-  ano   = c(1980, 1991, 2000, 2010, 2022),
-  mes   = c('1980-09', '1991-09', '2000-08', '2010-08', '2022-07'),
-  moeda = c(2.75e12, 2.75e6, 1, 1, 1)
+  ano   = c(1970, 1980, 1991, 2000, 2010, 2022),
+  mes   = c('1970-08', '1980-09', '1991-09', '2000-08', '2010-08', '2022-07'),
+  moeda = c(2.75e12, 2.75e12, 2.75e6, 1, 1, 1)
 )
 
 .inflacao <- function(mes) {
@@ -187,7 +188,8 @@ conferir_codigos <- function(con, ano, dic = dicionario(ano)) {
 # Consulta que calcula um censo inteiro, com uma linha por domicílio
 sql_indice <- function(ano, dic = dicionario(ano), domicilio = regras_domicilio(), moradores = REGRAS_MORADORES) {
   # Indicador que o censo não permite medir: fica vazio e não soma pontos. Os pesos não mudam
-  domicilio[dic$ausentes] <- 'NULL'
+  domicilio[intersect(dic$ausentes, names(domicilio))] <- 'NULL'
+  moradores[intersect(dic$ausentes, names(moradores))] <- 'NULL::INT'
   dic$pes[['entrada']] <- if (is.null(dic$entrada)) '7' else as.character(dic$entrada)
   n_bens <- if ('d32' %in% dic$ausentes) 'NULL::INT' else
     paste(sprintf('coalesce(%s, false)::int', c('geladeira', 'locomocao', 'telefone', 'televisao')), collapse = ' + ')

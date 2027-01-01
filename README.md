@@ -2,7 +2,7 @@
 
 **[Resultados](https://dpierf.github.io/MPI-Censo/)** · **[Painel](https://dpierf.github.io/MPI-Censo/painel/)** · **[Metodologia](METODOLOGIA.md)** · **[Como rodar](#como-rodar)** · **[Dados](#dados)** · **[Como citar](#como-citar)**
 
-Calcula a pobreza multidimensional nos domicílios brasileiros em 1980, 1991, 2000, 2010 e 2022, com os microdados da amostra dos Censos Demográficos, do IBGE. O índice é o **MPI-LA** (Santos *et al.*, 2015), adaptado para que os cinco Censos sejam comparáveis.
+Calcula a pobreza multidimensional nos domicílios brasileiros em 1970, 1980, 1991, 2000, 2010 e 2022, com os microdados da amostra dos Censos Demográficos, do IBGE. O índice é o **MPI-LA** (Santos *et al.*, 2015), adaptado para que os seis Censos sejam comparáveis.
 
 Enquanto a PNAD acompanha o país ano a ano, o Censo permite ver o território de perto: aqui, os resultados chegam às **510 regiões imediatas** e às nove metrópoles históricas. O projeto irmão, com a série anual, é o [MPI-PNAD](https://github.com/dpierf/MPI-PNAD).
 
@@ -10,7 +10,7 @@ Enquanto a PNAD acompanha o país ano a ano, o Censo permite ver o território d
 
 ## Resultados
 
-**[dpierf.github.io/MPI-Censo](https://dpierf.github.io/MPI-Censo/)**: evolução, motivos da queda, faixas de pobreza, dimensões e indicadores, mapas por estado e por região imediata, metrópoles, urbano e rural, cor ou raça, sexo do responsável, arranjos, análise de sensibilidade, comparação com a PNAD e dados para baixar.
+**[dpierf.github.io/MPI-Censo](https://dpierf.github.io/MPI-Censo/)**: evolução, motivos da queda, faixas de pobreza, dimensões e indicadores, mapas por estado e por região imediata, metrópoles, urbano e rural, cor ou raça, sexo do responsável, arranjos, análises de sensibilidade, comparação com a PNAD e com a pobreza de renda e dados para baixar.
 
 **[Painel](https://dpierf.github.io/MPI-Censo/painel/)**, em três abas:
 
@@ -18,14 +18,16 @@ Enquanto a PNAD acompanha o país ano a ano, o Censo permite ver o território d
 - **Comparar:** quem é mais pobre com as demais características iguais, e o que mudaria se dois grupos tivessem o mesmo perfil.
 - **Regiões:** mapas das 510 regiões imediatas, com o MPI comparável, sete tipos de região e a concentração da pobreza.
 
-| | 1980 | 1991 | 2000 | 2010 | 2022 |
-|---|---|---|---|---|---|
-| Domicílios pobres (H) | 65,3% | 61,9% | 46,7% | 29,7% | 20,0% |
-| Intensidade (A) | 56,3% | 48,7% | 43,4% | 38,3% | 33,4% |
-| Índice (MPI) | 0,368 | 0,302 | 0,203 | 0,114 | 0,067 |
+| | 1970 | 1980 | 1991 | 2000 | 2010 | 2022 |
+|---|---|---|---|---|---|---|
+| Domicílios pobres (H) | 83,8% | 65,3% | 61,9% | 46,7% | 29,7% | 20,0% |
+| Intensidade (A) | 61,6% | 56,3% | 48,7% | 43,4% | 38,3% | 33,4% |
+| Índice (MPI) | 0,516 | 0,368 | 0,302 | 0,203 | 0,114 | 0,067 |
 
 - **Quem é pobre:** o domicílio que soma 25% ou mais das privações.
 - **A queda não depende do corte:** de cada Censo para o seguinte, a pobreza caiu com qualquer mínimo de privações.
+- **1970 é aproximado:** aquele Censo não perguntou sobre contribuição à previdência nem sobre telefone. Se todos fossem privados de proteção social, a pobreza seria de 88,1%.
+- **A mesma história com a mesma régua:** só com os dez indicadores presentes nos seis Censos, o MPI cai 89% de 1970 a 2022; com todos, 87%.
 - **2022 tem lacunas:** energia e bens não foram perguntados. Calculada do mesmo jeito, a pobreza de 2010 seria de 29,2%, e não de 29,7%: a queda não vem do questionário.
 
 As regras, as adaptações entre os Censos e as limitações estão em **[METODOLOGIA.md](METODOLOGIA.md)**. As tabelas completas, em CSV, estão em [docs/dados](docs/dados).
@@ -48,7 +50,7 @@ Há três níveis, conforme o que você precisa. Abra o R sempre na pasta princi
 | Objetivo | O que é preciso | O que rodar |
 |---|---|---|
 | Só as figuras | Nada além do repositório | `R/figuras/graficos.R` |
-| O índice de 1980 a 2010 | Internet, para baixar os Censos | `R/rodar_pipeline.R` |
+| O índice de 1970 a 2010 | Internet, para baixar os Censos | `R/rodar_pipeline.R` |
 | Tudo, com 2022 | O arquivo de acesso controlado do IBGE | `R/rodar_pipeline.R` |
 
 ### 1. Pacotes
@@ -72,7 +74,7 @@ O projeto foi validado com o R 4.6.2 e com as versões listadas em [config/pacot
 source('R/figuras/graficos.R', encoding = 'UTF-8')
 ```
 
-Gera 25 figuras e 5 anexos em `output/figuras`, a partir das tabelas que já vêm no repositório.
+Gera 28 figuras e 5 anexos em `output/figuras`, a partir das tabelas que já vêm no repositório.
 
 ### 3. O índice
 
@@ -80,9 +82,9 @@ Gera 25 figuras e 5 anexos em `output/figuras`, a partir das tabelas que já vê
 source('R/rodar_pipeline.R', encoding = 'UTF-8')
 ```
 
-Na primeira vez, baixa cerca de 3 GB. O que já foi baixado não é baixado de novo. O cálculo foi testado no Windows, em um computador com 16 GB de memória.
+Na primeira vez, baixa cerca de 3,5 GB. O que já foi baixado não é baixado de novo. O cálculo foi testado no Windows, em um computador com 16 GB de memória.
 
-**Sem o Censo 2022**, o projeto calcula de 1980 a 2010 e grava as tabelas em `output/resultados`. As publicadas em `docs`, com 2022, não são alteradas.
+**Sem o Censo 2022**, o projeto calcula de 1970 a 2010 e grava as tabelas em `output/resultados`. As publicadas em `docs`, com 2022, não são alteradas.
 
 ### 4. Com o Censo 2022
 
@@ -110,12 +112,13 @@ A pasta precisa ficar **fora do projeto e da nuvem**: o código recusa OneDrive,
 
 | Etapa | Função | O que faz |
 |---|---|---|
-| Coleta | `baixar_censo()` | Baixa os Censos de 1980 a 2010 pelo `censobr` e lê o zip de 2022, só com as variáveis usadas |
+| Coleta | `baixar_censo()` | Baixa os Censos de 1970 a 2010 pelo `censobr` e lê o zip de 2022, só com as variáveis usadas |
 | Índice | `calcular_indice()` | Calcula os 13 indicadores, o score e a pobreza, um domicílio por linha |
 | Bases | `base_rim()`, `base_rm()`, `amostra_modelos()` | Médias por região imediata e metropolitana e amostra para modelos |
 | Resultados | `gerar_resultados()` | Tabelas agregadas de `docs/dados` |
 | Modelos | `gerar_regressoes()` | Quem é mais pobre, com as demais características iguais, e de onde vêm as diferenças entre grupos |
 | Regiões | `gerar_regioes()`, `gerar_componentes()` | Convergência, tipos de região e concentração da pobreza nas 510 regiões imediatas |
+| Sensibilidade | `gerar_limites()`, `gerar_escolaridade()` | Limites de 1970 e 2022 e o índice com a escolaridade da lei de cada época |
 | Página | `gerar_pagina()` | Dados e mapas da página |
 | Painel | `gerar_painel()` | Dados do painel, com os recortes pequenos ocultos |
 | Conferência | `conferir_referencia()` | Compara com o resultado esperado e avisa se algo mudou |
@@ -131,7 +134,9 @@ Um código que não está no dicionário de um Censo **interrompe o cálculo**, 
 | Faixas de pobreza e recortes das tabelas | `R/processamento/04_resultados.R` |
 | Tipos de região | `R/modelagem/02_regioes.R` |
 | Características e tamanho mínimo dos recortes do painel | `R/processamento/06_painel.R` |
+| Cenário pessimista de 2022 e escolaridade da época | `R/processamento/07_sensibilidade.R` |
 | Regiões imediatas, metrópoles e série do MPI-PNAD | `R/coleta/02_territorio.R` |
+| Preços de 1970 a 1979 e pobreza de renda | `R/coleta/03_series.R` |
 
 Depois de uma mudança proposital, rode `gravar_referencia(con)` e registre o motivo no histórico.
 
@@ -144,15 +149,16 @@ Cada arquivo roda sozinho, na pasta principal. Exemplo: `Rscript tests/01_regras
 | Arquivo | O que confere | Precisa de |
 |---|---|---|
 | `01_regras.R` | Refaz os indicadores por outro caminho, em 2% dos domicílios de cada Censo | Censos |
-| `02_sensibilidade_bens.R` | Efeito do número de bens exigido | Índice |
+| `02_sensibilidade_bens.R` | Efeito do número de bens exigido e da falta do telefone em 1970 | Índice |
 | `03_lacunas_2022.R` | 2010 calculado com as lacunas de 2022 | Índice e Censo 2022 |
 | `04_regioes_metropolitanas.R` | Composição e resultados das nove metrópoles | Índice |
-| `05_territorio.R` | Refaz as tabelas de território e compara | Internet |
+| `05_territorio.R` | Refaz as tabelas de território e as séries do Ipeadata e compara | Internet |
 | `06_resultados.R` | Tabelas iguais ao índice, coerentes entre si e só com agregados | Índice |
 | `07_pagina.R` | Página e README iguais às tabelas; nenhum dado por domicílio em `docs` | Pacotes do pipeline |
 | `08_modelos.R` | Regressões e decomposição refeitas por outro caminho | Índice |
 | `09_regioes.R` | Convergência, tipos de região, concentração e componentes refeitos por outro caminho | Índice |
 | `10_painel.R` | Recortes do painel refeitos direto do índice; nenhum recorte pequeno aparece nem se descobre por subtração | Índice |
+| `11_sensibilidade.R` | Limites e escolaridade refeitos por outro caminho; renda de 1970 comparada com a do Ipea | Índice e Censos |
 
 ---
 
@@ -160,10 +166,11 @@ Cada arquivo roda sozinho, na pasta principal. Exemplo: `Rscript tests/01_regras
 
 | Dado | Fonte | Versão |
 |---|---|---|
-| Censos de 1980 a 2010 | IBGE, pelo pacote [censobr](https://github.com/ipeaGIT/censobr), do Ipea | 1.0.0, baixada em 30/12/2026 |
+| Censos de 1970 a 2010 | IBGE, pelo pacote [censobr](https://github.com/ipeaGIT/censobr), do Ipea | 1.0.0, baixada em 30/12/2026 (1970, em 01/01/2027) |
 | Censo 2022 | IBGE, acesso controlado | Arquivo recebido em 31/12/2026 |
 | Inflação (IPCA) | Banco Central, série 433 | `config/ipca.csv` |
-| Regiões imediatas e municípios | IBGE: tabela de municípios de 2022, que acompanha o dicionário do `censobr`, e mapas do pacote `geobr` | Mapas de 1980 a 2020 |
+| Preços de 1970 a 1979 e pobreza de renda | [Ipeadata](http://www.ipeadata.gov.br) | `config/precos_1970_1979.csv` e `config/pobreza_renda.csv`, consultadas em 01/01/2027 |
+| Regiões imediatas e municípios | IBGE: tabela de municípios de 2022, que acompanha o dicionário do `censobr`, e mapas do pacote `geobr` | Mapas de 1970 a 2020 |
 | Regiões metropolitanas | Leis Complementares [14/1973](https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp14.htm) e [20/1974](https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp20.htm); composição de 2022 | `config/municipio_rm.csv` |
 | Série da PNAD | [MPI-PNAD](https://dpierf.github.io/MPI-PNAD/) | Edição de 23/12/2026 |
 
@@ -179,13 +186,13 @@ MPI-Censo/
 │   ├── rodar_pipeline.R           # execução
 │   ├── carregar.R                 # carrega as funções e confere os pacotes
 │   ├── comum/                     # regras do índice, dicionário dos Censos, versões e referência
-│   ├── coleta/                    # 01 e 02: Censos e território
-│   ├── processamento/             # 02 a 06: índice, bases, tabelas, página e painel
+│   ├── coleta/                    # 01 a 03: Censos, território e séries do Ipeadata
+│   ├── processamento/             # 02 a 07: índice, bases, tabelas, página, painel e sensibilidade
 │   ├── modelagem/                 # 01 a 03: regressões, regiões e componentes
 │   ├── figuras/graficos.R         # figuras em PNG
 │   └── 00 e 08                    # migração, da versão anterior, em revisão (ver abaixo)
-├── config/                        # inflação, território, versões e resultado de referência
-├── tests/                         # 01 a 10
+├── config/                        # inflação, território, séries, versões e resultado de referência
+├── tests/                         # 01 a 11
 ├── docs/                          # página de resultados, painel/ e, em dados/, as tabelas em CSV
 ├── output/00_revisao/             # análises de sensibilidade e efeito da revisão do índice
 ├── METODOLOGIA.md
@@ -199,6 +206,15 @@ O repositório traz só código e resultados agregados.
 ---
 
 ## Histórico
+
+**01/01/2027: Censo de 1970**
+
+- **Censo de 1970 incluído** nas tabelas, na página, no painel e nas figuras. É aproximado, porque não mede a proteção social, e não traz cor ou raça.
+- **Limites:** o máximo de 1970 e um cenário pessimista para 2022, com a privação de energia e de bens no dobro da de 2010.
+- **MPI ajustado:** o índice só com os dez indicadores presentes nos seis Censos, ao lado do medido.
+- **Pobreza de renda:** comparação com três séries do Ipeadata.
+- **Escolaridade pela lei de cada época,** como análise de sensibilidade.
+- Os resultados dos outros cinco Censos não mudaram.
 
 **01/01/2027: municípios ligados à região imediata atual**
 
@@ -235,7 +251,7 @@ Ao citar um número, informe também a data da edição, que aparece no fim da p
 
 O projeto dá continuidade à tese de doutorado do autor:
 
-> MARIA, Pier Francesco De. **Diferenciais sociodemográficos e espaciais da pobreza no Estado de São Paulo (1991-2015)**. 2018. Tese (Doutorado em Demografia) – Universidade Estadual de Campinas, Campinas, 2018.
+> MARIA, Pier Francesco De. **Diferenciais sociodemográficos e espaciais da pobreza no Estado de São Paulo (1991-2015)**. 2018. Tese (Doutorado em Demografia) – Universidade Estadual de Campinas, Campinas, 2018. DOI: [10.47749/T/UNICAMP.2018.1043475](https://doi.org/10.47749/T/UNICAMP.2018.1043475).
 
 O índice segue:
 
@@ -276,13 +292,13 @@ O autor é usuário da Plataforma Lattes e, por isso, está entre os agentes a q
 |---|---|
 | Revisão | Comparação do código com a metodologia do MPI-LA, com a tese e com os dicionários do IBGE, e correção de erros |
 | Concepção | Medição de alternativas metodológicas, com decisão do autor |
-| Análise | Reescrita do cálculo, inclusão do Censo 2022, tabelas, figuras e testes automáticos |
+| Análise | Reescrita do cálculo, inclusão dos Censos de 1970 e 2022, tabelas, figuras e testes automáticos |
 | Divulgação | Página de resultados, painel e mapas |
 | Redação | *README* e metodologia |
 
 ### Participação e responsabilidade do autor
 
-- **Escolhas metodológicas.** As decisões foram do autor: indicadores, regras de privação, cortes, linha de renda, tratamento das lacunas de 2022, faixas de pobreza, regiões e arranjos. Parte das alternativas foi proposta e medida pelos modelos de linguagem, e só foi implementada com a aprovação do autor.
+- **Escolhas metodológicas.** As decisões foram do autor: indicadores, regras de privação, cortes, linha de renda, tratamento das lacunas de 1970 e de 2022, faixas de pobreza, regiões e arranjos. Parte das alternativas foi proposta e medida pelos modelos de linguagem, e só foi implementada com a aprovação do autor.
 - **Validação.** O cálculo de cada Censo é refeito por um caminho independente em 2% dos domicílios, e as tabelas e a página são conferidas com o índice por testes automáticos. A trajetória nacional e a diferença entre domicílios com responsável homem e mulher foram comparadas com as do MPI-PNAD.
 - **Dados.** Os resultados usam microdados do IBGE. Nenhum resultado usa dados gerados ou simulados por IA. Os arquivos controlados de 2022 foram processados no computador do autor: o modelo de linguagem escreveu e executou o código, e recebeu de volta só contagens e resultados agregados.
 - **Referências.** O autor responde por todas as citações.

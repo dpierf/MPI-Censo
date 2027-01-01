@@ -1,0 +1,25 @@
+recorte,grupo,ano,cenario,H,A,MPI
+brasil,Brasil,1970,medido,0.83753,0.61596,0.51589
+regiao,Norte,1970,medido,0.95214,0.67885,0.64635
+regiao,Nordeste,1970,medido,0.95818,0.66585,0.638
+regiao,Sudeste,1970,medido,0.72841,0.56133,0.40888
+regiao,Sul,1970,medido,0.87213,0.61667,0.53782
+regiao,Centro-Oeste,1970,medido,0.90712,0.65077,0.59033
+brasil,Brasil,1970,todos privados de proteção social,0.88073,0.63369,0.55811
+regiao,Norte,1970,todos privados de proteção social,0.96996,0.70749,0.68624
+regiao,Nordeste,1970,todos privados de proteção social,0.97301,0.69613,0.67734
+regiao,Sudeste,1970,todos privados de proteção social,0.79645,0.5694,0.4535
+regiao,Sul,1970,todos privados de proteção social,0.90848,0.63793,0.57954
+regiao,Centro-Oeste,1970,todos privados de proteção social,0.93554,0.67479,0.63129
+brasil,Brasil,2022,medido,0.19994,0.33436,0.06685
+regiao,Norte,2022,medido,0.38513,0.36241,0.13958
+regiao,Nordeste,2022,medido,0.34944,0.34547,0.12072
+regiao,Sudeste,2022,medido,0.12858,0.3094,0.03978
+regiao,Sul,2022,medido,0.09154,0.31497,0.02883
+regiao,Centro-Oeste,2022,medido,0.14471,0.32376,0.04685
+brasil,Brasil,2022,pessimista,0.21773,0.35737,0.07781
+regiao,Norte,2022,pessimista,0.43321,0.40439,0.17519
+regiao,Nordeste,2022,pessimista,0.38494,0.37131,0.14293
+regiao,Sudeste,2022,pessimista,0.1349,0.3194,0.04309
+regiao,Sul,2022,pessimista,0.09906,0.32827,0.03252
+regiao,Centro-Oeste,2022,pessimista,0.15974,0.34176,0.05459

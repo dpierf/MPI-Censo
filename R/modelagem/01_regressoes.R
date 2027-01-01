@@ -25,13 +25,14 @@ VARIAVEIS_MODELO <- list(
   arranjo  = c('Casal sem filhos', 'Casal com filhos', 'Monoparental', 'Unipessoal', 'Outros'))
 NOMES_VARIAVEIS <- c(regiao = 'Região', situacao = 'Situação', sexo = 'Sexo do responsável', cor = 'Cor ou raça', arranjo = 'Arranjo')
 
-# Um Censo resumido: cada linha é uma combinação de categorias em uma região imediata
+# Um Censo resumido: cada linha é uma combinação de categorias em uma região imediata. O de 1970 não
+# pergunta a cor: ela fica vazia, e os modelos daquele ano não a usam
 grupos_modelo <- function(con, ano, idade = FALSE) {
   d <- as.data.table(DBI::dbGetQuery(con, sprintf("
     SELECT c.rim, c.rim // 100000 AS regiao, urbano AS situacao, sexo, raca AS cor, arranjo2 AS arranjo %s,
            sum(peso) AS w, sum(peso * pobre_%s) / sum(peso) AS pobre, sum(peso * score) / sum(peso) AS score, count(*) AS n
     FROM '%s' m JOIN '%s' c USING (ano, code_muni)
-    WHERE score IS NOT NULL AND raca IS NOT NULL AND peso > 0 %s GROUP BY ALL ORDER BY ALL",
+    WHERE score IS NOT NULL AND (raca IS NOT NULL OR m.ano = 1970) AND peso > 0 %s GROUP BY ALL ORDER BY ALL",
     if (idade) ", least(greatest(idade, 15), 80) // 10 AS faixa" else '', CORTE, arquivo_indice(ano), .CORRESPONDENCIA, if (idade) 'AND idade IS NOT NULL' else '')))
   for (v in names(VARIAVEIS_MODELO)) d[, (v) := factor(NOMES[[v]][as.character(get(v))], VARIAVEIS_MODELO[[v]])]
   for (v in names(VARIAVEIS_MODELO)) d[, (v) := droplevels(get(v))]        # não há indígenas em 1980
@@ -50,10 +51,13 @@ grupos_modelo <- function(con, ano, idade = FALSE) {
   c(efeito = sum(p * (p1 - p0)), ep = sqrt(as.numeric(t(g) %*% V %*% g)))
 }
 
+# Variáveis que o Censo mediu
+.presentes <- function(d, v = names(VARIAVEIS_MODELO)) Filter(function(x) !all(is.na(d[[x]])), v)
+
 # Sem a correção que conta linhas: aqui as linhas são grupos, e não domicílios
 .CORRECAO <- function() fixest::ssc(K.adj = FALSE)
 
-regressao <- function(d, resposta, variaveis = names(VARIAVEIS_MODELO)) {
+regressao <- function(d, resposta, variaveis = .presentes(d)) {
   f <- stats::as.formula(paste(resposta, '~', paste(variaveis, collapse = ' + ')))
   m <- fixest::feglm(f, d, family = stats::quasibinomial(), weights = ~w, vcov = ~rim, ssc = .CORRECAO(), glm.tol = 1e-10, notes = FALSE)
   X <- stats::model.matrix(f, d); X <- X[, names(stats::coef(m))]; V <- stats::vcov(m)
@@ -84,7 +88,7 @@ PERFIL <- list(regiao = c('Norte', 'Nordeste'), situacao = 'Rural', sexo = 'Mulh
 
 oaxaca_blinder <- function(d, comp, resposta = 'pobre') {
   x <- d[get(comp$variavel) %in% c(comp$a, comp$b)][, grupo := as.integer(get(comp$variavel) %in% comp$a)]
-  outras <- setdiff(names(VARIAVEIS_MODELO), comp$variavel)
+  outras <- setdiff(.presentes(d), comp$variavel)
   for (v in outras) x[, (v) := droplevels(get(v))]
   f  <- stats::as.formula(paste(resposta, '~ grupo +', paste(outras, collapse = ' + ')))
   m  <- fixest::feols(f, x, weights = ~w, vcov = ~rim, ssc = .CORRECAO(), notes = FALSE)
@@ -97,7 +101,7 @@ oaxaca_blinder <- function(d, comp, resposta = 'pobre') {
                   diferenca = stats::coef(t)[['grupo']], dif_inferior = stats::coef(t)[['grupo']] - 1.96 * fixest::se(t)[['grupo']], dif_superior = stats::coef(t)[['grupo']] + 1.96 * fixest::se(t)[['grupo']],
                   composicao = sum(parte), nao_explicado = b[['grupo']], ne_inferior = b[['grupo']] - 1.96 * fixest::se(m)[['grupo']], ne_superior = b[['grupo']] + 1.96 * fixest::se(m)[['grupo']])
   for (v in names(VARIAVEIS_MODELO)) r[, paste0('composicao_', v) := if (v %in% outras) parte[[v]] else NA_real_]
-  for (g in c('a', 'b')) for (v in names(PERFIL)) { z <- if (g == 'a') A else !A; r[, paste0('perfil_', g, '_', v) := sum(x$w[z & x[[v]] %in% PERFIL[[v]]]) / sum(x$w[z])] }
+  for (g in c('a', 'b')) for (v in names(PERFIL)) { z <- if (g == 'a') A else !A; r[, paste0('perfil_', g, '_', v) := if (v %in% .presentes(d)) sum(x$w[z & x[[v]] %in% PERFIL[[v]]]) / sum(x$w[z]) else NA_real_] }
   r[]
 }
 
@@ -105,11 +109,11 @@ gerar_regressoes <- function(con, anos = ANOS, pasta = PASTA_RESULTADOS) {
   if (!requireNamespace('fixest', quietly = TRUE)) stop('Instale antes: fixest', call. = FALSE)
   efeitos <- list(); diferencas <- list()
   for (a in anos) {
-    d <- grupos_modelo(con, a)
+    d <- grupos_modelo(con, a); pares <- Filter(function(k) k$variavel %in% .presentes(d), COMPARACOES)
     efeitos[[length(efeitos) + 1]] <- cbind(ano = a, modelo = 'Ser pobre', regressao(d, 'pobre'))
     efeitos[[length(efeitos) + 1]] <- cbind(ano = a, modelo = 'Parte das privações', regressao(d, 'score'))
-    diferencas[[length(diferencas) + 1]] <- cbind(ano = a, modelo = 'Ser pobre', rbindlist(lapply(COMPARACOES, function(k) oaxaca_blinder(d, k, 'pobre'))))
-    diferencas[[length(diferencas) + 1]] <- cbind(ano = a, modelo = 'Parte das privações', rbindlist(lapply(COMPARACOES, function(k) oaxaca_blinder(d, k, 'score'))))
+    diferencas[[length(diferencas) + 1]] <- cbind(ano = a, modelo = 'Ser pobre', rbindlist(lapply(pares, function(k) oaxaca_blinder(d, k, 'pobre'))))
+    diferencas[[length(diferencas) + 1]] <- cbind(ano = a, modelo = 'Parte das privações', rbindlist(lapply(pares, function(k) oaxaca_blinder(d, k, 'score'))))
     message('Modelos de ', a, ': ', format(sum(d$n), big.mark = '.', decimal.mark = ','), ' domicílios em ', format(nrow(d), big.mark = '.', decimal.mark = ','), ' grupos')
   }
   gravar <- function(x, nome) {

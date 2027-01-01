@@ -1,4 +1,17 @@
 recorte,grupo,ano,indicador,dimensao,privados,pobres_e_privados,contribuicao
+brasil,Brasil,1970,Material,Moradia,0.26273,0.26184,0.0194
+brasil,Brasil,1970,Espaço,Moradia,0.0539,0.05374,0.00398
+brasil,Brasil,1970,Posse,Moradia,0.2072,0.19971,0.01479
+brasil,Brasil,1970,Água,Serviços básicos,0.65314,0.64353,0.04767
+brasil,Brasil,1970,Saneamento,Serviços básicos,0.73449,0.7197,0.05331
+brasil,Brasil,1970,Energia,Serviços básicos,0.52481,0.52451,0.03885
+brasil,Brasil,1970,Renda,Padrão de vida,0.80055,0.78736,0.11665
+brasil,Brasil,1970,Bens,Padrão de vida,0.78703,0.76092,0.05636
+brasil,Brasil,1970,Frequência escolar,Educação,0.35954,0.34848,0.02581
+brasil,Brasil,1970,Atraso escolar,Educação,0.37054,0.35262,0.02612
+brasil,Brasil,1970,Escolaridade,Educação,0.82951,0.78272,0.05798
+brasil,Brasil,1970,Emprego,Emprego e proteção,0.86237,0.74197,0.05496
+brasil,Brasil,1970,Proteção social,Emprego e proteção,,,
 brasil,Brasil,1980,Material,Moradia,0.13482,0.13287,0.00984
 brasil,Brasil,1980,Espaço,Moradia,0.03833,0.0377,0.00279
 brasil,Brasil,1980,Posse,Moradia,0.15796,0.13892,0.01029
@@ -64,6 +77,71 @@ brasil,Brasil,2022,Atraso escolar,Educação,0.02436,0.01659,0.00123
 brasil,Brasil,2022,Escolaridade,Educação,0.17501,0.07482,0.00554
 brasil,Brasil,2022,Emprego,Emprego e proteção,0.52824,0.18116,0.01342
 brasil,Brasil,2022,Proteção social,Emprego e proteção,0.26417,0.15609,0.00578
+regiao,Centro-Oeste,1970,Material,Moradia,0.37173,0.37039,0.02744
+regiao,Centro-Oeste,1970,Espaço,Moradia,0.06237,0.06222,0.00461
+regiao,Centro-Oeste,1970,Posse,Moradia,0.29465,0.2879,0.02133
+regiao,Centro-Oeste,1970,Água,Serviços básicos,0.76327,0.75477,0.05591
+regiao,Centro-Oeste,1970,Saneamento,Serviços básicos,0.83509,0.82618,0.0612
+regiao,Centro-Oeste,1970,Energia,Serviços básicos,0.6887,0.68818,0.05098
+regiao,Centro-Oeste,1970,Renda,Padrão de vida,0.84764,0.84159,0.12468
+regiao,Centro-Oeste,1970,Bens,Padrão de vida,0.88981,0.86687,0.06421
+regiao,Centro-Oeste,1970,Frequência escolar,Educação,0.38621,0.37918,0.02809
+regiao,Centro-Oeste,1970,Atraso escolar,Educação,0.41691,0.40062,0.02968
+regiao,Centro-Oeste,1970,Escolaridade,Educação,0.86572,0.84504,0.0626
+regiao,Centro-Oeste,1970,Emprego,Emprego e proteção,0.87019,0.80487,0.05962
+regiao,Centro-Oeste,1970,Proteção social,Emprego e proteção,,,
+regiao,Nordeste,1970,Material,Moradia,0.40761,0.40739,0.03018
+regiao,Nordeste,1970,Espaço,Moradia,0.0569,0.05684,0.00421
+regiao,Nordeste,1970,Posse,Moradia,0.21188,0.21046,0.01559
+regiao,Nordeste,1970,Água,Serviços básicos,0.87375,0.87016,0.06446
+regiao,Nordeste,1970,Saneamento,Serviços básicos,0.92054,0.9135,0.06767
+regiao,Nordeste,1970,Energia,Serviços básicos,0.76694,0.76682,0.0568
+regiao,Nordeste,1970,Renda,Padrão de vida,0.93783,0.93341,0.13828
+regiao,Nordeste,1970,Bens,Padrão de vida,0.93964,0.93067,0.06894
+regiao,Nordeste,1970,Frequência escolar,Educação,0.4288,0.42416,0.03142
+regiao,Nordeste,1970,Atraso escolar,Educação,0.4444,0.43498,0.03222
+regiao,Nordeste,1970,Escolaridade,Educação,0.91404,0.90761,0.06723
+regiao,Nordeste,1970,Emprego,Emprego e proteção,0.85375,0.82366,0.06101
+regiao,Nordeste,1970,Proteção social,Emprego e proteção,,,
+regiao,Norte,1970,Material,Moradia,0.57647,0.57507,0.0426
+regiao,Norte,1970,Espaço,Moradia,0.17721,0.17707,0.01312
+regiao,Norte,1970,Posse,Moradia,0.12038,0.1185,0.00878
+regiao,Norte,1970,Água,Serviços básicos,0.82555,0.82319,0.06098
+regiao,Norte,1970,Saneamento,Serviços básicos,0.92259,0.91364,0.06768
+regiao,Norte,1970,Energia,Serviços básicos,0.7575,0.75735,0.0561
+regiao,Norte,1970,Renda,Padrão de vida,0.9022,0.8974,0.13295
+regiao,Norte,1970,Bens,Padrão de vida,0.92898,0.91665,0.0679
+regiao,Norte,1970,Frequência escolar,Educação,0.43123,0.42713,0.03164
+regiao,Norte,1970,Atraso escolar,Educação,0.49809,0.48654,0.03604
+regiao,Norte,1970,Escolaridade,Educação,0.89206,0.88432,0.06551
+regiao,Norte,1970,Emprego,Emprego e proteção,0.88678,0.85151,0.06307
+regiao,Norte,1970,Proteção social,Emprego e proteção,,,
+regiao,Sudeste,1970,Material,Moradia,0.14922,0.14807,0.01097
+regiao,Sudeste,1970,Espaço,Moradia,0.04634,0.04606,0.00341
+regiao,Sudeste,1970,Posse,Moradia,0.19657,0.18412,0.01364
+regiao,Sudeste,1970,Água,Serviços básicos,0.46407,0.45149,0.03344
+regiao,Sudeste,1970,Saneamento,Serviços básicos,0.56139,0.54022,0.04002
+regiao,Sudeste,1970,Energia,Serviços básicos,0.31291,0.31256,0.02315
+regiao,Sudeste,1970,Renda,Padrão de vida,0.68669,0.66536,0.09857
+regiao,Sudeste,1970,Bens,Padrão de vida,0.65121,0.61104,0.04526
+regiao,Sudeste,1970,Frequência escolar,Educação,0.29949,0.28253,0.02093
+regiao,Sudeste,1970,Atraso escolar,Educação,0.3093,0.28358,0.02101
+regiao,Sudeste,1970,Escolaridade,Educação,0.76303,0.67772,0.0502
+regiao,Sudeste,1970,Emprego,Emprego e proteção,0.85477,0.65174,0.04828
+regiao,Sudeste,1970,Proteção social,Emprego e proteção,,,
+regiao,Sul,1970,Material,Moradia,0.21396,0.21289,0.01577
+regiao,Sul,1970,Espaço,Moradia,0.039,0.03895,0.00289
+regiao,Sul,1970,Posse,Moradia,0.22221,0.21588,0.01599
+regiao,Sul,1970,Água,Serviços básicos,0.70224,0.68835,0.05099
+regiao,Sul,1970,Saneamento,Serviços básicos,0.79946,0.78524,0.05817
+regiao,Sul,1970,Energia,Serviços básicos,0.56891,0.56845,0.04211
+regiao,Sul,1970,Renda,Padrão de vida,0.82841,0.8177,0.12114
+regiao,Sul,1970,Bens,Padrão de vida,0.82179,0.79921,0.0592
+regiao,Sul,1970,Frequência escolar,Educação,0.37499,0.36576,0.02709
+regiao,Sul,1970,Atraso escolar,Educação,0.36388,0.34989,0.02592
+regiao,Sul,1970,Escolaridade,Educação,0.83542,0.80446,0.05959
+regiao,Sul,1970,Emprego,Emprego e proteção,0.88875,0.79602,0.05896
+regiao,Sul,1970,Proteção social,Emprego e proteção,,,
 regiao,Centro-Oeste,1980,Material,Moradia,0.10875,0.10736,0.00795
 regiao,Centro-Oeste,1980,Espaço,Moradia,0.04338,0.04288,0.00318
 regiao,Centro-Oeste,1980,Posse,Moradia,0.23681,0.20957,0.01552
@@ -389,6 +467,357 @@ regiao,Sul,2022,Atraso escolar,Educação,0.01632,0.00789,0.00058
 regiao,Sul,2022,Escolaridade,Educação,0.14362,0.03633,0.00269
 regiao,Sul,2022,Emprego,Emprego e proteção,0.43581,0.08342,0.00618
 regiao,Sul,2022,Proteção social,Emprego e proteção,0.16063,0.06903,0.00256
+uf,AC,1970,Material,Moradia,0.53398,0.53398,0.03955
+uf,AC,1970,Espaço,Moradia,0.19723,0.19723,0.01461
+uf,AC,1970,Posse,Moradia,0.21894,0.21749,0.01611
+uf,AC,1970,Água,Serviços básicos,0.96711,0.96122,0.0712
+uf,AC,1970,Saneamento,Serviços básicos,0.98891,0.98025,0.07261
+uf,AC,1970,Energia,Serviços básicos,0.85686,0.85686,0.06347
+uf,AC,1970,Renda,Padrão de vida,0.88402,0.88379,0.13093
+uf,AC,1970,Bens,Padrão de vida,0.99081,0.9798,0.07258
+uf,AC,1970,Frequência escolar,Educação,0.51908,0.51785,0.03836
+uf,AC,1970,Atraso escolar,Educação,0.52847,0.52638,0.03899
+uf,AC,1970,Escolaridade,Educação,0.93054,0.92864,0.06879
+uf,AC,1970,Emprego,Emprego e proteção,0.87849,0.87217,0.06461
+uf,AC,1970,Proteção social,Emprego e proteção,,,
+uf,AL,1970,Material,Moradia,0.41755,0.41724,0.03091
+uf,AL,1970,Espaço,Moradia,0.03478,0.03473,0.00257
+uf,AL,1970,Posse,Moradia,0.31604,0.31459,0.0233
+uf,AL,1970,Água,Serviços básicos,0.85295,0.85111,0.06305
+uf,AL,1970,Saneamento,Serviços básicos,0.90239,0.89682,0.06643
+uf,AL,1970,Energia,Serviços básicos,0.75226,0.75216,0.05572
+uf,AL,1970,Renda,Padrão de vida,0.94475,0.9401,0.13927
+uf,AL,1970,Bens,Padrão de vida,0.95418,0.94257,0.06982
+uf,AL,1970,Frequência escolar,Educação,0.4242,0.42018,0.03112
+uf,AL,1970,Atraso escolar,Educação,0.43154,0.42276,0.03132
+uf,AL,1970,Escolaridade,Educação,0.92102,0.91421,0.06772
+uf,AL,1970,Emprego,Emprego e proteção,0.84622,0.81922,0.06068
+uf,AL,1970,Proteção social,Emprego e proteção,,,
+uf,AM,1970,Material,Moradia,0.6195,0.61651,0.04567
+uf,AM,1970,Espaço,Moradia,0.27908,0.27879,0.02065
+uf,AM,1970,Posse,Moradia,0.10196,0.09962,0.00738
+uf,AM,1970,Água,Serviços básicos,0.78411,0.78262,0.05797
+uf,AM,1970,Saneamento,Serviços básicos,0.90125,0.89027,0.06595
+uf,AM,1970,Energia,Serviços básicos,0.72416,0.72399,0.05363
+uf,AM,1970,Renda,Padrão de vida,0.88762,0.88264,0.13076
+uf,AM,1970,Bens,Padrão de vida,0.92155,0.90271,0.06687
+uf,AM,1970,Frequência escolar,Educação,0.45195,0.44857,0.03323
+uf,AM,1970,Atraso escolar,Educação,0.50714,0.49305,0.03652
+uf,AM,1970,Escolaridade,Educação,0.8754,0.86504,0.06408
+uf,AM,1970,Emprego,Emprego e proteção,0.88972,0.84564,0.06264
+uf,AM,1970,Proteção social,Emprego e proteção,,,
+uf,AP,1970,Material,Moradia,0.4947,0.49341,0.03655
+uf,AP,1970,Espaço,Moradia,0.14947,0.14947,0.01107
+uf,AP,1970,Posse,Moradia,0.12451,0.12099,0.00896
+uf,AP,1970,Água,Serviços básicos,0.89788,0.88699,0.0657
+uf,AP,1970,Saneamento,Serviços básicos,0.90463,0.8995,0.06663
+uf,AP,1970,Energia,Serviços básicos,0.63026,0.63026,0.04669
+uf,AP,1970,Renda,Padrão de vida,0.87906,0.87834,0.13012
+uf,AP,1970,Bens,Padrão de vida,0.97599,0.94964,0.07034
+uf,AP,1970,Frequência escolar,Educação,0.39135,0.38805,0.02874
+uf,AP,1970,Atraso escolar,Educação,0.48023,0.47404,0.03511
+uf,AP,1970,Escolaridade,Educação,0.86058,0.85366,0.06323
+uf,AP,1970,Emprego,Emprego e proteção,0.89006,0.86209,0.06386
+uf,AP,1970,Proteção social,Emprego e proteção,,,
+uf,BA,1970,Material,Moradia,0.34526,0.34502,0.02556
+uf,BA,1970,Espaço,Moradia,0.03838,0.03833,0.00284
+uf,BA,1970,Posse,Moradia,0.17118,0.16962,0.01256
+uf,BA,1970,Água,Serviços básicos,0.86917,0.8659,0.06414
+uf,BA,1970,Saneamento,Serviços básicos,0.9253,0.9143,0.06773
+uf,BA,1970,Energia,Serviços básicos,0.77341,0.77325,0.05728
+uf,BA,1970,Renda,Padrão de vida,0.91834,0.91437,0.13546
+uf,BA,1970,Bens,Padrão de vida,0.93101,0.92111,0.06823
+uf,BA,1970,Frequência escolar,Educação,0.43338,0.42795,0.0317
+uf,BA,1970,Atraso escolar,Educação,0.44163,0.43084,0.03191
+uf,BA,1970,Escolaridade,Educação,0.91383,0.90505,0.06704
+uf,BA,1970,Emprego,Emprego e proteção,0.83779,0.8049,0.05962
+uf,BA,1970,Proteção social,Emprego e proteção,,,
+uf,CE,1970,Material,Moradia,0.43457,0.43442,0.03218
+uf,CE,1970,Espaço,Moradia,0.06813,0.06808,0.00504
+uf,CE,1970,Posse,Moradia,0.28445,0.28329,0.02098
+uf,CE,1970,Água,Serviços básicos,0.9361,0.92464,0.06849
+uf,CE,1970,Saneamento,Serviços básicos,0.92928,0.92424,0.06846
+uf,CE,1970,Energia,Serviços básicos,0.79867,0.79859,0.05915
+uf,CE,1970,Renda,Padrão de vida,0.94768,0.94406,0.13986
+uf,CE,1970,Bens,Padrão de vida,0.9345,0.92934,0.06884
+uf,CE,1970,Frequência escolar,Educação,0.45861,0.45497,0.0337
+uf,CE,1970,Atraso escolar,Educação,0.46306,0.45409,0.03364
+uf,CE,1970,Escolaridade,Educação,0.90862,0.90526,0.06706
+uf,CE,1970,Emprego,Emprego e proteção,0.87872,0.85212,0.06312
+uf,CE,1970,Proteção social,Emprego e proteção,,,
+uf,DF,1970,Material,Moradia,0.40915,0.40105,0.02971
+uf,DF,1970,Espaço,Moradia,0.06706,0.06698,0.00496
+uf,DF,1970,Posse,Moradia,0.18136,0.15108,0.01119
+uf,DF,1970,Água,Serviços básicos,0.34068,0.3384,0.02507
+uf,DF,1970,Saneamento,Serviços básicos,0.54102,0.52627,0.03898
+uf,DF,1970,Energia,Serviços básicos,0.31974,0.31906,0.02363
+uf,DF,1970,Renda,Padrão de vida,0.62099,0.60377,0.08945
+uf,DF,1970,Bens,Padrão de vida,0.65899,0.60646,0.04492
+uf,DF,1970,Frequência escolar,Educação,0.24273,0.21732,0.0161
+uf,DF,1970,Atraso escolar,Educação,0.29244,0.2434,0.01803
+uf,DF,1970,Escolaridade,Educação,0.67475,0.61762,0.04575
+uf,DF,1970,Emprego,Emprego e proteção,0.81279,0.61477,0.04554
+uf,DF,1970,Proteção social,Emprego e proteção,,,
+uf,ES,1970,Material,Moradia,0.30763,0.30653,0.02271
+uf,ES,1970,Espaço,Moradia,0.03151,0.03149,0.00233
+uf,ES,1970,Posse,Moradia,0.28683,0.28256,0.02093
+uf,ES,1970,Água,Serviços básicos,0.62515,0.62386,0.04621
+uf,ES,1970,Saneamento,Serviços básicos,0.77518,0.76665,0.05679
+uf,ES,1970,Energia,Serviços básicos,0.61382,0.61352,0.04545
+uf,ES,1970,Renda,Padrão de vida,0.89271,0.8777,0.13003
+uf,ES,1970,Bens,Padrão de vida,0.86495,0.84836,0.06284
+uf,ES,1970,Frequência escolar,Educação,0.39176,0.38189,0.02829
+uf,ES,1970,Atraso escolar,Educação,0.43388,0.41849,0.031
+uf,ES,1970,Escolaridade,Educação,0.8647,0.84607,0.06267
+uf,ES,1970,Emprego,Emprego e proteção,0.90128,0.83443,0.06181
+uf,ES,1970,Proteção social,Emprego e proteção,,,
+uf,GO,1970,Material,Moradia,0.29848,0.29831,0.0221
+uf,GO,1970,Espaço,Moradia,0.04854,0.04835,0.00358
+uf,GO,1970,Posse,Moradia,0.29447,0.29096,0.02155
+uf,GO,1970,Água,Serviços básicos,0.84877,0.8356,0.0619
+uf,GO,1970,Saneamento,Serviços básicos,0.86167,0.85595,0.0634
+uf,GO,1970,Energia,Serviços básicos,0.71057,0.71016,0.0526
+uf,GO,1970,Renda,Padrão de vida,0.88579,0.88074,0.13048
+uf,GO,1970,Bens,Padrão de vida,0.91587,0.89796,0.06652
+uf,GO,1970,Frequência escolar,Educação,0.39163,0.38719,0.02868
+uf,GO,1970,Atraso escolar,Educação,0.43434,0.42171,0.03124
+uf,GO,1970,Escolaridade,Educação,0.89085,0.87522,0.06483
+uf,GO,1970,Emprego,Emprego e proteção,0.88052,0.83284,0.06169
+uf,GO,1970,Proteção social,Emprego e proteção,,,
+uf,MA,1970,Material,Moradia,0.77102,0.77088,0.0571
+uf,MA,1970,Espaço,Moradia,0.10225,0.10219,0.00757
+uf,MA,1970,Posse,Moradia,0.12761,0.12723,0.00942
+uf,MA,1970,Água,Serviços básicos,0.93824,0.93765,0.06946
+uf,MA,1970,Saneamento,Serviços básicos,0.9752,0.97282,0.07206
+uf,MA,1970,Energia,Serviços básicos,0.93767,0.93748,0.06944
+uf,MA,1970,Renda,Padrão de vida,0.96757,0.96612,0.14313
+uf,MA,1970,Bens,Padrão de vida,0.98182,0.97856,0.07249
+uf,MA,1970,Frequência escolar,Educação,0.4575,0.45618,0.03379
+uf,MA,1970,Atraso escolar,Educação,0.45617,0.45268,0.03353
+uf,MA,1970,Escolaridade,Educação,0.95039,0.94885,0.07028
+uf,MA,1970,Emprego,Emprego e proteção,0.80999,0.80106,0.05934
+uf,MA,1970,Proteção social,Emprego e proteção,,,
+uf,MG,1970,Material,Moradia,0.22159,0.22131,0.01639
+uf,MG,1970,Espaço,Moradia,0.0327,0.03267,0.00242
+uf,MG,1970,Posse,Moradia,0.26271,0.2578,0.0191
+uf,MG,1970,Água,Serviços básicos,0.67114,0.6663,0.04936
+uf,MG,1970,Saneamento,Serviços básicos,0.77978,0.77061,0.05708
+uf,MG,1970,Energia,Serviços básicos,0.59483,0.59443,0.04403
+uf,MG,1970,Renda,Padrão de vida,0.8739,0.86102,0.12756
+uf,MG,1970,Bens,Padrão de vida,0.86588,0.84349,0.06248
+uf,MG,1970,Frequência escolar,Educação,0.4028,0.3927,0.02909
+uf,MG,1970,Atraso escolar,Educação,0.40848,0.39408,0.02919
+uf,MG,1970,Escolaridade,Educação,0.86152,0.8397,0.0622
+uf,MG,1970,Emprego,Emprego e proteção,0.87377,0.79947,0.05922
+uf,MG,1970,Proteção social,Emprego e proteção,,,
+uf,MS,1970,Material,Moradia,0.4368,0.43615,0.03231
+uf,MS,1970,Espaço,Moradia,0.06921,0.06909,0.00512
+uf,MS,1970,Posse,Moradia,0.36729,0.36303,0.02689
+uf,MS,1970,Água,Serviços básicos,0.75972,0.75519,0.05594
+uf,MS,1970,Saneamento,Serviços básicos,0.87842,0.86602,0.06415
+uf,MS,1970,Energia,Serviços básicos,0.76608,0.76524,0.05668
+uf,MS,1970,Renda,Padrão de vida,0.85166,0.8481,0.12564
+uf,MS,1970,Bens,Padrão de vida,0.91793,0.89498,0.0663
+uf,MS,1970,Frequência escolar,Educação,0.423,0.41809,0.03097
+uf,MS,1970,Atraso escolar,Educação,0.42534,0.41403,0.03067
+uf,MS,1970,Escolaridade,Educação,0.89115,0.87058,0.06449
+uf,MS,1970,Emprego,Emprego e proteção,0.877,0.82217,0.0609
+uf,MS,1970,Proteção social,Emprego e proteção,,,
+uf,MT,1970,Material,Moradia,0.53566,0.53456,0.0396
+uf,MT,1970,Espaço,Moradia,0.10483,0.10479,0.00776
+uf,MT,1970,Posse,Moradia,0.27878,0.27637,0.02047
+uf,MT,1970,Água,Serviços básicos,0.80748,0.80612,0.05971
+uf,MT,1970,Saneamento,Serviços básicos,0.92724,0.91628,0.06787
+uf,MT,1970,Energia,Serviços básicos,0.81369,0.81337,0.06025
+uf,MT,1970,Renda,Padrão de vida,0.89391,0.89001,0.13185
+uf,MT,1970,Bens,Padrão de vida,0.95014,0.93395,0.06918
+uf,MT,1970,Frequência escolar,Educação,0.43645,0.43221,0.03202
+uf,MT,1970,Atraso escolar,Educação,0.44668,0.43739,0.0324
+uf,MT,1970,Escolaridade,Educação,0.89679,0.88911,0.06586
+uf,MT,1970,Emprego,Emprego e proteção,0.86914,0.83698,0.062
+uf,MT,1970,Proteção social,Emprego e proteção,,,
+uf,PA,1970,Material,Moradia,0.53745,0.53628,0.03972
+uf,PA,1970,Espaço,Moradia,0.14867,0.14854,0.011
+uf,PA,1970,Posse,Moradia,0.09737,0.09563,0.00708
+uf,PA,1970,Água,Serviços básicos,0.78334,0.78169,0.0579
+uf,PA,1970,Saneamento,Serviços básicos,0.90823,0.89818,0.06653
+uf,PA,1970,Energia,Serviços básicos,0.71901,0.71889,0.05325
+uf,PA,1970,Renda,Padrão de vida,0.90616,0.89928,0.13323
+uf,PA,1970,Bens,Padrão de vida,0.9027,0.89262,0.06612
+uf,PA,1970,Frequência escolar,Educação,0.40484,0.39895,0.02955
+uf,PA,1970,Atraso escolar,Educação,0.49657,0.48187,0.03569
+uf,PA,1970,Escolaridade,Educação,0.87814,0.86918,0.06438
+uf,PA,1970,Emprego,Emprego e proteção,0.89049,0.84644,0.0627
+uf,PA,1970,Proteção social,Emprego e proteção,,,
+uf,PB,1970,Material,Moradia,0.3274,0.32729,0.02424
+uf,PB,1970,Espaço,Moradia,0.05196,0.05188,0.00384
+uf,PB,1970,Posse,Moradia,0.26214,0.26129,0.01935
+uf,PB,1970,Água,Serviços básicos,0.86618,0.86496,0.06407
+uf,PB,1970,Saneamento,Serviços básicos,0.92858,0.92339,0.0684
+uf,PB,1970,Energia,Serviços básicos,0.73732,0.73728,0.05461
+uf,PB,1970,Renda,Padrão de vida,0.95994,0.95514,0.1415
+uf,PB,1970,Bens,Padrão de vida,0.95553,0.94746,0.07018
+uf,PB,1970,Frequência escolar,Educação,0.42202,0.41875,0.03102
+uf,PB,1970,Atraso escolar,Educação,0.44244,0.43579,0.03228
+uf,PB,1970,Escolaridade,Educação,0.92488,0.91999,0.06815
+uf,PB,1970,Emprego,Emprego e proteção,0.88079,0.85778,0.06354
+uf,PB,1970,Proteção social,Emprego e proteção,,,
+uf,PE,1970,Material,Moradia,0.28367,0.28322,0.02098
+uf,PE,1970,Espaço,Moradia,0.04448,0.04437,0.00329
+uf,PE,1970,Posse,Moradia,0.20811,0.20568,0.01524
+uf,PE,1970,Água,Serviços básicos,0.8014,0.7986,0.05916
+uf,PE,1970,Saneamento,Serviços básicos,0.87376,0.86461,0.06405
+uf,PE,1970,Energia,Serviços básicos,0.62021,0.62014,0.04594
+uf,PE,1970,Renda,Padrão de vida,0.91525,0.90691,0.13436
+uf,PE,1970,Bens,Padrão de vida,0.89953,0.88733,0.06573
+uf,PE,1970,Frequência escolar,Educação,0.38094,0.37318,0.02764
+uf,PE,1970,Atraso escolar,Educação,0.41978,0.40563,0.03005
+uf,PE,1970,Escolaridade,Educação,0.88287,0.87283,0.06465
+uf,PE,1970,Emprego,Emprego e proteção,0.85802,0.80674,0.05976
+uf,PE,1970,Proteção social,Emprego e proteção,,,
+uf,PI,1970,Material,Moradia,0.54811,0.5481,0.0406
+uf,PI,1970,Espaço,Moradia,0.11362,0.11358,0.00841
+uf,PI,1970,Posse,Moradia,0.21928,0.21822,0.01616
+uf,PI,1970,Água,Serviços básicos,0.92806,0.92701,0.06867
+uf,PI,1970,Saneamento,Serviços básicos,0.96279,0.96052,0.07115
+uf,PI,1970,Energia,Serviços básicos,0.90961,0.90946,0.06737
+uf,PI,1970,Renda,Padrão de vida,0.97457,0.97292,0.14414
+uf,PI,1970,Bens,Padrão de vida,0.97761,0.9732,0.07209
+uf,PI,1970,Frequência escolar,Educação,0.4878,0.48557,0.03597
+uf,PI,1970,Atraso escolar,Educação,0.49505,0.48949,0.03626
+uf,PI,1970,Escolaridade,Educação,0.93637,0.93491,0.06925
+uf,PI,1970,Emprego,Emprego e proteção,0.88774,0.8766,0.06493
+uf,PI,1970,Proteção social,Emprego e proteção,,,
+uf,PR,1970,Material,Moradia,0.28264,0.28159,0.02086
+uf,PR,1970,Espaço,Moradia,0.04638,0.04636,0.00343
+uf,PR,1970,Posse,Moradia,0.3443,0.33931,0.02513
+uf,PR,1970,Água,Serviços básicos,0.79034,0.77596,0.05748
+uf,PR,1970,Saneamento,Serviços básicos,0.85948,0.84738,0.06277
+uf,PR,1970,Energia,Serviços básicos,0.68033,0.68001,0.05037
+uf,PR,1970,Renda,Padrão de vida,0.86383,0.85715,0.12699
+uf,PR,1970,Bens,Padrão de vida,0.86876,0.85522,0.06335
+uf,PR,1970,Frequência escolar,Educação,0.4209,0.41439,0.0307
+uf,PR,1970,Atraso escolar,Educação,0.38922,0.37924,0.02809
+uf,PR,1970,Escolaridade,Educação,0.88347,0.86278,0.06391
+uf,PR,1970,Emprego,Emprego e proteção,0.89968,0.83431,0.0618
+uf,PR,1970,Proteção social,Emprego e proteção,,,
+uf,RJ,1970,Material,Moradia,0.12576,0.12352,0.00915
+uf,RJ,1970,Espaço,Moradia,0.04711,0.04674,0.00346
+uf,RJ,1970,Posse,Moradia,0.15147,0.13462,0.00997
+uf,RJ,1970,Água,Serviços básicos,0.34867,0.33661,0.02493
+uf,RJ,1970,Saneamento,Serviços básicos,0.42866,0.40507,0.03001
+uf,RJ,1970,Energia,Serviços básicos,0.17959,0.17921,0.01327
+uf,RJ,1970,Renda,Padrão de vida,0.58863,0.55571,0.08233
+uf,RJ,1970,Bens,Padrão de vida,0.50451,0.4565,0.03381
+uf,RJ,1970,Frequência escolar,Educação,0.21045,0.19109,0.01415
+uf,RJ,1970,Atraso escolar,Educação,0.27116,0.23472,0.01739
+uf,RJ,1970,Escolaridade,Educação,0.66313,0.56161,0.0416
+uf,RJ,1970,Emprego,Emprego e proteção,0.8326,0.55415,0.04105
+uf,RJ,1970,Proteção social,Emprego e proteção,,,
+uf,RN,1970,Material,Moradia,0.33849,0.33842,0.02507
+uf,RN,1970,Espaço,Moradia,0.05229,0.05221,0.00387
+uf,RN,1970,Posse,Moradia,0.25907,0.25757,0.01908
+uf,RN,1970,Água,Serviços básicos,0.85741,0.85528,0.06335
+uf,RN,1970,Saneamento,Serviços básicos,0.90793,0.90293,0.06688
+uf,RN,1970,Energia,Serviços básicos,0.77641,0.77624,0.0575
+uf,RN,1970,Renda,Padrão de vida,0.94697,0.94414,0.13987
+uf,RN,1970,Bens,Padrão de vida,0.96006,0.94695,0.07014
+uf,RN,1970,Frequência escolar,Educação,0.42262,0.41767,0.03094
+uf,RN,1970,Atraso escolar,Educação,0.4511,0.44223,0.03276
+uf,RN,1970,Escolaridade,Educação,0.91717,0.91102,0.06748
+uf,RN,1970,Emprego,Emprego e proteção,0.8996,0.87134,0.06454
+uf,RN,1970,Proteção social,Emprego e proteção,,,
+uf,RO,1970,Material,Moradia,0.59357,0.59142,0.04381
+uf,RO,1970,Espaço,Moradia,0.15344,0.1531,0.01134
+uf,RO,1970,Posse,Moradia,0.2793,0.27325,0.02024
+uf,RO,1970,Água,Serviços básicos,0.82507,0.8219,0.06088
+uf,RO,1970,Saneamento,Serviços básicos,0.93204,0.91769,0.06798
+uf,RO,1970,Energia,Serviços básicos,0.74764,0.74667,0.05531
+uf,RO,1970,Renda,Padrão de vida,0.7328,0.73114,0.10832
+uf,RO,1970,Bens,Padrão de vida,0.97203,0.94137,0.06973
+uf,RO,1970,Frequência escolar,Educação,0.39892,0.39589,0.02933
+uf,RO,1970,Atraso escolar,Educação,0.4326,0.42323,0.03135
+uf,RO,1970,Escolaridade,Educação,0.89342,0.88205,0.06534
+uf,RO,1970,Emprego,Emprego e proteção,0.81863,0.78924,0.05846
+uf,RO,1970,Proteção social,Emprego e proteção,,,
+uf,RR,1970,Material,Moradia,0.58116,0.57949,0.04293
+uf,RR,1970,Espaço,Moradia,0.17961,0.17961,0.0133
+uf,RR,1970,Posse,Moradia,0.16156,0.15928,0.0118
+uf,RR,1970,Água,Serviços básicos,0.9152,0.89169,0.06605
+uf,RR,1970,Saneamento,Serviços básicos,0.94175,0.93022,0.06891
+uf,RR,1970,Energia,Serviços básicos,0.71208,0.71208,0.05275
+uf,RR,1970,Renda,Padrão de vida,0.82615,0.82509,0.12224
+uf,RR,1970,Bens,Padrão de vida,0.97664,0.94524,0.07002
+uf,RR,1970,Frequência escolar,Educação,0.38076,0.37955,0.02811
+uf,RR,1970,Atraso escolar,Educação,0.49059,0.48422,0.03587
+uf,RR,1970,Escolaridade,Educação,0.87197,0.86757,0.06426
+uf,RR,1970,Emprego,Emprego e proteção,0.86559,0.84163,0.06234
+uf,RR,1970,Proteção social,Emprego e proteção,,,
+uf,RS,1970,Material,Moradia,0.16925,0.168,0.01244
+uf,RS,1970,Espaço,Moradia,0.03456,0.03447,0.00255
+uf,RS,1970,Posse,Moradia,0.13723,0.12885,0.00954
+uf,RS,1970,Água,Serviços básicos,0.59948,0.58908,0.04364
+uf,RS,1970,Saneamento,Serviços básicos,0.7285,0.71138,0.0527
+uf,RS,1970,Energia,Serviços básicos,0.48335,0.48263,0.03575
+uf,RS,1970,Renda,Padrão de vida,0.77509,0.75929,0.11249
+uf,RS,1970,Bens,Padrão de vida,0.76791,0.73353,0.05434
+uf,RS,1970,Frequência escolar,Educação,0.3107,0.29862,0.02212
+uf,RS,1970,Atraso escolar,Educação,0.33218,0.31278,0.02317
+uf,RS,1970,Escolaridade,Educação,0.77985,0.73481,0.05443
+uf,RS,1970,Emprego,Emprego e proteção,0.86888,0.73836,0.05469
+uf,RS,1970,Proteção social,Emprego e proteção,,,
+uf,SC,1970,Material,Moradia,0.15691,0.15624,0.01157
+uf,SC,1970,Espaço,Moradia,0.03193,0.03192,0.00236
+uf,SC,1970,Posse,Moradia,0.13499,0.13058,0.00967
+uf,SC,1970,Água,Serviços básicos,0.74642,0.72469,0.05368
+uf,SC,1970,Saneamento,Serviços básicos,0.83203,0.81995,0.06074
+uf,SC,1970,Energia,Serviços básicos,0.51001,0.50987,0.03777
+uf,SC,1970,Renda,Padrão de vida,0.87717,0.86952,0.12882
+uf,SC,1970,Bens,Padrão de vida,0.84299,0.8282,0.06135
+uf,SC,1970,Frequência escolar,Educação,0.42576,0.41708,0.0309
+uf,SC,1970,Atraso escolar,Educação,0.38214,0.37205,0.02756
+uf,SC,1970,Escolaridade,Educação,0.85827,0.83791,0.06207
+uf,SC,1970,Emprego,Emprego e proteção,0.9126,0.84881,0.06287
+uf,SC,1970,Proteção social,Emprego e proteção,,,
+uf,SE,1970,Material,Moradia,0.34531,0.34502,0.02556
+uf,SE,1970,Espaço,Moradia,0.04011,0.04008,0.00297
+uf,SE,1970,Posse,Moradia,0.12792,0.12678,0.00939
+uf,SE,1970,Água,Serviços básicos,0.82614,0.82402,0.06104
+uf,SE,1970,Saneamento,Serviços básicos,0.88869,0.88259,0.06538
+uf,SE,1970,Energia,Serviços básicos,0.68772,0.68758,0.05093
+uf,SE,1970,Renda,Padrão de vida,0.93585,0.93093,0.13792
+uf,SE,1970,Bens,Padrão de vida,0.95571,0.9384,0.06951
+uf,SE,1970,Frequência escolar,Educação,0.37491,0.37076,0.02746
+uf,SE,1970,Atraso escolar,Educação,0.41791,0.40934,0.03032
+uf,SE,1970,Escolaridade,Educação,0.9127,0.90395,0.06696
+uf,SE,1970,Emprego,Emprego e proteção,0.81031,0.77896,0.0577
+uf,SE,1970,Proteção social,Emprego e proteção,,,
+uf,SP,1970,Material,Moradia,0.10734,0.10624,0.00787
+uf,SP,1970,Espaço,Moradia,0.05497,0.05457,0.00404
+uf,SP,1970,Posse,Moradia,0.17474,0.15957,0.01182
+uf,SP,1970,Água,Serviços básicos,0.39173,0.37353,0.02767
+uf,SP,1970,Saneamento,Serviços básicos,0.48741,0.45957,0.03404
+uf,SP,1970,Energia,Serviços básicos,0.1958,0.1955,0.01448
+uf,SP,1970,Renda,Padrão de vida,0.61338,0.59268,0.0878
+uf,SP,1970,Bens,Padrão de vida,0.58663,0.53842,0.03988
+uf,SP,1970,Frequência escolar,Educação,0.27877,0.25855,0.01915
+uf,SP,1970,Atraso escolar,Educação,0.26211,0.23462,0.01738
+uf,SP,1970,Escolaridade,Educação,0.74999,0.63125,0.04676
+uf,SP,1970,Emprego,Emprego e proteção,0.85168,0.60281,0.04465
+uf,SP,1970,Proteção social,Emprego e proteção,,,
+uf,TO,1970,Material,Moradia,0.68278,0.68278,0.05058
+uf,TO,1970,Espaço,Moradia,0.11984,0.11984,0.00888
+uf,TO,1970,Posse,Moradia,0.16143,0.16091,0.01192
+uf,TO,1970,Água,Serviços básicos,0.98051,0.97871,0.0725
+uf,TO,1970,Saneamento,Serviços básicos,0.98724,0.98639,0.07307
+uf,TO,1970,Energia,Serviços básicos,0.95196,0.95186,0.07051
+uf,TO,1970,Renda,Padrão de vida,0.96621,0.96613,0.14313
+uf,TO,1970,Bens,Padrão de vida,0.99566,0.99324,0.07357
+uf,TO,1970,Frequência escolar,Educação,0.48222,0.48206,0.03571
+uf,TO,1970,Atraso escolar,Educação,0.49568,0.49481,0.03665
+uf,TO,1970,Escolaridade,Educação,0.96536,0.96485,0.07147
+uf,TO,1970,Emprego,Emprego e proteção,0.88701,0.88518,0.06557
+uf,TO,1970,Proteção social,Emprego e proteção,,,
 uf,AC,1980,Material,Moradia,0.44397,0.44329,0.03284
 uf,AC,1980,Espaço,Moradia,0.15355,0.15276,0.01132
 uf,AC,1980,Posse,Moradia,0.11251,0.10768,0.00798
@@ -2144,6 +2573,136 @@ uf,TO,2022,Atraso escolar,Educação,0.02549,0.01852,0.00137
 uf,TO,2022,Escolaridade,Educação,0.19926,0.08679,0.00643
 uf,TO,2022,Emprego,Emprego e proteção,0.55027,0.21278,0.01576
 uf,TO,2022,Proteção social,Emprego e proteção,0.28569,0.16734,0.0062
+rm,Belo Horizonte,1970,Material,Moradia,0.09243,0.09174,0.0068
+rm,Belo Horizonte,1970,Espaço,Moradia,0.08644,0.08633,0.00639
+rm,Belo Horizonte,1970,Posse,Moradia,0.1296,0.11789,0.00873
+rm,Belo Horizonte,1970,Água,Serviços básicos,0.54808,0.52674,0.03902
+rm,Belo Horizonte,1970,Saneamento,Serviços básicos,0.60003,0.57815,0.04283
+rm,Belo Horizonte,1970,Energia,Serviços básicos,0.24786,0.24771,0.01835
+rm,Belo Horizonte,1970,Renda,Padrão de vida,0.6927,0.67244,0.09962
+rm,Belo Horizonte,1970,Bens,Padrão de vida,0.66519,0.62309,0.04616
+rm,Belo Horizonte,1970,Frequência escolar,Educação,0.32128,0.29125,0.02157
+rm,Belo Horizonte,1970,Atraso escolar,Educação,0.32313,0.28483,0.0211
+rm,Belo Horizonte,1970,Escolaridade,Educação,0.70497,0.6588,0.0488
+rm,Belo Horizonte,1970,Emprego,Emprego e proteção,0.8391,0.65207,0.0483
+rm,Belo Horizonte,1970,Proteção social,Emprego e proteção,,,
+rm,Belém,1970,Material,Moradia,0.32951,0.32619,0.02416
+rm,Belém,1970,Espaço,Moradia,0.13012,0.12983,0.00962
+rm,Belém,1970,Posse,Moradia,0.06193,0.05812,0.0043
+rm,Belém,1970,Água,Serviços básicos,0.49414,0.4899,0.03629
+rm,Belém,1970,Saneamento,Serviços básicos,0.75033,0.72364,0.0536
+rm,Belém,1970,Energia,Serviços básicos,0.30021,0.30008,0.02223
+rm,Belém,1970,Renda,Padrão de vida,0.80438,0.78429,0.11619
+rm,Belém,1970,Bens,Padrão de vida,0.71548,0.69241,0.05129
+rm,Belém,1970,Frequência escolar,Educação,0.26696,0.24974,0.0185
+rm,Belém,1970,Atraso escolar,Educação,0.44564,0.40309,0.02986
+rm,Belém,1970,Escolaridade,Educação,0.71432,0.6897,0.05109
+rm,Belém,1970,Emprego,Emprego e proteção,0.88217,0.75422,0.05587
+rm,Belém,1970,Proteção social,Emprego e proteção,,,
+rm,Curitiba,1970,Material,Moradia,0.11956,0.11795,0.00874
+rm,Curitiba,1970,Espaço,Moradia,0.04629,0.04626,0.00343
+rm,Curitiba,1970,Posse,Moradia,0.11527,0.10147,0.00752
+rm,Curitiba,1970,Água,Serviços básicos,0.63293,0.589,0.04363
+rm,Curitiba,1970,Saneamento,Serviços básicos,0.61617,0.58634,0.04343
+rm,Curitiba,1970,Energia,Serviços básicos,0.29076,0.29065,0.02153
+rm,Curitiba,1970,Renda,Padrão de vida,0.65576,0.63589,0.09421
+rm,Curitiba,1970,Bens,Padrão de vida,0.61889,0.58726,0.0435
+rm,Curitiba,1970,Frequência escolar,Educação,0.29765,0.27479,0.02036
+rm,Curitiba,1970,Atraso escolar,Educação,0.28316,0.25151,0.01863
+rm,Curitiba,1970,Escolaridade,Educação,0.6922,0.63808,0.04727
+rm,Curitiba,1970,Emprego,Emprego e proteção,0.8537,0.64008,0.04741
+rm,Curitiba,1970,Proteção social,Emprego e proteção,,,
+rm,Fortaleza,1970,Material,Moradia,0.35554,0.35504,0.0263
+rm,Fortaleza,1970,Espaço,Moradia,0.09456,0.09439,0.00699
+rm,Fortaleza,1970,Posse,Moradia,0.13824,0.13551,0.01004
+rm,Fortaleza,1970,Água,Serviços básicos,0.8924,0.85312,0.06319
+rm,Fortaleza,1970,Saneamento,Serviços básicos,0.80861,0.79537,0.05892
+rm,Fortaleza,1970,Energia,Serviços básicos,0.54394,0.54384,0.04028
+rm,Fortaleza,1970,Renda,Padrão de vida,0.86281,0.85411,0.12653
+rm,Fortaleza,1970,Bens,Padrão de vida,0.81323,0.80139,0.05936
+rm,Fortaleza,1970,Frequência escolar,Educação,0.33602,0.32571,0.02413
+rm,Fortaleza,1970,Atraso escolar,Educação,0.43069,0.40463,0.02997
+rm,Fortaleza,1970,Escolaridade,Educação,0.76867,0.76089,0.05636
+rm,Fortaleza,1970,Emprego,Emprego e proteção,0.87312,0.79405,0.05882
+rm,Fortaleza,1970,Proteção social,Emprego e proteção,,,
+rm,Nove RMs,1970,Material,Moradia,0.12972,0.12798,0.00948
+rm,Nove RMs,1970,Espaço,Moradia,0.06732,0.06688,0.00495
+rm,Nove RMs,1970,Posse,Moradia,0.10687,0.09159,0.00678
+rm,Nove RMs,1970,Água,Serviços básicos,0.43369,0.41064,0.03042
+rm,Nove RMs,1970,Saneamento,Serviços básicos,0.49204,0.46025,0.03409
+rm,Nove RMs,1970,Energia,Serviços básicos,0.16225,0.16206,0.012
+rm,Nove RMs,1970,Renda,Padrão de vida,0.57551,0.55038,0.08154
+rm,Nove RMs,1970,Bens,Padrão de vida,0.53008,0.48281,0.03576
+rm,Nove RMs,1970,Frequência escolar,Educação,0.23534,0.21193,0.0157
+rm,Nove RMs,1970,Atraso escolar,Educação,0.27024,0.2323,0.01721
+rm,Nove RMs,1970,Escolaridade,Educação,0.67558,0.56926,0.04217
+rm,Nove RMs,1970,Emprego,Emprego e proteção,0.83498,0.56266,0.04168
+rm,Nove RMs,1970,Proteção social,Emprego e proteção,,,
+rm,Porto Alegre,1970,Material,Moradia,0.10884,0.10663,0.0079
+rm,Porto Alegre,1970,Espaço,Moradia,0.03527,0.03501,0.00259
+rm,Porto Alegre,1970,Posse,Moradia,0.09934,0.08568,0.00635
+rm,Porto Alegre,1970,Água,Serviços básicos,0.41444,0.39537,0.02929
+rm,Porto Alegre,1970,Saneamento,Serviços básicos,0.53784,0.51011,0.03779
+rm,Porto Alegre,1970,Energia,Serviços básicos,0.21657,0.21621,0.01602
+rm,Porto Alegre,1970,Renda,Padrão de vida,0.61374,0.58611,0.08683
+rm,Porto Alegre,1970,Bens,Padrão de vida,0.56818,0.51697,0.03829
+rm,Porto Alegre,1970,Frequência escolar,Educação,0.2324,0.20975,0.01554
+rm,Porto Alegre,1970,Atraso escolar,Educação,0.256,0.22156,0.01641
+rm,Porto Alegre,1970,Escolaridade,Educação,0.65877,0.57454,0.04256
+rm,Porto Alegre,1970,Emprego,Emprego e proteção,0.82419,0.5741,0.04253
+rm,Porto Alegre,1970,Proteção social,Emprego e proteção,,,
+rm,Recife,1970,Material,Moradia,0.29961,0.29836,0.0221
+rm,Recife,1970,Espaço,Moradia,0.06316,0.06286,0.00466
+rm,Recife,1970,Posse,Moradia,0.11324,0.10769,0.00798
+rm,Recife,1970,Água,Serviços básicos,0.60361,0.59779,0.04428
+rm,Recife,1970,Saneamento,Serviços básicos,0.71102,0.69393,0.0514
+rm,Recife,1970,Energia,Serviços básicos,0.27396,0.2739,0.02029
+rm,Recife,1970,Renda,Padrão de vida,0.80816,0.78746,0.11666
+rm,Recife,1970,Bens,Padrão de vida,0.75642,0.73097,0.05415
+rm,Recife,1970,Frequência escolar,Educação,0.30198,0.28196,0.02089
+rm,Recife,1970,Atraso escolar,Educação,0.38744,0.35179,0.02606
+rm,Recife,1970,Escolaridade,Educação,0.75098,0.72822,0.05394
+rm,Recife,1970,Emprego,Emprego e proteção,0.86672,0.73547,0.05448
+rm,Recife,1970,Proteção social,Emprego e proteção,,,
+rm,Rio de Janeiro,1970,Material,Moradia,0.10768,0.10507,0.00778
+rm,Rio de Janeiro,1970,Espaço,Moradia,0.05068,0.05025,0.00372
+rm,Rio de Janeiro,1970,Posse,Moradia,0.11873,0.10029,0.00743
+rm,Rio de Janeiro,1970,Água,Serviços básicos,0.30412,0.29072,0.02153
+rm,Rio de Janeiro,1970,Saneamento,Serviços básicos,0.3812,0.35561,0.02634
+rm,Rio de Janeiro,1970,Energia,Serviços básicos,0.113,0.11275,0.00835
+rm,Rio de Janeiro,1970,Renda,Padrão de vida,0.53533,0.49917,0.07395
+rm,Rio de Janeiro,1970,Bens,Padrão de vida,0.4413,0.38952,0.02885
+rm,Rio de Janeiro,1970,Frequência escolar,Educação,0.18781,0.16626,0.01232
+rm,Rio de Janeiro,1970,Atraso escolar,Educação,0.24346,0.2035,0.01507
+rm,Rio de Janeiro,1970,Escolaridade,Educação,0.6257,0.51051,0.03782
+rm,Rio de Janeiro,1970,Emprego,Emprego e proteção,0.82428,0.50752,0.03759
+rm,Rio de Janeiro,1970,Proteção social,Emprego e proteção,,,
+rm,Salvador,1970,Material,Moradia,0.26985,0.26871,0.0199
+rm,Salvador,1970,Espaço,Moradia,0.06997,0.06973,0.00516
+rm,Salvador,1970,Posse,Moradia,0.07399,0.06731,0.00499
+rm,Salvador,1970,Água,Serviços básicos,0.5324,0.52438,0.03884
+rm,Salvador,1970,Saneamento,Serviços básicos,0.72343,0.67951,0.05033
+rm,Salvador,1970,Energia,Serviços básicos,0.2929,0.29278,0.02169
+rm,Salvador,1970,Renda,Padrão de vida,0.72353,0.70479,0.10441
+rm,Salvador,1970,Bens,Padrão de vida,0.70218,0.66739,0.04944
+rm,Salvador,1970,Frequência escolar,Educação,0.25485,0.2305,0.01707
+rm,Salvador,1970,Atraso escolar,Educação,0.36024,0.31393,0.02325
+rm,Salvador,1970,Escolaridade,Educação,0.71497,0.67887,0.05029
+rm,Salvador,1970,Emprego,Emprego e proteção,0.81471,0.66188,0.04903
+rm,Salvador,1970,Proteção social,Emprego e proteção,,,
+rm,São Paulo,1970,Material,Moradia,0.07126,0.06998,0.00518
+rm,São Paulo,1970,Espaço,Moradia,0.08122,0.08052,0.00596
+rm,São Paulo,1970,Posse,Moradia,0.09501,0.07611,0.00564
+rm,São Paulo,1970,Água,Serviços básicos,0.40633,0.37119,0.0275
+rm,São Paulo,1970,Saneamento,Serviços básicos,0.42019,0.37602,0.02785
+rm,São Paulo,1970,Energia,Serviços básicos,0.07087,0.07072,0.00524
+rm,São Paulo,1970,Renda,Padrão de vida,0.45876,0.43858,0.06497
+rm,São Paulo,1970,Bens,Padrão de vida,0.45405,0.39739,0.02944
+rm,São Paulo,1970,Frequência escolar,Educação,0.22612,0.19953,0.01478
+rm,São Paulo,1970,Atraso escolar,Educação,0.22116,0.18314,0.01357
+rm,São Paulo,1970,Escolaridade,Educação,0.68337,0.52075,0.03857
+rm,São Paulo,1970,Emprego,Emprego e proteção,0.83288,0.49774,0.03687
+rm,São Paulo,1970,Proteção social,Emprego e proteção,,,
 rm,Belo Horizonte,1980,Material,Moradia,0.01569,0.01442,0.00107
 rm,Belo Horizonte,1980,Espaço,Moradia,0.05023,0.04981,0.00369
 rm,Belo Horizonte,1980,Posse,Moradia,0.09984,0.07645,0.00566
@@ -2794,6 +3353,32 @@ rm,São Paulo,2022,Atraso escolar,Educação,0.01689,0.00847,0.00063
 rm,São Paulo,2022,Escolaridade,Educação,0.0972,0.03102,0.0023
 rm,São Paulo,2022,Emprego,Emprego e proteção,0.47963,0.11282,0.00836
 rm,São Paulo,2022,Proteção social,Emprego e proteção,0.21514,0.10281,0.00381
+situacao,Rural,1970,Material,Moradia,0.42549,0.42541,0.03151
+situacao,Rural,1970,Espaço,Moradia,0.05436,0.05436,0.00403
+situacao,Rural,1970,Posse,Moradia,0.36365,0.36234,0.02684
+situacao,Rural,1970,Água,Serviços básicos,0.92837,0.92803,0.06874
+situacao,Rural,1970,Saneamento,Serviços básicos,0.98028,0.97807,0.07245
+situacao,Rural,1970,Energia,Serviços básicos,0.9164,0.91599,0.06785
+situacao,Rural,1970,Renda,Padrão de vida,0.96344,0.96299,0.14266
+situacao,Rural,1970,Bens,Padrão de vida,0.98262,0.98068,0.07264
+situacao,Rural,1970,Frequência escolar,Educação,0.49294,0.49243,0.03648
+situacao,Rural,1970,Atraso escolar,Educação,0.44962,0.44894,0.03325
+situacao,Rural,1970,Escolaridade,Educação,0.97113,0.96852,0.07174
+situacao,Rural,1970,Emprego,Emprego e proteção,0.88665,0.88162,0.06531
+situacao,Rural,1970,Proteção social,Emprego e proteção,,,
+situacao,Urbano,1970,Material,Moradia,0.14624,0.14477,0.01072
+situacao,Urbano,1970,Espaço,Moradia,0.05357,0.05329,0.00395
+situacao,Urbano,1970,Posse,Moradia,0.09523,0.08331,0.00617
+situacao,Urbano,1970,Água,Serviços básicos,0.45615,0.43991,0.03259
+situacao,Urbano,1970,Saneamento,Serviços básicos,0.55858,0.53478,0.03961
+situacao,Urbano,1970,Energia,Serviços básicos,0.24454,0.24432,0.0181
+situacao,Urbano,1970,Renda,Padrão de vida,0.68397,0.66167,0.09803
+situacao,Urbano,1970,Bens,Padrão de vida,0.64704,0.60363,0.04471
+situacao,Urbano,1970,Frequência escolar,Educação,0.26406,0.24546,0.01818
+situacao,Urbano,1970,Atraso escolar,Educação,0.31394,0.28367,0.02101
+situacao,Urbano,1970,Escolaridade,Educação,0.72814,0.64975,0.04813
+situacao,Urbano,1970,Emprego,Emprego e proteção,0.84499,0.64202,0.04756
+situacao,Urbano,1970,Proteção social,Emprego e proteção,,,
 situacao,Rural,1980,Material,Moradia,0.31836,0.31811,0.02356
 situacao,Rural,1980,Espaço,Moradia,0.03901,0.03899,0.00289
 situacao,Rural,1980,Posse,Moradia,0.31918,0.31347,0.02322
@@ -2924,6 +3509,32 @@ situacao,Urbano,2022,Atraso escolar,Educação,0.0222,0.01386,0.00103
 situacao,Urbano,2022,Escolaridade,Educação,0.14616,0.05369,0.00398
 situacao,Urbano,2022,Emprego,Emprego e proteção,0.50833,0.15027,0.01113
 situacao,Urbano,2022,Proteção social,Emprego e proteção,0.24077,0.13093,0.00485
+sexo,Homem,1970,Material,Moradia,0.25942,0.25859,0.01915
+sexo,Homem,1970,Espaço,Moradia,0.05569,0.05552,0.00411
+sexo,Homem,1970,Posse,Moradia,0.21353,0.20588,0.01525
+sexo,Homem,1970,Água,Serviços básicos,0.65718,0.64721,0.04794
+sexo,Homem,1970,Saneamento,Serviços básicos,0.7368,0.72193,0.05348
+sexo,Homem,1970,Energia,Serviços básicos,0.52853,0.52823,0.03913
+sexo,Homem,1970,Renda,Padrão de vida,0.79922,0.78716,0.11662
+sexo,Homem,1970,Bens,Padrão de vida,0.78256,0.75866,0.0562
+sexo,Homem,1970,Frequência escolar,Educação,0.36948,0.35777,0.0265
+sexo,Homem,1970,Atraso escolar,Educação,0.37327,0.35475,0.02628
+sexo,Homem,1970,Escolaridade,Educação,0.83125,0.78524,0.05817
+sexo,Homem,1970,Emprego,Emprego e proteção,0.88936,0.76557,0.05671
+sexo,Homem,1970,Proteção social,Emprego e proteção,,,
+sexo,Mulher,1970,Material,Moradia,0.28658,0.28533,0.02114
+sexo,Mulher,1970,Espaço,Moradia,0.04102,0.04089,0.00303
+sexo,Mulher,1970,Posse,Moradia,0.16159,0.15524,0.0115
+sexo,Mulher,1970,Água,Serviços básicos,0.62403,0.61698,0.0457
+sexo,Mulher,1970,Saneamento,Serviços básicos,0.71788,0.70367,0.05212
+sexo,Mulher,1970,Energia,Serviços básicos,0.49796,0.49772,0.03687
+sexo,Mulher,1970,Renda,Padrão de vida,0.81016,0.78883,0.11686
+sexo,Mulher,1970,Bens,Padrão de vida,0.81926,0.77715,0.05757
+sexo,Mulher,1970,Frequência escolar,Educação,0.28787,0.28158,0.02086
+sexo,Mulher,1970,Atraso escolar,Educação,0.35084,0.33721,0.02498
+sexo,Mulher,1970,Escolaridade,Educação,0.81691,0.76455,0.05663
+sexo,Mulher,1970,Emprego,Emprego e proteção,0.66787,0.57192,0.04236
+sexo,Mulher,1970,Proteção social,Emprego e proteção,,,
 sexo,Homem,1980,Material,Moradia,0.13472,0.1328,0.00984
 sexo,Homem,1980,Espaço,Moradia,0.03927,0.03863,0.00286
 sexo,Homem,1980,Posse,Moradia,0.16536,0.14607,0.01082
@@ -3366,6 +3977,71 @@ cor,Preta,2022,Atraso escolar,Educação,0.03221,0.02299,0.0017
 cor,Preta,2022,Escolaridade,Educação,0.21559,0.09714,0.0072
 cor,Preta,2022,Emprego,Emprego e proteção,0.55037,0.2168,0.01606
 cor,Preta,2022,Proteção social,Emprego e proteção,0.30441,0.18801,0.00696
+arranjo,Casal com filhos,1970,Material,Moradia,0.25356,0.25302,0.01874
+arranjo,Casal com filhos,1970,Espaço,Moradia,0.06695,0.06682,0.00495
+arranjo,Casal com filhos,1970,Posse,Moradia,0.20622,0.20063,0.01486
+arranjo,Casal com filhos,1970,Água,Serviços básicos,0.66177,0.65322,0.04839
+arranjo,Casal com filhos,1970,Saneamento,Serviços básicos,0.74245,0.73088,0.05414
+arranjo,Casal com filhos,1970,Energia,Serviços básicos,0.53054,0.5304,0.03929
+arranjo,Casal com filhos,1970,Renda,Padrão de vida,0.83758,0.82611,0.12239
+arranjo,Casal com filhos,1970,Bens,Padrão de vida,0.77773,0.76641,0.05677
+arranjo,Casal com filhos,1970,Frequência escolar,Educação,0.4322,0.41889,0.03103
+arranjo,Casal com filhos,1970,Atraso escolar,Educação,0.43263,0.41175,0.0305
+arranjo,Casal com filhos,1970,Escolaridade,Educação,0.84223,0.80635,0.05973
+arranjo,Casal com filhos,1970,Emprego,Emprego e proteção,0.94794,0.82764,0.06131
+arranjo,Casal com filhos,1970,Proteção social,Emprego e proteção,,,
+arranjo,Casal sem filhos,1970,Material,Moradia,0.25359,0.25224,0.01868
+arranjo,Casal sem filhos,1970,Espaço,Moradia,0.00757,0.00747,0.00055
+arranjo,Casal sem filhos,1970,Posse,Moradia,0.20743,0.1953,0.01447
+arranjo,Casal sem filhos,1970,Água,Serviços básicos,0.61368,0.59807,0.0443
+arranjo,Casal sem filhos,1970,Saneamento,Serviços básicos,0.68655,0.6629,0.0491
+arranjo,Casal sem filhos,1970,Energia,Serviços básicos,0.49408,0.49352,0.03656
+arranjo,Casal sem filhos,1970,Renda,Padrão de vida,0.67934,0.66401,0.09837
+arranjo,Casal sem filhos,1970,Bens,Padrão de vida,0.75522,0.7034,0.0521
+arranjo,Casal sem filhos,1970,Frequência escolar,Educação,0.12269,0.11545,0.00855
+arranjo,Casal sem filhos,1970,Atraso escolar,Educação,0.13218,0.12107,0.00897
+arranjo,Casal sem filhos,1970,Escolaridade,Educação,0.7756,0.69236,0.05129
+arranjo,Casal sem filhos,1970,Emprego,Emprego e proteção,0.83905,0.65965,0.04886
+arranjo,Casal sem filhos,1970,Proteção social,Emprego e proteção,,,
+arranjo,Monoparental,1970,Material,Moradia,0.30201,0.30106,0.0223
+arranjo,Monoparental,1970,Espaço,Moradia,0.05502,0.05487,0.00406
+arranjo,Monoparental,1970,Posse,Moradia,0.16928,0.16559,0.01227
+arranjo,Monoparental,1970,Água,Serviços básicos,0.66339,0.65731,0.04869
+arranjo,Monoparental,1970,Saneamento,Serviços básicos,0.75614,0.74461,0.05516
+arranjo,Monoparental,1970,Energia,Serviços básicos,0.53669,0.53651,0.03974
+arranjo,Monoparental,1970,Renda,Padrão de vida,0.84417,0.82862,0.12276
+arranjo,Monoparental,1970,Bens,Padrão de vida,0.83663,0.81194,0.06014
+arranjo,Monoparental,1970,Frequência escolar,Educação,0.39536,0.38862,0.02879
+arranjo,Monoparental,1970,Atraso escolar,Educação,0.46932,0.45401,0.03363
+arranjo,Monoparental,1970,Escolaridade,Educação,0.84034,0.80515,0.05964
+arranjo,Monoparental,1970,Emprego,Emprego e proteção,0.75056,0.65736,0.04869
+arranjo,Monoparental,1970,Proteção social,Emprego e proteção,,,
+arranjo,Outros,1970,Material,Moradia,0.25622,0.25414,0.01883
+arranjo,Outros,1970,Espaço,Moradia,0.0249,0.0242,0.00179
+arranjo,Outros,1970,Posse,Moradia,0.18115,0.1709,0.01266
+arranjo,Outros,1970,Água,Serviços básicos,0.5733,0.56244,0.04166
+arranjo,Outros,1970,Saneamento,Serviços básicos,0.6645,0.64204,0.04756
+arranjo,Outros,1970,Energia,Serviços básicos,0.44929,0.44858,0.03323
+arranjo,Outros,1970,Renda,Padrão de vida,0.70224,0.67926,0.10063
+arranjo,Outros,1970,Bens,Padrão de vida,0.7907,0.71742,0.05314
+arranjo,Outros,1970,Frequência escolar,Educação,0.19308,0.18541,0.01373
+arranjo,Outros,1970,Atraso escolar,Educação,0.25034,0.23406,0.01734
+arranjo,Outros,1970,Escolaridade,Educação,0.74222,0.67617,0.05009
+arranjo,Outros,1970,Emprego,Emprego e proteção,0.65401,0.51954,0.03848
+arranjo,Outros,1970,Proteção social,Emprego e proteção,,,
+arranjo,Unipessoal,1970,Material,Moradia,0.32668,0.32341,0.02396
+arranjo,Unipessoal,1970,Espaço,Moradia,0.0086,0.00827,0.00061
+arranjo,Unipessoal,1970,Posse,Moradia,0.3008,0.27506,0.02037
+arranjo,Unipessoal,1970,Água,Serviços básicos,0.6618,0.64635,0.04788
+arranjo,Unipessoal,1970,Saneamento,Serviços básicos,0.74268,0.70653,0.05234
+arranjo,Unipessoal,1970,Energia,Serviços básicos,0.54471,0.54304,0.04022
+arranjo,Unipessoal,1970,Renda,Padrão de vida,0.59001,0.57076,0.08456
+arranjo,Unipessoal,1970,Bens,Padrão de vida,0.87474,0.75067,0.0556
+arranjo,Unipessoal,1970,Frequência escolar,Educação,0.01522,0.01379,0.00102
+arranjo,Unipessoal,1970,Atraso escolar,Educação,0.01756,0.01541,0.00114
+arranjo,Unipessoal,1970,Escolaridade,Educação,0.82231,0.71141,0.0527
+arranjo,Unipessoal,1970,Emprego,Emprego e proteção,0.20854,0.16935,0.01254
+arranjo,Unipessoal,1970,Proteção social,Emprego e proteção,,,
 arranjo,Casal com filhos,1980,Material,Moradia,0.13322,0.13151,0.00974
 arranjo,Casal com filhos,1980,Espaço,Moradia,0.04778,0.04714,0.00349
 arranjo,Casal com filhos,1980,Posse,Moradia,0.16006,0.14365,0.01064
@@ -3691,6 +4367,136 @@ arranjo,Unipessoal,2022,Atraso escolar,Educação,0.00026,2e-04,1e-05
 arranjo,Unipessoal,2022,Escolaridade,Educação,0.32586,0.08519,0.00631
 arranjo,Unipessoal,2022,Emprego,Emprego e proteção,0.23241,0.10281,0.00762
 arranjo,Unipessoal,2022,Proteção social,Emprego e proteção,0.35336,0.13431,0.00497
+sexo_arranjo,Homem | Casal com filhos,1970,Material,Moradia,0.25356,0.25302,0.01874
+sexo_arranjo,Homem | Casal com filhos,1970,Espaço,Moradia,0.06695,0.06682,0.00495
+sexo_arranjo,Homem | Casal com filhos,1970,Posse,Moradia,0.20624,0.20065,0.01486
+sexo_arranjo,Homem | Casal com filhos,1970,Água,Serviços básicos,0.66179,0.65325,0.04839
+sexo_arranjo,Homem | Casal com filhos,1970,Saneamento,Serviços básicos,0.74247,0.73089,0.05414
+sexo_arranjo,Homem | Casal com filhos,1970,Energia,Serviços básicos,0.53057,0.53043,0.03929
+sexo_arranjo,Homem | Casal com filhos,1970,Renda,Padrão de vida,0.83758,0.82612,0.12239
+sexo_arranjo,Homem | Casal com filhos,1970,Bens,Padrão de vida,0.77773,0.76641,0.05677
+sexo_arranjo,Homem | Casal com filhos,1970,Frequência escolar,Educação,0.4322,0.41888,0.03103
+sexo_arranjo,Homem | Casal com filhos,1970,Atraso escolar,Educação,0.43259,0.41171,0.0305
+sexo_arranjo,Homem | Casal com filhos,1970,Escolaridade,Educação,0.84225,0.80636,0.05973
+sexo_arranjo,Homem | Casal com filhos,1970,Emprego,Emprego e proteção,0.94796,0.82766,0.06131
+sexo_arranjo,Homem | Casal com filhos,1970,Proteção social,Emprego e proteção,,,
+sexo_arranjo,Homem | Casal sem filhos,1970,Material,Moradia,0.25362,0.25227,0.01869
+sexo_arranjo,Homem | Casal sem filhos,1970,Espaço,Moradia,0.00756,0.00746,0.00055
+sexo_arranjo,Homem | Casal sem filhos,1970,Posse,Moradia,0.20748,0.19535,0.01447
+sexo_arranjo,Homem | Casal sem filhos,1970,Água,Serviços básicos,0.61377,0.59816,0.04431
+sexo_arranjo,Homem | Casal sem filhos,1970,Saneamento,Serviços básicos,0.68667,0.66301,0.04911
+sexo_arranjo,Homem | Casal sem filhos,1970,Energia,Serviços básicos,0.49419,0.49363,0.03656
+sexo_arranjo,Homem | Casal sem filhos,1970,Renda,Padrão de vida,0.6793,0.66399,0.09837
+sexo_arranjo,Homem | Casal sem filhos,1970,Bens,Padrão de vida,0.75525,0.70344,0.05211
+sexo_arranjo,Homem | Casal sem filhos,1970,Frequência escolar,Educação,0.12268,0.11543,0.00855
+sexo_arranjo,Homem | Casal sem filhos,1970,Atraso escolar,Educação,0.13215,0.12104,0.00897
+sexo_arranjo,Homem | Casal sem filhos,1970,Escolaridade,Educação,0.77565,0.69238,0.05129
+sexo_arranjo,Homem | Casal sem filhos,1970,Emprego,Emprego e proteção,0.8391,0.6597,0.04887
+sexo_arranjo,Homem | Casal sem filhos,1970,Proteção social,Emprego e proteção,,,
+sexo_arranjo,Homem | Monoparental,1970,Material,Moradia,0.32818,0.32713,0.02423
+sexo_arranjo,Homem | Monoparental,1970,Espaço,Moradia,0.04481,0.04462,0.00331
+sexo_arranjo,Homem | Monoparental,1970,Posse,Moradia,0.22019,0.2166,0.01604
+sexo_arranjo,Homem | Monoparental,1970,Água,Serviços básicos,0.71696,0.70963,0.05257
+sexo_arranjo,Homem | Monoparental,1970,Saneamento,Serviços básicos,0.79533,0.78076,0.05783
+sexo_arranjo,Homem | Monoparental,1970,Energia,Serviços básicos,0.61258,0.61218,0.04535
+sexo_arranjo,Homem | Monoparental,1970,Renda,Padrão de vida,0.81624,0.80655,0.11949
+sexo_arranjo,Homem | Monoparental,1970,Bens,Padrão de vida,0.8599,0.83012,0.06149
+sexo_arranjo,Homem | Monoparental,1970,Frequência escolar,Educação,0.43976,0.43306,0.03208
+sexo_arranjo,Homem | Monoparental,1970,Atraso escolar,Educação,0.49618,0.48036,0.03558
+sexo_arranjo,Homem | Monoparental,1970,Escolaridade,Educação,0.84687,0.81231,0.06017
+sexo_arranjo,Homem | Monoparental,1970,Emprego,Emprego e proteção,0.71256,0.62644,0.0464
+sexo_arranjo,Homem | Monoparental,1970,Proteção social,Emprego e proteção,,,
+sexo_arranjo,Homem | Outros,1970,Material,Moradia,0.27325,0.27075,0.02006
+sexo_arranjo,Homem | Outros,1970,Espaço,Moradia,0.03344,0.03234,0.0024
+sexo_arranjo,Homem | Outros,1970,Posse,Moradia,0.21918,0.20729,0.01535
+sexo_arranjo,Homem | Outros,1970,Água,Serviços básicos,0.61042,0.59733,0.04425
+sexo_arranjo,Homem | Outros,1970,Saneamento,Serviços básicos,0.69967,0.67225,0.0498
+sexo_arranjo,Homem | Outros,1970,Energia,Serviços básicos,0.48203,0.48103,0.03563
+sexo_arranjo,Homem | Outros,1970,Renda,Padrão de vida,0.65997,0.64507,0.09557
+sexo_arranjo,Homem | Outros,1970,Bens,Padrão de vida,0.81795,0.73178,0.05421
+sexo_arranjo,Homem | Outros,1970,Frequência escolar,Educação,0.18681,0.18059,0.01338
+sexo_arranjo,Homem | Outros,1970,Atraso escolar,Educação,0.22826,0.21523,0.01594
+sexo_arranjo,Homem | Outros,1970,Escolaridade,Educação,0.76824,0.69208,0.05126
+sexo_arranjo,Homem | Outros,1970,Emprego,Emprego e proteção,0.65075,0.52425,0.03883
+sexo_arranjo,Homem | Outros,1970,Proteção social,Emprego e proteção,,,
+sexo_arranjo,Homem | Unipessoal,1970,Material,Moradia,0.35256,0.34853,0.02582
+sexo_arranjo,Homem | Unipessoal,1970,Espaço,Moradia,0.01294,0.01241,0.00092
+sexo_arranjo,Homem | Unipessoal,1970,Posse,Moradia,0.37665,0.34265,0.02538
+sexo_arranjo,Homem | Unipessoal,1970,Água,Serviços básicos,0.70735,0.68843,0.051
+sexo_arranjo,Homem | Unipessoal,1970,Saneamento,Serviços básicos,0.78423,0.73964,0.05479
+sexo_arranjo,Homem | Unipessoal,1970,Energia,Serviços básicos,0.58572,0.58324,0.0432
+sexo_arranjo,Homem | Unipessoal,1970,Renda,Padrão de vida,0.50454,0.49197,0.07288
+sexo_arranjo,Homem | Unipessoal,1970,Bens,Padrão de vida,0.91291,0.76835,0.05692
+sexo_arranjo,Homem | Unipessoal,1970,Frequência escolar,Educação,0.0162,0.01561,0.00116
+sexo_arranjo,Homem | Unipessoal,1970,Atraso escolar,Educação,0.01847,0.01744,0.00129
+sexo_arranjo,Homem | Unipessoal,1970,Escolaridade,Educação,0.82814,0.7163,0.05306
+sexo_arranjo,Homem | Unipessoal,1970,Emprego,Emprego e proteção,0.10353,0.08345,0.00618
+sexo_arranjo,Homem | Unipessoal,1970,Proteção social,Emprego e proteção,,,
+sexo_arranjo,Mulher | Casal com filhos,1970,Material,Moradia,0.23802,0.23663,0.01753
+sexo_arranjo,Mulher | Casal com filhos,1970,Espaço,Moradia,0.06562,0.06562,0.00486
+sexo_arranjo,Mulher | Casal com filhos,1970,Posse,Moradia,0.15371,0.14933,0.01106
+sexo_arranjo,Mulher | Casal com filhos,1970,Água,Serviços básicos,0.6031,0.59574,0.04413
+sexo_arranjo,Mulher | Casal com filhos,1970,Saneamento,Serviços básicos,0.69736,0.68542,0.05077
+sexo_arranjo,Mulher | Casal com filhos,1970,Energia,Serviços básicos,0.46252,0.46252,0.03426
+sexo_arranjo,Mulher | Casal com filhos,1970,Renda,Padrão de vida,0.83535,0.81348,0.12052
+sexo_arranjo,Mulher | Casal com filhos,1970,Bens,Padrão de vida,0.77868,0.7584,0.05618
+sexo_arranjo,Mulher | Casal com filhos,1970,Frequência escolar,Educação,0.44919,0.44204,0.03274
+sexo_arranjo,Mulher | Casal com filhos,1970,Atraso escolar,Educação,0.53211,0.50467,0.03738
+sexo_arranjo,Mulher | Casal com filhos,1970,Escolaridade,Educação,0.81507,0.78107,0.05786
+sexo_arranjo,Mulher | Casal com filhos,1970,Emprego,Emprego e proteção,0.90515,0.77888,0.05769
+sexo_arranjo,Mulher | Casal com filhos,1970,Proteção social,Emprego e proteção,,,
+sexo_arranjo,Mulher | Casal sem filhos,1970,Material,Moradia,0.22318,0.22182,0.01643
+sexo_arranjo,Mulher | Casal sem filhos,1970,Espaço,Moradia,0.01909,0.01773,0.00131
+sexo_arranjo,Mulher | Casal sem filhos,1970,Posse,Moradia,0.16091,0.15136,0.01121
+sexo_arranjo,Mulher | Casal sem filhos,1970,Água,Serviços básicos,0.52455,0.51682,0.03828
+sexo_arranjo,Mulher | Casal sem filhos,1970,Saneamento,Serviços básicos,0.57045,0.55409,0.04104
+sexo_arranjo,Mulher | Casal sem filhos,1970,Energia,Serviços básicos,0.39409,0.39409,0.02919
+sexo_arranjo,Mulher | Casal sem filhos,1970,Renda,Padrão de vida,0.72364,0.68409,0.10135
+sexo_arranjo,Mulher | Casal sem filhos,1970,Bens,Padrão de vida,0.72545,0.66318,0.04912
+sexo_arranjo,Mulher | Casal sem filhos,1970,Frequência escolar,Educação,0.13318,0.13,0.00963
+sexo_arranjo,Mulher | Casal sem filhos,1970,Atraso escolar,Educação,0.16545,0.155,0.01148
+sexo_arranjo,Mulher | Casal sem filhos,1970,Escolaridade,Educação,0.73545,0.66864,0.04953
+sexo_arranjo,Mulher | Casal sem filhos,1970,Emprego,Emprego e proteção,0.78909,0.60955,0.04515
+sexo_arranjo,Mulher | Casal sem filhos,1970,Proteção social,Emprego e proteção,,,
+sexo_arranjo,Mulher | Monoparental,1970,Material,Moradia,0.29586,0.29494,0.02185
+sexo_arranjo,Mulher | Monoparental,1970,Espaço,Moradia,0.05742,0.05728,0.00424
+sexo_arranjo,Mulher | Monoparental,1970,Posse,Moradia,0.15733,0.15361,0.01138
+sexo_arranjo,Mulher | Monoparental,1970,Água,Serviços básicos,0.6508,0.64502,0.04778
+sexo_arranjo,Mulher | Monoparental,1970,Saneamento,Serviços básicos,0.74694,0.73612,0.05453
+sexo_arranjo,Mulher | Monoparental,1970,Energia,Serviços básicos,0.51887,0.51873,0.03842
+sexo_arranjo,Mulher | Monoparental,1970,Renda,Padrão de vida,0.85073,0.8338,0.12353
+sexo_arranjo,Mulher | Monoparental,1970,Bens,Padrão de vida,0.83116,0.80767,0.05983
+sexo_arranjo,Mulher | Monoparental,1970,Frequência escolar,Educação,0.38493,0.37819,0.02801
+sexo_arranjo,Mulher | Monoparental,1970,Atraso escolar,Educação,0.46301,0.44783,0.03317
+sexo_arranjo,Mulher | Monoparental,1970,Escolaridade,Educação,0.8388,0.80347,0.05952
+sexo_arranjo,Mulher | Monoparental,1970,Emprego,Emprego e proteção,0.75948,0.66462,0.04923
+sexo_arranjo,Mulher | Monoparental,1970,Proteção social,Emprego e proteção,,,
+sexo_arranjo,Mulher | Outros,1970,Material,Moradia,0.23632,0.23474,0.01739
+sexo_arranjo,Mulher | Outros,1970,Espaço,Moradia,0.01492,0.01469,0.00109
+sexo_arranjo,Mulher | Outros,1970,Posse,Moradia,0.1367,0.12836,0.00951
+sexo_arranjo,Mulher | Outros,1970,Água,Serviços básicos,0.52991,0.52166,0.03864
+sexo_arranjo,Mulher | Outros,1970,Saneamento,Serviços básicos,0.62339,0.60674,0.04494
+sexo_arranjo,Mulher | Outros,1970,Energia,Serviços básicos,0.41103,0.41066,0.03042
+sexo_arranjo,Mulher | Outros,1970,Renda,Padrão de vida,0.75165,0.71923,0.10655
+sexo_arranjo,Mulher | Outros,1970,Bens,Padrão de vida,0.75885,0.70065,0.0519
+sexo_arranjo,Mulher | Outros,1970,Frequência escolar,Educação,0.20041,0.19103,0.01415
+sexo_arranjo,Mulher | Outros,1970,Atraso escolar,Educação,0.27614,0.25606,0.01897
+sexo_arranjo,Mulher | Outros,1970,Escolaridade,Educação,0.7118,0.65757,0.04871
+sexo_arranjo,Mulher | Outros,1970,Emprego,Emprego e proteção,0.65781,0.51404,0.03808
+sexo_arranjo,Mulher | Outros,1970,Proteção social,Emprego e proteção,,,
+sexo_arranjo,Mulher | Unipessoal,1970,Material,Moradia,0.28998,0.28779,0.02132
+sexo_arranjo,Mulher | Unipessoal,1970,Espaço,Moradia,0.00246,0.0024,0.00018
+sexo_arranjo,Mulher | Unipessoal,1970,Posse,Moradia,0.19327,0.17923,0.01328
+sexo_arranjo,Mulher | Unipessoal,1970,Água,Serviços básicos,0.59723,0.58669,0.04346
+sexo_arranjo,Mulher | Unipessoal,1970,Saneamento,Serviços básicos,0.68379,0.65959,0.04886
+sexo_arranjo,Mulher | Unipessoal,1970,Energia,Serviços básicos,0.48656,0.48604,0.036
+sexo_arranjo,Mulher | Unipessoal,1970,Renda,Padrão de vida,0.71118,0.68248,0.10111
+sexo_arranjo,Mulher | Unipessoal,1970,Bens,Padrão de vida,0.82063,0.72559,0.05375
+sexo_arranjo,Mulher | Unipessoal,1970,Frequência escolar,Educação,0.01383,0.01121,0.00083
+sexo_arranjo,Mulher | Unipessoal,1970,Atraso escolar,Educação,0.01627,0.01254,0.00093
+sexo_arranjo,Mulher | Unipessoal,1970,Escolaridade,Educação,0.81404,0.70448,0.05218
+sexo_arranjo,Mulher | Unipessoal,1970,Emprego,Emprego e proteção,0.35741,0.29114,0.02157
+sexo_arranjo,Mulher | Unipessoal,1970,Proteção social,Emprego e proteção,,,
 sexo_arranjo,Homem | Casal com filhos,1980,Material,Moradia,0.13332,0.13161,0.00975
 sexo_arranjo,Homem | Casal com filhos,1980,Espaço,Moradia,0.04766,0.04703,0.00348
 sexo_arranjo,Homem | Casal com filhos,1980,Posse,Moradia,0.16024,0.14382,0.01065

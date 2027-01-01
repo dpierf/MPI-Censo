@@ -5,8 +5,8 @@
 # grava em um arquivo de complemento, sem mexer no que já existe.
 # ==============================================================================
 
-.CHAVE   <- c('1980' = 'V601', '1991' = 'V0102', '2000' = 'V0300', '2010' = 'V0300')
-.ESPECIE <- list('1980' = list('V201', c(1, 3)), '1991' = list('V0201', 1:2),
+.CHAVE   <- c('1970' = 'id_household', '1980' = 'V601', '1991' = 'V0102', '2000' = 'V0300', '2010' = 'V0300')
+.ESPECIE <- list('1970' = list('V007', 0), '1980' = list('V201', c(1, 3)), '1991' = list('V0201', 1:2),
                  '2000' = list('V0201', 1:2), '2010' = list('V4001', c(1, 5)))   # particulares ocupados
 
 # Nomes dentro dos arquivos: o identificador é V0300 em todos os anos
@@ -24,6 +24,7 @@
     especie <- .ESPECIE[[as.character(ano)]]
     d <- d[as.integer(d[[especie[[1]]]]) %in% especie[[2]], ]
   }
+  if (tipo == 'pes' && ano == 1970) d <- d[!d$V024 %in% 2, ]      # fora quem só estava de visita
   if (nrow(d) == 0) stop('Download vazio: censo ', ano, ', ', tipo, call. = FALSE)
   names(d) <- .nome_local(names(d), ano)
   d

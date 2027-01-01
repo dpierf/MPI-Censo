@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>MPI-Censo: painel da pobreza multidimensional no Brasil</title>
-<meta name="description" content="Painel do MPI-Censo: pobreza multidimensional no Brasil de 1980 a 2022 por estado, metrópole e perfil do domicílio, comparação entre grupos e tipos de região.">
+<meta name="description" content="Painel do MPI-Censo: pobreza multidimensional no Brasil de 1970 a 2022 por estado, metrópole e perfil do domicílio, comparação entre grupos e tipos de região.">
 <script>
 // Antes de desenhar, para a página não piscar na cor errada
 try { const t = localStorage.getItem('mpi-tema'); if (t) document.documentElement.dataset.tema = t; } catch (e) {}
@@ -254,7 +254,7 @@ div.item { cursor: default; }
       <div class="controles"><div class="anos larga" id="d-op"></div><div class="anos" id="d-ano"></div></div>
       <div class="tres" id="d-barras"></div>
       <div class="leia" id="d-frase"></div>
-      <h3 style="margin-top:24px">Nos cinco Censos</h3><div class="legenda" id="d-leg"></div><div class="graf" id="d-graf"></div>
+      <h3 style="margin-top:24px">Nos seis Censos</h3><div class="legenda" id="d-leg"></div><div class="graf" id="d-graf"></div>
       <details><summary>Ver a tabela</summary><div class="rolagem"><table id="d-tab"></table></div></details>
     </section>
     <p class="sec">A renda não entra nas comparações porque faz parte do índice. Se entrasse, a desvantagem que passa por ela sumiria.</p>
@@ -270,11 +270,11 @@ div.item { cursor: default; }
       <div class="legenda" id="r-leg"></div>
       <div class="mapao"><div id="r-mapa"></div><div id="r-lado"></div></div>
       <ul class="leia tipos" id="r-desc"></ul>
-      <p class="sec" id="r-nota">Para comparar os cinco Censos com a mesma régua, os mapas não contam energia e bens, que o Censo de 2022 não mediu. Por isso, até 2010, os valores podem ser menores que os da página de resultados. Em 2022, são iguais.</p>
+      <p class="sec" id="r-nota">Para comparar os Censos com a mesma régua, os mapas não contam energia e bens, que o Censo de 2022 não mediu. Por isso, até 2010, os valores podem ser menores que os da página de resultados. Em 2022, são iguais. Em 1970, falta também a proteção social, e o material da moradia é o tipo “rústico”, mais amplo que o de 1980: parte da queda do tipo Extrema entre os dois anos vem daí.</p>
     </section>
     <div>
-      <section class="cartao"><h2>O que distingue cada tipo de região</h2><p class="sec">% dos domicílios com privação em cada tipo, com os cinco Censos juntos.</p><div class="rolagem" style="max-height:none"><table class="calor" id="r-perfil"></table></div><div class="leia" id="r-perfil-ler"></div></section>
-      <section class="cartao"><h2>As regiões mais pobres alcançaram as outras?</h2><p class="sec">MPI comparável médio de dois grupos fixos, formados em 1980 e acompanhados até 2022.</p>
+      <section class="cartao"><h2>O que distingue cada tipo de região</h2><p class="sec">% dos domicílios com privação em cada tipo, com os seis Censos juntos. Proteção social começa em 1980.</p><div class="rolagem" style="max-height:none"><table class="calor" id="r-perfil"></table></div><div class="leia" id="r-perfil-ler"></div></section>
+      <section class="cartao"><h2>As regiões mais pobres alcançaram as outras?</h2><p class="sec">MPI comparável médio de dois grupos fixos, formados em 1980 e acompanhados de 1970 a 2022.</p>
         <div class="legenda"><span><i class="traco" style="background:var(--c2)"></i>20% de regiões mais pobres em 1980</span><span><i class="traco" style="background:var(--c1)"></i>20% menos pobres em 1980</span></div>
         <div class="graf" id="r-conv"></div>
         <div class="leia" id="r-conv-ler"></div>
@@ -284,7 +284,7 @@ div.item { cursor: default; }
 </main>
 
 <footer class="sec">
-  <p>Pier Francesco De Maria. Edição de <span id="edicao"></span>. Fonte: Censos Demográficos de 1980, 1991, 2000, 2010 e 2022, IBGE. Elaboração própria. <a href="https://github.com/dpierf/MPI-Censo/blob/main/METODOLOGIA.md">Metodologia</a>.</p>
+  <p>Pier Francesco De Maria. Edição de <span id="edicao"></span>. Fonte: Censos Demográficos de 1970, 1980, 1991, 2000, 2010 e 2022, IBGE. Elaboração própria. <a href="https://github.com/dpierf/MPI-Censo/blob/main/METODOLOGIA.md">Metodologia</a>.</p>
 </footer>
 <div class="dica" id="dica" role="status"></div>
 

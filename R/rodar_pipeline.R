@@ -20,6 +20,8 @@ if (TEM_2022) {
   gerar_regressoes(con)    # quem é mais pobre, com as demais características iguais
   gerar_regioes(con)       # convergência, tipos e concentração das regiões imediatas
   gerar_componentes(con)   # as privações andam juntas?
+  gerar_limites(con)       # até onde o que 1970 e 2022 não mediram levaria o resultado
+  gerar_escolaridade(con)  # o índice com o mínimo de estudo da lei de cada época
   gerar_pagina()           # dados e mapas de docs/index.html
   gerar_painel(con)        # dados de docs/painel, com os recortes pequenos ocultos
 } else {

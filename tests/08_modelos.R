@@ -47,6 +47,6 @@ testar('efeitos gravados estão em dia', perto(e[ano == max(ANOS) & modelo == 'S
 m <- fread(file.path(PASTA_RESULTADOS, 'medidas.csv'), encoding = 'UTF-8')[versao == 'oficial']
 x <- e[modelo == 'Ser pobre' & variavel == 'Sexo do responsável', .(ano, diferenca_observada)]; y <- dcast(m[recorte == 'sexo'], ano ~ grupo, value.var = 'H')[, d := Mulher - Homem]
 testar('diferença observada por sexo igual à da página', perto(x$diferenca_observada, y[match(x$ano, ano), d], 2e-3))    # aqui, sem os de cor ignorada
-testar('cinco censos, dois modelos, cinco comparações', uniqueN(e$ano) == length(ANOS) && uniqueN(e$modelo) == 2 && nrow(o) == 5 * 2 * length(ANOS))
+testar('todos os censos, dois modelos, cinco comparações (quatro em 1970, sem cor)', uniqueN(e$ano) == length(ANOS) && uniqueN(e$modelo) == 2 && nrow(o) == 5 * 2 * length(ANOS) - 2 && !e[ano == 1970, any(variavel == 'Cor ou raça')])
 testar('a renda não está entre as variáveis', !any(grepl('renda|rpc', c(names(VARIAVEIS_MODELO), names(d)), ignore.case = TRUE)))
 if (FALHAS > 0) { cat(FALHAS, 'falha(s)\n'); quit(status = 1) }

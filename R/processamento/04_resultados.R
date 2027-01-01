@@ -15,7 +15,8 @@
 #   regioes_imediatas.csv   H, A e MPI das 510 RIMs
 #
 # versao: 'oficial' usa tudo o que cada censo traz; 'sem_energia_e_bens' retira esses dois
-# indicadores de todos os anos, para comparar com 2022, que não os mede.
+# indicadores de todos os anos, para comparar com 2022, que não os mede; 'dez_indicadores' usa só os
+# presentes nos seis censos: sem energia, sem bens e sem proteção social. Pesos e corte não mudam.
 # ==============================================================================
 
 PASTA_RESULTADOS <- 'docs/dados'
@@ -38,12 +39,12 @@ NOMES_INDICADORES <- c(d11 = 'Material', d12 = 'Espaço', d13 = 'Posse', d21 = '
 FAIXAS <- list('15-25-50' = c(0, 15, 25, 50), '20-33-50 (tese)' = c(0, 20, 100 / 3, 50))
 NOMES_FAIXAS <- c('Não pobre', 'Vulnerável', 'Pobre', 'Extremamente pobre')
 
-.VERSOES <- list(oficial = character(0), sem_energia_e_bens = c('d23', 'd32'))
+.VERSOES <- list(oficial = character(0), sem_energia_e_bens = c('d23', 'd32'), dez_indicadores = c('d23', 'd32', 'd52'))
 
 # Um censo por vez: totais por grupo e por valor do score. Tudo o mais sai daqui
 .totais <- function(con, ano, versao) {
   usar   <- setdiff(names(PESOS), .VERSOES[[versao]])
-  pontos <- if (versao == 'oficial') 'pontos' else paste(sprintf('%g * %s', PESOS[usar], usar), collapse = ' + ')
+  pontos <- if (versao == 'oficial') 'pontos' else paste(sprintf('%g * coalesce(%s, 0)', PESOS[usar], usar), collapse = ' + ')
   grupos <- c('regiao', 'uf', 'rm', 'situacao', 'sexo', 'cor', 'arranjo', 'sexo, arranjo', 'rim')
   chaves <- c('regiao', 'uf', 'rm', 'situacao', 'sexo', 'cor', 'arranjo', 'rim')
   d <- DBI::dbGetQuery(con, sprintf("
@@ -92,10 +93,10 @@ gerar_resultados <- function(con, anos = ANOS, pasta = PASTA_RESULTADOS) {
   dir.create(pasta, recursive = TRUE, showWarnings = FALSE)
   # 2022 já não tem energia nem bens: a versão comparável é a própria oficial
   t <- rbindlist(lapply(anos, function(a) rbindlist(lapply(names(.VERSOES), function(v) {
-    if (a == 2022 && v != 'oficial') return(NULL)
+    if (a == 2022 && v == 'sem_energia_e_bens') return(NULL)
     .totais(con, a, v)
   }))))
-  t <- rbind(t, t[ano == 2022 & recorte != 'rim'][, versao := 'sem_energia_e_bens'])
+  t <- rbind(t, t[ano == 2022 & versao == 'oficial' & recorte != 'rim'][, versao := 'sem_energia_e_bens'])
   chave <- c('recorte', 'grupo', 'ano', 'versao')
   s <- .somar(t, chave)[n >= MINIMO]
   s[, A := MPI / H]
@@ -120,7 +121,8 @@ gerar_resultados <- function(con, anos = ANOS, pasta = PASTA_RESULTADOS) {
   # Indicadores e dimensões. A contribuição soma o MPI. Indicador que o censo não mede fica vazio
   i <- melt(s[recorte != 'rim'], id.vars = c(chave, 'MPI'), measure.vars = list(privados = paste0('bruto_', names(PESOS)), pobres_e_privados = paste0('cens_', names(PESOS))), variable.name = 'k')
   i[, cod := names(PESOS)[as.integer(k)]]
-  i[(versao == 'sem_energia_e_bens' | ano == 2022) & cod %in% c('d23', 'd32'), `:=`(privados = NA_real_, pobres_e_privados = NA_real_)]
+  for (v in names(.VERSOES)) i[versao == v & cod %in% .VERSOES[[v]], `:=`(privados = NA_real_, pobres_e_privados = NA_real_)]
+  for (a in anos) i[ano == a & cod %in% dicionario(a)$ausentes, `:=`(privados = NA_real_, pobres_e_privados = NA_real_)]
   i[, contribuicao := pobres_e_privados * PESOS[cod] / 27]
   i[, dim := substr(cod, 1, 2)]
   gravar(ordem(i[versao == 'oficial', .(recorte, grupo, ano, versao, indicador = NOMES_INDICADORES[cod], dimensao = NOMES_DIMENSOES[dim], privados, pobres_e_privados, contribuicao)])[, versao := NULL], 'indicadores')
@@ -139,7 +141,7 @@ gerar_resultados <- function(con, anos = ANOS, pasta = PASTA_RESULTADOS) {
   br <- o[recorte == 'brasil']
   f <- rbindlist(lapply(names(FAIXAS), function(e) {
     x <- copy(br)[, faixa := NOMES_FAIXAS[findInterval(pontos * 100 / 27 + 1e-9, FAIXAS[[e]])]]
-    x <- x[, c(list(domicilios_w = sum(w)), lapply(DIMENSOES, function(k) { k <- if (ano[1] == 2022) setdiff(k, c('d23', 'd32')) else k
+    x <- x[, c(list(domicilios_w = sum(w)), lapply(DIMENSOES, function(k) { k <- setdiff(k, dicionario(ano[1])$ausentes)
       sum(vapply(k, function(j) sum(get(j)) * PESOS[[j]], 0)) / sum(w) })), by = .(ano, faixa)]
     setnames(x, names(DIMENSOES), NOMES_DIMENSOES)
     for (k in names(DIMENSOES)) x[, (NOMES_DIMENSOES[[k]]) := get(NOMES_DIMENSOES[[k]]) / sum(PESOS[DIMENSOES[[k]]])]

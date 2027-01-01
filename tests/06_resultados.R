@@ -49,14 +49,16 @@ x <- T$dimensoes[, .(soma = sum(contribuicao), parcela = sum(parcela)), by = ch]
 testar('dimensões somam o MPI, e as parcelas, 100%', perto(x$soma, x$MPI, 5e-5) && perto(x$parcela, rep(1, nrow(x)), 5e-5))
 x <- T$indicadores[, .(soma = sum(contribuicao, na.rm = TRUE)), by = .(recorte, grupo, ano)][of, on = .(recorte, grupo, ano)]
 testar('indicadores somam o MPI', perto(x$soma, x$MPI, 1e-4))
-testar('energia e bens vazios só em 2022', T$indicadores[is.na(privados), all(ano == 2022 & indicador %in% c('Energia', 'Bens'))] && T$indicadores[ano == 2022 & indicador %in% c('Energia', 'Bens'), all(is.na(privados))])
+falta <- T$indicadores[, (ano == 2022 & indicador %in% c('Energia', 'Bens')) | (ano == 1970 & indicador == 'Proteção social')]
+testar('vazios: energia e bens em 2022, proteção social em 1970, e só', identical(is.na(T$indicadores$privados), falta))
 x <- T$score[, .(total = sum(parcela), H = sum(parcela[pontos >= 7]), k = .N), by = .(recorte, grupo, ano)][of, on = .(recorte, grupo, ano), nomatch = NULL]
 testar('a distribuição do score soma 100% e devolve o H', all(x$k == 28) && perto(x$total, rep(1, nrow(x)), 5e-5) && perto(x$H, x$i.H, 5e-5))
 testar('faixas somam 100%; pobres e extremamente pobres dão o H', perto(T$faixas[, sum(parcela), by = .(esquema, ano)]$V1, rep(1, 2 * length(ANOS)), 5e-5) &&
          perto(T$faixas[esquema == '15-25-50' & faixa %in% c('Pobre', 'Extremamente pobre'), sum(parcela), keyby = ano]$V1, of[recorte == 'brasil'][order(ano), H], 5e-5))
 testar('corte de 25% igual ao oficial, e H cai com k', perto(T$cortes[k == 25][order(ano), H], of[recorte == 'brasil'][order(ano), H]) && T$cortes[order(ano, k), all(diff(H) <= 0), by = ano][, all(V1)])
 testar('efeitos de H e de A somam a variação do MPI', perto(T$decomposicao[, efeito_H + efeito_A], T$decomposicao$variacao_MPI, 3e-6))
-z <- m[recorte == 'brasil' & ano == 2022]; testar('em 2022 as duas versões coincidem', uniqueN(z$H) == 1 && nrow(z) == 2)
+z <- m[recorte == 'brasil' & ano == 2022 & versao != 'dez_indicadores']; testar('em 2022, a oficial e a sem energia e bens coincidem', uniqueN(z$H) == 1 && nrow(z) == 2)
+z <- dcast(m, recorte + grupo + ano ~ versao, value.var = 'MPI'); testar('quanto menos indicadores, menor o MPI, em todos os grupos', all(z$dez_indicadores <= z$sem_energia_e_bens + 1e-5) && all(z$sem_energia_e_bens <= z$oficial + 1e-5))
 
 # 3. Só agregados
 testar('nenhum grupo com menos de 100 domicílios na amostra', min(m$n) >= MINIMO && min(T$regioes_imediatas$n) >= MINIMO)

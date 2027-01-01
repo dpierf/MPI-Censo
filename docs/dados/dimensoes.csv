@@ -1,4 +1,39 @@
 recorte,grupo,ano,versao,dimensao,privacao_media,contribuicao,parcela
+brasil,Brasil,1970,dez_indicadores,Moradia,0.17461,0.03795,0.09139
+brasil,Brasil,1970,dez_indicadores,Serviços básicos,0.46254,0.09942,0.23939
+brasil,Brasil,1970,dez_indicadores,Padrão de vida,0.5337,0.11532,0.27767
+brasil,Brasil,1970,dez_indicadores,Educação,0.51986,0.1086,0.2615
+brasil,Brasil,1970,dez_indicadores,Emprego e proteção,0.57491,0.05401,0.13006
+brasil,Brasil,1980,dez_indicadores,Moradia,0.11037,0.0225,0.07773
+brasil,Brasil,1980,dez_indicadores,Serviços básicos,0.33809,0.06603,0.22809
+brasil,Brasil,1980,dez_indicadores,Padrão de vida,0.37669,0.08053,0.27816
+brasil,Brasil,1980,dez_indicadores,Educação,0.42946,0.08139,0.28116
+brasil,Brasil,1980,dez_indicadores,Emprego e proteção,0.52171,0.03904,0.13485
+brasil,Brasil,1991,dez_indicadores,Moradia,0.08167,0.01632,0.06538
+brasil,Brasil,1991,dez_indicadores,Serviços básicos,0.24712,0.04895,0.19611
+brasil,Brasil,1991,dez_indicadores,Padrão de vida,0.44757,0.08384,0.3359
+brasil,Brasil,1991,dez_indicadores,Educação,0.32906,0.06455,0.25862
+brasil,Brasil,1991,dez_indicadores,Emprego e proteção,0.47937,0.03594,0.14399
+brasil,Brasil,2000,dez_indicadores,Moradia,0.05084,0.00871,0.05237
+brasil,Brasil,2000,dez_indicadores,Serviços básicos,0.18975,0.03298,0.19819
+brasil,Brasil,2000,dez_indicadores,Padrão de vida,0.33415,0.05963,0.35839
+brasil,Brasil,2000,dez_indicadores,Educação,0.2179,0.03803,0.22853
+brasil,Brasil,2000,dez_indicadores,Emprego e proteção,0.46289,0.02704,0.16252
+brasil,Brasil,2010,dez_indicadores,Moradia,0.03935,0.00539,0.05793
+brasil,Brasil,2010,dez_indicadores,Serviços básicos,0.15194,0.01886,0.20271
+brasil,Brasil,2010,dez_indicadores,Padrão de vida,0.20801,0.03405,0.36607
+brasil,Brasil,2010,dez_indicadores,Educação,0.13843,0.01819,0.19549
+brasil,Brasil,2010,dez_indicadores,Emprego e proteção,0.38438,0.01654,0.1778
+brasil,Brasil,2022,dez_indicadores,Moradia,0.02662,0.00246,0.05229
+brasil,Brasil,2022,dez_indicadores,Serviços básicos,0.11045,0.00987,0.20966
+brasil,Brasil,2022,dez_indicadores,Padrão de vida,0.14493,0.01846,0.39225
+brasil,Brasil,2022,dez_indicadores,Educação,0.07351,0.00678,0.144
+brasil,Brasil,2022,dez_indicadores,Emprego e proteção,0.35216,0.0095,0.20179
+brasil,Brasil,1970,oficial,Moradia,0.17461,0.03817,0.07399
+brasil,Brasil,1970,oficial,Serviços básicos,0.63748,0.13983,0.27105
+brasil,Brasil,1970,oficial,Padrão de vida,0.79605,0.17301,0.33537
+brasil,Brasil,1970,oficial,Educação,0.51986,0.10991,0.21306
+brasil,Brasil,1970,oficial,Emprego e proteção,0.57491,0.05496,0.10654
 brasil,Brasil,1980,oficial,Moradia,0.11037,0.02293,0.06234
 brasil,Brasil,1980,oficial,Serviços básicos,0.44309,0.09197,0.25007
 brasil,Brasil,1980,oficial,Padrão de vida,0.54987,0.11807,0.32105
@@ -24,6 +59,11 @@ brasil,Brasil,2022,oficial,Serviços básicos,0.11045,0.01117,0.1671
 brasil,Brasil,2022,oficial,Padrão de vida,0.14493,0.02603,0.38939
 brasil,Brasil,2022,oficial,Educação,0.07351,0.0077,0.11524
 brasil,Brasil,2022,oficial,Emprego e proteção,0.44022,0.0192,0.28721
+brasil,Brasil,1970,sem_energia_e_bens,Moradia,0.17461,0.03795,0.09139
+brasil,Brasil,1970,sem_energia_e_bens,Serviços básicos,0.46254,0.09942,0.23939
+brasil,Brasil,1970,sem_energia_e_bens,Padrão de vida,0.5337,0.11532,0.27767
+brasil,Brasil,1970,sem_energia_e_bens,Educação,0.51986,0.1086,0.2615
+brasil,Brasil,1970,sem_energia_e_bens,Emprego e proteção,0.57491,0.05401,0.13006
 brasil,Brasil,1980,sem_energia_e_bens,Moradia,0.11037,0.02263,0.07483
 brasil,Brasil,1980,sem_energia_e_bens,Serviços básicos,0.33809,0.06691,0.22125
 brasil,Brasil,1980,sem_energia_e_bens,Padrão de vida,0.37669,0.08089,0.26745
@@ -49,6 +89,181 @@ brasil,Brasil,2022,sem_energia_e_bens,Serviços básicos,0.11045,0.01117,0.1671
 brasil,Brasil,2022,sem_energia_e_bens,Padrão de vida,0.14493,0.02603,0.38939
 brasil,Brasil,2022,sem_energia_e_bens,Educação,0.07351,0.0077,0.11524
 brasil,Brasil,2022,sem_energia_e_bens,Emprego e proteção,0.44022,0.0192,0.28721
+regiao,Centro-Oeste,1970,dez_indicadores,Moradia,0.24291,0.05303,0.11292
+regiao,Centro-Oeste,1970,dez_indicadores,Serviços básicos,0.53278,0.11513,0.24518
+regiao,Centro-Oeste,1970,dez_indicadores,Padrão de vida,0.56509,0.12376,0.26355
+regiao,Centro-Oeste,1970,dez_indicadores,Educação,0.55628,0.11899,0.2534
+regiao,Centro-Oeste,1970,dez_indicadores,Emprego e proteção,0.58012,0.05868,0.12496
+regiao,Nordeste,1970,dez_indicadores,Moradia,0.22547,0.0499,0.09798
+regiao,Nordeste,1970,dez_indicadores,Serviços básicos,0.5981,0.13114,0.25748
+regiao,Nordeste,1970,dez_indicadores,Padrão de vida,0.62522,0.1375,0.26997
+regiao,Nordeste,1970,dez_indicadores,Educação,0.59575,0.13025,0.25573
+regiao,Nordeste,1970,dez_indicadores,Emprego e proteção,0.56917,0.06053,0.11885
+regiao,Norte,1970,dez_indicadores,Moradia,0.29135,0.06428,0.12394
+regiao,Norte,1970,dez_indicadores,Serviços básicos,0.58271,0.12714,0.24515
+regiao,Norte,1970,dez_indicadores,Padrão de vida,0.60147,0.13239,0.25528
+regiao,Norte,1970,dez_indicadores,Educação,0.60713,0.13234,0.25518
+regiao,Norte,1970,dez_indicadores,Emprego e proteção,0.59119,0.06247,0.12045
+regiao,Sudeste,1970,dez_indicadores,Moradia,0.13071,0.02772,0.08315
+regiao,Sudeste,1970,dez_indicadores,Serviços básicos,0.34182,0.07164,0.2149
+regiao,Sudeste,1970,dez_indicadores,Padrão de vida,0.45779,0.09671,0.2901
+regiao,Sudeste,1970,dez_indicadores,Educação,0.45727,0.09029,0.27083
+regiao,Sudeste,1970,dez_indicadores,Emprego e proteção,0.56985,0.04701,0.14103
+regiao,Sul,1970,dez_indicadores,Moradia,0.15839,0.03444,0.07986
+regiao,Sul,1970,dez_indicadores,Serviços básicos,0.50057,0.10739,0.24904
+regiao,Sul,1970,dez_indicadores,Padrão de vida,0.55227,0.11998,0.27825
+regiao,Sul,1970,dez_indicadores,Educação,0.52477,0.11143,0.25841
+regiao,Sul,1970,dez_indicadores,Emprego e proteção,0.5925,0.05797,0.13444
+regiao,Centro-Oeste,1980,dez_indicadores,Moradia,0.12964,0.02607,0.07981
+regiao,Centro-Oeste,1980,dez_indicadores,Serviços básicos,0.43609,0.08266,0.25307
+regiao,Centro-Oeste,1980,dez_indicadores,Padrão de vida,0.39219,0.08531,0.26119
+regiao,Centro-Oeste,1980,dez_indicadores,Educação,0.44084,0.08831,0.27039
+regiao,Centro-Oeste,1980,dez_indicadores,Emprego e proteção,0.52521,0.04427,0.13554
+regiao,Nordeste,1980,dez_indicadores,Moradia,0.1701,0.03716,0.08629
+regiao,Nordeste,1980,dez_indicadores,Serviços básicos,0.5018,0.10581,0.24573
+regiao,Nordeste,1980,dez_indicadores,Padrão de vida,0.54652,0.11903,0.27644
+regiao,Nordeste,1980,dez_indicadores,Educação,0.54921,0.11668,0.27098
+regiao,Nordeste,1980,dez_indicadores,Emprego e proteção,0.53063,0.05191,0.12056
+regiao,Norte,1980,dez_indicadores,Moradia,0.22007,0.04714,0.11229
+regiao,Norte,1980,dez_indicadores,Serviços básicos,0.48717,0.10101,0.24057
+regiao,Norte,1980,dez_indicadores,Padrão de vida,0.4788,0.10439,0.24864
+regiao,Norte,1980,dez_indicadores,Educação,0.5425,0.11396,0.27142
+regiao,Norte,1980,dez_indicadores,Emprego e proteção,0.55658,0.05335,0.12708
+regiao,Sudeste,1980,dez_indicadores,Moradia,0.07637,0.01415,0.07161
+regiao,Sudeste,1980,dez_indicadores,Serviços básicos,0.21866,0.03875,0.19614
+regiao,Sudeste,1980,dez_indicadores,Padrão de vida,0.27261,0.05675,0.2873
+regiao,Sudeste,1980,dez_indicadores,Educação,0.35435,0.05848,0.29603
+regiao,Sudeste,1980,dez_indicadores,Emprego e proteção,0.51085,0.02942,0.14891
+regiao,Sul,1980,dez_indicadores,Moradia,0.0716,0.01407,0.05221
+regiao,Sul,1980,dez_indicadores,Serviços básicos,0.33252,0.06262,0.23236
+regiao,Sul,1980,dez_indicadores,Padrão de vida,0.35939,0.07647,0.28377
+regiao,Sul,1980,dez_indicadores,Educação,0.41038,0.07697,0.2856
+regiao,Sul,1980,dez_indicadores,Emprego e proteção,0.52667,0.03936,0.14606
+regiao,Centro-Oeste,1991,dez_indicadores,Moradia,0.09244,0.01834,0.06751
+regiao,Centro-Oeste,1991,dez_indicadores,Serviços básicos,0.32034,0.05972,0.21983
+regiao,Centro-Oeste,1991,dez_indicadores,Padrão de vida,0.44837,0.08954,0.3296
+regiao,Centro-Oeste,1991,dez_indicadores,Educação,0.32608,0.06539,0.24069
+regiao,Centro-Oeste,1991,dez_indicadores,Emprego e proteção,0.47543,0.03868,0.14237
+regiao,Nordeste,1991,dez_indicadores,Moradia,0.11685,0.02539,0.06822
+regiao,Nordeste,1991,dez_indicadores,Serviços básicos,0.4086,0.08591,0.23083
+regiao,Nordeste,1991,dez_indicadores,Padrão de vida,0.57568,0.11713,0.31471
+regiao,Nordeste,1991,dez_indicadores,Educação,0.44345,0.09506,0.25541
+regiao,Nordeste,1991,dez_indicadores,Emprego e proteção,0.50913,0.04869,0.13082
+regiao,Norte,1991,dez_indicadores,Moradia,0.15555,0.03342,0.08991
+regiao,Norte,1991,dez_indicadores,Serviços básicos,0.43185,0.08795,0.2366
+regiao,Norte,1991,dez_indicadores,Padrão de vida,0.51791,0.10795,0.29039
+regiao,Norte,1991,dez_indicadores,Educação,0.44404,0.09364,0.25189
+regiao,Norte,1991,dez_indicadores,Emprego e proteção,0.52439,0.04878,0.13121
+regiao,Sudeste,1991,dez_indicadores,Moradia,0.0587,0.01052,0.06076
+regiao,Sudeste,1991,dez_indicadores,Serviços básicos,0.13466,0.02504,0.14461
+regiao,Sudeste,1991,dez_indicadores,Padrão de vida,0.37179,0.06303,0.364
+regiao,Sudeste,1991,dez_indicadores,Educação,0.26515,0.04699,0.27135
+regiao,Sudeste,1991,dez_indicadores,Emprego e proteção,0.46399,0.02758,0.15929
+regiao,Sul,1991,dez_indicadores,Moradia,0.06026,0.01142,0.05246
+regiao,Sul,1991,dez_indicadores,Serviços básicos,0.21195,0.03933,0.18066
+regiao,Sul,1991,dez_indicadores,Padrão de vida,0.43161,0.07856,0.36082
+regiao,Sul,1991,dez_indicadores,Educação,0.28794,0.05489,0.25209
+regiao,Sul,1991,dez_indicadores,Emprego e proteção,0.46124,0.03352,0.15396
+regiao,Centro-Oeste,2000,dez_indicadores,Moradia,0.07356,0.01271,0.06984
+regiao,Centro-Oeste,2000,dez_indicadores,Serviços básicos,0.27016,0.04053,0.22273
+regiao,Centro-Oeste,2000,dez_indicadores,Padrão de vida,0.32318,0.06261,0.34409
+regiao,Centro-Oeste,2000,dez_indicadores,Educação,0.21418,0.03778,0.20762
+regiao,Centro-Oeste,2000,dez_indicadores,Emprego e proteção,0.44445,0.02833,0.15571
+regiao,Nordeste,2000,dez_indicadores,Moradia,0.05072,0.01036,0.03761
+regiao,Nordeste,2000,dez_indicadores,Serviços básicos,0.32208,0.06328,0.22979
+regiao,Nordeste,2000,dez_indicadores,Padrão de vida,0.49535,0.09608,0.34888
+regiao,Nordeste,2000,dez_indicadores,Educação,0.31023,0.06337,0.23012
+regiao,Nordeste,2000,dez_indicadores,Emprego e proteção,0.50851,0.0423,0.1536
+regiao,Norte,2000,dez_indicadores,Moradia,0.08059,0.01622,0.05707
+regiao,Norte,2000,dez_indicadores,Serviços básicos,0.39133,0.07191,0.25299
+regiao,Norte,2000,dez_indicadores,Padrão de vida,0.44563,0.09021,0.31738
+regiao,Norte,2000,dez_indicadores,Educação,0.31222,0.06357,0.22363
+regiao,Norte,2000,dez_indicadores,Emprego e proteção,0.51418,0.04233,0.14893
+regiao,Sudeste,2000,dez_indicadores,Moradia,0.04666,0.00691,0.06813
+regiao,Sudeste,2000,dez_indicadores,Serviços básicos,0.08658,0.01338,0.13198
+regiao,Sudeste,2000,dez_indicadores,Padrão de vida,0.25185,0.03894,0.3841
+regiao,Sudeste,2000,dez_indicadores,Educação,0.16568,0.02394,0.23615
+regiao,Sudeste,2000,dez_indicadores,Emprego e proteção,0.44562,0.01821,0.17963
+regiao,Sul,2000,dez_indicadores,Moradia,0.04107,0.00647,0.05264
+regiao,Sul,2000,dez_indicadores,Serviços básicos,0.15478,0.0213,0.17336
+regiao,Sul,2000,dez_indicadores,Padrão de vida,0.27057,0.04659,0.37928
+regiao,Sul,2000,dez_indicadores,Educação,0.18262,0.02744,0.22336
+regiao,Sul,2000,dez_indicadores,Emprego e proteção,0.42701,0.02105,0.17137
+regiao,Centro-Oeste,2010,dez_indicadores,Moradia,0.04936,0.00609,0.07415
+regiao,Centro-Oeste,2010,dez_indicadores,Serviços básicos,0.20005,0.01738,0.21167
+regiao,Centro-Oeste,2010,dez_indicadores,Padrão de vida,0.16448,0.02852,0.34727
+regiao,Centro-Oeste,2010,dez_indicadores,Educação,0.13111,0.01547,0.18833
+regiao,Centro-Oeste,2010,dez_indicadores,Emprego e proteção,0.35655,0.01466,0.17858
+regiao,Nordeste,2010,dez_indicadores,Moradia,0.04373,0.00804,0.04758
+regiao,Nordeste,2010,dez_indicadores,Serviços básicos,0.25298,0.0383,0.22661
+regiao,Nordeste,2010,dez_indicadores,Padrão de vida,0.34487,0.06192,0.36639
+regiao,Nordeste,2010,dez_indicadores,Educação,0.18588,0.03137,0.18562
+regiao,Nordeste,2010,dez_indicadores,Emprego e proteção,0.44895,0.02937,0.17379
+regiao,Norte,2010,dez_indicadores,Moradia,0.07056,0.01324,0.06924
+regiao,Norte,2010,dez_indicadores,Serviços básicos,0.36195,0.05008,0.26181
+regiao,Norte,2010,dez_indicadores,Padrão de vida,0.32112,0.06325,0.33066
+regiao,Norte,2010,dez_indicadores,Educação,0.18804,0.03377,0.17655
+regiao,Norte,2010,dez_indicadores,Emprego e proteção,0.44715,0.03093,0.16173
+regiao,Sudeste,2010,dez_indicadores,Moradia,0.03163,0.00312,0.06303
+regiao,Sudeste,2010,dez_indicadores,Serviços básicos,0.0639,0.0065,0.13139
+regiao,Sudeste,2010,dez_indicadores,Padrão de vida,0.14782,0.01937,0.39148
+regiao,Sudeste,2010,dez_indicadores,Educação,0.10983,0.01089,0.22011
+regiao,Sudeste,2010,dez_indicadores,Emprego e proteção,0.36227,0.0096,0.19399
+regiao,Sul,2010,dez_indicadores,Moradia,0.03496,0.0035,0.06999
+regiao,Sul,2010,dez_indicadores,Serviços básicos,0.11401,0.00793,0.15846
+regiao,Sul,2010,dez_indicadores,Padrão de vida,0.1192,0.01846,0.36876
+regiao,Sul,2010,dez_indicadores,Educação,0.12109,0.01105,0.2207
+regiao,Sul,2010,dez_indicadores,Emprego e proteção,0.32399,0.00911,0.18209
+regiao,Centro-Oeste,2022,dez_indicadores,Moradia,0.03226,0.00237,0.07477
+regiao,Centro-Oeste,2022,dez_indicadores,Serviços básicos,0.11284,0.00587,0.18519
+regiao,Centro-Oeste,2022,dez_indicadores,Padrão de vida,0.1015,0.0119,0.37554
+regiao,Centro-Oeste,2022,dez_indicadores,Educação,0.07119,0.00505,0.15947
+regiao,Centro-Oeste,2022,dez_indicadores,Emprego e proteção,0.32564,0.0065,0.20503
+regiao,Nordeste,2022,dez_indicadores,Moradia,0.02756,0.00383,0.04192
+regiao,Nordeste,2022,dez_indicadores,Serviços básicos,0.19341,0.02141,0.23416
+regiao,Nordeste,2022,dez_indicadores,Padrão de vida,0.23807,0.0356,0.38932
+regiao,Nordeste,2022,dez_indicadores,Educação,0.10392,0.01239,0.13545
+regiao,Nordeste,2022,dez_indicadores,Emprego e proteção,0.41862,0.01821,0.19915
+regiao,Norte,2022,dez_indicadores,Moradia,0.04116,0.00586,0.0524
+regiao,Norte,2022,dez_indicadores,Serviços básicos,0.28627,0.02962,0.2649
+regiao,Norte,2022,dez_indicadores,Padrão de vida,0.23709,0.04107,0.36735
+regiao,Norte,2022,dez_indicadores,Educação,0.09967,0.01406,0.12571
+regiao,Norte,2022,dez_indicadores,Emprego e proteção,0.43045,0.0212,0.18964
+regiao,Sudeste,2022,dez_indicadores,Moradia,0.02362,0.00152,0.06673
+regiao,Sudeste,2022,dez_indicadores,Serviços básicos,0.04562,0.003,0.13127
+regiao,Sudeste,2022,dez_indicadores,Padrão de vida,0.10848,0.0096,0.42069
+regiao,Sudeste,2022,dez_indicadores,Educação,0.05651,0.00381,0.167
+regiao,Sudeste,2022,dez_indicadores,Emprego e proteção,0.32631,0.00489,0.21431
+regiao,Sul,2022,dez_indicadores,Moradia,0.02375,0.00125,0.06822
+regiao,Sul,2022,dez_indicadores,Serviços básicos,0.06944,0.00261,0.1425
+regiao,Sul,2022,dez_indicadores,Padrão de vida,0.07055,0.00738,0.40372
+regiao,Sul,2022,dez_indicadores,Educação,0.05912,0.00318,0.17361
+regiao,Sul,2022,dez_indicadores,Emprego e proteção,0.29054,0.00388,0.21195
+regiao,Centro-Oeste,1970,oficial,Moradia,0.24291,0.05337,0.09041
+regiao,Centro-Oeste,1970,oficial,Serviços básicos,0.76235,0.16808,0.28473
+regiao,Centro-Oeste,1970,oficial,Padrão de vida,0.8617,0.18889,0.31998
+regiao,Centro-Oeste,1970,oficial,Educação,0.55628,0.12036,0.20389
+regiao,Centro-Oeste,1970,oficial,Emprego e proteção,0.58012,0.05962,0.101
+regiao,Nordeste,1970,oficial,Moradia,0.22547,0.04998,0.07833
+regiao,Nordeste,1970,oficial,Serviços básicos,0.85374,0.18892,0.29612
+regiao,Nordeste,1970,oficial,Padrão de vida,0.93843,0.20722,0.3248
+regiao,Nordeste,1970,oficial,Educação,0.59575,0.13087,0.20513
+regiao,Nordeste,1970,oficial,Emprego e proteção,0.56917,0.06101,0.09563
+regiao,Norte,1970,oficial,Moradia,0.29135,0.06449,0.09978
+regiao,Norte,1970,oficial,Serviços básicos,0.83521,0.18475,0.28584
+regiao,Norte,1970,oficial,Padrão de vida,0.91113,0.20085,0.31074
+regiao,Norte,1970,oficial,Educação,0.60713,0.13318,0.20606
+regiao,Norte,1970,oficial,Emprego e proteção,0.59119,0.06307,0.09759
+regiao,Sudeste,1970,oficial,Moradia,0.13071,0.02802,0.06852
+regiao,Sudeste,1970,oficial,Serviços básicos,0.44612,0.09661,0.23629
+regiao,Sudeste,1970,oficial,Padrão de vida,0.67486,0.14383,0.35178
+regiao,Sudeste,1970,oficial,Educação,0.45727,0.09214,0.22534
+regiao,Sudeste,1970,oficial,Emprego e proteção,0.56985,0.04828,0.11807
+regiao,Sul,1970,oficial,Moradia,0.15839,0.03465,0.06442
+regiao,Sul,1970,oficial,Serviços básicos,0.69021,0.15126,0.28125
+regiao,Sul,1970,oficial,Padrão de vida,0.8262,0.18034,0.33532
+regiao,Sul,1970,oficial,Educação,0.52477,0.1126,0.20937
+regiao,Sul,1970,oficial,Emprego e proteção,0.5925,0.05896,0.10964
 regiao,Centro-Oeste,1980,oficial,Moradia,0.12964,0.02665,0.06318
 regiao,Centro-Oeste,1980,oficial,Serviços básicos,0.56511,0.11603,0.27504
 regiao,Centro-Oeste,1980,oficial,Padrão de vida,0.59558,0.12921,0.3063
@@ -174,6 +389,31 @@ regiao,Sul,2022,oficial,Serviços básicos,0.06944,0.00314,0.10894
 regiao,Sul,2022,oficial,Padrão de vida,0.07055,0.0117,0.40582
 regiao,Sul,2022,oficial,Educação,0.05912,0.00378,0.13126
 regiao,Sul,2022,oficial,Emprego e proteção,0.34408,0.00874,0.303
+regiao,Centro-Oeste,1970,sem_energia_e_bens,Moradia,0.24291,0.05303,0.11292
+regiao,Centro-Oeste,1970,sem_energia_e_bens,Serviços básicos,0.53278,0.11513,0.24518
+regiao,Centro-Oeste,1970,sem_energia_e_bens,Padrão de vida,0.56509,0.12376,0.26355
+regiao,Centro-Oeste,1970,sem_energia_e_bens,Educação,0.55628,0.11899,0.2534
+regiao,Centro-Oeste,1970,sem_energia_e_bens,Emprego e proteção,0.58012,0.05868,0.12496
+regiao,Nordeste,1970,sem_energia_e_bens,Moradia,0.22547,0.0499,0.09798
+regiao,Nordeste,1970,sem_energia_e_bens,Serviços básicos,0.5981,0.13114,0.25748
+regiao,Nordeste,1970,sem_energia_e_bens,Padrão de vida,0.62522,0.1375,0.26997
+regiao,Nordeste,1970,sem_energia_e_bens,Educação,0.59575,0.13025,0.25573
+regiao,Nordeste,1970,sem_energia_e_bens,Emprego e proteção,0.56917,0.06053,0.11885
+regiao,Norte,1970,sem_energia_e_bens,Moradia,0.29135,0.06428,0.12394
+regiao,Norte,1970,sem_energia_e_bens,Serviços básicos,0.58271,0.12714,0.24515
+regiao,Norte,1970,sem_energia_e_bens,Padrão de vida,0.60147,0.13239,0.25528
+regiao,Norte,1970,sem_energia_e_bens,Educação,0.60713,0.13234,0.25518
+regiao,Norte,1970,sem_energia_e_bens,Emprego e proteção,0.59119,0.06247,0.12045
+regiao,Sudeste,1970,sem_energia_e_bens,Moradia,0.13071,0.02772,0.08315
+regiao,Sudeste,1970,sem_energia_e_bens,Serviços básicos,0.34182,0.07164,0.2149
+regiao,Sudeste,1970,sem_energia_e_bens,Padrão de vida,0.45779,0.09671,0.2901
+regiao,Sudeste,1970,sem_energia_e_bens,Educação,0.45727,0.09029,0.27083
+regiao,Sudeste,1970,sem_energia_e_bens,Emprego e proteção,0.56985,0.04701,0.14103
+regiao,Sul,1970,sem_energia_e_bens,Moradia,0.15839,0.03444,0.07986
+regiao,Sul,1970,sem_energia_e_bens,Serviços básicos,0.50057,0.10739,0.24904
+regiao,Sul,1970,sem_energia_e_bens,Padrão de vida,0.55227,0.11998,0.27825
+regiao,Sul,1970,sem_energia_e_bens,Educação,0.52477,0.11143,0.25841
+regiao,Sul,1970,sem_energia_e_bens,Emprego e proteção,0.5925,0.05797,0.13444
 regiao,Centro-Oeste,1980,sem_energia_e_bens,Moradia,0.12964,0.02629,0.07657
 regiao,Centro-Oeste,1980,sem_energia_e_bens,Serviços básicos,0.43609,0.08455,0.24622
 regiao,Centro-Oeste,1980,sem_energia_e_bens,Padrão de vida,0.39219,0.08556,0.24916
@@ -299,6 +539,951 @@ regiao,Sul,2022,sem_energia_e_bens,Serviços básicos,0.06944,0.00314,0.10894
 regiao,Sul,2022,sem_energia_e_bens,Padrão de vida,0.07055,0.0117,0.40582
 regiao,Sul,2022,sem_energia_e_bens,Educação,0.05912,0.00378,0.13126
 regiao,Sul,2022,sem_energia_e_bens,Emprego e proteção,0.34408,0.00874,0.303
+uf,AC,1970,dez_indicadores,Moradia,0.31672,0.07018,0.12754
+uf,AC,1970,dez_indicadores,Serviços básicos,0.65201,0.14046,0.25527
+uf,AC,1970,dez_indicadores,Padrão de vida,0.58935,0.13085,0.23781
+uf,AC,1970,dez_indicadores,Educação,0.65936,0.14475,0.26307
+uf,AC,1970,dez_indicadores,Emprego e proteção,0.58566,0.06399,0.11631
+uf,AL,1970,dez_indicadores,Moradia,0.25612,0.0567,0.11054
+uf,AL,1970,dez_indicadores,Serviços básicos,0.58511,0.12868,0.25087
+uf,AL,1970,dez_indicadores,Padrão de vida,0.62983,0.13801,0.26905
+uf,AL,1970,dez_indicadores,Educação,0.59226,0.12952,0.2525
+uf,AL,1970,dez_indicadores,Emprego e proteção,0.56415,0.06003,0.11704
+uf,AM,1970,dez_indicadores,Moradia,0.33351,0.07339,0.14093
+uf,AM,1970,dez_indicadores,Serviços básicos,0.56179,0.12246,0.23518
+uf,AM,1970,dez_indicadores,Padrão de vida,0.59175,0.13006,0.24977
+uf,AM,1970,dez_indicadores,Educação,0.6115,0.13293,0.25529
+uf,AM,1970,dez_indicadores,Emprego e proteção,0.59314,0.06187,0.11882
+uf,AP,1970,dez_indicadores,Moradia,0.25623,0.05613,0.11139
+uf,AP,1970,dez_indicadores,Serviços básicos,0.60084,0.12955,0.25708
+uf,AP,1970,dez_indicadores,Padrão de vida,0.58604,0.12964,0.25725
+uf,AP,1970,dez_indicadores,Educação,0.57739,0.12579,0.24963
+uf,AP,1970,dez_indicadores,Emprego e proteção,0.59337,0.06282,0.12465
+uf,BA,1970,dez_indicadores,Moradia,0.18494,0.04085,0.08254
+uf,BA,1970,dez_indicadores,Serviços básicos,0.59816,0.1303,0.2633
+uf,BA,1970,dez_indicadores,Padrão de vida,0.61223,0.13484,0.27246
+uf,BA,1970,dez_indicadores,Educação,0.59628,0.12975,0.26218
+uf,BA,1970,dez_indicadores,Emprego e proteção,0.55853,0.05915,0.11951
+uf,CE,1970,dez_indicadores,Moradia,0.26238,0.05817,0.10962
+uf,CE,1970,dez_indicadores,Serviços básicos,0.62179,0.13618,0.25663
+uf,CE,1970,dez_indicadores,Padrão de vida,0.63179,0.13946,0.26281
+uf,CE,1970,dez_indicadores,Educação,0.6101,0.13403,0.25259
+uf,CE,1970,dez_indicadores,Emprego e proteção,0.58581,0.0628,0.11835
+uf,DF,1970,dez_indicadores,Moradia,0.21919,0.04456,0.14087
+uf,DF,1970,dez_indicadores,Serviços básicos,0.2939,0.062,0.19601
+uf,DF,1970,dez_indicadores,Padrão de vida,0.41399,0.08786,0.27773
+uf,DF,1970,dez_indicadores,Educação,0.40331,0.07784,0.24606
+uf,DF,1970,dez_indicadores,Emprego e proteção,0.54186,0.04408,0.13933
+uf,ES,1970,dez_indicadores,Moradia,0.20866,0.04579,0.09998
+uf,ES,1970,dez_indicadores,Serviços básicos,0.46677,0.10214,0.223
+uf,ES,1970,dez_indicadores,Padrão de vida,0.59514,0.12823,0.27997
+uf,ES,1970,dez_indicadores,Educação,0.56345,0.12099,0.26416
+uf,ES,1970,dez_indicadores,Emprego e proteção,0.60085,0.06087,0.1329
+uf,GO,1970,dez_indicadores,Moradia,0.21383,0.04707,0.09714
+uf,GO,1970,dez_indicadores,Serviços básicos,0.57014,0.12342,0.25471
+uf,GO,1970,dez_indicadores,Padrão de vida,0.59053,0.12961,0.26748
+uf,GO,1970,dez_indicadores,Educação,0.57227,0.12355,0.25497
+uf,GO,1970,dez_indicadores,Emprego e proteção,0.58702,0.06091,0.12571
+uf,MA,1970,dez_indicadores,Moradia,0.33362,0.07405,0.1336
+uf,MA,1970,dez_indicadores,Serviços básicos,0.63781,0.14098,0.25434
+uf,MA,1970,dez_indicadores,Padrão de vida,0.64505,0.14284,0.2577
+uf,MA,1970,dez_indicadores,Educação,0.62135,0.1373,0.24771
+uf,MA,1970,dez_indicadores,Emprego e proteção,0.53999,0.05911,0.10665
+uf,MG,1970,dez_indicadores,Moradia,0.17233,0.03776,0.08465
+uf,MG,1970,dez_indicadores,Serviços básicos,0.48364,0.1051,0.23561
+uf,MG,1970,dez_indicadores,Padrão de vida,0.5826,0.12575,0.2819
+uf,MG,1970,dez_indicadores,Educação,0.5576,0.11926,0.26737
+uf,MG,1970,dez_indicadores,Emprego e proteção,0.58251,0.0582,0.13047
+uf,MS,1970,dez_indicadores,Moradia,0.2911,0.06398,0.13026
+uf,MS,1970,dez_indicadores,Serviços básicos,0.54605,0.11791,0.24007
+uf,MS,1970,dez_indicadores,Padrão de vida,0.56778,0.12487,0.25424
+uf,MS,1970,dez_indicadores,Educação,0.57983,0.12462,0.25373
+uf,MS,1970,dez_indicadores,Emprego e proteção,0.58466,0.05977,0.1217
+uf,MT,1970,dez_indicadores,Moradia,0.30642,0.06759,0.13136
+uf,MT,1970,dez_indicadores,Serviços básicos,0.57824,0.12561,0.24411
+uf,MT,1970,dez_indicadores,Padrão de vida,0.59594,0.13108,0.25476
+uf,MT,1970,dez_indicadores,Educação,0.59331,0.12908,0.25086
+uf,MT,1970,dez_indicadores,Emprego e proteção,0.57943,0.06119,0.11892
+uf,PA,1970,dez_indicadores,Moradia,0.26116,0.05764,0.11428
+uf,PA,1970,dez_indicadores,Serviços básicos,0.56386,0.12318,0.24421
+uf,PA,1970,dez_indicadores,Padrão de vida,0.60411,0.13254,0.26278
+uf,PA,1970,dez_indicadores,Educação,0.59318,0.12889,0.25553
+uf,PA,1970,dez_indicadores,Emprego e proteção,0.59366,0.06214,0.1232
+uf,PB,1970,dez_indicadores,Moradia,0.21383,0.04742,0.09231
+uf,PB,1970,dez_indicadores,Serviços básicos,0.59825,0.13189,0.25677
+uf,PB,1970,dez_indicadores,Padrão de vida,0.63996,0.14041,0.27335
+uf,PB,1970,dez_indicadores,Educação,0.59645,0.13097,0.25496
+uf,PB,1970,dez_indicadores,Emprego e proteção,0.58719,0.06298,0.12261
+uf,PE,1970,dez_indicadores,Moradia,0.17875,0.03941,0.08284
+uf,PE,1970,dez_indicadores,Serviços básicos,0.55839,0.1222,0.2569
+uf,PE,1970,dez_indicadores,Padrão de vida,0.61016,0.13325,0.28012
+uf,PE,1970,dez_indicadores,Educação,0.5612,0.12167,0.25579
+uf,PE,1970,dez_indicadores,Emprego e proteção,0.57201,0.05915,0.12434
+uf,PI,1970,dez_indicadores,Moradia,0.29367,0.06513,0.11755
+uf,PI,1970,dez_indicadores,Serviços básicos,0.63029,0.13936,0.25151
+uf,PI,1970,dez_indicadores,Padrão de vida,0.64972,0.14375,0.25943
+uf,PI,1970,dez_indicadores,Educação,0.63974,0.14116,0.25477
+uf,PI,1970,dez_indicadores,Emprego e proteção,0.59182,0.06469,0.11674
+uf,PR,1970,dez_indicadores,Moradia,0.22444,0.04926,0.10326
+uf,PR,1970,dez_indicadores,Serviços básicos,0.54994,0.11861,0.24864
+uf,PR,1970,dez_indicadores,Padrão de vida,0.57589,0.12636,0.26489
+uf,PR,1970,dez_indicadores,Educação,0.56453,0.12171,0.25514
+uf,PR,1970,dez_indicadores,Emprego e proteção,0.59979,0.06109,0.12807
+uf,RJ,1970,dez_indicadores,Moradia,0.10811,0.02222,0.08338
+uf,RJ,1970,dez_indicadores,Serviços básicos,0.25911,0.05266,0.19764
+uf,RJ,1970,dez_indicadores,Padrão de vida,0.39242,0.08052,0.30218
+uf,RJ,1970,dez_indicadores,Educação,0.38158,0.07123,0.26732
+uf,RJ,1970,dez_indicadores,Emprego e proteção,0.55507,0.03983,0.14949
+uf,RN,1970,dez_indicadores,Moradia,0.21662,0.04795,0.09392
+uf,RN,1970,dez_indicadores,Serviços básicos,0.58845,0.12948,0.25364
+uf,RN,1970,dez_indicadores,Padrão de vida,0.63131,0.13874,0.27177
+uf,RN,1970,dez_indicadores,Educação,0.59696,0.13052,0.25567
+uf,RN,1970,dez_indicadores,Emprego e proteção,0.59974,0.06381,0.125
+uf,RO,1970,dez_indicadores,Moradia,0.3421,0.07475,0.15297
+uf,RO,1970,dez_indicadores,Serviços básicos,0.58571,0.12528,0.25636
+uf,RO,1970,dez_indicadores,Padrão de vida,0.48854,0.10794,0.22088
+uf,RO,1970,dez_indicadores,Educação,0.57498,0.12365,0.25302
+uf,RO,1970,dez_indicadores,Emprego e proteção,0.54575,0.05707,0.11678
+uf,RR,1970,dez_indicadores,Moradia,0.30744,0.06734,0.13253
+uf,RR,1970,dez_indicadores,Serviços básicos,0.61898,0.131,0.25781
+uf,RR,1970,dez_indicadores,Padrão de vida,0.55077,0.12206,0.24021
+uf,RR,1970,dez_indicadores,Educação,0.58111,0.12656,0.24908
+uf,RR,1970,dez_indicadores,Emprego e proteção,0.57706,0.06116,0.12037
+uf,RS,1970,dez_indicadores,Moradia,0.11368,0.02426,0.06369
+uf,RS,1970,dez_indicadores,Serviços básicos,0.44266,0.09433,0.2477
+uf,RS,1970,dez_indicadores,Padrão de vida,0.51673,0.11067,0.29061
+uf,RS,1970,dez_indicadores,Educação,0.47424,0.09825,0.25799
+uf,RS,1970,dez_indicadores,Emprego e proteção,0.57926,0.05332,0.14001
+uf,SC,1970,dez_indicadores,Moradia,0.10794,0.02348,0.05263
+uf,SC,1970,dez_indicadores,Serviços básicos,0.52615,0.11292,0.25309
+uf,SC,1970,dez_indicadores,Padrão de vida,0.58478,0.128,0.28686
+uf,SC,1970,dez_indicadores,Educação,0.55539,0.11965,0.26815
+uf,SC,1970,dez_indicadores,Emprego e proteção,0.6084,0.06214,0.13927
+uf,SE,1970,dez_indicadores,Moradia,0.17111,0.03781,0.07882
+uf,SE,1970,dez_indicadores,Serviços básicos,0.57161,0.12526,0.26111
+uf,SE,1970,dez_indicadores,Padrão de vida,0.6239,0.13608,0.28367
+uf,SE,1970,dez_indicadores,Educação,0.56851,0.12369,0.25784
+uf,SE,1970,dez_indicadores,Emprego e proteção,0.54021,0.05688,0.11856
+uf,SP,1970,dez_indicadores,Moradia,0.11235,0.02337,0.0797
+uf,SP,1970,dez_indicadores,Serviços básicos,0.29305,0.05978,0.20383
+uf,SP,1970,dez_indicadores,Padrão de vida,0.40892,0.08588,0.29283
+uf,SP,1970,dez_indicadores,Educação,0.43029,0.08104,0.27633
+uf,SP,1970,dez_indicadores,Emprego e proteção,0.56779,0.0432,0.1473
+uf,TO,1970,dez_indicadores,Moradia,0.32135,0.07129,0.12559
+uf,TO,1970,dez_indicadores,Serviços básicos,0.65592,0.14456,0.25467
+uf,TO,1970,dez_indicadores,Padrão de vida,0.64414,0.14306,0.25201
+uf,TO,1970,dez_indicadores,Educação,0.64775,0.14339,0.25259
+uf,TO,1970,dez_indicadores,Emprego e proteção,0.59134,0.06536,0.11514
+uf,AC,1980,dez_indicadores,Moradia,0.23668,0.05183,0.11518
+uf,AC,1980,dez_indicadores,Serviços básicos,0.56983,0.11441,0.25422
+uf,AC,1980,dez_indicadores,Padrão de vida,0.48921,0.10808,0.24016
+uf,AC,1980,dez_indicadores,Educação,0.5654,0.12105,0.26898
+uf,AC,1980,dez_indicadores,Emprego e proteção,0.5404,0.05467,0.12147
+uf,AL,1980,dez_indicadores,Moradia,0.20101,0.04411,0.09719
+uf,AL,1980,dez_indicadores,Serviços básicos,0.52407,0.11041,0.2433
+uf,AL,1980,dez_indicadores,Padrão de vida,0.56568,0.12405,0.27335
+uf,AL,1980,dez_indicadores,Educação,0.56416,0.12158,0.2679
+uf,AL,1980,dez_indicadores,Emprego e proteção,0.5314,0.05367,0.11825
+uf,AM,1980,dez_indicadores,Moradia,0.27002,0.05599,0.14171
+uf,AM,1980,dez_indicadores,Serviços básicos,0.4139,0.08532,0.21595
+uf,AM,1980,dez_indicadores,Padrão de vida,0.43794,0.09562,0.24203
+uf,AM,1980,dez_indicadores,Educação,0.52846,0.10882,0.27545
+uf,AM,1980,dez_indicadores,Emprego e proteção,0.54139,0.04933,0.12486
+uf,AP,1980,dez_indicadores,Moradia,0.16763,0.03535,0.09214
+uf,AP,1980,dez_indicadores,Serviços básicos,0.46998,0.09001,0.2346
+uf,AP,1980,dez_indicadores,Padrão de vida,0.47409,0.10395,0.27093
+uf,AP,1980,dez_indicadores,Educação,0.48714,0.10237,0.2668
+uf,AP,1980,dez_indicadores,Emprego e proteção,0.54111,0.052,0.13554
+uf,BA,1980,dez_indicadores,Moradia,0.13591,0.02936,0.07213
+uf,BA,1980,dez_indicadores,Serviços básicos,0.48286,0.10039,0.24667
+uf,BA,1980,dez_indicadores,Padrão de vida,0.51335,0.1119,0.27496
+uf,BA,1980,dez_indicadores,Educação,0.55006,0.11507,0.28275
+uf,BA,1980,dez_indicadores,Emprego e proteção,0.5262,0.05025,0.12349
+uf,CE,1980,dez_indicadores,Moradia,0.19108,0.04197,0.09398
+uf,CE,1980,dez_indicadores,Serviços básicos,0.52051,0.11014,0.24663
+uf,CE,1980,dez_indicadores,Padrão de vida,0.55961,0.12195,0.27308
+uf,CE,1980,dez_indicadores,Educação,0.55998,0.11936,0.26728
+uf,CE,1980,dez_indicadores,Emprego e proteção,0.53777,0.05316,0.11904
+uf,DF,1980,dez_indicadores,Moradia,0.09721,0.01179,0.08091
+uf,DF,1980,dez_indicadores,Serviços básicos,0.1293,0.01956,0.13422
+uf,DF,1980,dez_indicadores,Padrão de vida,0.24112,0.04868,0.33394
+uf,DF,1980,dez_indicadores,Educação,0.2768,0.04248,0.29145
+uf,DF,1980,dez_indicadores,Emprego e proteção,0.4581,0.02325,0.15949
+uf,ES,1980,dez_indicadores,Moradia,0.11299,0.02329,0.07698
+uf,ES,1980,dez_indicadores,Serviços básicos,0.31403,0.06163,0.20369
+uf,ES,1980,dez_indicadores,Padrão de vida,0.42438,0.089,0.29413
+uf,ES,1980,dez_indicadores,Educação,0.43485,0.08507,0.28114
+uf,ES,1980,dez_indicadores,Emprego e proteção,0.54533,0.04359,0.14407
+uf,GO,1980,dez_indicadores,Moradia,0.11973,0.02546,0.0712
+uf,GO,1980,dez_indicadores,Serviços básicos,0.49996,0.09555,0.26719
+uf,GO,1980,dez_indicadores,Padrão de vida,0.42648,0.09336,0.26107
+uf,GO,1980,dez_indicadores,Educação,0.46431,0.09529,0.26645
+uf,GO,1980,dez_indicadores,Emprego e proteção,0.53666,0.04795,0.13409
+uf,MA,1980,dez_indicadores,Moradia,0.29246,0.06458,0.12726
+uf,MA,1980,dez_indicadores,Serviços básicos,0.57425,0.12578,0.24784
+uf,MA,1980,dez_indicadores,Padrão de vida,0.59815,0.13095,0.25804
+uf,MA,1980,dez_indicadores,Educação,0.6038,0.13167,0.25946
+uf,MA,1980,dez_indicadores,Emprego e proteção,0.52154,0.05451,0.10741
+uf,MG,1980,dez_indicadores,Moradia,0.09871,0.02038,0.06606
+uf,MG,1980,dez_indicadores,Serviços básicos,0.33968,0.06779,0.21973
+uf,MG,1980,dez_indicadores,Padrão de vida,0.41779,0.08889,0.28811
+uf,MG,1980,dez_indicadores,Educação,0.45299,0.08818,0.28579
+uf,MG,1980,dez_indicadores,Emprego e proteção,0.53826,0.04329,0.1403
+uf,MS,1980,dez_indicadores,Moradia,0.13965,0.02969,0.08214
+uf,MS,1980,dez_indicadores,Serviços básicos,0.50886,0.09575,0.2649
+uf,MS,1980,dez_indicadores,Padrão de vida,0.40498,0.08926,0.24694
+uf,MS,1980,dez_indicadores,Educação,0.47865,0.09872,0.27312
+uf,MS,1980,dez_indicadores,Emprego e proteção,0.53556,0.04804,0.13289
+uf,MT,1980,dez_indicadores,Moradia,0.1841,0.03974,0.09986
+uf,MT,1980,dez_indicadores,Serviços básicos,0.50558,0.10008,0.25151
+uf,MT,1980,dez_indicadores,Padrão de vida,0.44763,0.09844,0.24738
+uf,MT,1980,dez_indicadores,Educação,0.51153,0.10699,0.26888
+uf,MT,1980,dez_indicadores,Emprego e proteção,0.55517,0.05267,0.13236
+uf,PA,1980,dez_indicadores,Moradia,0.19568,0.04223,0.10279
+uf,PA,1980,dez_indicadores,Serviços básicos,0.47071,0.09831,0.23927
+uf,PA,1980,dez_indicadores,Padrão de vida,0.48693,0.1053,0.2563
+uf,PA,1980,dez_indicadores,Educação,0.53423,0.11189,0.27233
+uf,PA,1980,dez_indicadores,Emprego e proteção,0.56284,0.05313,0.12931
+uf,PB,1980,dez_indicadores,Moradia,0.1549,0.03389,0.07788
+uf,PB,1980,dez_indicadores,Serviços básicos,0.48671,0.10433,0.23974
+uf,PB,1980,dez_indicadores,Padrão de vida,0.5776,0.12488,0.28696
+uf,PB,1980,dez_indicadores,Educação,0.54806,0.11753,0.27007
+uf,PB,1980,dez_indicadores,Emprego e proteção,0.54842,0.05455,0.12536
+uf,PE,1980,dez_indicadores,Moradia,0.12484,0.02695,0.06885
+uf,PE,1980,dez_indicadores,Serviços básicos,0.47723,0.09771,0.24966
+uf,PE,1980,dez_indicadores,Padrão de vida,0.51743,0.11271,0.28799
+uf,PE,1980,dez_indicadores,Educação,0.49902,0.10512,0.26859
+uf,PE,1980,dez_indicadores,Emprego e proteção,0.52219,0.04888,0.12491
+uf,PI,1980,dez_indicadores,Moradia,0.21584,0.04752,0.09875
+uf,PI,1980,dez_indicadores,Serviços básicos,0.53426,0.11684,0.24279
+uf,PI,1980,dez_indicadores,Padrão de vida,0.60447,0.1317,0.27367
+uf,PI,1980,dez_indicadores,Educação,0.59092,0.12774,0.26544
+uf,PI,1980,dez_indicadores,Emprego e proteção,0.55599,0.05743,0.11935
+uf,PR,1980,dez_indicadores,Moradia,0.09932,0.02045,0.06373
+uf,PR,1980,dez_indicadores,Serviços básicos,0.38427,0.07524,0.23451
+uf,PR,1980,dez_indicadores,Padrão de vida,0.41206,0.08911,0.27774
+uf,PR,1980,dez_indicadores,Educação,0.45984,0.09103,0.28374
+uf,PR,1980,dez_indicadores,Emprego e proteção,0.54872,0.045,0.14028
+uf,RJ,1980,dez_indicadores,Moradia,0.06306,0.01081,0.06672
+uf,RJ,1980,dez_indicadores,Serviços básicos,0.19071,0.0308,0.19005
+uf,RJ,1980,dez_indicadores,Padrão de vida,0.24335,0.04927,0.30404
+uf,RJ,1980,dez_indicadores,Educação,0.28628,0.0459,0.28326
+uf,RJ,1980,dez_indicadores,Emprego e proteção,0.49856,0.02527,0.15593
+uf,RN,1980,dez_indicadores,Moradia,0.14103,0.03076,0.0751
+uf,RN,1980,dez_indicadores,Serviços básicos,0.46193,0.09777,0.2387
+uf,RN,1980,dez_indicadores,Padrão de vida,0.54894,0.11815,0.28845
+uf,RN,1980,dez_indicadores,Educação,0.52643,0.1109,0.27075
+uf,RN,1980,dez_indicadores,Emprego e proteção,0.54055,0.05202,0.127
+uf,RO,1980,dez_indicadores,Moradia,0.16676,0.03568,0.0851
+uf,RO,1980,dez_indicadores,Serviços básicos,0.56125,0.11362,0.27097
+uf,RO,1980,dez_indicadores,Padrão de vida,0.44412,0.0981,0.23395
+uf,RO,1980,dez_indicadores,Educação,0.55393,0.11675,0.27843
+uf,RO,1980,dez_indicadores,Emprego e proteção,0.55228,0.05516,0.13155
+uf,RR,1980,dez_indicadores,Moradia,0.19934,0.04177,0.12185
+uf,RR,1980,dez_indicadores,Serviços básicos,0.42055,0.08236,0.24029
+uf,RR,1980,dez_indicadores,Padrão de vida,0.37653,0.08172,0.23842
+uf,RR,1980,dez_indicadores,Educação,0.4667,0.09238,0.26952
+uf,RR,1980,dez_indicadores,Emprego e proteção,0.51089,0.04453,0.12992
+uf,RS,1980,dez_indicadores,Moradia,0.05599,0.01023,0.04557
+uf,RS,1980,dez_indicadores,Serviços básicos,0.28778,0.0519,0.23113
+uf,RS,1980,dez_indicadores,Padrão de vida,0.31123,0.06505,0.28968
+uf,RS,1980,dez_indicadores,Educação,0.36258,0.06383,0.28425
+uf,RS,1980,dez_indicadores,Emprego e proteção,0.49822,0.03354,0.14937
+uf,SC,1980,dez_indicadores,Moradia,0.05053,0.00982,0.03646
+uf,SC,1980,dez_indicadores,Serviços básicos,0.33112,0.06181,0.22941
+uf,SC,1980,dez_indicadores,Padrão de vida,0.36433,0.07735,0.28706
+uf,SC,1980,dez_indicadores,Educação,0.42128,0.07896,0.29306
+uf,SC,1980,dez_indicadores,Emprego e proteção,0.54887,0.0415,0.15401
+uf,SE,1980,dez_indicadores,Moradia,0.13725,0.02994,0.07473
+uf,SE,1980,dez_indicadores,Serviços básicos,0.46762,0.09683,0.24164
+uf,SE,1980,dez_indicadores,Padrão de vida,0.52927,0.11493,0.28683
+uf,SE,1980,dez_indicadores,Educação,0.52753,0.11045,0.27564
+uf,SE,1980,dez_indicadores,Emprego e proteção,0.50887,0.04855,0.12115
+uf,SP,1980,dez_indicadores,Moradia,0.06931,0.01207,0.07856
+uf,SP,1980,dez_indicadores,Serviços básicos,0.16722,0.02698,0.17554
+uf,SP,1980,dez_indicadores,Padrão de vida,0.20622,0.04262,0.27732
+uf,SP,1980,dez_indicadores,Educação,0.33335,0.04829,0.3142
+uf,SP,1980,dez_indicadores,Emprego e proteção,0.50105,0.02372,0.15438
+uf,TO,1980,dez_indicadores,Moradia,0.27976,0.06175,0.1212
+uf,TO,1980,dez_indicadores,Serviços básicos,0.61953,0.13188,0.25886
+uf,TO,1980,dez_indicadores,Padrão de vida,0.55016,0.12197,0.23941
+uf,TO,1980,dez_indicadores,Educação,0.60794,0.13262,0.26031
+uf,TO,1980,dez_indicadores,Emprego e proteção,0.57521,0.06125,0.12022
+uf,AC,1991,dez_indicadores,Moradia,0.14936,0.03207,0.08641
+uf,AC,1991,dez_indicadores,Serviços básicos,0.43062,0.08791,0.23683
+uf,AC,1991,dez_indicadores,Padrão de vida,0.52662,0.10918,0.29414
+uf,AC,1991,dez_indicadores,Educação,0.45684,0.09622,0.25924
+uf,AC,1991,dez_indicadores,Emprego e proteção,0.48042,0.0458,0.12338
+uf,AL,1991,dez_indicadores,Moradia,0.1383,0.03015,0.07579
+uf,AL,1991,dez_indicadores,Serviços básicos,0.44101,0.09168,0.23049
+uf,AL,1991,dez_indicadores,Padrão de vida,0.58096,0.12208,0.30692
+uf,AL,1991,dez_indicadores,Educação,0.47411,0.10246,0.25759
+uf,AL,1991,dez_indicadores,Emprego e proteção,0.51581,0.05139,0.1292
+uf,AM,1991,dez_indicadores,Moradia,0.14405,0.03067,0.09058
+uf,AM,1991,dez_indicadores,Serviços básicos,0.3662,0.07233,0.21361
+uf,AM,1991,dez_indicadores,Padrão de vida,0.47905,0.09907,0.29257
+uf,AM,1991,dez_indicadores,Educação,0.43803,0.09033,0.26676
+uf,AM,1991,dez_indicadores,Emprego e proteção,0.53125,0.04622,0.13648
+uf,AP,1991,dez_indicadores,Moradia,0.11791,0.02444,0.07522
+uf,AP,1991,dez_indicadores,Serviços básicos,0.40771,0.0742,0.22839
+uf,AP,1991,dez_indicadores,Padrão de vida,0.46223,0.09855,0.30336
+uf,AP,1991,dez_indicadores,Educação,0.39972,0.08246,0.25383
+uf,AP,1991,dez_indicadores,Emprego e proteção,0.51076,0.04522,0.1392
+uf,BA,1991,dez_indicadores,Moradia,0.08588,0.01853,0.05086
+uf,BA,1991,dez_indicadores,Serviços básicos,0.40502,0.0847,0.23248
+uf,BA,1991,dez_indicadores,Padrão de vida,0.56844,0.11601,0.31842
+uf,BA,1991,dez_indicadores,Educação,0.45566,0.09731,0.2671
+uf,BA,1991,dez_indicadores,Emprego e proteção,0.50137,0.04778,0.13115
+uf,CE,1991,dez_indicadores,Moradia,0.12429,0.02714,0.07009
+uf,CE,1991,dez_indicadores,Serviços básicos,0.45784,0.09561,0.24691
+uf,CE,1991,dez_indicadores,Padrão de vida,0.58069,0.12008,0.31009
+uf,CE,1991,dez_indicadores,Educação,0.43957,0.09466,0.24445
+uf,CE,1991,dez_indicadores,Emprego e proteção,0.5095,0.04975,0.12846
+uf,DF,1991,dez_indicadores,Moradia,0.07788,0.01162,0.08464
+uf,DF,1991,dez_indicadores,Serviços básicos,0.1004,0.01822,0.13265
+uf,DF,1991,dez_indicadores,Padrão de vida,0.30396,0.05043,0.36722
+uf,DF,1991,dez_indicadores,Educação,0.21084,0.03537,0.25753
+uf,DF,1991,dez_indicadores,Emprego e proteção,0.42772,0.02169,0.15796
+uf,ES,1991,dez_indicadores,Moradia,0.0846,0.01698,0.06863
+uf,ES,1991,dez_indicadores,Serviços básicos,0.21702,0.04311,0.17424
+uf,ES,1991,dez_indicadores,Padrão de vida,0.48036,0.08668,0.35032
+uf,ES,1991,dez_indicadores,Educação,0.3155,0.06322,0.25549
+uf,ES,1991,dez_indicadores,Emprego e proteção,0.48496,0.03744,0.15132
+uf,GO,1991,dez_indicadores,Moradia,0.08542,0.01744,0.05929
+uf,GO,1991,dez_indicadores,Serviços básicos,0.36682,0.07004,0.23814
+uf,GO,1991,dez_indicadores,Padrão de vida,0.48188,0.09694,0.32962
+uf,GO,1991,dez_indicadores,Educação,0.33566,0.06837,0.23247
+uf,GO,1991,dez_indicadores,Emprego e proteção,0.48245,0.04131,0.14047
+uf,MA,1991,dez_indicadores,Moradia,0.23073,0.05085,0.11385
+uf,MA,1991,dez_indicadores,Serviços básicos,0.48455,0.10571,0.23669
+uf,MA,1991,dez_indicadores,Padrão de vida,0.61347,0.12756,0.2856
+uf,MA,1991,dez_indicadores,Educação,0.50495,0.10988,0.24602
+uf,MA,1991,dez_indicadores,Emprego e proteção,0.52452,0.05263,0.11785
+uf,MG,1991,dez_indicadores,Moradia,0.07208,0.01436,0.05716
+uf,MG,1991,dez_indicadores,Serviços básicos,0.206,0.04206,0.16738
+uf,MG,1991,dez_indicadores,Padrão de vida,0.49174,0.08854,0.35237
+uf,MG,1991,dez_indicadores,Educação,0.34421,0.06871,0.27346
+uf,MG,1991,dez_indicadores,Emprego e proteção,0.48056,0.0376,0.14963
+uf,MS,1991,dez_indicadores,Moradia,0.09971,0.02054,0.07006
+uf,MS,1991,dez_indicadores,Serviços básicos,0.34993,0.061,0.20803
+uf,MS,1991,dez_indicadores,Padrão de vida,0.47106,0.09904,0.33776
+uf,MS,1991,dez_indicadores,Educação,0.3448,0.07079,0.2414
+uf,MS,1991,dez_indicadores,Emprego e proteção,0.47825,0.04186,0.14274
+uf,MT,1991,dez_indicadores,Moradia,0.11296,0.02381,0.07574
+uf,MT,1991,dez_indicadores,Serviços básicos,0.37444,0.07067,0.2248
+uf,MT,1991,dez_indicadores,Padrão de vida,0.47429,0.097,0.30856
+uf,MT,1991,dez_indicadores,Educação,0.38353,0.07881,0.25069
+uf,MT,1991,dez_indicadores,Emprego e proteção,0.49728,0.04408,0.14022
+uf,PA,1991,dez_indicadores,Moradia,0.15893,0.0343,0.08955
+uf,PA,1991,dez_indicadores,Serviços básicos,0.43503,0.09108,0.23777
+uf,PA,1991,dez_indicadores,Padrão de vida,0.53851,0.11115,0.29016
+uf,PA,1991,dez_indicadores,Educação,0.45306,0.09629,0.25137
+uf,PA,1991,dez_indicadores,Emprego e proteção,0.53834,0.05024,0.13115
+uf,PB,1991,dez_indicadores,Moradia,0.10214,0.02216,0.06172
+uf,PB,1991,dez_indicadores,Serviços básicos,0.3709,0.07885,0.21969
+uf,PB,1991,dez_indicadores,Padrão de vida,0.58994,0.1166,0.32485
+uf,PB,1991,dez_indicadores,Educação,0.43279,0.09298,0.25905
+uf,PB,1991,dez_indicadores,Emprego e proteção,0.50655,0.04835,0.13469
+uf,PE,1991,dez_indicadores,Moradia,0.08716,0.0187,0.0558
+uf,PE,1991,dez_indicadores,Serviços básicos,0.36492,0.07484,0.22336
+uf,PE,1991,dez_indicadores,Padrão de vida,0.55025,0.11102,0.33135
+uf,PE,1991,dez_indicadores,Educação,0.39319,0.08379,0.25007
+uf,PE,1991,dez_indicadores,Emprego e proteção,0.50935,0.04671,0.13942
+uf,PI,1991,dez_indicadores,Moradia,0.15859,0.03458,0.08533
+uf,PI,1991,dez_indicadores,Serviços básicos,0.42335,0.09164,0.22612
+uf,PI,1991,dez_indicadores,Padrão de vida,0.60322,0.12279,0.303
+uf,PI,1991,dez_indicadores,Educação,0.48529,0.10436,0.25751
+uf,PI,1991,dez_indicadores,Emprego e proteção,0.52629,0.05189,0.12805
+uf,PR,1991,dez_indicadores,Moradia,0.07748,0.01541,0.06119
+uf,PR,1991,dez_indicadores,Serviços básicos,0.25298,0.04739,0.18814
+uf,PR,1991,dez_indicadores,Padrão de vida,0.4563,0.08845,0.35112
+uf,PR,1991,dez_indicadores,Educação,0.31789,0.06305,0.25028
+uf,PR,1991,dez_indicadores,Emprego e proteção,0.4806,0.0376,0.14926
+uf,RJ,1991,dez_indicadores,Moradia,0.04584,0.00815,0.05031
+uf,RJ,1991,dez_indicadores,Serviços básicos,0.15149,0.02682,0.16551
+uf,RJ,1991,dez_indicadores,Padrão de vida,0.38357,0.06083,0.37547
+uf,RJ,1991,dez_indicadores,Educação,0.21532,0.04,0.24687
+uf,RJ,1991,dez_indicadores,Emprego e proteção,0.45894,0.02622,0.16183
+uf,RN,1991,dez_indicadores,Moradia,0.09692,0.02077,0.06336
+uf,RN,1991,dez_indicadores,Serviços básicos,0.33251,0.07005,0.21371
+uf,RN,1991,dez_indicadores,Padrão de vida,0.5629,0.10847,0.33094
+uf,RN,1991,dez_indicadores,Educação,0.39138,0.0825,0.25171
+uf,RN,1991,dez_indicadores,Emprego e proteção,0.50983,0.04598,0.14027
+uf,RO,1991,dez_indicadores,Moradia,0.10204,0.02135,0.06049
+uf,RO,1991,dez_indicadores,Serviços básicos,0.44768,0.08883,0.25169
+uf,RO,1991,dez_indicadores,Padrão de vida,0.51035,0.10702,0.30323
+uf,RO,1991,dez_indicadores,Educação,0.41918,0.08773,0.24857
+uf,RO,1991,dez_indicadores,Emprego e proteção,0.50439,0.04801,0.13602
+uf,RR,1991,dez_indicadores,Moradia,0.32557,0.07007,0.21633
+uf,RR,1991,dez_indicadores,Serviços básicos,0.40101,0.07878,0.24321
+uf,RR,1991,dez_indicadores,Padrão de vida,0.3338,0.06965,0.21501
+uf,RR,1991,dez_indicadores,Educação,0.35576,0.07163,0.22114
+uf,RR,1991,dez_indicadores,Emprego e proteção,0.39819,0.03379,0.10431
+uf,RS,1991,dez_indicadores,Moradia,0.05055,0.00907,0.04667
+uf,RS,1991,dez_indicadores,Serviços básicos,0.18768,0.03467,0.17847
+uf,RS,1991,dez_indicadores,Padrão de vida,0.4127,0.07179,0.3696
+uf,RS,1991,dez_indicadores,Educação,0.26404,0.04864,0.2504
+uf,RS,1991,dez_indicadores,Emprego e proteção,0.43718,0.03008,0.15486
+uf,SC,1991,dez_indicadores,Moradia,0.04983,0.00925,0.04478
+uf,SC,1991,dez_indicadores,Serviços básicos,0.18969,0.03474,0.16825
+uf,SC,1991,dez_indicadores,Padrão de vida,0.42782,0.07525,0.36443
+uf,SC,1991,dez_indicadores,Educação,0.28551,0.05365,0.25979
+uf,SC,1991,dez_indicadores,Emprego e proteção,0.47893,0.03361,0.16276
+uf,SE,1991,dez_indicadores,Moradia,0.08699,0.01856,0.05606
+uf,SE,1991,dez_indicadores,Serviços básicos,0.33955,0.07075,0.21369
+uf,SE,1991,dez_indicadores,Padrão de vida,0.55913,0.1097,0.33136
+uf,SE,1991,dez_indicadores,Educação,0.41557,0.08745,0.26415
+uf,SE,1991,dez_indicadores,Emprego e proteção,0.48616,0.04461,0.13474
+uf,SP,1991,dez_indicadores,Moradia,0.05599,0.00925,0.06807
+uf,SP,1991,dez_indicadores,Serviços básicos,0.0879,0.01497,0.11017
+uf,SP,1991,dez_indicadores,Padrão de vida,0.30257,0.05029,0.37007
+uf,SP,1991,dez_indicadores,Educação,0.24585,0.03863,0.28428
+uf,SP,1991,dez_indicadores,Emprego e proteção,0.45683,0.02275,0.16741
+uf,TO,1991,dez_indicadores,Moradia,0.19999,0.04374,0.10132
+uf,TO,1991,dez_indicadores,Serviços básicos,0.54264,0.10887,0.25221
+uf,TO,1991,dez_indicadores,Padrão de vida,0.56219,0.12295,0.28484
+uf,TO,1991,dez_indicadores,Educação,0.47228,0.10226,0.2369
+uf,TO,1991,dez_indicadores,Emprego e proteção,0.52325,0.05384,0.12472
+uf,AC,2000,dez_indicadores,Moradia,0.07693,0.01596,0.05358
+uf,AC,2000,dez_indicadores,Serviços básicos,0.44708,0.08058,0.27045
+uf,AC,2000,dez_indicadores,Padrão de vida,0.43749,0.09212,0.30918
+uf,AC,2000,dez_indicadores,Educação,0.32937,0.06714,0.22534
+uf,AC,2000,dez_indicadores,Emprego e proteção,0.4923,0.04214,0.14144
+uf,AL,2000,dez_indicadores,Moradia,0.0668,0.01401,0.04493
+uf,AL,2000,dez_indicadores,Serviços básicos,0.36801,0.07128,0.22853
+uf,AL,2000,dez_indicadores,Padrão de vida,0.51482,0.10568,0.33882
+uf,AL,2000,dez_indicadores,Educação,0.35178,0.07375,0.23646
+uf,AL,2000,dez_indicadores,Emprego e proteção,0.52952,0.04718,0.15126
+uf,AM,2000,dez_indicadores,Moradia,0.09012,0.01818,0.06656
+uf,AM,2000,dez_indicadores,Serviços básicos,0.3287,0.06297,0.23052
+uf,AM,2000,dez_indicadores,Padrão de vida,0.44654,0.08704,0.31864
+uf,AM,2000,dez_indicadores,Educação,0.31317,0.06382,0.23365
+uf,AM,2000,dez_indicadores,Emprego e proteção,0.53192,0.04114,0.15063
+uf,AP,2000,dez_indicadores,Moradia,0.09453,0.01876,0.07264
+uf,AP,2000,dez_indicadores,Serviços básicos,0.41856,0.06705,0.25964
+uf,AP,2000,dez_indicadores,Padrão de vida,0.39761,0.08376,0.32434
+uf,AP,2000,dez_indicadores,Educação,0.24549,0.049,0.18974
+uf,AP,2000,dez_indicadores,Emprego e proteção,0.50883,0.03968,0.15364
+uf,BA,2000,dez_indicadores,Moradia,0.04789,0.00972,0.03696
+uf,BA,2000,dez_indicadores,Serviços básicos,0.29646,0.05838,0.222
+uf,BA,2000,dez_indicadores,Padrão de vida,0.4842,0.09224,0.35077
+uf,BA,2000,dez_indicadores,Educação,0.31142,0.06277,0.23869
+uf,BA,2000,dez_indicadores,Emprego e proteção,0.49262,0.03986,0.15159
+uf,CE,2000,dez_indicadores,Moradia,0.05588,0.01156,0.04097
+uf,CE,2000,dez_indicadores,Serviços básicos,0.35708,0.06935,0.2457
+uf,CE,2000,dez_indicadores,Padrão de vida,0.49889,0.09838,0.34852
+uf,CE,2000,dez_indicadores,Educação,0.29111,0.05989,0.21216
+uf,CE,2000,dez_indicadores,Emprego e proteção,0.50707,0.04309,0.15265
+uf,DF,2000,dez_indicadores,Moradia,0.08,0.01082,0.12165
+uf,DF,2000,dez_indicadores,Serviços básicos,0.07773,0.01173,0.13178
+uf,DF,2000,dez_indicadores,Padrão de vida,0.20701,0.03224,0.36235
+uf,DF,2000,dez_indicadores,Educação,0.13018,0.01905,0.21407
+uf,DF,2000,dez_indicadores,Emprego e proteção,0.43015,0.01514,0.17016
+uf,ES,2000,dez_indicadores,Moradia,0.05799,0.01031,0.07007
+uf,ES,2000,dez_indicadores,Serviços básicos,0.13712,0.02217,0.15059
+uf,ES,2000,dez_indicadores,Padrão de vida,0.33193,0.05512,0.37444
+uf,ES,2000,dez_indicadores,Educação,0.20732,0.03495,0.23742
+uf,ES,2000,dez_indicadores,Emprego e proteção,0.44779,0.02465,0.16748
+uf,GO,2000,dez_indicadores,Moradia,0.06696,0.01178,0.06046
+uf,GO,2000,dez_indicadores,Serviços básicos,0.29476,0.04509,0.23135
+uf,GO,2000,dez_indicadores,Padrão de vida,0.34749,0.06807,0.34926
+uf,GO,2000,dez_indicadores,Educação,0.22459,0.03973,0.20384
+uf,GO,2000,dez_indicadores,Emprego e proteção,0.44296,0.03023,0.15509
+uf,MA,2000,dez_indicadores,Moradia,0.04987,0.0104,0.03142
+uf,MA,2000,dez_indicadores,Serviços básicos,0.41071,0.08459,0.25545
+uf,MA,2000,dez_indicadores,Padrão de vida,0.54903,0.11131,0.33615
+uf,MA,2000,dez_indicadores,Educação,0.3583,0.0761,0.22982
+uf,MA,2000,dez_indicadores,Emprego e proteção,0.52928,0.04873,0.14717
+uf,MG,2000,dez_indicadores,Moradia,0.04836,0.00815,0.05471
+uf,MG,2000,dez_indicadores,Serviços básicos,0.12948,0.02263,0.15188
+uf,MG,2000,dez_indicadores,Padrão de vida,0.34417,0.05687,0.38171
+uf,MG,2000,dez_indicadores,Educação,0.21545,0.03573,0.23981
+uf,MG,2000,dez_indicadores,Emprego e proteção,0.45317,0.02561,0.1719
+uf,MS,2000,dez_indicadores,Moradia,0.07668,0.01405,0.06886
+uf,MS,2000,dez_indicadores,Serviços básicos,0.31677,0.0441,0.21616
+uf,MS,2000,dez_indicadores,Padrão de vida,0.35008,0.07178,0.35183
+uf,MS,2000,dez_indicadores,Educação,0.2324,0.04265,0.20906
+uf,MS,2000,dez_indicadores,Emprego e proteção,0.44487,0.03144,0.15409
+uf,MT,2000,dez_indicadores,Moradia,0.0796,0.0151,0.07094
+uf,MT,2000,dez_indicadores,Serviços básicos,0.33806,0.05174,0.24306
+uf,MT,2000,dez_indicadores,Padrão de vida,0.34499,0.06837,0.32117
+uf,MT,2000,dez_indicadores,Educação,0.24638,0.04504,0.21159
+uf,MT,2000,dez_indicadores,Emprego e proteção,0.45919,0.03262,0.15323
+uf,PA,2000,dez_indicadores,Moradia,0.07979,0.01622,0.05412
+uf,PA,2000,dez_indicadores,Serviços básicos,0.40707,0.07728,0.25783
+uf,PA,2000,dez_indicadores,Padrão de vida,0.46691,0.09452,0.31533
+uf,PA,2000,dez_indicadores,Educação,0.32613,0.06738,0.2248
+uf,PA,2000,dez_indicadores,Emprego e proteção,0.52702,0.04433,0.14791
+uf,PB,2000,dez_indicadores,Moradia,0.05098,0.01039,0.03782
+uf,PB,2000,dez_indicadores,Serviços básicos,0.30806,0.06109,0.22236
+uf,PB,2000,dez_indicadores,Padrão de vida,0.50063,0.0965,0.35129
+uf,PB,2000,dez_indicadores,Educação,0.31338,0.06382,0.23231
+uf,PB,2000,dez_indicadores,Emprego e proteção,0.51235,0.04292,0.15622
+uf,PE,2000,dez_indicadores,Moradia,0.04823,0.00966,0.03885
+uf,PE,2000,dez_indicadores,Serviços básicos,0.28929,0.05437,0.21876
+uf,PE,2000,dez_indicadores,Padrão de vida,0.46662,0.08834,0.35546
+uf,PE,2000,dez_indicadores,Educação,0.28161,0.05633,0.22665
+uf,PE,2000,dez_indicadores,Emprego e proteção,0.51087,0.03983,0.16028
+uf,PI,2000,dez_indicadores,Moradia,0.05166,0.0106,0.03527
+uf,PI,2000,dez_indicadores,Serviços básicos,0.3373,0.0701,0.23324
+uf,PI,2000,dez_indicadores,Padrão de vida,0.53049,0.1023,0.34039
+uf,PI,2000,dez_indicadores,Educação,0.34834,0.07233,0.24068
+uf,PI,2000,dez_indicadores,Emprego e proteção,0.52118,0.04521,0.15043
+uf,PR,2000,dez_indicadores,Moradia,0.05067,0.00856,0.05922
+uf,PR,2000,dez_indicadores,Serviços básicos,0.17922,0.02575,0.17819
+uf,PR,2000,dez_indicadores,Padrão de vida,0.30458,0.05481,0.37923
+uf,PR,2000,dez_indicadores,Educação,0.1916,0.03116,0.2156
+uf,PR,2000,dez_indicadores,Emprego e proteção,0.43925,0.02425,0.16776
+uf,RJ,2000,dez_indicadores,Moradia,0.03815,0.00553,0.05758
+uf,RJ,2000,dez_indicadores,Serviços básicos,0.10678,0.01485,0.15459
+uf,RJ,2000,dez_indicadores,Padrão de vida,0.24248,0.03651,0.38014
+uf,RJ,2000,dez_indicadores,Educação,0.1484,0.02194,0.22847
+uf,RJ,2000,dez_indicadores,Emprego e proteção,0.44372,0.01721,0.17923
+uf,RN,2000,dez_indicadores,Moradia,0.04679,0.00931,0.0379
+uf,RN,2000,dez_indicadores,Serviços básicos,0.27379,0.05196,0.21159
+uf,RN,2000,dez_indicadores,Padrão de vida,0.47092,0.08947,0.36434
+uf,RN,2000,dez_indicadores,Educação,0.27017,0.05419,0.22069
+uf,RN,2000,dez_indicadores,Emprego e proteção,0.51501,0.04064,0.1655
+uf,RO,2000,dez_indicadores,Moradia,0.07252,0.0143,0.05287
+uf,RO,2000,dez_indicadores,Serviços básicos,0.46099,0.07558,0.27949
+uf,RO,2000,dez_indicadores,Padrão de vida,0.37987,0.08108,0.29983
+uf,RO,2000,dez_indicadores,Educação,0.3018,0.05935,0.21947
+uf,RO,2000,dez_indicadores,Emprego e proteção,0.48014,0.04012,0.14835
+uf,RR,2000,dez_indicadores,Moradia,0.08283,0.01493,0.0793
+uf,RR,2000,dez_indicadores,Serviços básicos,0.2026,0.03776,0.20062
+uf,RR,2000,dez_indicadores,Padrão de vida,0.3609,0.06447,0.34251
+uf,RR,2000,dez_indicadores,Educação,0.23342,0.04168,0.22142
+uf,RR,2000,dez_indicadores,Emprego e proteção,0.45255,0.02939,0.15616
+uf,RS,2000,dez_indicadores,Moradia,0.03665,0.00537,0.04783
+uf,RS,2000,dez_indicadores,Serviços básicos,0.14508,0.01944,0.17323
+uf,RS,2000,dez_indicadores,Padrão de vida,0.25553,0.04276,0.38112
+uf,RS,2000,dez_indicadores,Educação,0.17436,0.0252,0.22459
+uf,RS,2000,dez_indicadores,Emprego e proteção,0.41691,0.01944,0.17324
+uf,SC,2000,dez_indicadores,Moradia,0.03293,0.00497,0.04696
+uf,SC,2000,dez_indicadores,Serviços básicos,0.13093,0.01713,0.16188
+uf,SC,2000,dez_indicadores,Padrão de vida,0.2405,0.03973,0.37543
+uf,SC,2000,dez_indicadores,Educação,0.18339,0.02536,0.23961
+uf,SC,2000,dez_indicadores,Emprego e proteção,0.42567,0.01864,0.17612
+uf,SE,2000,dez_indicadores,Moradia,0.04437,0.00894,0.03491
+uf,SE,2000,dez_indicadores,Serviços básicos,0.27457,0.05383,0.21025
+uf,SE,2000,dez_indicadores,Padrão de vida,0.48487,0.09207,0.35962
+uf,SE,2000,dez_indicadores,Educação,0.30704,0.0617,0.24099
+uf,SE,2000,dez_indicadores,Emprego e proteção,0.49252,0.03948,0.15422
+uf,SP,2000,dez_indicadores,Moradia,0.04844,0.00662,0.08497
+uf,SP,2000,dez_indicadores,Serviços básicos,0.05446,0.00781,0.10021
+uf,SP,2000,dez_indicadores,Padrão de vida,0.20671,0.03038,0.3897
+uf,SP,2000,dez_indicadores,Educação,0.14649,0.01845,0.23663
+uf,SP,2000,dez_indicadores,Emprego e proteção,0.44276,0.0147,0.18849
+uf,TO,2000,dez_indicadores,Moradia,0.07116,0.01419,0.05066
+uf,TO,2000,dez_indicadores,Serviços básicos,0.37391,0.06728,0.24028
+uf,TO,2000,dez_indicadores,Padrão de vida,0.46916,0.09617,0.34343
+uf,TO,2000,dez_indicadores,Educação,0.29472,0.05976,0.21343
+uf,TO,2000,dez_indicadores,Emprego e proteção,0.48871,0.04262,0.1522
+uf,AC,2010,dez_indicadores,Moradia,0.07454,0.01442,0.07148
+uf,AC,2010,dez_indicadores,Serviços básicos,0.38475,0.0544,0.26961
+uf,AC,2010,dez_indicadores,Padrão de vida,0.32048,0.0643,0.31869
+uf,AC,2010,dez_indicadores,Educação,0.20477,0.03734,0.18505
+uf,AC,2010,dez_indicadores,Emprego e proteção,0.43963,0.03131,0.15517
+uf,AL,2010,dez_indicadores,Moradia,0.04692,0.00896,0.04357
+uf,AL,2010,dez_indicadores,Serviços básicos,0.32167,0.04838,0.23512
+uf,AL,2010,dez_indicadores,Padrão de vida,0.37209,0.07335,0.35645
+uf,AL,2010,dez_indicadores,Educação,0.21963,0.03968,0.19287
+uf,AL,2010,dez_indicadores,Emprego e proteção,0.48032,0.03539,0.17199
+uf,AM,2010,dez_indicadores,Moradia,0.06772,0.01274,0.06987
+uf,AM,2010,dez_indicadores,Serviços básicos,0.30865,0.04489,0.24616
+uf,AM,2010,dez_indicadores,Padrão de vida,0.32774,0.06169,0.33826
+uf,AM,2010,dez_indicadores,Educação,0.18312,0.03332,0.18271
+uf,AM,2010,dez_indicadores,Emprego e proteção,0.46071,0.02972,0.163
+uf,AP,2010,dez_indicadores,Moradia,0.06129,0.01114,0.06465
+uf,AP,2010,dez_indicadores,Serviços básicos,0.40444,0.04632,0.26885
+uf,AP,2010,dez_indicadores,Padrão de vida,0.28752,0.05903,0.34266
+uf,AP,2010,dez_indicadores,Educação,0.14863,0.02676,0.1553
+uf,AP,2010,dez_indicadores,Emprego e proteção,0.43523,0.02904,0.16854
+uf,BA,2010,dez_indicadores,Moradia,0.03748,0.0066,0.04305
+uf,BA,2010,dez_indicadores,Serviços básicos,0.21841,0.0331,0.21578
+uf,BA,2010,dez_indicadores,Padrão de vida,0.32988,0.0567,0.36962
+uf,BA,2010,dez_indicadores,Educação,0.18773,0.03054,0.19908
+uf,BA,2010,dez_indicadores,Emprego e proteção,0.42593,0.02646,0.17248
+uf,CE,2010,dez_indicadores,Moradia,0.0389,0.00718,0.04397
+uf,CE,2010,dez_indicadores,Serviços básicos,0.25664,0.03802,0.23285
+uf,CE,2010,dez_indicadores,Padrão de vida,0.34824,0.0614,0.37607
+uf,CE,2010,dez_indicadores,Educação,0.16553,0.02766,0.16941
+uf,CE,2010,dez_indicadores,Emprego e proteção,0.44396,0.02901,0.1777
+uf,DF,2010,dez_indicadores,Moradia,0.04223,0.00336,0.0909
+uf,DF,2010,dez_indicadores,Serviços básicos,0.04867,0.00394,0.10663
+uf,DF,2010,dez_indicadores,Padrão de vida,0.1168,0.01451,0.39239
+uf,DF,2010,dez_indicadores,Educação,0.08141,0.008,0.21631
+uf,DF,2010,dez_indicadores,Emprego e proteção,0.34301,0.00717,0.19377
+uf,ES,2010,dez_indicadores,Moradia,0.0415,0.00507,0.07291
+uf,ES,2010,dez_indicadores,Serviços básicos,0.10049,0.00991,0.14249
+uf,ES,2010,dez_indicadores,Padrão de vida,0.18027,0.02682,0.38548
+uf,ES,2010,dez_indicadores,Educação,0.13409,0.01529,0.21981
+uf,ES,2010,dez_indicadores,Emprego e proteção,0.3607,0.01248,0.17931
+uf,GO,2010,dez_indicadores,Moradia,0.04531,0.0055,0.06487
+uf,GO,2010,dez_indicadores,Serviços básicos,0.21751,0.01876,0.22131
+uf,GO,2010,dez_indicadores,Padrão de vida,0.16976,0.02973,0.35065
+uf,GO,2010,dez_indicadores,Educação,0.13681,0.01557,0.18362
+uf,GO,2010,dez_indicadores,Emprego e proteção,0.35411,0.01522,0.17954
+uf,MA,2010,dez_indicadores,Moradia,0.0855,0.01733,0.07538
+uf,MA,2010,dez_indicadores,Serviços básicos,0.34985,0.05737,0.24952
+uf,MA,2010,dez_indicadores,Padrão de vida,0.40407,0.07966,0.34644
+uf,MA,2010,dez_indicadores,Educação,0.20293,0.03804,0.16542
+uf,MA,2010,dez_indicadores,Emprego e proteção,0.48184,0.03754,0.16324
+uf,MG,2010,dez_indicadores,Moradia,0.03501,0.00403,0.05682
+uf,MG,2010,dez_indicadores,Serviços básicos,0.08899,0.01046,0.1476
+uf,MG,2010,dez_indicadores,Padrão de vida,0.18537,0.0274,0.38643
+uf,MG,2010,dez_indicadores,Educação,0.142,0.01567,0.22105
+uf,MG,2010,dez_indicadores,Emprego e proteção,0.37291,0.01334,0.18811
+uf,MS,2010,dez_indicadores,Moradia,0.0614,0.00858,0.08949
+uf,MS,2010,dez_indicadores,Serviços básicos,0.23533,0.01997,0.20818
+uf,MS,2010,dez_indicadores,Padrão de vida,0.17315,0.03242,0.3381
+uf,MS,2010,dez_indicadores,Educação,0.1462,0.01838,0.1917
+uf,MS,2010,dez_indicadores,Emprego e proteção,0.35583,0.01655,0.17253
+uf,MT,2010,dez_indicadores,Moradia,0.0537,0.00753,0.07294
+uf,MT,2010,dez_indicadores,Serviços básicos,0.26248,0.02373,0.22979
+uf,MT,2010,dez_indicadores,Padrão de vida,0.18665,0.03459,0.335
+uf,MT,2010,dez_indicadores,Educação,0.14878,0.01913,0.18525
+uf,MT,2010,dez_indicadores,Emprego e proteção,0.37359,0.01828,0.17702
+uf,PA,2010,dez_indicadores,Moradia,0.07634,0.01488,0.06837
+uf,PA,2010,dez_indicadores,Serviços básicos,0.39156,0.05857,0.26907
+uf,PA,2010,dez_indicadores,Padrão de vida,0.35606,0.07133,0.32767
+uf,PA,2010,dez_indicadores,Educação,0.20399,0.03836,0.17623
+uf,PA,2010,dez_indicadores,Emprego e proteção,0.4665,0.03454,0.15867
+uf,PB,2010,dez_indicadores,Moradia,0.03862,0.00683,0.04122
+uf,PB,2010,dez_indicadores,Serviços básicos,0.23866,0.03696,0.22315
+uf,PB,2010,dez_indicadores,Padrão de vida,0.34063,0.06042,0.36474
+uf,PB,2010,dez_indicadores,Educação,0.19327,0.03208,0.19365
+uf,PB,2010,dez_indicadores,Emprego e proteção,0.45779,0.02936,0.17725
+uf,PE,2010,dez_indicadores,Moradia,0.03329,0.00572,0.03767
+uf,PE,2010,dez_indicadores,Serviços básicos,0.22641,0.03305,0.2176
+uf,PE,2010,dez_indicadores,Padrão de vida,0.32956,0.05671,0.37338
+uf,PE,2010,dez_indicadores,Educação,0.17839,0.02926,0.19266
+uf,PE,2010,dez_indicadores,Emprego e proteção,0.44782,0.02714,0.1787
+uf,PI,2010,dez_indicadores,Moradia,0.05859,0.01099,0.05515
+uf,PI,2010,dez_indicadores,Serviços básicos,0.30925,0.04775,0.23966
+uf,PI,2010,dez_indicadores,Padrão de vida,0.36987,0.07118,0.35727
+uf,PI,2010,dez_indicadores,Educação,0.19931,0.03523,0.17683
+uf,PI,2010,dez_indicadores,Emprego e proteção,0.47036,0.03409,0.17109
+uf,PR,2010,dez_indicadores,Moradia,0.04143,0.00444,0.07407
+uf,PR,2010,dez_indicadores,Serviços básicos,0.12776,0.00975,0.16286
+uf,PR,2010,dez_indicadores,Padrão de vida,0.13518,0.02195,0.36658
+uf,PR,2010,dez_indicadores,Educação,0.1307,0.01294,0.21614
+uf,PR,2010,dez_indicadores,Emprego e proteção,0.33906,0.0108,0.18035
+uf,RJ,2010,dez_indicadores,Moradia,0.02246,0.00221,0.04192
+uf,RJ,2010,dez_indicadores,Serviços básicos,0.09192,0.00844,0.16024
+uf,RJ,2010,dez_indicadores,Padrão de vida,0.15868,0.02062,0.39154
+uf,RJ,2010,dez_indicadores,Educação,0.10106,0.01111,0.21098
+uf,RJ,2010,dez_indicadores,Emprego e proteção,0.37218,0.01028,0.19532
+uf,RN,2010,dez_indicadores,Moradia,0.03351,0.00559,0.03914
+uf,RN,2010,dez_indicadores,Serviços básicos,0.22147,0.02966,0.20783
+uf,RN,2010,dez_indicadores,Padrão de vida,0.30517,0.05438,0.38098
+uf,RN,2010,dez_indicadores,Educação,0.16516,0.0265,0.1857
+uf,RN,2010,dez_indicadores,Emprego e proteção,0.45588,0.0266,0.18635
+uf,RO,2010,dez_indicadores,Moradia,0.05638,0.0092,0.06162
+uf,RO,2010,dez_indicadores,Serviços básicos,0.40672,0.04199,0.28114
+uf,RO,2010,dez_indicadores,Padrão de vida,0.22373,0.04634,0.31025
+uf,RO,2010,dez_indicadores,Educação,0.17588,0.02694,0.18039
+uf,RO,2010,dez_indicadores,Emprego e proteção,0.397,0.02488,0.16659
+uf,RR,2010,dez_indicadores,Moradia,0.08923,0.01611,0.1073
+uf,RR,2010,dez_indicadores,Serviços básicos,0.24038,0.03248,0.21632
+uf,RR,2010,dez_indicadores,Padrão de vida,0.2847,0.05051,0.33639
+uf,RR,2010,dez_indicadores,Educação,0.15536,0.02645,0.17615
+uf,RR,2010,dez_indicadores,Emprego e proteção,0.41381,0.0246,0.16384
+uf,RS,2010,dez_indicadores,Moradia,0.0334,0.00332,0.06806
+uf,RS,2010,dez_indicadores,Serviços básicos,0.10708,0.00744,0.15264
+uf,RS,2010,dez_indicadores,Padrão de vida,0.12226,0.01829,0.37533
+uf,RS,2010,dez_indicadores,Educação,0.1178,0.01078,0.22131
+uf,RS,2010,dez_indicadores,Emprego e proteção,0.31971,0.0089,0.18266
+uf,SC,2010,dez_indicadores,Moradia,0.02707,0.0023,0.06354
+uf,SC,2010,dez_indicadores,Serviços básicos,0.10375,0.00581,0.16053
+uf,SC,2010,dez_indicadores,Padrão de vida,0.0872,0.01298,0.35874
+uf,SC,2010,dez_indicadores,Educação,0.11111,0.00838,0.23174
+uf,SC,2010,dez_indicadores,Emprego e proteção,0.30676,0.00671,0.18545
+uf,SE,2010,dez_indicadores,Moradia,0.03348,0.00587,0.03826
+uf,SE,2010,dez_indicadores,Serviços básicos,0.21658,0.03227,0.21024
+uf,SE,2010,dez_indicadores,Padrão de vida,0.32895,0.05762,0.37538
+uf,SE,2010,dez_indicadores,Educação,0.18947,0.03111,0.20267
+uf,SE,2010,dez_indicadores,Emprego e proteção,0.4391,0.02662,0.17345
+uf,SP,2010,dez_indicadores,Moradia,0.03294,0.00289,0.0796
+uf,SP,2010,dez_indicadores,Serviços básicos,0.0375,0.00355,0.09763
+uf,SP,2010,dez_indicadores,Padrão de vida,0.12293,0.01444,0.39707
+uf,SP,2010,dez_indicadores,Educação,0.09619,0.00817,0.2247
+uf,SP,2010,dez_indicadores,Emprego e proteção,0.35336,0.00731,0.201
+uf,TO,2010,dez_indicadores,Moradia,0.06195,0.01068,0.07191
+uf,TO,2010,dez_indicadores,Serviços básicos,0.28685,0.03467,0.23346
+uf,TO,2010,dez_indicadores,Padrão de vida,0.28084,0.05298,0.35676
+uf,TO,2010,dez_indicadores,Educação,0.15437,0.02426,0.16337
+uf,TO,2010,dez_indicadores,Emprego e proteção,0.40531,0.02591,0.1745
+uf,AC,2022,dez_indicadores,Moradia,0.04241,0.00605,0.05012
+uf,AC,2022,dez_indicadores,Serviços básicos,0.29248,0.03236,0.26818
+uf,AC,2022,dez_indicadores,Padrão de vida,0.23987,0.04323,0.35829
+uf,AC,2022,dez_indicadores,Educação,0.11349,0.01651,0.13684
+uf,AC,2022,dez_indicadores,Emprego e proteção,0.42919,0.02251,0.18657
+uf,AL,2022,dez_indicadores,Moradia,0.02735,0.004,0.03557
+uf,AL,2022,dez_indicadores,Serviços básicos,0.26069,0.02833,0.25172
+uf,AL,2022,dez_indicadores,Padrão de vida,0.24525,0.04248,0.37743
+uf,AL,2022,dez_indicadores,Educação,0.11909,0.01556,0.13819
+uf,AL,2022,dez_indicadores,Emprego e proteção,0.44039,0.02218,0.19708
+uf,AM,2022,dez_indicadores,Moradia,0.03925,0.00579,0.04868
+uf,AM,2022,dez_indicadores,Serviços básicos,0.26293,0.03102,0.26107
+uf,AM,2022,dez_indicadores,Padrão de vida,0.27669,0.04576,0.3851
+uf,AM,2022,dez_indicadores,Educação,0.08588,0.01343,0.11302
+uf,AM,2022,dez_indicadores,Emprego e proteção,0.45374,0.02283,0.19212
+uf,AP,2022,dez_indicadores,Moradia,0.03976,0.00575,0.04836
+uf,AP,2022,dez_indicadores,Serviços básicos,0.34586,0.03284,0.27628
+uf,AP,2022,dez_indicadores,Padrão de vida,0.23462,0.04406,0.37069
+uf,AP,2022,dez_indicadores,Educação,0.08962,0.01386,0.11664
+uf,AP,2022,dez_indicadores,Emprego e proteção,0.43222,0.02235,0.18803
+uf,BA,2022,dez_indicadores,Moradia,0.02618,0.00326,0.04078
+uf,BA,2022,dez_indicadores,Serviços básicos,0.16057,0.01746,0.21859
+uf,BA,2022,dez_indicadores,Padrão de vida,0.22799,0.0313,0.39184
+uf,BA,2022,dez_indicadores,Educação,0.10781,0.01197,0.14981
+uf,BA,2022,dez_indicadores,Emprego e proteção,0.39812,0.0159,0.19899
+uf,CE,2022,dez_indicadores,Moradia,0.02548,0.00356,0.04194
+uf,CE,2022,dez_indicadores,Serviços básicos,0.18088,0.01963,0.23094
+uf,CE,2022,dez_indicadores,Padrão de vida,0.23985,0.03434,0.40415
+uf,CE,2022,dez_indicadores,Educação,0.09089,0.01004,0.1182
+uf,CE,2022,dez_indicadores,Emprego e proteção,0.41775,0.0174,0.20477
+uf,DF,2022,dez_indicadores,Moradia,0.02928,0.00165,0.09392
+uf,DF,2022,dez_indicadores,Serviços básicos,0.0333,0.00206,0.11697
+uf,DF,2022,dez_indicadores,Padrão de vida,0.09523,0.00733,0.41699
+uf,DF,2022,dez_indicadores,Educação,0.03796,0.00282,0.16022
+uf,DF,2022,dez_indicadores,Emprego e proteção,0.31809,0.00373,0.21191
+uf,ES,2022,dez_indicadores,Moradia,0.02808,0.00217,0.07227
+uf,ES,2022,dez_indicadores,Serviços básicos,0.07031,0.00408,0.13617
+uf,ES,2022,dez_indicadores,Padrão de vida,0.117,0.01227,0.40927
+uf,ES,2022,dez_indicadores,Educação,0.07298,0.00519,0.17306
+uf,ES,2022,dez_indicadores,Emprego e proteção,0.3272,0.00627,0.20923
+uf,GO,2022,dez_indicadores,Moradia,0.02974,0.00217,0.06661
+uf,GO,2022,dez_indicadores,Serviços básicos,0.1176,0.00627,0.19255
+uf,GO,2022,dez_indicadores,Padrão de vida,0.10485,0.01244,0.38164
+uf,GO,2022,dez_indicadores,Educação,0.07471,0.00499,0.1531
+uf,GO,2022,dez_indicadores,Emprego e proteção,0.3262,0.00672,0.2061
+uf,MA,2022,dez_indicadores,Moradia,0.04565,0.00779,0.06068
+uf,MA,2022,dez_indicadores,Serviços básicos,0.27721,0.03285,0.25599
+uf,MA,2022,dez_indicadores,Padrão de vida,0.27285,0.04801,0.37409
+uf,MA,2022,dez_indicadores,Educação,0.10826,0.01514,0.11796
+uf,MA,2022,dez_indicadores,Emprego e proteção,0.45035,0.02455,0.19128
+uf,MG,2022,dez_indicadores,Moradia,0.02482,0.00172,0.06102
+uf,MG,2022,dez_indicadores,Serviços básicos,0.06238,0.00431,0.15286
+uf,MG,2022,dez_indicadores,Padrão de vida,0.11283,0.01155,0.40963
+uf,MG,2022,dez_indicadores,Educação,0.07194,0.00464,0.16443
+uf,MG,2022,dez_indicadores,Emprego e proteção,0.32757,0.00598,0.21206
+uf,MS,2022,dez_indicadores,Moradia,0.03929,0.00321,0.08655
+uf,MS,2022,dez_indicadores,Serviços básicos,0.10793,0.0063,0.17003
+uf,MS,2022,dez_indicadores,Padrão de vida,0.10862,0.01362,0.36731
+uf,MS,2022,dez_indicadores,Educação,0.08353,0.00655,0.17667
+uf,MS,2022,dez_indicadores,Emprego e proteção,0.32487,0.0074,0.19945
+uf,MT,2022,dez_indicadores,Moradia,0.03426,0.00268,0.07312
+uf,MT,2022,dez_indicadores,Serviços básicos,0.16853,0.00766,0.2091
+uf,MT,2022,dez_indicadores,Padrão de vida,0.09416,0.01303,0.35561
+uf,MT,2022,dez_indicadores,Educação,0.08034,0.00576,0.15726
+uf,MT,2022,dez_indicadores,Emprego e proteção,0.33097,0.00751,0.20491
+uf,PA,2022,dez_indicadores,Moradia,0.04063,0.0062,0.04897
+uf,PA,2022,dez_indicadores,Serviços básicos,0.31538,0.03438,0.2715
+uf,PA,2022,dez_indicadores,Padrão de vida,0.25781,0.04598,0.36306
+uf,PA,2022,dez_indicadores,Educação,0.10892,0.01633,0.12893
+uf,PA,2022,dez_indicadores,Emprego e proteção,0.44615,0.02375,0.18753
+uf,PB,2022,dez_indicadores,Moradia,0.02385,0.00313,0.03472
+uf,PB,2022,dez_indicadores,Serviços básicos,0.18401,0.02153,0.23914
+uf,PB,2022,dez_indicadores,Padrão de vida,0.23028,0.0342,0.37986
+uf,PB,2022,dez_indicadores,Educação,0.10966,0.0131,0.14556
+uf,PB,2022,dez_indicadores,Emprego e proteção,0.42779,0.01807,0.20072
+uf,PE,2022,dez_indicadores,Moradia,0.02171,0.00289,0.0325
+uf,PE,2022,dez_indicadores,Serviços básicos,0.19592,0.02144,0.24094
+uf,PE,2022,dez_indicadores,Padrão de vida,0.23833,0.03469,0.38988
+uf,PE,2022,dez_indicadores,Educação,0.1002,0.01225,0.1377
+uf,PE,2022,dez_indicadores,Emprego e proteção,0.41472,0.01771,0.199
+uf,PI,2022,dez_indicadores,Moradia,0.03327,0.00467,0.04519
+uf,PI,2022,dez_indicadores,Serviços básicos,0.22153,0.02447,0.23693
+uf,PI,2022,dez_indicadores,Padrão de vida,0.24493,0.0401,0.38826
+uf,PI,2022,dez_indicadores,Educação,0.11032,0.01327,0.1285
+uf,PI,2022,dez_indicadores,Emprego e proteção,0.44373,0.02077,0.20113
+uf,PR,2022,dez_indicadores,Moradia,0.02768,0.00162,0.07448
+uf,PR,2022,dez_indicadores,Serviços básicos,0.07638,0.0032,0.1473
+uf,PR,2022,dez_indicadores,Padrão de vida,0.0785,0.00869,0.39974
+uf,PR,2022,dez_indicadores,Educação,0.06505,0.00364,0.16741
+uf,PR,2022,dez_indicadores,Emprego e proteção,0.30324,0.00459,0.21106
+uf,RJ,2022,dez_indicadores,Moradia,0.01905,0.00136,0.04304
+uf,RJ,2022,dez_indicadores,Serviços básicos,0.07524,0.00501,0.15824
+uf,RJ,2022,dez_indicadores,Padrão de vida,0.13937,0.0135,0.42647
+uf,RJ,2022,dez_indicadores,Educação,0.05888,0.00503,0.15897
+uf,RJ,2022,dez_indicadores,Emprego e proteção,0.3485,0.00675,0.21328
+uf,RN,2022,dez_indicadores,Moradia,0.02377,0.00295,0.03756
+uf,RN,2022,dez_indicadores,Serviços básicos,0.16935,0.01693,0.21545
+uf,RN,2022,dez_indicadores,Padrão de vida,0.21542,0.03154,0.40147
+uf,RN,2022,dez_indicadores,Educação,0.09453,0.01104,0.14054
+uf,RN,2022,dez_indicadores,Emprego e proteção,0.41943,0.0161,0.20498
+uf,RO,2022,dez_indicadores,Moradia,0.03962,0.0043,0.05348
+uf,RO,2022,dez_indicadores,Serviços básicos,0.31845,0.02226,0.27663
+uf,RO,2022,dez_indicadores,Padrão de vida,0.14825,0.02773,0.34456
+uf,RO,2022,dez_indicadores,Educação,0.10156,0.0105,0.13049
+uf,RO,2022,dez_indicadores,Emprego e proteção,0.37942,0.01568,0.19483
+uf,RR,2022,dez_indicadores,Moradia,0.06575,0.01024,0.11894
+uf,RR,2022,dez_indicadores,Serviços básicos,0.12803,0.01642,0.19071
+uf,RR,2022,dez_indicadores,Padrão de vida,0.23236,0.03094,0.35934
+uf,RR,2022,dez_indicadores,Educação,0.09018,0.01298,0.15075
+uf,RR,2022,dez_indicadores,Emprego e proteção,0.41619,0.01552,0.18026
+uf,RS,2022,dez_indicadores,Moradia,0.02336,0.00122,0.0637
+uf,RS,2022,dez_indicadores,Serviços básicos,0.07014,0.00267,0.13986
+uf,RS,2022,dez_indicadores,Padrão de vida,0.07497,0.00779,0.40805
+uf,RS,2022,dez_indicadores,Educação,0.05908,0.00339,0.17733
+uf,RS,2022,dez_indicadores,Emprego e proteção,0.28596,0.00403,0.21106
+uf,SC,2022,dez_indicadores,Moradia,0.01846,0.00074,0.0621
+uf,SC,2022,dez_indicadores,Serviços básicos,0.05797,0.00162,0.13575
+uf,SC,2022,dez_indicadores,Padrão de vida,0.05193,0.00481,0.40409
+uf,SC,2022,dez_indicadores,Educação,0.05028,0.00216,0.18154
+uf,SC,2022,dez_indicadores,Emprego e proteção,0.27842,0.00258,0.21652
+uf,SE,2022,dez_indicadores,Moradia,0.02455,0.00305,0.03804
+uf,SE,2022,dez_indicadores,Serviços básicos,0.14485,0.0163,0.20347
+uf,SE,2022,dez_indicadores,Padrão de vida,0.23045,0.03207,0.40038
+uf,SE,2022,dez_indicadores,Educação,0.10711,0.01262,0.15754
+uf,SE,2022,dez_indicadores,Emprego e proteção,0.40582,0.01607,0.20057
+uf,SP,2022,dez_indicadores,Moradia,0.0244,0.00144,0.08779
+uf,SP,2022,dez_indicadores,Serviços básicos,0.02445,0.00153,0.09342
+uf,SP,2022,dez_indicadores,Padrão de vida,0.094,0.00699,0.42715
+uf,SP,2022,dez_indicadores,Educação,0.04699,0.00285,0.17396
+uf,SP,2022,dez_indicadores,Emprego e proteção,0.31724,0.00356,0.21768
+uf,TO,2022,dez_indicadores,Moradia,0.04076,0.0045,0.07253
+uf,TO,2022,dez_indicadores,Serviços básicos,0.19041,0.01386,0.22353
+uf,TO,2022,dez_indicadores,Padrão de vida,0.15253,0.02354,0.3797
+uf,TO,2022,dez_indicadores,Educação,0.08278,0.0076,0.12262
+uf,TO,2022,dez_indicadores,Emprego e proteção,0.36684,0.0125,0.20163
+uf,AC,1970,oficial,Moradia,0.31672,0.07027,0.10158
+uf,AC,1970,oficial,Serviços básicos,0.93763,0.20728,0.29962
+uf,AC,1970,oficial,Padrão de vida,0.91961,0.20351,0.29417
+uf,AC,1970,oficial,Educação,0.65936,0.14614,0.21124
+uf,AC,1970,oficial,Emprego e proteção,0.58566,0.06461,0.09339
+uf,AL,1970,oficial,Moradia,0.25612,0.05678,0.08846
+uf,AL,1970,oficial,Serviços básicos,0.83587,0.18519,0.2885
+uf,AL,1970,oficial,Padrão de vida,0.94789,0.2091,0.32574
+uf,AL,1970,oficial,Educação,0.59226,0.13016,0.20277
+uf,AL,1970,oficial,Emprego e proteção,0.56415,0.06068,0.09453
+uf,AM,1970,oficial,Moradia,0.33351,0.0737,0.1142
+uf,AM,1970,oficial,Serviços básicos,0.80317,0.17755,0.27512
+uf,AM,1970,oficial,Padrão de vida,0.89893,0.19763,0.30624
+uf,AM,1970,oficial,Educação,0.6115,0.13383,0.20737
+uf,AM,1970,oficial,Emprego e proteção,0.59314,0.06264,0.09706
+uf,AP,1970,oficial,Moradia,0.25623,0.05658,0.09024
+uf,AP,1970,oficial,Serviços básicos,0.81092,0.17902,0.28551
+uf,AP,1970,oficial,Padrão de vida,0.91137,0.20047,0.31971
+uf,AP,1970,oficial,Educação,0.57739,0.12709,0.20269
+uf,AP,1970,oficial,Emprego e proteção,0.59337,0.06386,0.10184
+uf,BA,1970,oficial,Moradia,0.18494,0.04096,0.06563
+uf,BA,1970,oficial,Serviços básicos,0.85596,0.18915,0.30308
+uf,BA,1970,oficial,Padrão de vida,0.92257,0.20369,0.32639
+uf,BA,1970,oficial,Educação,0.59628,0.13065,0.20936
+uf,BA,1970,oficial,Emprego e proteção,0.55853,0.05962,0.09554
+uf,CE,1970,oficial,Moradia,0.26238,0.05821,0.08812
+uf,CE,1970,oficial,Serviços básicos,0.88802,0.19611,0.2969
+uf,CE,1970,oficial,Padrão de vida,0.94329,0.2087,0.31596
+uf,CE,1970,oficial,Educação,0.6101,0.13439,0.20346
+uf,CE,1970,oficial,Emprego e proteção,0.58581,0.06312,0.09556
+uf,DF,1970,oficial,Moradia,0.21919,0.04586,0.11659
+uf,DF,1970,oficial,Serviços básicos,0.40048,0.08768,0.22293
+uf,DF,1970,oficial,Padrão de vida,0.63366,0.13437,0.34162
+uf,DF,1970,oficial,Educação,0.40331,0.07988,0.20308
+uf,DF,1970,oficial,Emprego e proteção,0.54186,0.04554,0.11578
+uf,ES,1970,oficial,Moradia,0.20866,0.04597,0.0805
+uf,ES,1970,oficial,Serviços básicos,0.67138,0.14845,0.25995
+uf,ES,1970,oficial,Padrão de vida,0.88345,0.19287,0.33775
+uf,ES,1970,oficial,Educação,0.56345,0.12196,0.21357
+uf,ES,1970,oficial,Emprego e proteção,0.60085,0.06181,0.10824
+uf,GO,1970,oficial,Moradia,0.21383,0.04723,0.07761
+uf,GO,1970,oficial,Serviços básicos,0.807,0.1779,0.29233
+uf,GO,1970,oficial,Padrão de vida,0.89582,0.197,0.3237
+uf,GO,1970,oficial,Educação,0.57227,0.12475,0.20499
+uf,GO,1970,oficial,Emprego e proteção,0.58702,0.06169,0.10137
+uf,MA,1970,oficial,Moradia,0.33362,0.0741,0.10621
+uf,MA,1970,oficial,Serviços básicos,0.95037,0.21096,0.3024
+uf,MA,1970,oficial,Padrão de vida,0.97232,0.21562,0.30907
+uf,MA,1970,oficial,Educação,0.62135,0.13761,0.19725
+uf,MA,1970,oficial,Emprego e proteção,0.53999,0.05934,0.08506
+uf,MG,1970,oficial,Moradia,0.17233,0.03791,0.06792
+uf,MG,1970,oficial,Serviços básicos,0.68192,0.15047,0.2696
+uf,MG,1970,oficial,Padrão de vida,0.87123,0.19004,0.3405
+uf,MG,1970,oficial,Educação,0.5576,0.12048,0.21587
+uf,MG,1970,oficial,Emprego e proteção,0.58251,0.05922,0.10611
+uf,MS,1970,oficial,Moradia,0.2911,0.06432,0.10373
+uf,MS,1970,oficial,Serviços básicos,0.80141,0.17677,0.28509
+uf,MS,1970,oficial,Padrão de vida,0.87375,0.19194,0.30955
+uf,MS,1970,oficial,Educação,0.57983,0.12613,0.20341
+uf,MS,1970,oficial,Emprego e proteção,0.58466,0.0609,0.09822
+uf,MT,1970,oficial,Moradia,0.30642,0.06783,0.10452
+uf,MT,1970,oficial,Serviços básicos,0.84947,0.18783,0.28943
+uf,MT,1970,oficial,Padrão de vida,0.91265,0.20104,0.30977
+uf,MT,1970,oficial,Educação,0.59331,0.13027,0.20074
+uf,MT,1970,oficial,Emprego e proteção,0.57943,0.062,0.09553
+uf,PA,1970,oficial,Moradia,0.26116,0.05781,0.09218
+uf,PA,1970,oficial,Serviços básicos,0.80353,0.17769,0.28331
+uf,PA,1970,oficial,Padrão de vida,0.90501,0.19935,0.31785
+uf,PA,1970,oficial,Educação,0.59318,0.12963,0.20669
+uf,PA,1970,oficial,Emprego e proteção,0.59366,0.0627,0.09997
+uf,PB,1970,oficial,Moradia,0.21383,0.04744,0.07399
+uf,PB,1970,oficial,Serviços básicos,0.84403,0.18708,0.29177
+uf,PB,1970,oficial,Padrão de vida,0.95847,0.21168,0.33014
+uf,PB,1970,oficial,Educação,0.59645,0.13145,0.205
+uf,PB,1970,oficial,Emprego e proteção,0.58719,0.06354,0.09909
+uf,PE,1970,oficial,Moradia,0.17875,0.0395,0.06686
+uf,PE,1970,oficial,Serviços básicos,0.76512,0.16914,0.28627
+uf,PE,1970,oficial,Padrão de vida,0.91001,0.20008,0.33865
+uf,PE,1970,oficial,Educação,0.5612,0.12234,0.20707
+uf,PE,1970,oficial,Emprego e proteção,0.57201,0.05976,0.10114
+uf,PI,1970,oficial,Moradia,0.29367,0.06518,0.09378
+uf,PI,1970,oficial,Serviços básicos,0.93349,0.20718,0.29811
+uf,PI,1970,oficial,Padrão de vida,0.97559,0.21623,0.31112
+uf,PI,1970,oficial,Educação,0.63974,0.14148,0.20357
+uf,PI,1970,oficial,Emprego e proteção,0.59182,0.06493,0.09343
+uf,PR,1970,oficial,Moradia,0.22444,0.04943,0.08309
+uf,PR,1970,oficial,Serviços básicos,0.77671,0.17062,0.28681
+uf,PR,1970,oficial,Padrão de vida,0.86547,0.19034,0.31996
+uf,PR,1970,oficial,Educação,0.56453,0.1227,0.20626
+uf,PR,1970,oficial,Emprego e proteção,0.59979,0.0618,0.10389
+uf,RJ,1970,oficial,Moradia,0.10811,0.02258,0.07032
+uf,RJ,1970,oficial,Serviços básicos,0.31897,0.06821,0.21242
+uf,RJ,1970,oficial,Padrão de vida,0.56059,0.11614,0.36167
+uf,RJ,1970,oficial,Educação,0.38158,0.07314,0.22777
+uf,RJ,1970,oficial,Emprego e proteção,0.55507,0.04105,0.12782
+uf,RN,1970,oficial,Moradia,0.21662,0.04802,0.07485
+uf,RN,1970,oficial,Serviços básicos,0.84725,0.18774,0.29266
+uf,RN,1970,oficial,Padrão de vida,0.95133,0.21002,0.32739
+uf,RN,1970,oficial,Educação,0.59696,0.13118,0.20449
+uf,RN,1970,oficial,Emprego e proteção,0.59974,0.06454,0.10061
+uf,RO,1970,oficial,Moradia,0.3421,0.07539,0.12119
+uf,RO,1970,oficial,Serviços básicos,0.83492,0.18417,0.29605
+uf,RO,1970,oficial,Padrão de vida,0.81254,0.17805,0.28621
+uf,RO,1970,oficial,Educação,0.57498,0.12601,0.20257
+uf,RO,1970,oficial,Emprego e proteção,0.54575,0.05846,0.09398
+uf,RR,1970,oficial,Moradia,0.30744,0.06803,0.10653
+uf,RR,1970,oficial,Serviços básicos,0.85634,0.1877,0.29394
+uf,RR,1970,oficial,Padrão de vida,0.87631,0.19225,0.30107
+uf,RR,1970,oficial,Educação,0.58111,0.12825,0.20083
+uf,RR,1970,oficial,Emprego e proteção,0.57706,0.06234,0.09763
+uf,RS,1970,oficial,Moradia,0.11368,0.02454,0.05136
+uf,RS,1970,oficial,Serviços básicos,0.60378,0.13208,0.2764
+uf,RS,1970,oficial,Padrão de vida,0.7727,0.16682,0.34911
+uf,RS,1970,oficial,Educação,0.47424,0.09972,0.20868
+uf,RS,1970,oficial,Emprego e proteção,0.57926,0.05469,0.11445
+uf,SC,1970,oficial,Moradia,0.10794,0.02361,0.04298
+uf,SC,1970,oficial,Serviços básicos,0.69615,0.15219,0.27703
+uf,SC,1970,oficial,Padrão de vida,0.86578,0.19017,0.34616
+uf,SC,1970,oficial,Educação,0.55539,0.12052,0.21939
+uf,SC,1970,oficial,Emprego e proteção,0.6084,0.06287,0.11445
+uf,SE,1970,oficial,Moradia,0.17111,0.03792,0.06266
+uf,SE,1970,oficial,Serviços básicos,0.80085,0.17735,0.29307
+uf,SE,1970,oficial,Padrão de vida,0.94247,0.20743,0.34278
+uf,SE,1970,oficial,Educação,0.56851,0.12474,0.20614
+uf,SE,1970,oficial,Emprego e proteção,0.54021,0.0577,0.09535
+uf,SP,1970,oficial,Moradia,0.11235,0.02373,0.06674
+uf,SP,1970,oficial,Serviços básicos,0.35831,0.07619,0.21429
+uf,SP,1970,oficial,Padrão de vida,0.60446,0.12769,0.35912
+uf,SP,1970,oficial,Educação,0.43029,0.08329,0.23426
+uf,SP,1970,oficial,Emprego e proteção,0.56779,0.04465,0.12559
+uf,TO,1970,oficial,Moradia,0.32135,0.07137,0.10003
+uf,TO,1970,oficial,Serviços básicos,0.97324,0.21607,0.30281
+uf,TO,1970,oficial,Padrão de vida,0.97603,0.2167,0.3037
+uf,TO,1970,oficial,Educação,0.64775,0.14383,0.20157
+uf,TO,1970,oficial,Emprego e proteção,0.59134,0.06557,0.09189
 uf,AC,1980,oficial,Moradia,0.23668,0.05213,0.08997
 uf,AC,1980,oficial,Serviços básicos,0.77789,0.16404,0.28312
 uf,AC,1980,oficial,Padrão de vida,0.74153,0.16353,0.28224
@@ -974,6 +2159,141 @@ uf,TO,2022,oficial,Serviços básicos,0.19041,0.0159,0.19665
 uf,TO,2022,oficial,Padrão de vida,0.15253,0.02901,0.35884
 uf,TO,2022,oficial,Educação,0.08278,0.00885,0.10944
 uf,TO,2022,oficial,Emprego e proteção,0.46207,0.02196,0.27166
+uf,AC,1970,sem_energia_e_bens,Moradia,0.31672,0.07018,0.12754
+uf,AC,1970,sem_energia_e_bens,Serviços básicos,0.65201,0.14046,0.25527
+uf,AC,1970,sem_energia_e_bens,Padrão de vida,0.58935,0.13085,0.23781
+uf,AC,1970,sem_energia_e_bens,Educação,0.65936,0.14475,0.26307
+uf,AC,1970,sem_energia_e_bens,Emprego e proteção,0.58566,0.06399,0.11631
+uf,AL,1970,sem_energia_e_bens,Moradia,0.25612,0.0567,0.11054
+uf,AL,1970,sem_energia_e_bens,Serviços básicos,0.58511,0.12868,0.25087
+uf,AL,1970,sem_energia_e_bens,Padrão de vida,0.62983,0.13801,0.26905
+uf,AL,1970,sem_energia_e_bens,Educação,0.59226,0.12952,0.2525
+uf,AL,1970,sem_energia_e_bens,Emprego e proteção,0.56415,0.06003,0.11704
+uf,AM,1970,sem_energia_e_bens,Moradia,0.33351,0.07339,0.14093
+uf,AM,1970,sem_energia_e_bens,Serviços básicos,0.56179,0.12246,0.23518
+uf,AM,1970,sem_energia_e_bens,Padrão de vida,0.59175,0.13006,0.24977
+uf,AM,1970,sem_energia_e_bens,Educação,0.6115,0.13293,0.25529
+uf,AM,1970,sem_energia_e_bens,Emprego e proteção,0.59314,0.06187,0.11882
+uf,AP,1970,sem_energia_e_bens,Moradia,0.25623,0.05613,0.11139
+uf,AP,1970,sem_energia_e_bens,Serviços básicos,0.60084,0.12955,0.25708
+uf,AP,1970,sem_energia_e_bens,Padrão de vida,0.58604,0.12964,0.25725
+uf,AP,1970,sem_energia_e_bens,Educação,0.57739,0.12579,0.24963
+uf,AP,1970,sem_energia_e_bens,Emprego e proteção,0.59337,0.06282,0.12465
+uf,BA,1970,sem_energia_e_bens,Moradia,0.18494,0.04085,0.08254
+uf,BA,1970,sem_energia_e_bens,Serviços básicos,0.59816,0.1303,0.2633
+uf,BA,1970,sem_energia_e_bens,Padrão de vida,0.61223,0.13484,0.27246
+uf,BA,1970,sem_energia_e_bens,Educação,0.59628,0.12975,0.26218
+uf,BA,1970,sem_energia_e_bens,Emprego e proteção,0.55853,0.05915,0.11951
+uf,CE,1970,sem_energia_e_bens,Moradia,0.26238,0.05817,0.10962
+uf,CE,1970,sem_energia_e_bens,Serviços básicos,0.62179,0.13618,0.25663
+uf,CE,1970,sem_energia_e_bens,Padrão de vida,0.63179,0.13946,0.26281
+uf,CE,1970,sem_energia_e_bens,Educação,0.6101,0.13403,0.25259
+uf,CE,1970,sem_energia_e_bens,Emprego e proteção,0.58581,0.0628,0.11835
+uf,DF,1970,sem_energia_e_bens,Moradia,0.21919,0.04456,0.14087
+uf,DF,1970,sem_energia_e_bens,Serviços básicos,0.2939,0.062,0.19601
+uf,DF,1970,sem_energia_e_bens,Padrão de vida,0.41399,0.08786,0.27773
+uf,DF,1970,sem_energia_e_bens,Educação,0.40331,0.07784,0.24606
+uf,DF,1970,sem_energia_e_bens,Emprego e proteção,0.54186,0.04408,0.13933
+uf,ES,1970,sem_energia_e_bens,Moradia,0.20866,0.04579,0.09998
+uf,ES,1970,sem_energia_e_bens,Serviços básicos,0.46677,0.10214,0.223
+uf,ES,1970,sem_energia_e_bens,Padrão de vida,0.59514,0.12823,0.27997
+uf,ES,1970,sem_energia_e_bens,Educação,0.56345,0.12099,0.26416
+uf,ES,1970,sem_energia_e_bens,Emprego e proteção,0.60085,0.06087,0.1329
+uf,GO,1970,sem_energia_e_bens,Moradia,0.21383,0.04707,0.09714
+uf,GO,1970,sem_energia_e_bens,Serviços básicos,0.57014,0.12342,0.25471
+uf,GO,1970,sem_energia_e_bens,Padrão de vida,0.59053,0.12961,0.26748
+uf,GO,1970,sem_energia_e_bens,Educação,0.57227,0.12355,0.25497
+uf,GO,1970,sem_energia_e_bens,Emprego e proteção,0.58702,0.06091,0.12571
+uf,MA,1970,sem_energia_e_bens,Moradia,0.33362,0.07405,0.1336
+uf,MA,1970,sem_energia_e_bens,Serviços básicos,0.63781,0.14098,0.25434
+uf,MA,1970,sem_energia_e_bens,Padrão de vida,0.64505,0.14284,0.2577
+uf,MA,1970,sem_energia_e_bens,Educação,0.62135,0.1373,0.24771
+uf,MA,1970,sem_energia_e_bens,Emprego e proteção,0.53999,0.05911,0.10665
+uf,MG,1970,sem_energia_e_bens,Moradia,0.17233,0.03776,0.08465
+uf,MG,1970,sem_energia_e_bens,Serviços básicos,0.48364,0.1051,0.23561
+uf,MG,1970,sem_energia_e_bens,Padrão de vida,0.5826,0.12575,0.2819
+uf,MG,1970,sem_energia_e_bens,Educação,0.5576,0.11926,0.26737
+uf,MG,1970,sem_energia_e_bens,Emprego e proteção,0.58251,0.0582,0.13047
+uf,MS,1970,sem_energia_e_bens,Moradia,0.2911,0.06398,0.13026
+uf,MS,1970,sem_energia_e_bens,Serviços básicos,0.54605,0.11791,0.24007
+uf,MS,1970,sem_energia_e_bens,Padrão de vida,0.56778,0.12487,0.25424
+uf,MS,1970,sem_energia_e_bens,Educação,0.57983,0.12462,0.25373
+uf,MS,1970,sem_energia_e_bens,Emprego e proteção,0.58466,0.05977,0.1217
+uf,MT,1970,sem_energia_e_bens,Moradia,0.30642,0.06759,0.13136
+uf,MT,1970,sem_energia_e_bens,Serviços básicos,0.57824,0.12561,0.24411
+uf,MT,1970,sem_energia_e_bens,Padrão de vida,0.59594,0.13108,0.25476
+uf,MT,1970,sem_energia_e_bens,Educação,0.59331,0.12908,0.25086
+uf,MT,1970,sem_energia_e_bens,Emprego e proteção,0.57943,0.06119,0.11892
+uf,PA,1970,sem_energia_e_bens,Moradia,0.26116,0.05764,0.11428
+uf,PA,1970,sem_energia_e_bens,Serviços básicos,0.56386,0.12318,0.24421
+uf,PA,1970,sem_energia_e_bens,Padrão de vida,0.60411,0.13254,0.26278
+uf,PA,1970,sem_energia_e_bens,Educação,0.59318,0.12889,0.25553
+uf,PA,1970,sem_energia_e_bens,Emprego e proteção,0.59366,0.06214,0.1232
+uf,PB,1970,sem_energia_e_bens,Moradia,0.21383,0.04742,0.09231
+uf,PB,1970,sem_energia_e_bens,Serviços básicos,0.59825,0.13189,0.25677
+uf,PB,1970,sem_energia_e_bens,Padrão de vida,0.63996,0.14041,0.27335
+uf,PB,1970,sem_energia_e_bens,Educação,0.59645,0.13097,0.25496
+uf,PB,1970,sem_energia_e_bens,Emprego e proteção,0.58719,0.06298,0.12261
+uf,PE,1970,sem_energia_e_bens,Moradia,0.17875,0.03941,0.08284
+uf,PE,1970,sem_energia_e_bens,Serviços básicos,0.55839,0.1222,0.2569
+uf,PE,1970,sem_energia_e_bens,Padrão de vida,0.61016,0.13325,0.28012
+uf,PE,1970,sem_energia_e_bens,Educação,0.5612,0.12167,0.25579
+uf,PE,1970,sem_energia_e_bens,Emprego e proteção,0.57201,0.05915,0.12434
+uf,PI,1970,sem_energia_e_bens,Moradia,0.29367,0.06513,0.11755
+uf,PI,1970,sem_energia_e_bens,Serviços básicos,0.63029,0.13936,0.25151
+uf,PI,1970,sem_energia_e_bens,Padrão de vida,0.64972,0.14375,0.25943
+uf,PI,1970,sem_energia_e_bens,Educação,0.63974,0.14116,0.25477
+uf,PI,1970,sem_energia_e_bens,Emprego e proteção,0.59182,0.06469,0.11674
+uf,PR,1970,sem_energia_e_bens,Moradia,0.22444,0.04926,0.10326
+uf,PR,1970,sem_energia_e_bens,Serviços básicos,0.54994,0.11861,0.24864
+uf,PR,1970,sem_energia_e_bens,Padrão de vida,0.57589,0.12636,0.26489
+uf,PR,1970,sem_energia_e_bens,Educação,0.56453,0.12171,0.25514
+uf,PR,1970,sem_energia_e_bens,Emprego e proteção,0.59979,0.06109,0.12807
+uf,RJ,1970,sem_energia_e_bens,Moradia,0.10811,0.02222,0.08338
+uf,RJ,1970,sem_energia_e_bens,Serviços básicos,0.25911,0.05266,0.19764
+uf,RJ,1970,sem_energia_e_bens,Padrão de vida,0.39242,0.08052,0.30218
+uf,RJ,1970,sem_energia_e_bens,Educação,0.38158,0.07123,0.26732
+uf,RJ,1970,sem_energia_e_bens,Emprego e proteção,0.55507,0.03983,0.14949
+uf,RN,1970,sem_energia_e_bens,Moradia,0.21662,0.04795,0.09392
+uf,RN,1970,sem_energia_e_bens,Serviços básicos,0.58845,0.12948,0.25364
+uf,RN,1970,sem_energia_e_bens,Padrão de vida,0.63131,0.13874,0.27177
+uf,RN,1970,sem_energia_e_bens,Educação,0.59696,0.13052,0.25567
+uf,RN,1970,sem_energia_e_bens,Emprego e proteção,0.59974,0.06381,0.125
+uf,RO,1970,sem_energia_e_bens,Moradia,0.3421,0.07475,0.15297
+uf,RO,1970,sem_energia_e_bens,Serviços básicos,0.58571,0.12528,0.25636
+uf,RO,1970,sem_energia_e_bens,Padrão de vida,0.48854,0.10794,0.22088
+uf,RO,1970,sem_energia_e_bens,Educação,0.57498,0.12365,0.25302
+uf,RO,1970,sem_energia_e_bens,Emprego e proteção,0.54575,0.05707,0.11678
+uf,RR,1970,sem_energia_e_bens,Moradia,0.30744,0.06734,0.13253
+uf,RR,1970,sem_energia_e_bens,Serviços básicos,0.61898,0.131,0.25781
+uf,RR,1970,sem_energia_e_bens,Padrão de vida,0.55077,0.12206,0.24021
+uf,RR,1970,sem_energia_e_bens,Educação,0.58111,0.12656,0.24908
+uf,RR,1970,sem_energia_e_bens,Emprego e proteção,0.57706,0.06116,0.12037
+uf,RS,1970,sem_energia_e_bens,Moradia,0.11368,0.02426,0.06369
+uf,RS,1970,sem_energia_e_bens,Serviços básicos,0.44266,0.09433,0.2477
+uf,RS,1970,sem_energia_e_bens,Padrão de vida,0.51673,0.11067,0.29061
+uf,RS,1970,sem_energia_e_bens,Educação,0.47424,0.09825,0.25799
+uf,RS,1970,sem_energia_e_bens,Emprego e proteção,0.57926,0.05332,0.14001
+uf,SC,1970,sem_energia_e_bens,Moradia,0.10794,0.02348,0.05263
+uf,SC,1970,sem_energia_e_bens,Serviços básicos,0.52615,0.11292,0.25309
+uf,SC,1970,sem_energia_e_bens,Padrão de vida,0.58478,0.128,0.28686
+uf,SC,1970,sem_energia_e_bens,Educação,0.55539,0.11965,0.26815
+uf,SC,1970,sem_energia_e_bens,Emprego e proteção,0.6084,0.06214,0.13927
+uf,SE,1970,sem_energia_e_bens,Moradia,0.17111,0.03781,0.07882
+uf,SE,1970,sem_energia_e_bens,Serviços básicos,0.57161,0.12526,0.26111
+uf,SE,1970,sem_energia_e_bens,Padrão de vida,0.6239,0.13608,0.28367
+uf,SE,1970,sem_energia_e_bens,Educação,0.56851,0.12369,0.25784
+uf,SE,1970,sem_energia_e_bens,Emprego e proteção,0.54021,0.05688,0.11856
+uf,SP,1970,sem_energia_e_bens,Moradia,0.11235,0.02337,0.0797
+uf,SP,1970,sem_energia_e_bens,Serviços básicos,0.29305,0.05978,0.20383
+uf,SP,1970,sem_energia_e_bens,Padrão de vida,0.40892,0.08588,0.29283
+uf,SP,1970,sem_energia_e_bens,Educação,0.43029,0.08104,0.27633
+uf,SP,1970,sem_energia_e_bens,Emprego e proteção,0.56779,0.0432,0.1473
+uf,TO,1970,sem_energia_e_bens,Moradia,0.32135,0.07129,0.12559
+uf,TO,1970,sem_energia_e_bens,Serviços básicos,0.65592,0.14456,0.25467
+uf,TO,1970,sem_energia_e_bens,Padrão de vida,0.64414,0.14306,0.25201
+uf,TO,1970,sem_energia_e_bens,Educação,0.64775,0.14339,0.25259
+uf,TO,1970,sem_energia_e_bens,Emprego e proteção,0.59134,0.06536,0.11514
 uf,AC,1980,sem_energia_e_bens,Moradia,0.23668,0.05195,0.10952
 uf,AC,1980,sem_energia_e_bens,Serviços básicos,0.56983,0.11594,0.24441
 uf,AC,1980,sem_energia_e_bens,Padrão de vida,0.48921,0.1082,0.22808
@@ -1649,6 +2969,356 @@ uf,TO,2022,sem_energia_e_bens,Serviços básicos,0.19041,0.0159,0.19665
 uf,TO,2022,sem_energia_e_bens,Padrão de vida,0.15253,0.02901,0.35884
 uf,TO,2022,sem_energia_e_bens,Educação,0.08278,0.00885,0.10944
 uf,TO,2022,sem_energia_e_bens,Emprego e proteção,0.46207,0.02196,0.27166
+rm,Belo Horizonte,1970,dez_indicadores,Moradia,0.10283,0.02164,0.0645
+rm,Belo Horizonte,1970,dez_indicadores,Serviços básicos,0.3827,0.07921,0.23613
+rm,Belo Horizonte,1970,dez_indicadores,Padrão de vida,0.4618,0.09796,0.29202
+rm,Belo Horizonte,1970,dez_indicadores,Educação,0.44979,0.08961,0.26711
+rm,Belo Horizonte,1970,dez_indicadores,Emprego e proteção,0.5594,0.04705,0.14024
+rm,Belém,1970,dez_indicadores,Moradia,0.17385,0.03777,0.09605
+rm,Belém,1970,dez_indicadores,Serviços básicos,0.41482,0.08807,0.22393
+rm,Belém,1970,dez_indicadores,Padrão de vida,0.53625,0.11454,0.29122
+rm,Belém,1970,dez_indicadores,Educação,0.47564,0.09829,0.24992
+rm,Belém,1970,dez_indicadores,Emprego e proteção,0.58811,0.05462,0.13888
+rm,Curitiba,1970,dez_indicadores,Moradia,0.09371,0.01949,0.05949
+rm,Curitiba,1970,dez_indicadores,Serviços básicos,0.41636,0.08441,0.25769
+rm,Curitiba,1970,dez_indicadores,Padrão de vida,0.43718,0.09285,0.28346
+rm,Curitiba,1970,dez_indicadores,Educação,0.42434,0.08465,0.25842
+rm,Curitiba,1970,dez_indicadores,Emprego e proteção,0.56913,0.04617,0.14094
+rm,Fortaleza,1970,dez_indicadores,Moradia,0.19611,0.04325,0.0945
+rm,Fortaleza,1970,dez_indicadores,Serviços básicos,0.567,0.12055,0.26344
+rm,Fortaleza,1970,dez_indicadores,Padrão de vida,0.57521,0.12585,0.27501
+rm,Fortaleza,1970,dez_indicadores,Educação,0.5118,0.10982,0.23998
+rm,Fortaleza,1970,dez_indicadores,Emprego e proteção,0.58208,0.05815,0.12707
+rm,Nove RMs,1970,dez_indicadores,Moradia,0.1013,0.02087,0.07554
+rm,Nove RMs,1970,dez_indicadores,Serviços básicos,0.30858,0.062,0.22445
+rm,Nove RMs,1970,dez_indicadores,Padrão de vida,0.38367,0.08001,0.28966
+rm,Nove RMs,1970,dez_indicadores,Educação,0.39372,0.07301,0.2643
+rm,Nove RMs,1970,dez_indicadores,Emprego e proteção,0.55665,0.04034,0.14604
+rm,Porto Alegre,1970,dez_indicadores,Moradia,0.08115,0.01645,0.0588
+rm,Porto Alegre,1970,dez_indicadores,Serviços básicos,0.31743,0.06478,0.23159
+rm,Porto Alegre,1970,dez_indicadores,Padrão de vida,0.40916,0.08482,0.30324
+rm,Porto Alegre,1970,dez_indicadores,Educação,0.38239,0.07265,0.25971
+rm,Porto Alegre,1970,dez_indicadores,Emprego e proteção,0.54946,0.04102,0.14666
+rm,Recife,1970,dez_indicadores,Moradia,0.15867,0.03453,0.08712
+rm,Recife,1970,dez_indicadores,Serviços básicos,0.43821,0.09417,0.23757
+rm,Recife,1970,dez_indicadores,Padrão de vida,0.53878,0.11459,0.2891
+rm,Recife,1970,dez_indicadores,Educação,0.48013,0.09979,0.25175
+rm,Recife,1970,dez_indicadores,Emprego e proteção,0.57781,0.0533,0.13446
+rm,Rio de Janeiro,1970,dez_indicadores,Moradia,0.09236,0.01855,0.07869
+rm,Rio de Janeiro,1970,dez_indicadores,Serviços básicos,0.22844,0.0454,0.19256
+rm,Rio de Janeiro,1970,dez_indicadores,Padrão de vida,0.35689,0.07222,0.30636
+rm,Rio de Janeiro,1970,dez_indicadores,Educação,0.35233,0.0632,0.26809
+rm,Rio de Janeiro,1970,dez_indicadores,Emprego e proteção,0.54952,0.03638,0.15431
+rm,Salvador,1970,dez_indicadores,Moradia,0.13794,0.02962,0.08352
+rm,Salvador,1970,dez_indicadores,Serviços básicos,0.41861,0.08603,0.2426
+rm,Salvador,1970,dez_indicadores,Padrão de vida,0.48235,0.10265,0.28945
+rm,Salvador,1970,dez_indicadores,Educação,0.44335,0.08861,0.24987
+rm,Salvador,1970,dez_indicadores,Emprego e proteção,0.54314,0.04772,0.13456
+rm,São Paulo,1970,dez_indicadores,Moradia,0.0825,0.01639,0.07057
+rm,São Paulo,1970,dez_indicadores,Serviços básicos,0.27551,0.05253,0.22616
+rm,São Paulo,1970,dez_indicadores,Padrão de vida,0.30584,0.06379,0.27466
+rm,São Paulo,1970,dez_indicadores,Educação,0.37688,0.06423,0.27654
+rm,São Paulo,1970,dez_indicadores,Emprego e proteção,0.55525,0.03532,0.15206
+rm,Belo Horizonte,1980,dez_indicadores,Moradia,0.05526,0.01004,0.04932
+rm,Belo Horizonte,1980,dez_indicadores,Serviços básicos,0.2657,0.04563,0.22409
+rm,Belo Horizonte,1980,dez_indicadores,Padrão de vida,0.27173,0.05769,0.28329
+rm,Belo Horizonte,1980,dez_indicadores,Educação,0.34642,0.0595,0.29216
+rm,Belo Horizonte,1980,dez_indicadores,Emprego e proteção,0.50651,0.03078,0.15114
+rm,Belém,1980,dez_indicadores,Moradia,0.08435,0.01704,0.06565
+rm,Belém,1980,dez_indicadores,Serviços básicos,0.28634,0.05354,0.20619
+rm,Belém,1980,dez_indicadores,Padrão de vida,0.40073,0.08206,0.31603
+rm,Belém,1980,dez_indicadores,Educação,0.36478,0.06807,0.26216
+rm,Belém,1980,dez_indicadores,Emprego e proteção,0.53788,0.03894,0.14997
+rm,Curitiba,1980,dez_indicadores,Moradia,0.05109,0.00918,0.04681
+rm,Curitiba,1980,dez_indicadores,Serviços básicos,0.23326,0.04245,0.21647
+rm,Curitiba,1980,dez_indicadores,Padrão de vida,0.27616,0.05717,0.29155
+rm,Curitiba,1980,dez_indicadores,Educação,0.34198,0.05822,0.29693
+rm,Curitiba,1980,dez_indicadores,Emprego e proteção,0.50644,0.02907,0.14824
+rm,Fortaleza,1980,dez_indicadores,Moradia,0.11943,0.02559,0.07767
+rm,Fortaleza,1980,dez_indicadores,Serviços básicos,0.40955,0.07898,0.23974
+rm,Fortaleza,1980,dez_indicadores,Padrão de vida,0.44671,0.09543,0.28967
+rm,Fortaleza,1980,dez_indicadores,Educação,0.43704,0.08711,0.26441
+rm,Fortaleza,1980,dez_indicadores,Emprego e proteção,0.50975,0.04234,0.1285
+rm,Nove RMs,1980,dez_indicadores,Moradia,0.06161,0.01078,0.06668
+rm,Nove RMs,1980,dez_indicadores,Serviços básicos,0.20701,0.03311,0.20478
+rm,Nove RMs,1980,dez_indicadores,Padrão de vida,0.22443,0.04635,0.28665
+rm,Nove RMs,1980,dez_indicadores,Educação,0.30591,0.04694,0.29031
+rm,Nove RMs,1980,dez_indicadores,Emprego e proteção,0.49154,0.02451,0.15158
+rm,Porto Alegre,1980,dez_indicadores,Moradia,0.04278,0.0067,0.0476
+rm,Porto Alegre,1980,dez_indicadores,Serviços básicos,0.18993,0.02951,0.20965
+rm,Porto Alegre,1980,dez_indicadores,Padrão de vida,0.19971,0.0403,0.28628
+rm,Porto Alegre,1980,dez_indicadores,Educação,0.29134,0.04271,0.30339
+rm,Porto Alegre,1980,dez_indicadores,Emprego e proteção,0.45115,0.02155,0.15309
+rm,Recife,1980,dez_indicadores,Moradia,0.09469,0.01954,0.06864
+rm,Recife,1980,dez_indicadores,Serviços básicos,0.35032,0.06511,0.22878
+rm,Recife,1980,dez_indicadores,Padrão de vida,0.40634,0.0863,0.30324
+rm,Recife,1980,dez_indicadores,Educação,0.37596,0.07383,0.25939
+rm,Recife,1980,dez_indicadores,Emprego e proteção,0.52047,0.03983,0.13995
+rm,Rio de Janeiro,1980,dez_indicadores,Moradia,0.053,0.00847,0.06045
+rm,Rio de Janeiro,1980,dez_indicadores,Serviços básicos,0.1742,0.02646,0.18897
+rm,Rio de Janeiro,1980,dez_indicadores,Padrão de vida,0.2153,0.04306,0.30747
+rm,Rio de Janeiro,1980,dez_indicadores,Educação,0.26045,0.03958,0.28262
+rm,Rio de Janeiro,1980,dez_indicadores,Emprego e proteção,0.49135,0.02248,0.16049
+rm,Salvador,1980,dez_indicadores,Moradia,0.08978,0.01806,0.07917
+rm,Salvador,1980,dez_indicadores,Serviços básicos,0.2849,0.04857,0.21298
+rm,Salvador,1980,dez_indicadores,Padrão de vida,0.32104,0.06699,0.29375
+rm,Salvador,1980,dez_indicadores,Educação,0.35081,0.0619,0.27139
+rm,Salvador,1980,dez_indicadores,Emprego e proteção,0.49752,0.03255,0.14271
+rm,São Paulo,1980,dez_indicadores,Moradia,0.05758,0.0093,0.07974
+rm,São Paulo,1980,dez_indicadores,Serviços básicos,0.15975,0.02169,0.18601
+rm,São Paulo,1980,dez_indicadores,Padrão de vida,0.14311,0.0297,0.25478
+rm,São Paulo,1980,dez_indicadores,Educação,0.2951,0.03743,0.32104
+rm,São Paulo,1980,dez_indicadores,Emprego e proteção,0.48517,0.01847,0.15844
+rm,Belo Horizonte,1991,dez_indicadores,Moradia,0.04591,0.00793,0.04594
+rm,Belo Horizonte,1991,dez_indicadores,Serviços básicos,0.12469,0.02323,0.13454
+rm,Belo Horizonte,1991,dez_indicadores,Padrão de vida,0.3896,0.06565,0.38024
+rm,Belo Horizonte,1991,dez_indicadores,Educação,0.25971,0.04812,0.27871
+rm,Belo Horizonte,1991,dez_indicadores,Emprego e proteção,0.44453,0.02772,0.16058
+rm,Belém,1991,dez_indicadores,Moradia,0.06849,0.01403,0.05865
+rm,Belém,1991,dez_indicadores,Serviços básicos,0.26165,0.05015,0.20971
+rm,Belém,1991,dez_indicadores,Padrão de vida,0.44884,0.08238,0.34448
+rm,Belém,1991,dez_indicadores,Educação,0.28719,0.05573,0.23302
+rm,Belém,1991,dez_indicadores,Emprego e proteção,0.51552,0.03686,0.15414
+rm,Curitiba,1991,dez_indicadores,Moradia,0.04864,0.00845,0.05393
+rm,Curitiba,1991,dez_indicadores,Serviços básicos,0.13146,0.02377,0.15171
+rm,Curitiba,1991,dez_indicadores,Padrão de vida,0.33688,0.05677,0.36231
+rm,Curitiba,1991,dez_indicadores,Educação,0.24551,0.04294,0.27406
+rm,Curitiba,1991,dez_indicadores,Emprego e proteção,0.44871,0.02475,0.15798
+rm,Fortaleza,1991,dez_indicadores,Moradia,0.07333,0.01554,0.05383
+rm,Fortaleza,1991,dez_indicadores,Serviços básicos,0.33259,0.06491,0.22482
+rm,Fortaleza,1991,dez_indicadores,Padrão de vida,0.51265,0.09873,0.34196
+rm,Fortaleza,1991,dez_indicadores,Educação,0.33072,0.06828,0.23647
+rm,Fortaleza,1991,dez_indicadores,Emprego e proteção,0.48953,0.04127,0.14292
+rm,Nove RMs,1991,dez_indicadores,Moradia,0.04673,0.00803,0.05254
+rm,Nove RMs,1991,dez_indicadores,Serviços básicos,0.13268,0.02349,0.15372
+rm,Nove RMs,1991,dez_indicadores,Padrão de vida,0.33995,0.05646,0.36948
+rm,Nove RMs,1991,dez_indicadores,Educação,0.23241,0.03998,0.26167
+rm,Nove RMs,1991,dez_indicadores,Emprego e proteção,0.45542,0.02484,0.16259
+rm,Porto Alegre,1991,dez_indicadores,Moradia,0.04,0.00618,0.04593
+rm,Porto Alegre,1991,dez_indicadores,Serviços básicos,0.09793,0.01717,0.12763
+rm,Porto Alegre,1991,dez_indicadores,Padrão de vida,0.33249,0.05191,0.38576
+rm,Porto Alegre,1991,dez_indicadores,Educação,0.22798,0.03786,0.28138
+rm,Porto Alegre,1991,dez_indicadores,Emprego e proteção,0.40285,0.02143,0.15929
+rm,Recife,1991,dez_indicadores,Moradia,0.06471,0.01339,0.05557
+rm,Recife,1991,dez_indicadores,Serviços básicos,0.23281,0.04453,0.18487
+rm,Recife,1991,dez_indicadores,Padrão de vida,0.47316,0.08768,0.36396
+rm,Recife,1991,dez_indicadores,Educação,0.27916,0.05691,0.23624
+rm,Recife,1991,dez_indicadores,Emprego e proteção,0.50282,0.03839,0.15935
+rm,Rio de Janeiro,1991,dez_indicadores,Moradia,0.03824,0.00644,0.04524
+rm,Rio de Janeiro,1991,dez_indicadores,Serviços básicos,0.13087,0.02264,0.15903
+rm,Rio de Janeiro,1991,dez_indicadores,Padrão de vida,0.36036,0.05444,0.3824
+rm,Rio de Janeiro,1991,dez_indicadores,Educação,0.19496,0.03518,0.24711
+rm,Rio de Janeiro,1991,dez_indicadores,Emprego e proteção,0.45379,0.02366,0.16622
+rm,Salvador,1991,dez_indicadores,Moradia,0.05426,0.01097,0.0541
+rm,Salvador,1991,dez_indicadores,Serviços básicos,0.17894,0.03368,0.16613
+rm,Salvador,1991,dez_indicadores,Padrão de vida,0.43805,0.07467,0.36827
+rm,Salvador,1991,dez_indicadores,Educação,0.27065,0.05202,0.25659
+rm,Salvador,1991,dez_indicadores,Emprego e proteção,0.46325,0.03141,0.15491
+rm,São Paulo,1991,dez_indicadores,Moradia,0.04452,0.00665,0.05987
+rm,São Paulo,1991,dez_indicadores,Serviços básicos,0.08157,0.01251,0.11263
+rm,São Paulo,1991,dez_indicadores,Padrão de vida,0.24653,0.04083,0.36771
+rm,São Paulo,1991,dez_indicadores,Educação,0.22011,0.03176,0.28598
+rm,São Paulo,1991,dez_indicadores,Emprego e proteção,0.45349,0.0193,0.17382
+rm,Belo Horizonte,2000,dez_indicadores,Moradia,0.04158,0.00607,0.06095
+rm,Belo Horizonte,2000,dez_indicadores,Serviços básicos,0.0791,0.01185,0.11896
+rm,Belo Horizonte,2000,dez_indicadores,Padrão de vida,0.26,0.03991,0.40081
+rm,Belo Horizonte,2000,dez_indicadores,Educação,0.15556,0.02334,0.23435
+rm,Belo Horizonte,2000,dez_indicadores,Emprego e proteção,0.44192,0.01842,0.18494
+rm,Belém,2000,dez_indicadores,Moradia,0.06454,0.01224,0.06788
+rm,Belém,2000,dez_indicadores,Serviços básicos,0.24007,0.03856,0.21375
+rm,Belém,2000,dez_indicadores,Padrão de vida,0.37243,0.06519,0.3614
+rm,Belém,2000,dez_indicadores,Educação,0.18404,0.03444,0.19095
+rm,Belém,2000,dez_indicadores,Emprego e proteção,0.50472,0.02995,0.16602
+rm,Curitiba,2000,dez_indicadores,Moradia,0.0335,0.0047,0.05505
+rm,Curitiba,2000,dez_indicadores,Serviços básicos,0.07904,0.01116,0.13084
+rm,Curitiba,2000,dez_indicadores,Padrão de vida,0.21331,0.03298,0.38653
+rm,Curitiba,2000,dez_indicadores,Educação,0.15248,0.02109,0.2472
+rm,Curitiba,2000,dez_indicadores,Emprego e proteção,0.42136,0.01539,0.18038
+rm,Fortaleza,2000,dez_indicadores,Moradia,0.04131,0.00796,0.04067
+rm,Fortaleza,2000,dez_indicadores,Serviços básicos,0.24043,0.04196,0.21428
+rm,Fortaleza,2000,dez_indicadores,Padrão de vida,0.41029,0.07284,0.372
+rm,Fortaleza,2000,dez_indicadores,Educação,0.21226,0.04072,0.20798
+rm,Fortaleza,2000,dez_indicadores,Emprego e proteção,0.48574,0.03232,0.16506
+rm,Nove RMs,2000,dez_indicadores,Moradia,0.04061,0.00595,0.06081
+rm,Nove RMs,2000,dez_indicadores,Serviços básicos,0.09767,0.01453,0.14849
+rm,Nove RMs,2000,dez_indicadores,Padrão de vida,0.24345,0.03764,0.3846
+rm,Nove RMs,2000,dez_indicadores,Educação,0.14929,0.022,0.22481
+rm,Nove RMs,2000,dez_indicadores,Emprego e proteção,0.448,0.01774,0.18129
+rm,Porto Alegre,2000,dez_indicadores,Moradia,0.03107,0.00383,0.05041
+rm,Porto Alegre,2000,dez_indicadores,Serviços básicos,0.0742,0.00941,0.12387
+rm,Porto Alegre,2000,dez_indicadores,Padrão de vida,0.19799,0.0296,0.38972
+rm,Porto Alegre,2000,dez_indicadores,Educação,0.15227,0.01937,0.25503
+rm,Porto Alegre,2000,dez_indicadores,Emprego e proteção,0.39829,0.01374,0.18097
+rm,Recife,2000,dez_indicadores,Moradia,0.03777,0.00705,0.03958
+rm,Recife,2000,dez_indicadores,Serviços básicos,0.2247,0.03562,0.19994
+rm,Recife,2000,dez_indicadores,Padrão de vida,0.38001,0.06807,0.38209
+rm,Recife,2000,dez_indicadores,Educação,0.18951,0.03606,0.20239
+rm,Recife,2000,dez_indicadores,Emprego e proteção,0.50229,0.03136,0.176
+rm,Rio de Janeiro,2000,dez_indicadores,Moradia,0.03438,0.00475,0.05616
+rm,Rio de Janeiro,2000,dez_indicadores,Serviços básicos,0.09332,0.01259,0.14882
+rm,Rio de Janeiro,2000,dez_indicadores,Padrão de vida,0.2259,0.0325,0.38422
+rm,Rio de Janeiro,2000,dez_indicadores,Educação,0.1343,0.01918,0.22673
+rm,Rio de Janeiro,2000,dez_indicadores,Emprego e proteção,0.44277,0.01557,0.18407
+rm,Salvador,2000,dez_indicadores,Moradia,0.03402,0.00622,0.04851
+rm,Salvador,2000,dez_indicadores,Serviços básicos,0.10367,0.01785,0.13925
+rm,Salvador,2000,dez_indicadores,Padrão de vida,0.34754,0.05073,0.39586
+rm,Salvador,2000,dez_indicadores,Educação,0.17509,0.03043,0.23742
+rm,Salvador,2000,dez_indicadores,Emprego e proteção,0.46506,0.02294,0.17895
+rm,São Paulo,2000,dez_indicadores,Moradia,0.04716,0.0063,0.0874
+rm,São Paulo,2000,dez_indicadores,Serviços básicos,0.05566,0.00762,0.10568
+rm,São Paulo,2000,dez_indicadores,Padrão de vida,0.18871,0.02786,0.38635
+rm,São Paulo,2000,dez_indicadores,Educação,0.13272,0.01653,0.22923
+rm,São Paulo,2000,dez_indicadores,Emprego e proteção,0.44554,0.0138,0.19134
+rm,Belo Horizonte,2010,dez_indicadores,Moradia,0.0255,0.00201,0.04988
+rm,Belo Horizonte,2010,dez_indicadores,Serviços básicos,0.04418,0.00395,0.09786
+rm,Belo Horizonte,2010,dez_indicadores,Padrão de vida,0.13647,0.01674,0.41456
+rm,Belo Horizonte,2010,dez_indicadores,Educação,0.10244,0.0095,0.23536
+rm,Belo Horizonte,2010,dez_indicadores,Emprego e proteção,0.34747,0.00817,0.20234
+rm,Belém,2010,dez_indicadores,Moradia,0.03633,0.00606,0.05108
+rm,Belém,2010,dez_indicadores,Serviços básicos,0.26688,0.02927,0.24684
+rm,Belém,2010,dez_indicadores,Padrão de vida,0.25548,0.04402,0.3713
+rm,Belém,2010,dez_indicadores,Educação,0.10943,0.01758,0.14824
+rm,Belém,2010,dez_indicadores,Emprego e proteção,0.44012,0.02164,0.18253
+rm,Curitiba,2010,dez_indicadores,Moradia,0.03063,0.00241,0.06912
+rm,Curitiba,2010,dez_indicadores,Serviços básicos,0.04757,0.00389,0.11174
+rm,Curitiba,2010,dez_indicadores,Padrão de vida,0.09885,0.01308,0.37591
+rm,Curitiba,2010,dez_indicadores,Educação,0.10441,0.00875,0.25145
+rm,Curitiba,2010,dez_indicadores,Emprego e proteção,0.3228,0.00667,0.19178
+rm,Fortaleza,2010,dez_indicadores,Moradia,0.02206,0.00343,0.03377
+rm,Fortaleza,2010,dez_indicadores,Serviços básicos,0.16831,0.02027,0.19954
+rm,Fortaleza,2010,dez_indicadores,Padrão de vida,0.26903,0.04036,0.39721
+rm,Fortaleza,2010,dez_indicadores,Educação,0.12195,0.01839,0.18102
+rm,Fortaleza,2010,dez_indicadores,Emprego e proteção,0.40868,0.01915,0.18845
+rm,Nove RMs,2010,dez_indicadores,Moradia,0.02621,0.00263,0.05041
+rm,Nove RMs,2010,dez_indicadores,Serviços básicos,0.0761,0.00766,0.147
+rm,Nove RMs,2010,dez_indicadores,Padrão de vida,0.16043,0.02081,0.39937
+rm,Nove RMs,2010,dez_indicadores,Educação,0.09916,0.01078,0.20689
+rm,Nove RMs,2010,dez_indicadores,Emprego e proteção,0.36492,0.01023,0.19633
+rm,Porto Alegre,2010,dez_indicadores,Moradia,0.03015,0.00268,0.07251
+rm,Porto Alegre,2010,dez_indicadores,Serviços básicos,0.06493,0.00453,0.12237
+rm,Porto Alegre,2010,dez_indicadores,Padrão de vida,0.10388,0.01388,0.37474
+rm,Porto Alegre,2010,dez_indicadores,Educação,0.10225,0.00902,0.24347
+rm,Porto Alegre,2010,dez_indicadores,Emprego e proteção,0.3125,0.00692,0.18692
+rm,Recife,2010,dez_indicadores,Moradia,0.02293,0.00334,0.03215
+rm,Recife,2010,dez_indicadores,Serviços básicos,0.18939,0.02095,0.20148
+rm,Recife,2010,dez_indicadores,Padrão de vida,0.26219,0.0419,0.40293
+rm,Recife,2010,dez_indicadores,Educação,0.11613,0.01769,0.1701
+rm,Recife,2010,dez_indicadores,Emprego e proteção,0.43174,0.02011,0.19334
+rm,Rio de Janeiro,2010,dez_indicadores,Moradia,0.01944,0.00177,0.03727
+rm,Rio de Janeiro,2010,dez_indicadores,Serviços básicos,0.0798,0.00718,0.15145
+rm,Rio de Janeiro,2010,dez_indicadores,Padrão de vida,0.15351,0.01888,0.39849
+rm,Rio de Janeiro,2010,dez_indicadores,Educação,0.09342,0.0101,0.2132
+rm,Rio de Janeiro,2010,dez_indicadores,Emprego e proteção,0.3701,0.00946,0.19959
+rm,Salvador,2010,dez_indicadores,Moradia,0.02013,0.00275,0.04417
+rm,Salvador,2010,dez_indicadores,Serviços básicos,0.05585,0.00703,0.11273
+rm,Salvador,2010,dez_indicadores,Padrão de vida,0.22606,0.02604,0.41769
+rm,Salvador,2010,dez_indicadores,Educação,0.10798,0.01417,0.2272
+rm,Salvador,2010,dez_indicadores,Emprego e proteção,0.38608,0.01236,0.19821
+rm,São Paulo,2010,dez_indicadores,Moradia,0.03071,0.00274,0.07241
+rm,São Paulo,2010,dez_indicadores,Serviços básicos,0.03697,0.00358,0.09471
+rm,São Paulo,2010,dez_indicadores,Padrão de vida,0.13481,0.01541,0.4074
+rm,São Paulo,2010,dez_indicadores,Educação,0.09088,0.00839,0.22179
+rm,São Paulo,2010,dez_indicadores,Emprego e proteção,0.3534,0.0077,0.20368
+rm,Belo Horizonte,2022,dez_indicadores,Moradia,0.02202,0.00111,0.06637
+rm,Belo Horizonte,2022,dez_indicadores,Serviços básicos,0.02851,0.00159,0.09464
+rm,Belo Horizonte,2022,dez_indicadores,Padrão de vida,0.09859,0.00741,0.44198
+rm,Belo Horizonte,2022,dez_indicadores,Educação,0.04837,0.00293,0.17462
+rm,Belo Horizonte,2022,dez_indicadores,Emprego e proteção,0.30664,0.00373,0.22239
+rm,Belém,2022,dez_indicadores,Moradia,0.02413,0.00262,0.04091
+rm,Belém,2022,dez_indicadores,Serviços básicos,0.20651,0.01529,0.23896
+rm,Belém,2022,dez_indicadores,Padrão de vida,0.19562,0.0264,0.41262
+rm,Belém,2022,dez_indicadores,Educação,0.05414,0.00648,0.10124
+rm,Belém,2022,dez_indicadores,Emprego e proteção,0.41549,0.0132,0.20627
+rm,Curitiba,2022,dez_indicadores,Moradia,0.02239,0.00106,0.06942
+rm,Curitiba,2022,dez_indicadores,Serviços básicos,0.03407,0.00161,0.10607
+rm,Curitiba,2022,dez_indicadores,Padrão de vida,0.0729,0.00638,0.41982
+rm,Curitiba,2022,dez_indicadores,Educação,0.04888,0.00287,0.18859
+rm,Curitiba,2022,dez_indicadores,Emprego e proteção,0.29402,0.00328,0.2161
+rm,Fortaleza,2022,dez_indicadores,Moradia,0.01716,0.00173,0.0344
+rm,Fortaleza,2022,dez_indicadores,Serviços básicos,0.11901,0.01011,0.20109
+rm,Fortaleza,2022,dez_indicadores,Padrão de vida,0.18683,0.02131,0.42405
+rm,Fortaleza,2022,dez_indicadores,Educação,0.06535,0.00646,0.12848
+rm,Fortaleza,2022,dez_indicadores,Emprego e proteção,0.38337,0.01066,0.21199
+rm,Nove RMs,2022,dez_indicadores,Moradia,0.02162,0.00149,0.05377
+rm,Nove RMs,2022,dez_indicadores,Serviços básicos,0.05797,0.00416,0.15054
+rm,Nove RMs,2022,dez_indicadores,Padrão de vida,0.1274,0.01185,0.42825
+rm,Nove RMs,2022,dez_indicadores,Educação,0.05212,0.00424,0.15317
+rm,Nove RMs,2022,dez_indicadores,Emprego e proteção,0.33476,0.00593,0.21428
+rm,Porto Alegre,2022,dez_indicadores,Moradia,0.02234,0.00108,0.06186
+rm,Porto Alegre,2022,dez_indicadores,Serviços básicos,0.04711,0.00204,0.11692
+rm,Porto Alegre,2022,dez_indicadores,Padrão de vida,0.07839,0.00724,0.41392
+rm,Porto Alegre,2022,dez_indicadores,Educação,0.05276,0.00341,0.19504
+rm,Porto Alegre,2022,dez_indicadores,Emprego e proteção,0.28413,0.00371,0.21227
+rm,Recife,2022,dez_indicadores,Moradia,0.01676,0.00181,0.02927
+rm,Recife,2022,dez_indicadores,Serviços básicos,0.1673,0.01365,0.22066
+rm,Recife,2022,dez_indicadores,Padrão de vida,0.19612,0.02606,0.42129
+rm,Recife,2022,dez_indicadores,Educação,0.06476,0.00739,0.11939
+rm,Recife,2022,dez_indicadores,Emprego e proteção,0.39062,0.01295,0.20939
+rm,Rio de Janeiro,2022,dez_indicadores,Moradia,0.01787,0.00126,0.04087
+rm,Rio de Janeiro,2022,dez_indicadores,Serviços básicos,0.06912,0.00469,0.15233
+rm,Rio de Janeiro,2022,dez_indicadores,Padrão de vida,0.14251,0.01331,0.43209
+rm,Rio de Janeiro,2022,dez_indicadores,Educação,0.05571,0.00491,0.15936
+rm,Rio de Janeiro,2022,dez_indicadores,Emprego e proteção,0.34821,0.00663,0.21534
+rm,Salvador,2022,dez_indicadores,Moradia,0.01941,0.00166,0.0531
+rm,Salvador,2022,dez_indicadores,Serviços básicos,0.03503,0.00311,0.09958
+rm,Salvador,2022,dez_indicadores,Padrão de vida,0.18301,0.014,0.44856
+rm,Salvador,2022,dez_indicadores,Educação,0.05987,0.00562,0.18012
+rm,Salvador,2022,dez_indicadores,Emprego e proteção,0.36372,0.00683,0.21864
+rm,São Paulo,2022,dez_indicadores,Moradia,0.02534,0.00164,0.08846
+rm,São Paulo,2022,dez_indicadores,Serviços básicos,0.02439,0.00175,0.09406
+rm,São Paulo,2022,dez_indicadores,Padrão de vida,0.10595,0.00799,0.43062
+rm,São Paulo,2022,dez_indicadores,Educação,0.04514,0.00315,0.16998
+rm,São Paulo,2022,dez_indicadores,Emprego e proteção,0.31975,0.00402,0.21688
+rm,Belo Horizonte,1970,oficial,Moradia,0.10283,0.02192,0.05378
+rm,Belo Horizonte,1970,oficial,Serviços básicos,0.46532,0.10019,0.24577
+rm,Belo Horizonte,1970,oficial,Padrão de vida,0.68353,0.14578,0.35759
+rm,Belo Horizonte,1970,oficial,Educação,0.44979,0.09147,0.22438
+rm,Belo Horizonte,1970,oficial,Emprego e proteção,0.5594,0.0483,0.11848
+rm,Belém,1970,oficial,Moradia,0.17385,0.03808,0.08052
+rm,Belém,1970,oficial,Serviços básicos,0.51489,0.11212,0.23704
+rm,Belém,1970,oficial,Padrão de vida,0.77474,0.16748,0.35408
+rm,Belém,1970,oficial,Educação,0.47564,0.09945,0.21025
+rm,Belém,1970,oficial,Emprego e proteção,0.58811,0.05587,0.11811
+rm,Curitiba,1970,oficial,Moradia,0.09371,0.01968,0.04924
+rm,Curitiba,1970,oficial,Serviços básicos,0.51328,0.10859,0.27172
+rm,Curitiba,1970,oficial,Padrão de vida,0.64347,0.13771,0.34457
+rm,Curitiba,1970,oficial,Educação,0.42434,0.08625,0.21582
+rm,Curitiba,1970,oficial,Emprego e proteção,0.56913,0.04741,0.11864
+rm,Fortaleza,1970,oficial,Moradia,0.19611,0.04333,0.07725
+rm,Fortaleza,1970,oficial,Serviços básicos,0.74832,0.1624,0.28953
+rm,Fortaleza,1970,oficial,Padrão de vida,0.84628,0.1859,0.33143
+rm,Fortaleza,1970,oficial,Educação,0.5118,0.11046,0.19694
+rm,Fortaleza,1970,oficial,Emprego e proteção,0.58208,0.05882,0.10486
+rm,Nove RMs,1970,oficial,Moradia,0.1013,0.02122,0.06395
+rm,Nove RMs,1970,oficial,Serviços básicos,0.36266,0.07651,0.23061
+rm,Nove RMs,1970,oficial,Padrão de vida,0.56037,0.1173,0.35354
+rm,Nove RMs,1970,oficial,Educação,0.39372,0.07507,0.22627
+rm,Nove RMs,1970,oficial,Emprego e proteção,0.55665,0.04168,0.12562
+rm,Porto Alegre,1970,oficial,Moradia,0.08115,0.01684,0.04922
+rm,Porto Alegre,1970,oficial,Serviços básicos,0.38962,0.08309,0.24289
+rm,Porto Alegre,1970,oficial,Padrão de vida,0.59855,0.12513,0.36577
+rm,Porto Alegre,1970,oficial,Educação,0.38239,0.07451,0.2178
+rm,Porto Alegre,1970,oficial,Emprego e proteção,0.54946,0.04253,0.12431
+rm,Recife,1970,oficial,Moradia,0.15867,0.03473,0.07284
+rm,Recife,1970,oficial,Serviços básicos,0.52953,0.11597,0.24319
+rm,Recife,1970,oficial,Padrão de vida,0.79091,0.17081,0.35818
+rm,Recife,1970,oficial,Educação,0.48013,0.10089,0.21156
+rm,Recife,1970,oficial,Emprego e proteção,0.57781,0.05448,0.11424
+rm,Rio de Janeiro,1970,oficial,Moradia,0.09236,0.01893,0.06744
+rm,Rio de Janeiro,1970,oficial,Serviços básicos,0.26611,0.05623,0.20027
+rm,Rio de Janeiro,1970,oficial,Padrão de vida,0.50399,0.1028,0.36616
+rm,Rio de Janeiro,1970,oficial,Educação,0.35233,0.0652,0.23224
+rm,Rio de Janeiro,1970,oficial,Emprego e proteção,0.54952,0.03759,0.1339
+rm,Salvador,1970,oficial,Moradia,0.13794,0.03006,0.06919
+rm,Salvador,1970,oficial,Serviços básicos,0.51624,0.11086,0.25521
+rm,Salvador,1970,oficial,Padrão de vida,0.71641,0.15385,0.35415
+rm,Salvador,1970,oficial,Educação,0.44335,0.09061,0.20859
+rm,Salvador,1970,oficial,Emprego e proteção,0.54314,0.04903,0.11286
+rm,São Paulo,1970,oficial,Moradia,0.0825,0.01679,0.06091
+rm,São Paulo,1970,oficial,Serviços básicos,0.29913,0.06059,0.21986
+rm,São Paulo,1970,oficial,Padrão de vida,0.45719,0.09441,0.3426
+rm,São Paulo,1970,oficial,Educação,0.37688,0.06692,0.24284
+rm,São Paulo,1970,oficial,Emprego e proteção,0.55525,0.03687,0.13379
 rm,Belo Horizonte,1980,oficial,Moradia,0.05526,0.01042,0.04222
 rm,Belo Horizonte,1980,oficial,Serviços básicos,0.29869,0.05641,0.22855
 rm,Belo Horizonte,1980,oficial,Padrão de vida,0.39467,0.08283,0.33559
@@ -1899,6 +3569,56 @@ rm,São Paulo,2022,oficial,Serviços básicos,0.02439,0.00199,0.05454
 rm,São Paulo,2022,oficial,Padrão de vida,0.10595,0.01694,0.46373
 rm,São Paulo,2022,oficial,Educação,0.04514,0.00359,0.09839
 rm,São Paulo,2022,oficial,Emprego e proteção,0.39147,0.01216,0.33297
+rm,Belo Horizonte,1970,sem_energia_e_bens,Moradia,0.10283,0.02164,0.0645
+rm,Belo Horizonte,1970,sem_energia_e_bens,Serviços básicos,0.3827,0.07921,0.23613
+rm,Belo Horizonte,1970,sem_energia_e_bens,Padrão de vida,0.4618,0.09796,0.29202
+rm,Belo Horizonte,1970,sem_energia_e_bens,Educação,0.44979,0.08961,0.26711
+rm,Belo Horizonte,1970,sem_energia_e_bens,Emprego e proteção,0.5594,0.04705,0.14024
+rm,Belém,1970,sem_energia_e_bens,Moradia,0.17385,0.03777,0.09605
+rm,Belém,1970,sem_energia_e_bens,Serviços básicos,0.41482,0.08807,0.22393
+rm,Belém,1970,sem_energia_e_bens,Padrão de vida,0.53625,0.11454,0.29122
+rm,Belém,1970,sem_energia_e_bens,Educação,0.47564,0.09829,0.24992
+rm,Belém,1970,sem_energia_e_bens,Emprego e proteção,0.58811,0.05462,0.13888
+rm,Curitiba,1970,sem_energia_e_bens,Moradia,0.09371,0.01949,0.05949
+rm,Curitiba,1970,sem_energia_e_bens,Serviços básicos,0.41636,0.08441,0.25769
+rm,Curitiba,1970,sem_energia_e_bens,Padrão de vida,0.43718,0.09285,0.28346
+rm,Curitiba,1970,sem_energia_e_bens,Educação,0.42434,0.08465,0.25842
+rm,Curitiba,1970,sem_energia_e_bens,Emprego e proteção,0.56913,0.04617,0.14094
+rm,Fortaleza,1970,sem_energia_e_bens,Moradia,0.19611,0.04325,0.0945
+rm,Fortaleza,1970,sem_energia_e_bens,Serviços básicos,0.567,0.12055,0.26344
+rm,Fortaleza,1970,sem_energia_e_bens,Padrão de vida,0.57521,0.12585,0.27501
+rm,Fortaleza,1970,sem_energia_e_bens,Educação,0.5118,0.10982,0.23998
+rm,Fortaleza,1970,sem_energia_e_bens,Emprego e proteção,0.58208,0.05815,0.12707
+rm,Nove RMs,1970,sem_energia_e_bens,Moradia,0.1013,0.02087,0.07554
+rm,Nove RMs,1970,sem_energia_e_bens,Serviços básicos,0.30858,0.062,0.22445
+rm,Nove RMs,1970,sem_energia_e_bens,Padrão de vida,0.38367,0.08001,0.28966
+rm,Nove RMs,1970,sem_energia_e_bens,Educação,0.39372,0.07301,0.2643
+rm,Nove RMs,1970,sem_energia_e_bens,Emprego e proteção,0.55665,0.04034,0.14604
+rm,Porto Alegre,1970,sem_energia_e_bens,Moradia,0.08115,0.01645,0.0588
+rm,Porto Alegre,1970,sem_energia_e_bens,Serviços básicos,0.31743,0.06478,0.23159
+rm,Porto Alegre,1970,sem_energia_e_bens,Padrão de vida,0.40916,0.08482,0.30324
+rm,Porto Alegre,1970,sem_energia_e_bens,Educação,0.38239,0.07265,0.25971
+rm,Porto Alegre,1970,sem_energia_e_bens,Emprego e proteção,0.54946,0.04102,0.14666
+rm,Recife,1970,sem_energia_e_bens,Moradia,0.15867,0.03453,0.08712
+rm,Recife,1970,sem_energia_e_bens,Serviços básicos,0.43821,0.09417,0.23757
+rm,Recife,1970,sem_energia_e_bens,Padrão de vida,0.53878,0.11459,0.2891
+rm,Recife,1970,sem_energia_e_bens,Educação,0.48013,0.09979,0.25175
+rm,Recife,1970,sem_energia_e_bens,Emprego e proteção,0.57781,0.0533,0.13446
+rm,Rio de Janeiro,1970,sem_energia_e_bens,Moradia,0.09236,0.01855,0.07869
+rm,Rio de Janeiro,1970,sem_energia_e_bens,Serviços básicos,0.22844,0.0454,0.19256
+rm,Rio de Janeiro,1970,sem_energia_e_bens,Padrão de vida,0.35689,0.07222,0.30636
+rm,Rio de Janeiro,1970,sem_energia_e_bens,Educação,0.35233,0.0632,0.26809
+rm,Rio de Janeiro,1970,sem_energia_e_bens,Emprego e proteção,0.54952,0.03638,0.15431
+rm,Salvador,1970,sem_energia_e_bens,Moradia,0.13794,0.02962,0.08352
+rm,Salvador,1970,sem_energia_e_bens,Serviços básicos,0.41861,0.08603,0.2426
+rm,Salvador,1970,sem_energia_e_bens,Padrão de vida,0.48235,0.10265,0.28945
+rm,Salvador,1970,sem_energia_e_bens,Educação,0.44335,0.08861,0.24987
+rm,Salvador,1970,sem_energia_e_bens,Emprego e proteção,0.54314,0.04772,0.13456
+rm,São Paulo,1970,sem_energia_e_bens,Moradia,0.0825,0.01639,0.07057
+rm,São Paulo,1970,sem_energia_e_bens,Serviços básicos,0.27551,0.05253,0.22616
+rm,São Paulo,1970,sem_energia_e_bens,Padrão de vida,0.30584,0.06379,0.27466
+rm,São Paulo,1970,sem_energia_e_bens,Educação,0.37688,0.06423,0.27654
+rm,São Paulo,1970,sem_energia_e_bens,Emprego e proteção,0.55525,0.03532,0.15206
 rm,Belo Horizonte,1980,sem_energia_e_bens,Moradia,0.05526,0.01011,0.04875
 rm,Belo Horizonte,1980,sem_energia_e_bens,Serviços básicos,0.2657,0.04608,0.22227
 rm,Belo Horizonte,1980,sem_energia_e_bens,Padrão de vida,0.27173,0.05797,0.27962
@@ -2149,6 +3869,76 @@ rm,São Paulo,2022,sem_energia_e_bens,Serviços básicos,0.02439,0.00199,0.05454
 rm,São Paulo,2022,sem_energia_e_bens,Padrão de vida,0.10595,0.01694,0.46373
 rm,São Paulo,2022,sem_energia_e_bens,Educação,0.04514,0.00359,0.09839
 rm,São Paulo,2022,sem_energia_e_bens,Emprego e proteção,0.39147,0.01216,0.33297
+situacao,Rural,1970,dez_indicadores,Moradia,0.28117,0.06229,0.11298
+situacao,Rural,1970,dez_indicadores,Serviços básicos,0.63622,0.14034,0.25457
+situacao,Rural,1970,dez_indicadores,Padrão de vida,0.6423,0.14256,0.25859
+situacao,Rural,1970,dez_indicadores,Educação,0.6379,0.14101,0.25579
+situacao,Rural,1970,dez_indicadores,Emprego e proteção,0.5911,0.06509,0.11806
+situacao,Urbano,1970,dez_indicadores,Moradia,0.09835,0.02054,0.06459
+situacao,Urbano,1970,dez_indicadores,Serviços básicos,0.33824,0.07013,0.22054
+situacao,Urbano,1970,dez_indicadores,Padrão de vida,0.45598,0.09582,0.30135
+situacao,Urbano,1970,dez_indicadores,Educação,0.43538,0.0854,0.26858
+situacao,Urbano,1970,dez_indicadores,Emprego e proteção,0.56332,0.04609,0.14494
+situacao,Rural,1980,dez_indicadores,Moradia,0.22551,0.04929,0.10018
+situacao,Rural,1980,dez_indicadores,Serviços básicos,0.58269,0.12534,0.25472
+situacao,Rural,1980,dez_indicadores,Padrão de vida,0.56641,0.1254,0.25484
+situacao,Rural,1980,dez_indicadores,Educação,0.61194,0.13274,0.26976
+situacao,Rural,1980,dez_indicadores,Emprego e proteção,0.56245,0.05929,0.1205
+situacao,Urbano,1980,dez_indicadores,Moradia,0.06217,0.01129,0.05514
+situacao,Urbano,1980,dez_indicadores,Serviços básicos,0.23569,0.0412,0.2013
+situacao,Urbano,1980,dez_indicadores,Padrão de vida,0.29727,0.06174,0.30163
+situacao,Urbano,1980,dez_indicadores,Educação,0.35307,0.0599,0.29263
+situacao,Urbano,1980,dez_indicadores,Emprego e proteção,0.50466,0.03056,0.1493
+situacao,Rural,1991,dez_indicadores,Moradia,0.18988,0.04142,0.09032
+situacao,Rural,1991,dez_indicadores,Serviços básicos,0.52007,0.11202,0.24424
+situacao,Rural,1991,dez_indicadores,Padrão de vida,0.61025,0.13278,0.28949
+situacao,Rural,1991,dez_indicadores,Educação,0.52977,0.11538,0.25156
+situacao,Rural,1991,dez_indicadores,Emprego e proteção,0.54351,0.05705,0.1244
+situacao,Urbano,1991,dez_indicadores,Moradia,0.05203,0.00944,0.04909
+situacao,Urbano,1991,dez_indicadores,Serviços básicos,0.17233,0.03167,0.16466
+situacao,Urbano,1991,dez_indicadores,Padrão de vida,0.403,0.07043,0.36622
+situacao,Urbano,1991,dez_indicadores,Educação,0.27407,0.05062,0.26324
+situacao,Urbano,1991,dez_indicadores,Emprego e proteção,0.46179,0.03015,0.15679
+situacao,Rural,2000,dez_indicadores,Moradia,0.10497,0.02135,0.05901
+situacao,Rural,2000,dez_indicadores,Serviços básicos,0.46705,0.09315,0.25746
+situacao,Rural,2000,dez_indicadores,Padrão de vida,0.52965,0.11425,0.31575
+situacao,Rural,2000,dez_indicadores,Educação,0.39472,0.08164,0.22563
+situacao,Rural,2000,dez_indicadores,Emprego e proteção,0.52949,0.05144,0.14216
+situacao,Urbano,2000,dez_indicadores,Moradia,0.04001,0.00619,0.04859
+situacao,Urbano,2000,dez_indicadores,Serviços básicos,0.13426,0.02093,0.16447
+situacao,Urbano,2000,dez_indicadores,Padrão de vida,0.29503,0.04871,0.38265
+situacao,Urbano,2000,dez_indicadores,Educação,0.18251,0.0293,0.23019
+situacao,Urbano,2000,dez_indicadores,Emprego e proteção,0.44956,0.02216,0.1741
+situacao,Rural,2010,dez_indicadores,Moradia,0.1018,0.01821,0.07329
+situacao,Rural,2010,dez_indicadores,Serviços básicos,0.39705,0.06413,0.25807
+situacao,Rural,2010,dez_indicadores,Padrão de vida,0.38419,0.08085,0.32534
+situacao,Rural,2010,dez_indicadores,Educação,0.26553,0.04613,0.18564
+situacao,Rural,2010,dez_indicadores,Emprego e proteção,0.46237,0.03918,0.15767
+situacao,Urbano,2010,dez_indicadores,Moradia,0.02904,0.00327,0.04859
+situacao,Urbano,2010,dez_indicadores,Serviços básicos,0.11151,0.01139,0.16903
+situacao,Urbano,2010,dez_indicadores,Padrão de vida,0.17895,0.02633,0.39085
+situacao,Urbano,2010,dez_indicadores,Educação,0.11746,0.01358,0.20149
+situacao,Urbano,2010,dez_indicadores,Emprego e proteção,0.37152,0.0128,0.19005
+situacao,Rural,2022,dez_indicadores,Moradia,0.06709,0.009,0.06165
+situacao,Rural,2022,dez_indicadores,Serviços básicos,0.33099,0.03939,0.26974
+situacao,Rural,2022,dez_indicadores,Padrão de vida,0.25394,0.05058,0.34634
+situacao,Rural,2022,dez_indicadores,Educação,0.15528,0.0197,0.1349
+situacao,Rural,2022,dez_indicadores,Emprego e proteção,0.4526,0.02736,0.18737
+situacao,Urbano,2022,dez_indicadores,Moradia,0.02128,0.0016,0.04697
+situacao,Urbano,2022,dez_indicadores,Serviços básicos,0.0813,0.00596,0.17554
+situacao,Urbano,2022,dez_indicadores,Padrão de vida,0.13052,0.01422,0.41833
+situacao,Urbano,2022,dez_indicadores,Educação,0.0627,0.00507,0.14917
+situacao,Urbano,2022,dez_indicadores,Emprego e proteção,0.33889,0.00714,0.20998
+situacao,Rural,1970,oficial,Moradia,0.28117,0.06238,0.08995
+situacao,Rural,1970,oficial,Serviços básicos,0.94168,0.20904,0.30143
+situacao,Rural,1970,oficial,Padrão de vida,0.96984,0.21531,0.31046
+situacao,Rural,1970,oficial,Educação,0.6379,0.14147,0.204
+situacao,Rural,1970,oficial,Emprego e proteção,0.5911,0.06531,0.09417
+situacao,Urbano,1970,oficial,Moradia,0.09835,0.02084,0.05361
+situacao,Urbano,1970,oficial,Serviços básicos,0.41976,0.0903,0.23227
+situacao,Urbano,1970,oficial,Padrão de vida,0.67166,0.14274,0.36716
+situacao,Urbano,1970,oficial,Educação,0.43538,0.08732,0.22462
+situacao,Urbano,1970,oficial,Emprego e proteção,0.56332,0.04756,0.12233
 situacao,Rural,1980,oficial,Moradia,0.22551,0.04967,0.07699
 situacao,Rural,1980,oficial,Serviços básicos,0.84457,0.1862,0.28861
 situacao,Rural,1980,oficial,Padrão de vida,0.85912,0.19041,0.29514
@@ -2199,6 +3989,16 @@ situacao,Urbano,2022,oficial,Serviços básicos,0.0813,0.00685,0.12985
 situacao,Urbano,2022,oficial,Padrão de vida,0.13052,0.0223,0.42304
 situacao,Urbano,2022,oficial,Educação,0.0627,0.00579,0.1098
 situacao,Urbano,2022,oficial,Emprego e proteção,0.41915,0.01598,0.30314
+situacao,Rural,1970,sem_energia_e_bens,Moradia,0.28117,0.06229,0.11298
+situacao,Rural,1970,sem_energia_e_bens,Serviços básicos,0.63622,0.14034,0.25457
+situacao,Rural,1970,sem_energia_e_bens,Padrão de vida,0.6423,0.14256,0.25859
+situacao,Rural,1970,sem_energia_e_bens,Educação,0.6379,0.14101,0.25579
+situacao,Rural,1970,sem_energia_e_bens,Emprego e proteção,0.5911,0.06509,0.11806
+situacao,Urbano,1970,sem_energia_e_bens,Moradia,0.09835,0.02054,0.06459
+situacao,Urbano,1970,sem_energia_e_bens,Serviços básicos,0.33824,0.07013,0.22054
+situacao,Urbano,1970,sem_energia_e_bens,Padrão de vida,0.45598,0.09582,0.30135
+situacao,Urbano,1970,sem_energia_e_bens,Educação,0.43538,0.0854,0.26858
+situacao,Urbano,1970,sem_energia_e_bens,Emprego e proteção,0.56332,0.04609,0.14494
 situacao,Rural,1980,sem_energia_e_bens,Moradia,0.22551,0.04949,0.09533
 situacao,Rural,1980,sem_energia_e_bens,Serviços básicos,0.58269,0.12673,0.24411
 situacao,Rural,1980,sem_energia_e_bens,Padrão de vida,0.56641,0.12549,0.24171
@@ -2249,6 +4049,76 @@ situacao,Urbano,2022,sem_energia_e_bens,Serviços básicos,0.0813,0.00685,0.1298
 situacao,Urbano,2022,sem_energia_e_bens,Padrão de vida,0.13052,0.0223,0.42304
 situacao,Urbano,2022,sem_energia_e_bens,Educação,0.0627,0.00579,0.1098
 situacao,Urbano,2022,sem_energia_e_bens,Emprego e proteção,0.41915,0.01598,0.30314
+sexo,Homem,1970,dez_indicadores,Moradia,0.17621,0.03831,0.09137
+sexo,Homem,1970,dez_indicadores,Serviços básicos,0.46466,0.09988,0.23824
+sexo,Homem,1970,dez_indicadores,Padrão de vida,0.53281,0.11554,0.27559
+sexo,Homem,1970,dez_indicadores,Educação,0.52467,0.10973,0.26172
+sexo,Homem,1970,dez_indicadores,Emprego e proteção,0.59291,0.05579,0.13307
+sexo,Mulher,1970,dez_indicadores,Moradia,0.16306,0.03541,0.09152
+sexo,Mulher,1970,dez_indicadores,Serviços básicos,0.4473,0.09609,0.24831
+sexo,Mulher,1970,dez_indicadores,Padrão de vida,0.5401,0.11374,0.29392
+sexo,Mulher,1970,dez_indicadores,Educação,0.4852,0.10051,0.25973
+sexo,Mulher,1970,dez_indicadores,Emprego e proteção,0.44525,0.04122,0.10652
+sexo,Homem,1980,dez_indicadores,Moradia,0.11312,0.0231,0.07856
+sexo,Homem,1980,dez_indicadores,Serviços básicos,0.34215,0.06692,0.22762
+sexo,Homem,1980,dez_indicadores,Padrão de vida,0.37492,0.08059,0.27412
+sexo,Homem,1980,dez_indicadores,Educação,0.4344,0.0826,0.28097
+sexo,Homem,1980,dez_indicadores,Emprego e proteção,0.54316,0.04078,0.13872
+sexo,Mulher,1980,dez_indicadores,Moradia,0.0941,0.01899,0.07223
+sexo,Mulher,1980,dez_indicadores,Serviços básicos,0.31401,0.06078,0.23121
+sexo,Mulher,1980,dez_indicadores,Padrão de vida,0.38718,0.08018,0.30498
+sexo,Mulher,1980,dez_indicadores,Educação,0.40019,0.07423,0.28236
+sexo,Mulher,1980,dez_indicadores,Emprego e proteção,0.39457,0.02871,0.10922
+sexo,Homem,1991,dez_indicadores,Moradia,0.08544,0.01714,0.0671
+sexo,Homem,1991,dez_indicadores,Serviços básicos,0.25424,0.05036,0.19717
+sexo,Homem,1991,dez_indicadores,Padrão de vida,0.44603,0.08476,0.33187
+sexo,Homem,1991,dez_indicadores,Educação,0.33213,0.06547,0.25632
+sexo,Homem,1991,dez_indicadores,Emprego e proteção,0.50134,0.03768,0.14753
+sexo,Mulher,1991,dez_indicadores,Moradia,0.06469,0.01263,0.05654
+sexo,Mulher,1991,dez_indicadores,Serviços básicos,0.21503,0.04257,0.19062
+sexo,Mulher,1991,dez_indicadores,Padrão de vida,0.45452,0.07965,0.35666
+sexo,Mulher,1991,dez_indicadores,Educação,0.31523,0.0604,0.27046
+sexo,Mulher,1991,dez_indicadores,Emprego e proteção,0.38035,0.02808,0.12572
+sexo,Homem,2000,dez_indicadores,Moradia,0.05476,0.00947,0.05483
+sexo,Homem,2000,dez_indicadores,Serviços básicos,0.20201,0.03523,0.20396
+sexo,Homem,2000,dez_indicadores,Padrão de vida,0.33315,0.06094,0.35279
+sexo,Homem,2000,dez_indicadores,Educação,0.21938,0.03879,0.22454
+sexo,Homem,2000,dez_indicadores,Emprego e proteção,0.48022,0.02831,0.16388
+sexo,Mulher,2000,dez_indicadores,Moradia,0.03896,0.00642,0.04361
+sexo,Mulher,2000,dez_indicadores,Serviços básicos,0.1526,0.02615,0.17767
+sexo,Mulher,2000,dez_indicadores,Padrão de vida,0.33719,0.05569,0.37832
+sexo,Mulher,2000,dez_indicadores,Educação,0.21342,0.03573,0.24272
+sexo,Mulher,2000,dez_indicadores,Emprego e proteção,0.4104,0.02321,0.15768
+sexo,Homem,2010,dez_indicadores,Moradia,0.04308,0.00598,0.06302
+sexo,Homem,2010,dez_indicadores,Serviços básicos,0.16253,0.02026,0.2134
+sexo,Homem,2010,dez_indicadores,Padrão de vida,0.20099,0.03406,0.35873
+sexo,Homem,2010,dez_indicadores,Educação,0.13543,0.01789,0.18839
+sexo,Homem,2010,dez_indicadores,Emprego e proteção,0.38951,0.01675,0.17645
+sexo,Mulher,2010,dez_indicadores,Moradia,0.03343,0.00445,0.04942
+sexo,Mulher,2010,dez_indicadores,Serviços básicos,0.13517,0.01663,0.18485
+sexo,Mulher,2010,dez_indicadores,Padrão de vida,0.21914,0.03404,0.37832
+sexo,Mulher,2010,dez_indicadores,Educação,0.14318,0.01866,0.20735
+sexo,Mulher,2010,dez_indicadores,Emprego e proteção,0.37627,0.0162,0.18005
+sexo,Homem,2022,dez_indicadores,Moradia,0.02836,0.00252,0.05768
+sexo,Homem,2022,dez_indicadores,Serviços básicos,0.11775,0.00986,0.22582
+sexo,Homem,2022,dez_indicadores,Padrão de vida,0.12188,0.01647,0.37714
+sexo,Homem,2022,dez_indicadores,Educação,0.07183,0.00615,0.14092
+sexo,Homem,2022,dez_indicadores,Emprego e proteção,0.34483,0.00867,0.19843
+sexo,Mulher,2022,dez_indicadores,Moradia,0.02482,0.0024,0.04746
+sexo,Mulher,2022,dez_indicadores,Serviços básicos,0.10287,0.00987,0.19517
+sexo,Mulher,2022,dez_indicadores,Padrão de vida,0.16886,0.02053,0.4058
+sexo,Mulher,2022,dez_indicadores,Educação,0.07525,0.00742,0.14676
+sexo,Mulher,2022,dez_indicadores,Emprego e proteção,0.35977,0.01036,0.2048
+sexo,Homem,1970,oficial,Moradia,0.17621,0.03852,0.07414
+sexo,Homem,1970,oficial,Serviços básicos,0.64084,0.14055,0.27052
+sexo,Homem,1970,oficial,Padrão de vida,0.79367,0.17281,0.33263
+sexo,Homem,1970,oficial,Educação,0.52467,0.11095,0.21355
+sexo,Homem,1970,oficial,Emprego e proteção,0.59291,0.05671,0.10915
+sexo,Mulher,1970,oficial,Moradia,0.16306,0.03566,0.07284
+sexo,Mulher,1970,oficial,Serviços básicos,0.61329,0.13469,0.2751
+sexo,Mulher,1970,oficial,Padrão de vida,0.81319,0.17443,0.35626
+sexo,Mulher,1970,oficial,Educação,0.4852,0.10247,0.20928
+sexo,Mulher,1970,oficial,Emprego e proteção,0.44525,0.04236,0.08653
 sexo,Homem,1980,oficial,Moradia,0.11312,0.02352,0.06314
 sexo,Homem,1980,oficial,Serviços básicos,0.44926,0.09329,0.25046
 sexo,Homem,1980,oficial,Padrão de vida,0.54634,0.11765,0.31586
@@ -2299,6 +4169,16 @@ sexo,Mulher,2022,oficial,Serviços básicos,0.10287,0.01099,0.14969
 sexo,Mulher,2022,oficial,Padrão de vida,0.16886,0.02998,0.40831
 sexo,Mulher,2022,oficial,Educação,0.07525,0.00829,0.11293
 sexo,Mulher,2022,oficial,Emprego e proteção,0.45463,0.02152,0.29308
+sexo,Homem,1970,sem_energia_e_bens,Moradia,0.17621,0.03831,0.09137
+sexo,Homem,1970,sem_energia_e_bens,Serviços básicos,0.46466,0.09988,0.23824
+sexo,Homem,1970,sem_energia_e_bens,Padrão de vida,0.53281,0.11554,0.27559
+sexo,Homem,1970,sem_energia_e_bens,Educação,0.52467,0.10973,0.26172
+sexo,Homem,1970,sem_energia_e_bens,Emprego e proteção,0.59291,0.05579,0.13307
+sexo,Mulher,1970,sem_energia_e_bens,Moradia,0.16306,0.03541,0.09152
+sexo,Mulher,1970,sem_energia_e_bens,Serviços básicos,0.4473,0.09609,0.24831
+sexo,Mulher,1970,sem_energia_e_bens,Padrão de vida,0.5401,0.11374,0.29392
+sexo,Mulher,1970,sem_energia_e_bens,Educação,0.4852,0.10051,0.25973
+sexo,Mulher,1970,sem_energia_e_bens,Emprego e proteção,0.44525,0.04122,0.10652
 sexo,Homem,1980,sem_energia_e_bens,Moradia,0.11312,0.02323,0.07561
 sexo,Homem,1980,sem_energia_e_bens,Serviços básicos,0.34215,0.06782,0.22076
 sexo,Homem,1980,sem_energia_e_bens,Padrão de vida,0.37492,0.08084,0.26314
@@ -2349,6 +4229,126 @@ sexo,Mulher,2022,sem_energia_e_bens,Serviços básicos,0.10287,0.01099,0.14969
 sexo,Mulher,2022,sem_energia_e_bens,Padrão de vida,0.16886,0.02998,0.40831
 sexo,Mulher,2022,sem_energia_e_bens,Educação,0.07525,0.00829,0.11293
 sexo,Mulher,2022,sem_energia_e_bens,Emprego e proteção,0.45463,0.02152,0.29308
+cor,Amarela,1980,dez_indicadores,Moradia,0.04784,0.00749,0.08337
+cor,Amarela,1980,dez_indicadores,Serviços básicos,0.15133,0.02049,0.22796
+cor,Amarela,1980,dez_indicadores,Padrão de vida,0.12702,0.02448,0.27236
+cor,Amarela,1980,dez_indicadores,Educação,0.17482,0.0232,0.25816
+cor,Amarela,1980,dez_indicadores,Emprego e proteção,0.52611,0.01421,0.15816
+cor,Branca,1980,dez_indicadores,Moradia,0.07368,0.01379,0.0636
+cor,Branca,1980,dez_indicadores,Serviços básicos,0.25974,0.0476,0.21952
+cor,Branca,1980,dez_indicadores,Padrão de vida,0.29407,0.06165,0.28429
+cor,Branca,1980,dez_indicadores,Educação,0.35705,0.06202,0.28598
+cor,Branca,1980,dez_indicadores,Emprego e proteção,0.51818,0.03179,0.1466
+cor,Parda,1980,dez_indicadores,Moradia,0.1591,0.03411,0.08729
+cor,Parda,1980,dez_indicadores,Serviços básicos,0.44858,0.09207,0.23558
+cor,Parda,1980,dez_indicadores,Padrão de vida,0.49075,0.1067,0.27302
+cor,Parda,1980,dez_indicadores,Educação,0.5296,0.10834,0.27723
+cor,Parda,1980,dez_indicadores,Emprego e proteção,0.53281,0.04959,0.12688
+cor,Preta,1980,dez_indicadores,Moradia,0.16383,0.035,0.0927
+cor,Preta,1980,dez_indicadores,Serviços básicos,0.42424,0.08613,0.22814
+cor,Preta,1980,dez_indicadores,Padrão de vida,0.48179,0.10438,0.27646
+cor,Preta,1980,dez_indicadores,Educação,0.52928,0.10612,0.28108
+cor,Preta,1980,dez_indicadores,Emprego e proteção,0.49259,0.04591,0.12161
+cor,Amarela,1991,dez_indicadores,Moradia,0.0323,0.00409,0.06487
+cor,Amarela,1991,dez_indicadores,Serviços básicos,0.08036,0.01036,0.16427
+cor,Amarela,1991,dez_indicadores,Padrão de vida,0.17364,0.02375,0.37661
+cor,Amarela,1991,dez_indicadores,Educação,0.10389,0.0139,0.22047
+cor,Amarela,1991,dez_indicadores,Emprego e proteção,0.45274,0.01096,0.17377
+cor,Branca,1991,dez_indicadores,Moradia,0.05798,0.01047,0.05714
+cor,Branca,1991,dez_indicadores,Serviços básicos,0.17606,0.03255,0.17762
+cor,Branca,1991,dez_indicadores,Padrão de vida,0.37335,0.06526,0.35613
+cor,Branca,1991,dez_indicadores,Educação,0.25454,0.04636,0.25296
+cor,Branca,1991,dez_indicadores,Emprego e proteção,0.46441,0.02861,0.15615
+cor,Indígena,1991,dez_indicadores,Moradia,0.2792,0.06137,0.13221
+cor,Indígena,1991,dez_indicadores,Serviços básicos,0.48893,0.10641,0.22923
+cor,Indígena,1991,dez_indicadores,Padrão de vida,0.58625,0.12464,0.26849
+cor,Indígena,1991,dez_indicadores,Educação,0.54564,0.11819,0.25459
+cor,Indígena,1991,dez_indicadores,Emprego e proteção,0.53043,0.05361,0.11548
+cor,Parda,1991,dez_indicadores,Moradia,0.10907,0.0231,0.06989
+cor,Parda,1991,dez_indicadores,Serviços básicos,0.33685,0.06945,0.21008
+cor,Parda,1991,dez_indicadores,Padrão de vida,0.53742,0.10654,0.32227
+cor,Parda,1991,dez_indicadores,Educação,0.41756,0.08629,0.26103
+cor,Parda,1991,dez_indicadores,Emprego e proteção,0.50114,0.0452,0.13673
+cor,Preta,1991,dez_indicadores,Moradia,0.11457,0.02437,0.0751
+cor,Preta,1991,dez_indicadores,Serviços básicos,0.30692,0.06398,0.19722
+cor,Preta,1991,dez_indicadores,Padrão de vida,0.5443,0.10571,0.32583
+cor,Preta,1991,dez_indicadores,Educação,0.43057,0.08803,0.27135
+cor,Preta,1991,dez_indicadores,Emprego e proteção,0.46876,0.04234,0.1305
+cor,Amarela,2000,dez_indicadores,Moradia,0.02637,0.00305,0.06147
+cor,Amarela,2000,dez_indicadores,Serviços básicos,0.07852,0.00953,0.19216
+cor,Amarela,2000,dez_indicadores,Padrão de vida,0.13373,0.01826,0.36807
+cor,Amarela,2000,dez_indicadores,Educação,0.07836,0.0103,0.20765
+cor,Amarela,2000,dez_indicadores,Emprego e proteção,0.43056,0.00847,0.17065
+cor,Branca,2000,dez_indicadores,Moradia,0.04113,0.00616,0.05334
+cor,Branca,2000,dez_indicadores,Serviços básicos,0.139,0.02121,0.18362
+cor,Branca,2000,dez_indicadores,Padrão de vida,0.25706,0.04284,0.3709
+cor,Branca,2000,dez_indicadores,Educação,0.16509,0.02558,0.22141
+cor,Branca,2000,dez_indicadores,Emprego e proteção,0.44129,0.01972,0.17073
+cor,Indígena,2000,dez_indicadores,Moradia,0.10234,0.02069,0.0758
+cor,Indígena,2000,dez_indicadores,Serviços básicos,0.30483,0.06016,0.22036
+cor,Indígena,2000,dez_indicadores,Padrão de vida,0.44498,0.08619,0.31571
+cor,Indígena,2000,dez_indicadores,Educação,0.3371,0.0662,0.24249
+cor,Indígena,2000,dez_indicadores,Emprego e proteção,0.50378,0.03976,0.14564
+cor,Parda,2000,dez_indicadores,Moradia,0.06219,0.01176,0.05058
+cor,Parda,2000,dez_indicadores,Serviços básicos,0.25899,0.04862,0.2092
+cor,Parda,2000,dez_indicadores,Padrão de vida,0.43365,0.08156,0.35093
+cor,Parda,2000,dez_indicadores,Educação,0.28381,0.05376,0.23128
+cor,Parda,2000,dez_indicadores,Emprego e proteção,0.49301,0.03672,0.15801
+cor,Preta,2000,dez_indicadores,Moradia,0.06633,0.01255,0.05577
+cor,Preta,2000,dez_indicadores,Serviços básicos,0.23077,0.04429,0.1968
+cor,Preta,2000,dez_indicadores,Padrão de vida,0.43122,0.07914,0.35161
+cor,Preta,2000,dez_indicadores,Educação,0.29169,0.05419,0.24077
+cor,Preta,2000,dez_indicadores,Emprego e proteção,0.4769,0.0349,0.15505
+cor,Amarela,2010,dez_indicadores,Moradia,0.03403,0.00454,0.05617
+cor,Amarela,2010,dez_indicadores,Serviços básicos,0.13968,0.01688,0.20898
+cor,Amarela,2010,dez_indicadores,Padrão de vida,0.1914,0.02975,0.36826
+cor,Amarela,2010,dez_indicadores,Educação,0.11442,0.01532,0.18968
+cor,Amarela,2010,dez_indicadores,Emprego e proteção,0.3702,0.01429,0.1769
+cor,Branca,2010,dez_indicadores,Moradia,0.03058,0.00319,0.05706
+cor,Branca,2010,dez_indicadores,Serviços básicos,0.10805,0.01047,0.18719
+cor,Branca,2010,dez_indicadores,Padrão de vida,0.142,0.021,0.37541
+cor,Branca,2010,dez_indicadores,Educação,0.10373,0.0109,0.19477
+cor,Branca,2010,dez_indicadores,Emprego e proteção,0.35395,0.01038,0.18556
+cor,Indígena,2010,dez_indicadores,Moradia,0.14523,0.02979,0.11772
+cor,Indígena,2010,dez_indicadores,Serviços básicos,0.32275,0.05898,0.23309
+cor,Indígena,2010,dez_indicadores,Padrão de vida,0.38321,0.07617,0.30103
+cor,Indígena,2010,dez_indicadores,Educação,0.27522,0.05189,0.20507
+cor,Indígena,2010,dez_indicadores,Emprego e proteção,0.46381,0.03621,0.1431
+cor,Parda,2010,dez_indicadores,Moradia,0.04752,0.00747,0.05688
+cor,Parda,2010,dez_indicadores,Serviços básicos,0.20039,0.02779,0.21166
+cor,Parda,2010,dez_indicadores,Padrão de vida,0.2753,0.04764,0.36282
+cor,Parda,2010,dez_indicadores,Educação,0.17243,0.02543,0.19366
+cor,Parda,2010,dez_indicadores,Emprego e proteção,0.41733,0.02297,0.17497
+cor,Preta,2010,dez_indicadores,Moradia,0.0469,0.00716,0.06038
+cor,Preta,2010,dez_indicadores,Serviços básicos,0.16903,0.02318,0.19554
+cor,Preta,2010,dez_indicadores,Padrão de vida,0.26135,0.04312,0.36367
+cor,Preta,2010,dez_indicadores,Educação,0.17245,0.02436,0.20549
+cor,Preta,2010,dez_indicadores,Emprego e proteção,0.40106,0.02074,0.17493
+cor,Amarela,2022,dez_indicadores,Moradia,0.02028,0.00097,0.06044
+cor,Amarela,2022,dez_indicadores,Serviços básicos,0.04451,0.00286,0.17846
+cor,Amarela,2022,dez_indicadores,Padrão de vida,0.07392,0.00645,0.40316
+cor,Amarela,2022,dez_indicadores,Educação,0.03172,0.0024,0.14985
+cor,Amarela,2022,dez_indicadores,Emprego e proteção,0.28366,0.00333,0.20809
+cor,Branca,2022,dez_indicadores,Moradia,0.02169,0.00135,0.05372
+cor,Branca,2022,dez_indicadores,Serviços básicos,0.075,0.00476,0.18904
+cor,Branca,2022,dez_indicadores,Padrão de vida,0.09473,0.0101,0.40105
+cor,Branca,2022,dez_indicadores,Educação,0.05365,0.00372,0.14763
+cor,Branca,2022,dez_indicadores,Emprego e proteção,0.31693,0.00525,0.20856
+cor,Indígena,2022,dez_indicadores,Moradia,0.09238,0.01763,0.09479
+cor,Indígena,2022,dez_indicadores,Serviços básicos,0.31037,0.04888,0.26287
+cor,Indígena,2022,dez_indicadores,Padrão de vida,0.32361,0.06135,0.32993
+cor,Indígena,2022,dez_indicadores,Educação,0.15822,0.02688,0.14453
+cor,Indígena,2022,dez_indicadores,Emprego e proteção,0.45962,0.03122,0.16788
+cor,Parda,2022,dez_indicadores,Moradia,0.03009,0.00324,0.05007
+cor,Parda,2022,dez_indicadores,Serviços básicos,0.14164,0.01413,0.21815
+cor,Parda,2022,dez_indicadores,Padrão de vida,0.18469,0.02533,0.391
+cor,Parda,2022,dez_indicadores,Educação,0.08808,0.00908,0.14013
+cor,Parda,2022,dez_indicadores,Emprego e proteção,0.38273,0.013,0.20065
+cor,Preta,2022,dez_indicadores,Moradia,0.02952,0.00308,0.05356
+cor,Preta,2022,dez_indicadores,Serviços básicos,0.11987,0.01154,0.20082
+cor,Preta,2022,dez_indicadores,Padrão de vida,0.17777,0.02249,0.39139
+cor,Preta,2022,dez_indicadores,Educação,0.09083,0.00886,0.1542
+cor,Preta,2022,dez_indicadores,Emprego e proteção,0.36691,0.01149,0.20003
 cor,Amarela,1980,oficial,Moradia,0.04784,0.00786,0.06789
 cor,Amarela,1980,oficial,Serviços básicos,0.18021,0.02902,0.25074
 cor,Amarela,1980,oficial,Padrão de vida,0.16988,0.03372,0.2913
@@ -2589,6 +4589,181 @@ cor,Preta,2022,sem_energia_e_bens,Serviços básicos,0.11987,0.01313,0.16178
 cor,Preta,2022,sem_energia_e_bens,Padrão de vida,0.17777,0.03149,0.38794
 cor,Preta,2022,sem_energia_e_bens,Educação,0.09083,0.01009,0.12423
 cor,Preta,2022,sem_energia_e_bens,Emprego e proteção,0.46838,0.02302,0.28361
+arranjo,Casal com filhos,1970,dez_indicadores,Moradia,0.17558,0.03849,0.08683
+arranjo,Casal com filhos,1970,dez_indicadores,Serviços básicos,0.46807,0.10203,0.23019
+arranjo,Casal com filhos,1970,dez_indicadores,Padrão de vida,0.55839,0.1215,0.27413
+arranjo,Casal com filhos,1970,dez_indicadores,Educação,0.56902,0.12066,0.27222
+arranjo,Casal com filhos,1970,dez_indicadores,Emprego e proteção,0.63196,0.06055,0.13662
+arranjo,Casal sem filhos,1970,dez_indicadores,Moradia,0.1562,0.03335,0.09964
+arranjo,Casal sem filhos,1970,dez_indicadores,Serviços básicos,0.43341,0.09085,0.27139
+arranjo,Casal sem filhos,1970,dez_indicadores,Padrão de vida,0.45289,0.0967,0.28885
+arranjo,Casal sem filhos,1970,dez_indicadores,Educação,0.34349,0.06679,0.19952
+arranjo,Casal sem filhos,1970,dez_indicadores,Emprego e proteção,0.55937,0.04707,0.1406
+arranjo,Monoparental,1970,dez_indicadores,Moradia,0.17544,0.03851,0.08952
+arranjo,Monoparental,1970,dez_indicadores,Serviços básicos,0.47318,0.10278,0.23895
+arranjo,Monoparental,1970,dez_indicadores,Padrão de vida,0.56278,0.12059,0.28036
+arranjo,Monoparental,1970,dez_indicadores,Educação,0.56834,0.12068,0.28056
+arranjo,Monoparental,1970,dez_indicadores,Emprego e proteção,0.50037,0.04758,0.11061
+arranjo,Outros,1970,dez_indicadores,Moradia,0.15409,0.03272,0.09902
+arranjo,Outros,1970,dez_indicadores,Serviços básicos,0.4126,0.08575,0.25954
+arranjo,Outros,1970,dez_indicadores,Padrão de vida,0.46816,0.09697,0.2935
+arranjo,Outros,1970,dez_indicadores,Educação,0.39521,0.0783,0.23698
+arranjo,Outros,1970,dez_indicadores,Emprego e proteção,0.436,0.03666,0.11096
+arranjo,Unipessoal,1970,dez_indicadores,Moradia,0.21203,0.04324,0.15871
+arranjo,Unipessoal,1970,dez_indicadores,Serviços básicos,0.46816,0.08828,0.32402
+arranjo,Unipessoal,1970,dez_indicadores,Padrão de vida,0.39334,0.08152,0.29921
+arranjo,Unipessoal,1970,dez_indicadores,Educação,0.28503,0.04756,0.17457
+arranjo,Unipessoal,1970,dez_indicadores,Emprego e proteção,0.13902,0.01185,0.04348
+arranjo,Casal com filhos,1980,dez_indicadores,Moradia,0.11369,0.02369,0.0746
+arranjo,Casal com filhos,1980,dez_indicadores,Serviços básicos,0.34306,0.0694,0.21851
+arranjo,Casal com filhos,1980,dez_indicadores,Padrão de vida,0.40425,0.0872,0.27454
+arranjo,Casal com filhos,1980,dez_indicadores,Educação,0.47142,0.09213,0.29006
+arranjo,Casal com filhos,1980,dez_indicadores,Emprego e proteção,0.58768,0.0452,0.1423
+arranjo,Casal sem filhos,1980,dez_indicadores,Moradia,0.09743,0.01866,0.08972
+arranjo,Casal sem filhos,1980,dez_indicadores,Serviços básicos,0.31662,0.05657,0.27204
+arranjo,Casal sem filhos,1980,dez_indicadores,Padrão de vida,0.27799,0.05836,0.28062
+arranjo,Casal sem filhos,1980,dez_indicadores,Educação,0.27798,0.04511,0.21693
+arranjo,Casal sem filhos,1980,dez_indicadores,Emprego e proteção,0.46197,0.02926,0.14069
+arranjo,Monoparental,1980,dez_indicadores,Moradia,0.10161,0.02124,0.07003
+arranjo,Monoparental,1980,dez_indicadores,Serviços básicos,0.3353,0.06697,0.22084
+arranjo,Monoparental,1980,dez_indicadores,Padrão de vida,0.41296,0.08705,0.28706
+arranjo,Monoparental,1980,dez_indicadores,Educação,0.47614,0.09276,0.30589
+arranjo,Monoparental,1980,dez_indicadores,Emprego e proteção,0.46292,0.03523,0.11619
+arranjo,Outros,1980,dez_indicadores,Moradia,0.09098,0.01678,0.08387
+arranjo,Outros,1980,dez_indicadores,Serviços básicos,0.29118,0.05031,0.25149
+arranjo,Outros,1980,dez_indicadores,Padrão de vida,0.28068,0.05757,0.2878
+arranjo,Outros,1980,dez_indicadores,Educação,0.31813,0.05316,0.26577
+arranjo,Outros,1980,dez_indicadores,Emprego e proteção,0.36048,0.02222,0.11107
+arranjo,Unipessoal,1980,dez_indicadores,Moradia,0.12499,0.02245,0.13038
+arranjo,Unipessoal,1980,dez_indicadores,Serviços básicos,0.35686,0.05551,0.32241
+arranjo,Unipessoal,1980,dez_indicadores,Padrão de vida,0.26238,0.05336,0.30991
+arranjo,Unipessoal,1980,dez_indicadores,Educação,0.25161,0.03225,0.18729
+arranjo,Unipessoal,1980,dez_indicadores,Emprego e proteção,0.13358,0.00861,0.05001
+arranjo,Casal com filhos,1991,dez_indicadores,Moradia,0.08361,0.0172,0.06296
+arranjo,Casal com filhos,1991,dez_indicadores,Serviços básicos,0.25484,0.05179,0.18958
+arranjo,Casal com filhos,1991,dez_indicadores,Padrão de vida,0.4709,0.09,0.32943
+arranjo,Casal com filhos,1991,dez_indicadores,Educação,0.35886,0.07244,0.26514
+arranjo,Casal com filhos,1991,dez_indicadores,Emprego e proteção,0.54559,0.04177,0.15288
+arranjo,Casal sem filhos,1991,dez_indicadores,Moradia,0.07623,0.0138,0.07384
+arranjo,Casal sem filhos,1991,dez_indicadores,Serviços básicos,0.23199,0.04216,0.22564
+arranjo,Casal sem filhos,1991,dez_indicadores,Padrão de vida,0.35989,0.06557,0.35091
+arranjo,Casal sem filhos,1991,dez_indicadores,Educação,0.21888,0.0382,0.20441
+arranjo,Casal sem filhos,1991,dez_indicadores,Emprego e proteção,0.41159,0.02713,0.14519
+arranjo,Monoparental,1991,dez_indicadores,Moradia,0.06721,0.01375,0.05379
+arranjo,Monoparental,1991,dez_indicadores,Serviços básicos,0.23203,0.04699,0.18379
+arranjo,Monoparental,1991,dez_indicadores,Padrão de vida,0.48513,0.08805,0.34437
+arranjo,Monoparental,1991,dez_indicadores,Educação,0.36808,0.07344,0.28721
+arranjo,Monoparental,1991,dez_indicadores,Emprego e proteção,0.44001,0.03345,0.13084
+arranjo,Outros,1991,dez_indicadores,Moradia,0.07434,0.01375,0.07361
+arranjo,Outros,1991,dez_indicadores,Serviços básicos,0.21272,0.03911,0.20939
+arranjo,Outros,1991,dez_indicadores,Padrão de vida,0.37529,0.06493,0.34767
+arranjo,Outros,1991,dez_indicadores,Educação,0.25513,0.04611,0.24691
+arranjo,Outros,1991,dez_indicadores,Emprego e proteção,0.34973,0.02286,0.12242
+arranjo,Unipessoal,1991,dez_indicadores,Moradia,0.10399,0.01869,0.11429
+arranjo,Unipessoal,1991,dez_indicadores,Serviços básicos,0.24971,0.04359,0.26657
+arranjo,Unipessoal,1991,dez_indicadores,Padrão de vida,0.3528,0.06111,0.37377
+arranjo,Unipessoal,1991,dez_indicadores,Educação,0.21078,0.03057,0.18699
+arranjo,Unipessoal,1991,dez_indicadores,Emprego e proteção,0.13562,0.00955,0.05838
+arranjo,Casal com filhos,2000,dez_indicadores,Moradia,0.05244,0.00953,0.051
+arranjo,Casal com filhos,2000,dez_indicadores,Serviços básicos,0.20168,0.03666,0.19606
+arranjo,Casal com filhos,2000,dez_indicadores,Padrão de vida,0.36058,0.06603,0.35317
+arranjo,Casal com filhos,2000,dez_indicadores,Educação,0.23091,0.04306,0.23032
+arranjo,Casal com filhos,2000,dez_indicadores,Emprego e proteção,0.52863,0.03168,0.16945
+arranjo,Casal sem filhos,2000,dez_indicadores,Moradia,0.04609,0.00666,0.05577
+arranjo,Casal sem filhos,2000,dez_indicadores,Serviços básicos,0.17859,0.02669,0.2234
+arranjo,Casal sem filhos,2000,dez_indicadores,Padrão de vida,0.24126,0.04288,0.35882
+arranjo,Casal sem filhos,2000,dez_indicadores,Educação,0.1674,0.02391,0.20008
+arranjo,Casal sem filhos,2000,dez_indicadores,Emprego e proteção,0.38716,0.01935,0.16193
+arranjo,Monoparental,2000,dez_indicadores,Moradia,0.03969,0.00707,0.04147
+arranjo,Monoparental,2000,dez_indicadores,Serviços básicos,0.1674,0.03001,0.17603
+arranjo,Monoparental,2000,dez_indicadores,Padrão de vida,0.36927,0.06296,0.36925
+arranjo,Monoparental,2000,dez_indicadores,Educação,0.23831,0.04296,0.25198
+arranjo,Monoparental,2000,dez_indicadores,Emprego e proteção,0.47065,0.0275,0.16127
+arranjo,Outros,2000,dez_indicadores,Moradia,0.03962,0.00587,0.04649
+arranjo,Outros,2000,dez_indicadores,Serviços básicos,0.15652,0.02505,0.19843
+arranjo,Outros,2000,dez_indicadores,Padrão de vida,0.27529,0.04681,0.37078
+arranjo,Outros,2000,dez_indicadores,Educação,0.18244,0.02891,0.22902
+arranjo,Outros,2000,dez_indicadores,Emprego e proteção,0.38896,0.0196,0.15529
+arranjo,Unipessoal,2000,dez_indicadores,Moradia,0.07117,0.01032,0.09486
+arranjo,Unipessoal,2000,dez_indicadores,Serviços básicos,0.18149,0.02652,0.24387
+arranjo,Unipessoal,2000,dez_indicadores,Padrão de vida,0.2559,0.04127,0.37954
+arranjo,Unipessoal,2000,dez_indicadores,Educação,0.18321,0.0204,0.1876
+arranjo,Unipessoal,2000,dez_indicadores,Emprego e proteção,0.16349,0.01023,0.09412
+arranjo,Casal com filhos,2010,dez_indicadores,Moradia,0.04242,0.00651,0.05662
+arranjo,Casal com filhos,2010,dez_indicadores,Serviços básicos,0.16467,0.02339,0.2035
+arranjo,Casal com filhos,2010,dez_indicadores,Padrão de vida,0.25135,0.04248,0.36957
+arranjo,Casal com filhos,2010,dez_indicadores,Educação,0.13783,0.02185,0.19015
+arranjo,Casal com filhos,2010,dez_indicadores,Emprego e proteção,0.45352,0.02071,0.18017
+arranjo,Casal sem filhos,2010,dez_indicadores,Moradia,0.03421,0.00372,0.06401
+arranjo,Casal sem filhos,2010,dez_indicadores,Serviços básicos,0.14573,0.01316,0.22613
+arranjo,Casal sem filhos,2010,dez_indicadores,Padrão de vida,0.11812,0.01986,0.34132
+arranjo,Casal sem filhos,2010,dez_indicadores,Educação,0.11863,0.01071,0.18413
+arranjo,Casal sem filhos,2010,dez_indicadores,Emprego e proteção,0.31405,0.01073,0.18441
+arranjo,Monoparental,2010,dez_indicadores,Moradia,0.03275,0.00485,0.04569
+arranjo,Monoparental,2010,dez_indicadores,Serviços básicos,0.1377,0.01879,0.17689
+arranjo,Monoparental,2010,dez_indicadores,Padrão de vida,0.26352,0.04043,0.38053
+arranjo,Monoparental,2010,dez_indicadores,Educação,0.15467,0.02332,0.21953
+arranjo,Monoparental,2010,dez_indicadores,Emprego e proteção,0.42397,0.01884,0.17736
+arranjo,Outros,2010,dez_indicadores,Moradia,0.03003,0.00351,0.04931
+arranjo,Outros,2010,dez_indicadores,Serviços básicos,0.12364,0.01358,0.19086
+arranjo,Outros,2010,dez_indicadores,Padrão de vida,0.17264,0.02609,0.36665
+arranjo,Outros,2010,dez_indicadores,Educação,0.12645,0.0153,0.21499
+arranjo,Outros,2010,dez_indicadores,Emprego e proteção,0.36308,0.01268,0.17819
+arranjo,Unipessoal,2010,dez_indicadores,Moradia,0.04719,0.0047,0.10958
+arranjo,Unipessoal,2010,dez_indicadores,Serviços básicos,0.14144,0.01064,0.24823
+arranjo,Unipessoal,2010,dez_indicadores,Padrão de vida,0.09306,0.01386,0.32338
+arranjo,Unipessoal,2010,dez_indicadores,Educação,0.15108,0.00762,0.17781
+arranjo,Unipessoal,2010,dez_indicadores,Emprego e proteção,0.15271,0.00604,0.14099
+arranjo,Casal com filhos,2022,dez_indicadores,Moradia,0.02858,0.00319,0.04981
+arranjo,Casal com filhos,2022,dez_indicadores,Serviços básicos,0.12194,0.0138,0.21518
+arranjo,Casal com filhos,2022,dez_indicadores,Padrão de vida,0.19197,0.02593,0.40442
+arranjo,Casal com filhos,2022,dez_indicadores,Educação,0.05722,0.00798,0.1245
+arranjo,Casal com filhos,2022,dez_indicadores,Emprego e proteção,0.44296,0.01322,0.20609
+arranjo,Casal sem filhos,2022,dez_indicadores,Moradia,0.02315,0.00156,0.05716
+arranjo,Casal sem filhos,2022,dez_indicadores,Serviços básicos,0.10951,0.00647,0.23751
+arranjo,Casal sem filhos,2022,dez_indicadores,Padrão de vida,0.06889,0.00927,0.34046
+arranjo,Casal sem filhos,2022,dez_indicadores,Educação,0.06789,0.00434,0.15916
+arranjo,Casal sem filhos,2022,dez_indicadores,Emprego e proteção,0.3081,0.0056,0.20571
+arranjo,Monoparental,2022,dez_indicadores,Moradia,0.02512,0.00285,0.04578
+arranjo,Monoparental,2022,dez_indicadores,Serviços básicos,0.10443,0.01125,0.18048
+arranjo,Monoparental,2022,dez_indicadores,Padrão de vida,0.21716,0.02557,0.41018
+arranjo,Monoparental,2022,dez_indicadores,Educação,0.0792,0.01009,0.16185
+arranjo,Monoparental,2022,dez_indicadores,Emprego e proteção,0.41268,0.01258,0.20171
+arranjo,Outros,2022,dez_indicadores,Moradia,0.01849,0.0014,0.04237
+arranjo,Outros,2022,dez_indicadores,Serviços básicos,0.08876,0.00628,0.18948
+arranjo,Outros,2022,dez_indicadores,Padrão de vida,0.11236,0.01263,0.38092
+arranjo,Outros,2022,dez_indicadores,Educação,0.0698,0.00601,0.18119
+arranjo,Outros,2022,dez_indicadores,Emprego e proteção,0.37696,0.00683,0.20603
+arranjo,Unipessoal,2022,dez_indicadores,Moradia,0.03044,0.00197,0.07762
+arranjo,Unipessoal,2022,dez_indicadores,Serviços básicos,0.1007,0.00557,0.22013
+arranjo,Unipessoal,2022,dez_indicadores,Padrão de vida,0.08003,0.00903,0.35672
+arranjo,Unipessoal,2022,dez_indicadores,Educação,0.1089,0.00436,0.17206
+arranjo,Unipessoal,2022,dez_indicadores,Emprego e proteção,0.15494,0.00439,0.17348
+arranjo,Casal com filhos,1970,oficial,Moradia,0.17558,0.03855,0.07112
+arranjo,Casal com filhos,1970,oficial,Serviços básicos,0.64492,0.14182,0.26161
+arranjo,Casal com filhos,1970,oficial,Padrão de vida,0.81763,0.17916,0.33049
+arranjo,Casal com filhos,1970,oficial,Educação,0.56902,0.12126,0.22369
+arranjo,Casal com filhos,1970,oficial,Emprego e proteção,0.63196,0.06131,0.11309
+arranjo,Casal sem filhos,1970,oficial,Moradia,0.1562,0.0337,0.07805
+arranjo,Casal sem filhos,1970,oficial,Serviços básicos,0.5981,0.12996,0.30097
+arranjo,Casal sem filhos,1970,oficial,Padrão de vida,0.70463,0.15048,0.34848
+arranjo,Casal sem filhos,1970,oficial,Educação,0.34349,0.06881,0.15934
+arranjo,Casal sem filhos,1970,oficial,Emprego e proteção,0.55937,0.04886,0.11316
+arranjo,Monoparental,1970,oficial,Moradia,0.17544,0.03863,0.07209
+arranjo,Monoparental,1970,oficial,Serviços básicos,0.65207,0.14359,0.26795
+arranjo,Monoparental,1970,oficial,Padrão de vida,0.84166,0.1829,0.34132
+arranjo,Monoparental,1970,oficial,Educação,0.56834,0.12206,0.22778
+arranjo,Monoparental,1970,oficial,Emprego e proteção,0.50037,0.04869,0.09087
+arranjo,Outros,1970,oficial,Moradia,0.15409,0.03328,0.07754
+arranjo,Outros,1970,oficial,Serviços básicos,0.56236,0.12245,0.28533
+arranjo,Outros,1970,oficial,Padrão de vida,0.73173,0.15377,0.35833
+arranjo,Outros,1970,oficial,Educação,0.39521,0.08116,0.18912
+arranjo,Outros,1970,oficial,Emprego e proteção,0.436,0.03848,0.08968
+arranjo,Unipessoal,1970,oficial,Moradia,0.21203,0.04494,0.11437
+arranjo,Unipessoal,1970,oficial,Serviços básicos,0.64973,0.14044,0.3574
+arranjo,Unipessoal,1970,oficial,Padrão de vida,0.68492,0.14016,0.35669
+arranjo,Unipessoal,1970,oficial,Educação,0.28503,0.05486,0.13961
+arranjo,Unipessoal,1970,oficial,Emprego e proteção,0.13902,0.01254,0.03192
 arranjo,Casal com filhos,1980,oficial,Moradia,0.11369,0.02387,0.06073
 arranjo,Casal com filhos,1980,oficial,Serviços básicos,0.44953,0.09426,0.23977
 arranjo,Casal com filhos,1980,oficial,Padrão de vida,0.57013,0.1239,0.31518
@@ -2714,6 +4889,31 @@ arranjo,Unipessoal,2022,oficial,Serviços básicos,0.1007,0.00782,0.17369
 arranjo,Unipessoal,2022,oficial,Padrão de vida,0.08003,0.0157,0.34854
 arranjo,Unipessoal,2022,oficial,Educação,0.1089,0.00635,0.14093
 arranjo,Unipessoal,2022,oficial,Emprego e proteção,0.27273,0.01259,0.2795
+arranjo,Casal com filhos,1970,sem_energia_e_bens,Moradia,0.17558,0.03849,0.08683
+arranjo,Casal com filhos,1970,sem_energia_e_bens,Serviços básicos,0.46807,0.10203,0.23019
+arranjo,Casal com filhos,1970,sem_energia_e_bens,Padrão de vida,0.55839,0.1215,0.27413
+arranjo,Casal com filhos,1970,sem_energia_e_bens,Educação,0.56902,0.12066,0.27222
+arranjo,Casal com filhos,1970,sem_energia_e_bens,Emprego e proteção,0.63196,0.06055,0.13662
+arranjo,Casal sem filhos,1970,sem_energia_e_bens,Moradia,0.1562,0.03335,0.09964
+arranjo,Casal sem filhos,1970,sem_energia_e_bens,Serviços básicos,0.43341,0.09085,0.27139
+arranjo,Casal sem filhos,1970,sem_energia_e_bens,Padrão de vida,0.45289,0.0967,0.28885
+arranjo,Casal sem filhos,1970,sem_energia_e_bens,Educação,0.34349,0.06679,0.19952
+arranjo,Casal sem filhos,1970,sem_energia_e_bens,Emprego e proteção,0.55937,0.04707,0.1406
+arranjo,Monoparental,1970,sem_energia_e_bens,Moradia,0.17544,0.03851,0.08952
+arranjo,Monoparental,1970,sem_energia_e_bens,Serviços básicos,0.47318,0.10278,0.23895
+arranjo,Monoparental,1970,sem_energia_e_bens,Padrão de vida,0.56278,0.12059,0.28036
+arranjo,Monoparental,1970,sem_energia_e_bens,Educação,0.56834,0.12068,0.28056
+arranjo,Monoparental,1970,sem_energia_e_bens,Emprego e proteção,0.50037,0.04758,0.11061
+arranjo,Outros,1970,sem_energia_e_bens,Moradia,0.15409,0.03272,0.09902
+arranjo,Outros,1970,sem_energia_e_bens,Serviços básicos,0.4126,0.08575,0.25954
+arranjo,Outros,1970,sem_energia_e_bens,Padrão de vida,0.46816,0.09697,0.2935
+arranjo,Outros,1970,sem_energia_e_bens,Educação,0.39521,0.0783,0.23698
+arranjo,Outros,1970,sem_energia_e_bens,Emprego e proteção,0.436,0.03666,0.11096
+arranjo,Unipessoal,1970,sem_energia_e_bens,Moradia,0.21203,0.04324,0.15871
+arranjo,Unipessoal,1970,sem_energia_e_bens,Serviços básicos,0.46816,0.08828,0.32402
+arranjo,Unipessoal,1970,sem_energia_e_bens,Padrão de vida,0.39334,0.08152,0.29921
+arranjo,Unipessoal,1970,sem_energia_e_bens,Educação,0.28503,0.04756,0.17457
+arranjo,Unipessoal,1970,sem_energia_e_bens,Emprego e proteção,0.13902,0.01185,0.04348
 arranjo,Casal com filhos,1980,sem_energia_e_bens,Moradia,0.11369,0.02375,0.07189
 arranjo,Casal com filhos,1980,sem_energia_e_bens,Serviços básicos,0.34306,0.06984,0.21144
 arranjo,Casal com filhos,1980,sem_energia_e_bens,Padrão de vida,0.40425,0.0874,0.2646
@@ -2839,6 +5039,356 @@ arranjo,Unipessoal,2022,sem_energia_e_bens,Serviços básicos,0.1007,0.00782,0.1
 arranjo,Unipessoal,2022,sem_energia_e_bens,Padrão de vida,0.08003,0.0157,0.34854
 arranjo,Unipessoal,2022,sem_energia_e_bens,Educação,0.1089,0.00635,0.14093
 arranjo,Unipessoal,2022,sem_energia_e_bens,Emprego e proteção,0.27273,0.01259,0.2795
+sexo_arranjo,Homem | Casal com filhos,1970,dez_indicadores,Moradia,0.17558,0.03849,0.08684
+sexo_arranjo,Homem | Casal com filhos,1970,dez_indicadores,Serviços básicos,0.46809,0.10203,0.23019
+sexo_arranjo,Homem | Casal com filhos,1970,dez_indicadores,Padrão de vida,0.55839,0.1215,0.27413
+sexo_arranjo,Homem | Casal com filhos,1970,dez_indicadores,Educação,0.56901,0.12065,0.27221
+sexo_arranjo,Homem | Casal com filhos,1970,dez_indicadores,Emprego e proteção,0.63197,0.06056,0.13662
+sexo_arranjo,Homem | Casal sem filhos,1970,dez_indicadores,Moradia,0.15622,0.03336,0.09965
+sexo_arranjo,Homem | Casal sem filhos,1970,dez_indicadores,Serviços básicos,0.43348,0.09086,0.27141
+sexo_arranjo,Homem | Casal sem filhos,1970,dez_indicadores,Padrão de vida,0.45286,0.0967,0.28884
+sexo_arranjo,Homem | Casal sem filhos,1970,dez_indicadores,Educação,0.34349,0.06679,0.19951
+sexo_arranjo,Homem | Casal sem filhos,1970,dez_indicadores,Emprego e proteção,0.5594,0.04707,0.1406
+sexo_arranjo,Homem | Monoparental,1970,dez_indicadores,Moradia,0.19773,0.04337,0.09831
+sexo_arranjo,Homem | Monoparental,1970,dez_indicadores,Serviços básicos,0.50409,0.10849,0.24595
+sexo_arranjo,Homem | Monoparental,1970,dez_indicadores,Padrão de vida,0.54416,0.11793,0.26735
+sexo_arranjo,Homem | Monoparental,1970,dez_indicadores,Educação,0.59427,0.12608,0.28583
+sexo_arranjo,Homem | Monoparental,1970,dez_indicadores,Emprego e proteção,0.47504,0.04524,0.10255
+sexo_arranjo,Homem | Outros,1970,dez_indicadores,Moradia,0.17529,0.03704,0.11126
+sexo_arranjo,Homem | Outros,1970,dez_indicadores,Serviços básicos,0.4367,0.08896,0.26723
+sexo_arranjo,Homem | Outros,1970,dez_indicadores,Padrão de vida,0.43998,0.09293,0.27916
+sexo_arranjo,Homem | Outros,1970,dez_indicadores,Educação,0.39444,0.07693,0.23109
+sexo_arranjo,Homem | Outros,1970,dez_indicadores,Emprego e proteção,0.43383,0.03704,0.11126
+sexo_arranjo,Homem | Unipessoal,1970,dez_indicadores,Moradia,0.24738,0.04971,0.19028
+sexo_arranjo,Homem | Unipessoal,1970,dez_indicadores,Serviços básicos,0.49719,0.08884,0.34007
+sexo_arranjo,Homem | Unipessoal,1970,dez_indicadores,Padrão de vida,0.33636,0.07106,0.27199
+sexo_arranjo,Homem | Unipessoal,1970,dez_indicadores,Educação,0.2876,0.04609,0.17641
+sexo_arranjo,Homem | Unipessoal,1970,dez_indicadores,Emprego e proteção,0.06902,0.00555,0.02125
+sexo_arranjo,Mulher | Casal com filhos,1970,dez_indicadores,Moradia,0.15245,0.03329,0.07755
+sexo_arranjo,Mulher | Casal com filhos,1970,dez_indicadores,Serviços básicos,0.43349,0.09409,0.2192
+sexo_arranjo,Mulher | Casal com filhos,1970,dez_indicadores,Padrão de vida,0.5569,0.11872,0.27658
+sexo_arranjo,Mulher | Casal com filhos,1970,dez_indicadores,Educação,0.59879,0.12676,0.29531
+sexo_arranjo,Mulher | Casal com filhos,1970,dez_indicadores,Emprego e proteção,0.60343,0.05638,0.13136
+sexo_arranjo,Mulher | Casal sem filhos,1970,dez_indicadores,Moradia,0.13439,0.02859,0.09034
+sexo_arranjo,Mulher | Casal sem filhos,1970,dez_indicadores,Serviços básicos,0.365,0.07822,0.24718
+sexo_arranjo,Mulher | Casal sem filhos,1970,dez_indicadores,Padrão de vida,0.48242,0.09704,0.30666
+sexo_arranjo,Mulher | Casal sem filhos,1970,dez_indicadores,Educação,0.3447,0.06886,0.2176
+sexo_arranjo,Mulher | Casal sem filhos,1970,dez_indicadores,Emprego e proteção,0.52606,0.04374,0.13822
+sexo_arranjo,Mulher | Monoparental,1970,dez_indicadores,Moradia,0.1702,0.03737,0.0874
+sexo_arranjo,Mulher | Monoparental,1970,dez_indicadores,Serviços básicos,0.46591,0.10144,0.23725
+sexo_arranjo,Mulher | Monoparental,1970,dez_indicadores,Padrão de vida,0.56716,0.12121,0.28351
+sexo_arranjo,Mulher | Monoparental,1970,dez_indicadores,Educação,0.56225,0.11941,0.27928
+sexo_arranjo,Mulher | Monoparental,1970,dez_indicadores,Emprego e proteção,0.50632,0.04813,0.11256
+sexo_arranjo,Mulher | Outros,1970,dez_indicadores,Moradia,0.12931,0.02766,0.08448
+sexo_arranjo,Mulher | Outros,1970,dez_indicadores,Serviços básicos,0.38444,0.082,0.25041
+sexo_arranjo,Mulher | Outros,1970,dez_indicadores,Padrão de vida,0.5011,0.10169,0.31053
+sexo_arranjo,Mulher | Outros,1970,dez_indicadores,Educação,0.39612,0.0799,0.24398
+sexo_arranjo,Mulher | Outros,1970,dez_indicadores,Emprego e proteção,0.43854,0.03622,0.1106
+sexo_arranjo,Mulher | Unipessoal,1970,dez_indicadores,Moradia,0.1619,0.03407,0.11816
+sexo_arranjo,Mulher | Unipessoal,1970,dez_indicadores,Serviços básicos,0.427,0.08748,0.30341
+sexo_arranjo,Mulher | Unipessoal,1970,dez_indicadores,Padrão de vida,0.47412,0.09636,0.33418
+sexo_arranjo,Mulher | Unipessoal,1970,dez_indicadores,Educação,0.28138,0.04965,0.17221
+sexo_arranjo,Mulher | Unipessoal,1970,dez_indicadores,Emprego e proteção,0.23827,0.02077,0.07204
+sexo_arranjo,Homem | Casal com filhos,1980,dez_indicadores,Moradia,0.11374,0.02371,0.07461
+sexo_arranjo,Homem | Casal com filhos,1980,dez_indicadores,Serviços básicos,0.34321,0.06944,0.21854
+sexo_arranjo,Homem | Casal com filhos,1980,dez_indicadores,Padrão de vida,0.40442,0.08724,0.27455
+sexo_arranjo,Homem | Casal com filhos,1980,dez_indicadores,Educação,0.47142,0.09214,0.28998
+sexo_arranjo,Homem | Casal com filhos,1980,dez_indicadores,Emprego e proteção,0.58791,0.04522,0.14231
+sexo_arranjo,Homem | Casal sem filhos,1980,dez_indicadores,Moradia,0.09766,0.01871,0.08978
+sexo_arranjo,Homem | Casal sem filhos,1980,dez_indicadores,Serviços básicos,0.31707,0.0567,0.27207
+sexo_arranjo,Homem | Casal sem filhos,1980,dez_indicadores,Padrão de vida,0.27845,0.05846,0.2805
+sexo_arranjo,Homem | Casal sem filhos,1980,dez_indicadores,Educação,0.27829,0.04521,0.21694
+sexo_arranjo,Homem | Casal sem filhos,1980,dez_indicadores,Emprego e proteção,0.46262,0.02932,0.14071
+sexo_arranjo,Homem | Monoparental,1980,dez_indicadores,Moradia,0.1221,0.02571,0.08152
+sexo_arranjo,Homem | Monoparental,1980,dez_indicadores,Serviços básicos,0.38252,0.07537,0.23896
+sexo_arranjo,Homem | Monoparental,1980,dez_indicadores,Padrão de vida,0.3781,0.08137,0.25799
+sexo_arranjo,Homem | Monoparental,1980,dez_indicadores,Educação,0.5064,0.09833,0.31176
+sexo_arranjo,Homem | Monoparental,1980,dez_indicadores,Emprego e proteção,0.44542,0.03462,0.10978
+sexo_arranjo,Homem | Outros,1980,dez_indicadores,Moradia,0.10322,0.0185,0.09902
+sexo_arranjo,Homem | Outros,1980,dez_indicadores,Serviços básicos,0.31151,0.04974,0.26618
+sexo_arranjo,Homem | Outros,1980,dez_indicadores,Padrão de vida,0.22474,0.0472,0.25258
+sexo_arranjo,Homem | Outros,1980,dez_indicadores,Educação,0.32161,0.05007,0.26797
+sexo_arranjo,Homem | Outros,1980,dez_indicadores,Emprego e proteção,0.35065,0.02135,0.11425
+sexo_arranjo,Homem | Unipessoal,1980,dez_indicadores,Moradia,0.15545,0.02731,0.16887
+sexo_arranjo,Homem | Unipessoal,1980,dez_indicadores,Serviços básicos,0.40575,0.05708,0.35291
+sexo_arranjo,Homem | Unipessoal,1980,dez_indicadores,Padrão de vida,0.19805,0.0417,0.25782
+sexo_arranjo,Homem | Unipessoal,1980,dez_indicadores,Educação,0.25836,0.03068,0.1897
+sexo_arranjo,Homem | Unipessoal,1980,dez_indicadores,Emprego e proteção,0.07589,0.00497,0.03071
+sexo_arranjo,Mulher | Casal com filhos,1980,dez_indicadores,Moradia,0.09441,0.0191,0.07022
+sexo_arranjo,Mulher | Casal com filhos,1980,dez_indicadores,Serviços básicos,0.29079,0.05554,0.20419
+sexo_arranjo,Mulher | Casal com filhos,1980,dez_indicadores,Padrão de vida,0.34455,0.07335,0.26964
+sexo_arranjo,Mulher | Casal com filhos,1980,dez_indicadores,Educação,0.47357,0.08741,0.32134
+sexo_arranjo,Mulher | Casal com filhos,1980,dez_indicadores,Emprego e proteção,0.50461,0.03662,0.13462
+sexo_arranjo,Mulher | Casal sem filhos,1980,dez_indicadores,Moradia,0.05597,0.00944,0.07389
+sexo_arranjo,Mulher | Casal sem filhos,1980,dez_indicadores,Serviços básicos,0.23801,0.03345,0.26198
+sexo_arranjo,Mulher | Casal sem filhos,1980,dez_indicadores,Padrão de vida,0.19742,0.03996,0.31296
+sexo_arranjo,Mulher | Casal sem filhos,1980,dez_indicadores,Educação,0.2232,0.0274,0.2146
+sexo_arranjo,Mulher | Casal sem filhos,1980,dez_indicadores,Emprego e proteção,0.34768,0.01744,0.13657
+sexo_arranjo,Mulher | Monoparental,1980,dez_indicadores,Moradia,0.09801,0.02045,0.06791
+sexo_arranjo,Mulher | Monoparental,1980,dez_indicadores,Serviços básicos,0.32699,0.06549,0.2175
+sexo_arranjo,Mulher | Monoparental,1980,dez_indicadores,Padrão de vida,0.4191,0.08805,0.29242
+sexo_arranjo,Mulher | Monoparental,1980,dez_indicadores,Educação,0.47082,0.09178,0.3048
+sexo_arranjo,Mulher | Monoparental,1980,dez_indicadores,Emprego e proteção,0.466,0.03534,0.11737
+sexo_arranjo,Mulher | Outros,1980,dez_indicadores,Moradia,0.07869,0.01504,0.07054
+sexo_arranjo,Mulher | Outros,1980,dez_indicadores,Serviços básicos,0.27078,0.05088,0.23857
+sexo_arranjo,Mulher | Outros,1980,dez_indicadores,Padrão de vida,0.33684,0.06798,0.31878
+sexo_arranjo,Mulher | Outros,1980,dez_indicadores,Educação,0.31464,0.05627,0.26384
+sexo_arranjo,Mulher | Outros,1980,dez_indicadores,Emprego e proteção,0.37036,0.02309,0.10828
+sexo_arranjo,Mulher | Unipessoal,1980,dez_indicadores,Moradia,0.09268,0.01729,0.09434
+sexo_arranjo,Mulher | Unipessoal,1980,dez_indicadores,Serviços básicos,0.30499,0.05385,0.29385
+sexo_arranjo,Mulher | Unipessoal,1980,dez_indicadores,Padrão de vida,0.33064,0.06574,0.35868
+sexo_arranjo,Mulher | Unipessoal,1980,dez_indicadores,Educação,0.24445,0.03391,0.18504
+sexo_arranjo,Mulher | Unipessoal,1980,dez_indicadores,Emprego e proteção,0.19478,0.01248,0.06808
+sexo_arranjo,Homem | Casal com filhos,1991,dez_indicadores,Moradia,0.08381,0.01724,0.06303
+sexo_arranjo,Homem | Casal com filhos,1991,dez_indicadores,Serviços básicos,0.25535,0.05191,0.18975
+sexo_arranjo,Homem | Casal com filhos,1991,dez_indicadores,Padrão de vida,0.47127,0.09011,0.32936
+sexo_arranjo,Homem | Casal com filhos,1991,dez_indicadores,Educação,0.35889,0.07248,0.26491
+sexo_arranjo,Homem | Casal com filhos,1991,dez_indicadores,Emprego e proteção,0.5464,0.04185,0.15296
+sexo_arranjo,Homem | Casal sem filhos,1991,dez_indicadores,Moradia,0.0767,0.0139,0.07399
+sexo_arranjo,Homem | Casal sem filhos,1991,dez_indicadores,Serviços básicos,0.23317,0.04244,0.22585
+sexo_arranjo,Homem | Casal sem filhos,1991,dez_indicadores,Padrão de vida,0.36115,0.06587,0.35059
+sexo_arranjo,Homem | Casal sem filhos,1991,dez_indicadores,Educação,0.21968,0.03839,0.20434
+sexo_arranjo,Homem | Casal sem filhos,1991,dez_indicadores,Emprego e proteção,0.41318,0.02729,0.14523
+sexo_arranjo,Homem | Monoparental,1991,dez_indicadores,Moradia,0.08322,0.01729,0.06409
+sexo_arranjo,Homem | Monoparental,1991,dez_indicadores,Serviços básicos,0.27695,0.05546,0.20555
+sexo_arranjo,Homem | Monoparental,1991,dez_indicadores,Padrão de vida,0.45561,0.08752,0.32437
+sexo_arranjo,Homem | Monoparental,1991,dez_indicadores,Educação,0.39451,0.07768,0.28791
+sexo_arranjo,Homem | Monoparental,1991,dez_indicadores,Emprego e proteção,0.41966,0.03186,0.11809
+sexo_arranjo,Homem | Outros,1991,dez_indicadores,Moradia,0.09307,0.01722,0.0929
+sexo_arranjo,Homem | Outros,1991,dez_indicadores,Serviços básicos,0.23203,0.04092,0.2207
+sexo_arranjo,Homem | Outros,1991,dez_indicadores,Padrão de vida,0.33535,0.06074,0.3276
+sexo_arranjo,Homem | Outros,1991,dez_indicadores,Educação,0.26164,0.04474,0.2413
+sexo_arranjo,Homem | Outros,1991,dez_indicadores,Emprego e proteção,0.33501,0.02178,0.1175
+sexo_arranjo,Homem | Unipessoal,1991,dez_indicadores,Moradia,0.14247,0.02599,0.14792
+sexo_arranjo,Homem | Unipessoal,1991,dez_indicadores,Serviços básicos,0.30676,0.05101,0.29029
+sexo_arranjo,Homem | Unipessoal,1991,dez_indicadores,Padrão de vida,0.31798,0.06075,0.34568
+sexo_arranjo,Homem | Unipessoal,1991,dez_indicadores,Educação,0.22116,0.03159,0.17974
+sexo_arranjo,Homem | Unipessoal,1991,dez_indicadores,Emprego e proteção,0.08654,0.00639,0.03637
+sexo_arranjo,Mulher | Casal com filhos,1991,dez_indicadores,Moradia,0.06638,0.01343,0.05641
+sexo_arranjo,Mulher | Casal com filhos,1991,dez_indicadores,Serviços básicos,0.20944,0.04087,0.17167
+sexo_arranjo,Mulher | Casal com filhos,1991,dez_indicadores,Padrão de vida,0.43822,0.08033,0.33744
+sexo_arranjo,Mulher | Casal com filhos,1991,dez_indicadores,Educação,0.3561,0.06889,0.2894
+sexo_arranjo,Mulher | Casal com filhos,1991,dez_indicadores,Emprego e proteção,0.47261,0.03454,0.14509
+sexo_arranjo,Mulher | Casal sem filhos,1991,dez_indicadores,Moradia,0.04978,0.00793,0.06183
+sexo_arranjo,Mulher | Casal sem filhos,1991,dez_indicadores,Serviços básicos,0.16522,0.02673,0.20831
+sexo_arranjo,Mulher | Casal sem filhos,1991,dez_indicadores,Padrão de vida,0.28916,0.04848,0.37784
+sexo_arranjo,Mulher | Casal sem filhos,1991,dez_indicadores,Educação,0.17417,0.02695,0.21006
+sexo_arranjo,Mulher | Casal sem filhos,1991,dez_indicadores,Emprego e proteção,0.32212,0.01821,0.14196
+sexo_arranjo,Mulher | Monoparental,1991,dez_indicadores,Moradia,0.06499,0.01326,0.05226
+sexo_arranjo,Mulher | Monoparental,1991,dez_indicadores,Serviços básicos,0.22579,0.04581,0.18057
+sexo_arranjo,Mulher | Monoparental,1991,dez_indicadores,Padrão de vida,0.48923,0.08812,0.34733
+sexo_arranjo,Mulher | Monoparental,1991,dez_indicadores,Educação,0.36441,0.07285,0.28711
+sexo_arranjo,Mulher | Monoparental,1991,dez_indicadores,Emprego e proteção,0.44284,0.03367,0.13272
+sexo_arranjo,Mulher | Outros,1991,dez_indicadores,Moradia,0.0579,0.01069,0.0569
+sexo_arranjo,Mulher | Outros,1991,dez_indicadores,Serviços básicos,0.19578,0.03752,0.1996
+sexo_arranjo,Mulher | Outros,1991,dez_indicadores,Padrão de vida,0.41036,0.06861,0.36506
+sexo_arranjo,Mulher | Outros,1991,dez_indicadores,Educação,0.24942,0.04732,0.25177
+sexo_arranjo,Mulher | Outros,1991,dez_indicadores,Emprego e proteção,0.36266,0.02381,0.12668
+sexo_arranjo,Mulher | Unipessoal,1991,dez_indicadores,Moradia,0.06835,0.01192,0.07832
+sexo_arranjo,Mulher | Unipessoal,1991,dez_indicadores,Serviços básicos,0.19687,0.03671,0.2412
+sexo_arranjo,Mulher | Unipessoal,1991,dez_indicadores,Padrão de vida,0.38504,0.06146,0.40382
+sexo_arranjo,Mulher | Unipessoal,1991,dez_indicadores,Educação,0.20117,0.02964,0.19474
+sexo_arranjo,Mulher | Unipessoal,1991,dez_indicadores,Emprego e proteção,0.18108,0.01247,0.08192
+sexo_arranjo,Homem | Casal com filhos,2000,dez_indicadores,Moradia,0.05292,0.00964,0.05118
+sexo_arranjo,Homem | Casal com filhos,2000,dez_indicadores,Serviços básicos,0.2041,0.03719,0.19756
+sexo_arranjo,Homem | Casal com filhos,2000,dez_indicadores,Padrão de vida,0.36143,0.06638,0.35258
+sexo_arranjo,Homem | Casal com filhos,2000,dez_indicadores,Educação,0.23101,0.04318,0.22938
+sexo_arranjo,Homem | Casal com filhos,2000,dez_indicadores,Emprego e proteção,0.53051,0.03187,0.16929
+sexo_arranjo,Homem | Casal sem filhos,2000,dez_indicadores,Moradia,0.0469,0.00684,0.05608
+sexo_arranjo,Homem | Casal sem filhos,2000,dez_indicadores,Serviços básicos,0.18239,0.02744,0.22481
+sexo_arranjo,Homem | Casal sem filhos,2000,dez_indicadores,Padrão de vida,0.24452,0.04364,0.35752
+sexo_arranjo,Homem | Casal sem filhos,2000,dez_indicadores,Educação,0.16966,0.02442,0.20009
+sexo_arranjo,Homem | Casal sem filhos,2000,dez_indicadores,Emprego e proteção,0.39075,0.01971,0.1615
+sexo_arranjo,Homem | Monoparental,2000,dez_indicadores,Moradia,0.0454,0.00818,0.04466
+sexo_arranjo,Homem | Monoparental,2000,dez_indicadores,Serviços básicos,0.21215,0.03769,0.20583
+sexo_arranjo,Homem | Monoparental,2000,dez_indicadores,Padrão de vida,0.33941,0.06288,0.34335
+sexo_arranjo,Homem | Monoparental,2000,dez_indicadores,Educação,0.26857,0.04742,0.25896
+sexo_arranjo,Homem | Monoparental,2000,dez_indicadores,Emprego e proteção,0.45268,0.02696,0.14721
+sexo_arranjo,Homem | Outros,2000,dez_indicadores,Moradia,0.05389,0.00804,0.06625
+sexo_arranjo,Homem | Outros,2000,dez_indicadores,Serviços básicos,0.17224,0.02573,0.21207
+sexo_arranjo,Homem | Outros,2000,dez_indicadores,Padrão de vida,0.23835,0.04213,0.34719
+sexo_arranjo,Homem | Outros,2000,dez_indicadores,Educação,0.18315,0.02659,0.21916
+sexo_arranjo,Homem | Outros,2000,dez_indicadores,Emprego e proteção,0.37852,0.01885,0.15533
+sexo_arranjo,Homem | Unipessoal,2000,dez_indicadores,Moradia,0.10078,0.01512,0.119
+sexo_arranjo,Homem | Unipessoal,2000,dez_indicadores,Serviços básicos,0.23271,0.03356,0.26413
+sexo_arranjo,Homem | Unipessoal,2000,dez_indicadores,Padrão de vida,0.24603,0.04474,0.35217
+sexo_arranjo,Homem | Unipessoal,2000,dez_indicadores,Educação,0.19765,0.02281,0.17952
+sexo_arranjo,Homem | Unipessoal,2000,dez_indicadores,Emprego e proteção,0.14531,0.01082,0.08518
+sexo_arranjo,Mulher | Casal com filhos,2000,dez_indicadores,Moradia,0.04377,0.0077,0.04715
+sexo_arranjo,Mulher | Casal com filhos,2000,dez_indicadores,Serviços básicos,0.15781,0.02693,0.16481
+sexo_arranjo,Mulher | Casal com filhos,2000,dez_indicadores,Padrão de vida,0.34512,0.05972,0.36549
+sexo_arranjo,Mulher | Casal com filhos,2000,dez_indicadores,Educação,0.22913,0.04083,0.24988
+sexo_arranjo,Mulher | Casal com filhos,2000,dez_indicadores,Emprego e proteção,0.49453,0.02822,0.17268
+sexo_arranjo,Mulher | Casal sem filhos,2000,dez_indicadores,Moradia,0.03503,0.0042,0.04973
+sexo_arranjo,Mulher | Casal sem filhos,2000,dez_indicadores,Serviços básicos,0.12678,0.01654,0.19565
+sexo_arranjo,Mulher | Casal sem filhos,2000,dez_indicadores,Padrão de vida,0.19682,0.03251,0.3845
+sexo_arranjo,Mulher | Casal sem filhos,2000,dez_indicadores,Educação,0.13656,0.01689,0.19979
+sexo_arranjo,Mulher | Casal sem filhos,2000,dez_indicadores,Emprego e proteção,0.33824,0.0144,0.17033
+sexo_arranjo,Mulher | Monoparental,2000,dez_indicadores,Moradia,0.03895,0.00693,0.04102
+sexo_arranjo,Mulher | Monoparental,2000,dez_indicadores,Serviços básicos,0.16162,0.02902,0.17186
+sexo_arranjo,Mulher | Monoparental,2000,dez_indicadores,Padrão de vida,0.37313,0.06297,0.37287
+sexo_arranjo,Mulher | Monoparental,2000,dez_indicadores,Educação,0.23441,0.04239,0.25101
+sexo_arranjo,Mulher | Monoparental,2000,dez_indicadores,Emprego e proteção,0.47297,0.02757,0.16324
+sexo_arranjo,Mulher | Outros,2000,dez_indicadores,Moradia,0.02967,0.00435,0.03358
+sexo_arranjo,Mulher | Outros,2000,dez_indicadores,Serviços básicos,0.14555,0.02457,0.18953
+sexo_arranjo,Mulher | Outros,2000,dez_indicadores,Padrão de vida,0.30106,0.05007,0.38617
+sexo_arranjo,Mulher | Outros,2000,dez_indicadores,Educação,0.18194,0.03053,0.23546
+sexo_arranjo,Mulher | Outros,2000,dez_indicadores,Emprego e proteção,0.39623,0.02013,0.15526
+sexo_arranjo,Mulher | Unipessoal,2000,dez_indicadores,Moradia,0.04123,0.00546,0.06051
+sexo_arranjo,Mulher | Unipessoal,2000,dez_indicadores,Serviços básicos,0.12972,0.0194,0.21504
+sexo_arranjo,Mulher | Unipessoal,2000,dez_indicadores,Padrão de vida,0.26588,0.03776,0.4185
+sexo_arranjo,Mulher | Unipessoal,2000,dez_indicadores,Educação,0.16863,0.01796,0.1991
+sexo_arranjo,Mulher | Unipessoal,2000,dez_indicadores,Emprego e proteção,0.18187,0.00964,0.10686
+sexo_arranjo,Homem | Casal com filhos,2010,dez_indicadores,Moradia,0.04274,0.00654,0.05753
+sexo_arranjo,Homem | Casal com filhos,2010,dez_indicadores,Serviços básicos,0.16607,0.02355,0.20708
+sexo_arranjo,Homem | Casal com filhos,2010,dez_indicadores,Padrão de vida,0.24644,0.04188,0.36821
+sexo_arranjo,Homem | Casal com filhos,2010,dez_indicadores,Educação,0.13458,0.02129,0.18721
+sexo_arranjo,Homem | Casal com filhos,2010,dez_indicadores,Emprego e proteção,0.45592,0.02047,0.17998
+sexo_arranjo,Homem | Casal sem filhos,2010,dez_indicadores,Moradia,0.03543,0.00392,0.06611
+sexo_arranjo,Homem | Casal sem filhos,2010,dez_indicadores,Serviços básicos,0.14934,0.01362,0.22981
+sexo_arranjo,Homem | Casal sem filhos,2010,dez_indicadores,Padrão de vida,0.11777,0.01996,0.33674
+sexo_arranjo,Homem | Casal sem filhos,2010,dez_indicadores,Educação,0.11999,0.01088,0.1836
+sexo_arranjo,Homem | Casal sem filhos,2010,dez_indicadores,Emprego e proteção,0.31848,0.01089,0.18374
+sexo_arranjo,Homem | Monoparental,2010,dez_indicadores,Moradia,0.03859,0.00594,0.05478
+sexo_arranjo,Homem | Monoparental,2010,dez_indicadores,Serviços básicos,0.16406,0.02191,0.20217
+sexo_arranjo,Homem | Monoparental,2010,dez_indicadores,Padrão de vida,0.21625,0.03736,0.34469
+sexo_arranjo,Homem | Monoparental,2010,dez_indicadores,Educação,0.18144,0.02545,0.23483
+sexo_arranjo,Homem | Monoparental,2010,dez_indicadores,Emprego e proteção,0.40066,0.01772,0.16353
+sexo_arranjo,Homem | Outros,2010,dez_indicadores,Moradia,0.03722,0.00436,0.06744
+sexo_arranjo,Homem | Outros,2010,dez_indicadores,Serviços básicos,0.13127,0.01345,0.20809
+sexo_arranjo,Homem | Outros,2010,dez_indicadores,Padrão de vida,0.14304,0.02219,0.34334
+sexo_arranjo,Homem | Outros,2010,dez_indicadores,Educação,0.12067,0.01322,0.20456
+sexo_arranjo,Homem | Outros,2010,dez_indicadores,Emprego e proteção,0.337,0.01141,0.17658
+sexo_arranjo,Homem | Unipessoal,2010,dez_indicadores,Moradia,0.06442,0.00734,0.12636
+sexo_arranjo,Homem | Unipessoal,2010,dez_indicadores,Serviços básicos,0.17957,0.01545,0.26603
+sexo_arranjo,Homem | Unipessoal,2010,dez_indicadores,Padrão de vida,0.10532,0.0177,0.30476
+sexo_arranjo,Homem | Unipessoal,2010,dez_indicadores,Educação,0.16226,0.01022,0.17598
+sexo_arranjo,Homem | Unipessoal,2010,dez_indicadores,Emprego e proteção,0.13879,0.00737,0.12687
+sexo_arranjo,Mulher | Casal com filhos,2010,dez_indicadores,Moradia,0.0413,0.00638,0.05364
+sexo_arranjo,Mulher | Casal com filhos,2010,dez_indicadores,Serviços básicos,0.15993,0.02283,0.19187
+sexo_arranjo,Mulher | Casal com filhos,2010,dez_indicadores,Padrão de vida,0.26804,0.0445,0.37401
+sexo_arranjo,Mulher | Casal com filhos,2010,dez_indicadores,Educação,0.14889,0.02376,0.1997
+sexo_arranjo,Mulher | Casal com filhos,2010,dez_indicadores,Emprego e proteção,0.44537,0.02151,0.18079
+sexo_arranjo,Mulher | Casal sem filhos,2010,dez_indicadores,Moradia,0.0303,0.0031,0.05668
+sexo_arranjo,Mulher | Casal sem filhos,2010,dez_indicadores,Serviços básicos,0.13413,0.01167,0.21334
+sexo_arranjo,Mulher | Casal sem filhos,2010,dez_indicadores,Padrão de vida,0.11923,0.01954,0.35728
+sexo_arranjo,Mulher | Casal sem filhos,2010,dez_indicadores,Educação,0.11427,0.01017,0.18597
+sexo_arranjo,Mulher | Casal sem filhos,2010,dez_indicadores,Emprego e proteção,0.29978,0.01021,0.18673
+sexo_arranjo,Mulher | Monoparental,2010,dez_indicadores,Moradia,0.03191,0.0047,0.04435
+sexo_arranjo,Mulher | Monoparental,2010,dez_indicadores,Serviços básicos,0.13391,0.01834,0.17317
+sexo_arranjo,Mulher | Monoparental,2010,dez_indicadores,Padrão de vida,0.27031,0.04087,0.3858
+sexo_arranjo,Mulher | Monoparental,2010,dez_indicadores,Educação,0.15082,0.02302,0.21728
+sexo_arranjo,Mulher | Monoparental,2010,dez_indicadores,Emprego e proteção,0.42732,0.019,0.1794
+sexo_arranjo,Mulher | Outros,2010,dez_indicadores,Moradia,0.02448,0.00285,0.03743
+sexo_arranjo,Mulher | Outros,2010,dez_indicadores,Serviços básicos,0.11776,0.01368,0.17958
+sexo_arranjo,Mulher | Outros,2010,dez_indicadores,Padrão de vida,0.1955,0.0291,0.38192
+sexo_arranjo,Mulher | Outros,2010,dez_indicadores,Educação,0.13091,0.0169,0.22182
+sexo_arranjo,Mulher | Outros,2010,dez_indicadores,Emprego e proteção,0.38323,0.01366,0.17925
+sexo_arranjo,Mulher | Unipessoal,2010,dez_indicadores,Moradia,0.02927,0.00195,0.07205
+sexo_arranjo,Mulher | Unipessoal,2010,dez_indicadores,Serviços básicos,0.10179,0.00563,0.20841
+sexo_arranjo,Mulher | Unipessoal,2010,dez_indicadores,Padrão de vida,0.08031,0.00986,0.36504
+sexo_arranjo,Mulher | Unipessoal,2010,dez_indicadores,Educação,0.13946,0.00491,0.18192
+sexo_arranjo,Mulher | Unipessoal,2010,dez_indicadores,Emprego e proteção,0.16719,0.00466,0.17259
+sexo_arranjo,Homem | Casal com filhos,2022,dez_indicadores,Moradia,0.02849,0.00305,0.05185
+sexo_arranjo,Homem | Casal com filhos,2022,dez_indicadores,Serviços básicos,0.12103,0.013,0.22084
+sexo_arranjo,Homem | Casal com filhos,2022,dez_indicadores,Padrão de vida,0.17083,0.02349,0.39918
+sexo_arranjo,Homem | Casal com filhos,2022,dez_indicadores,Educação,0.05335,0.0072,0.12238
+sexo_arranjo,Homem | Casal com filhos,2022,dez_indicadores,Emprego e proteção,0.4409,0.01211,0.20576
+sexo_arranjo,Homem | Casal sem filhos,2022,dez_indicadores,Moradia,0.02365,0.00159,0.06083
+sexo_arranjo,Homem | Casal sem filhos,2022,dez_indicadores,Serviços básicos,0.11268,0.00642,0.24615
+sexo_arranjo,Homem | Casal sem filhos,2022,dez_indicadores,Padrão de vida,0.06318,0.00853,0.32714
+sexo_arranjo,Homem | Casal sem filhos,2022,dez_indicadores,Educação,0.06719,0.00418,0.16024
+sexo_arranjo,Homem | Casal sem filhos,2022,dez_indicadores,Emprego e proteção,0.30909,0.00536,0.20565
+sexo_arranjo,Homem | Monoparental,2022,dez_indicadores,Moradia,0.02395,0.00244,0.04654
+sexo_arranjo,Homem | Monoparental,2022,dez_indicadores,Serviços básicos,0.12028,0.011,0.20954
+sexo_arranjo,Homem | Monoparental,2022,dez_indicadores,Padrão de vida,0.14369,0.01933,0.3682
+sexo_arranjo,Homem | Monoparental,2022,dez_indicadores,Educação,0.09497,0.00991,0.18886
+sexo_arranjo,Homem | Monoparental,2022,dez_indicadores,Emprego e proteção,0.3807,0.00981,0.18686
+sexo_arranjo,Homem | Outros,2022,dez_indicadores,Moradia,0.02008,0.00153,0.0511
+sexo_arranjo,Homem | Outros,2022,dez_indicadores,Serviços básicos,0.09071,0.00606,0.20263
+sexo_arranjo,Homem | Outros,2022,dez_indicadores,Padrão de vida,0.09795,0.011,0.36798
+sexo_arranjo,Homem | Outros,2022,dez_indicadores,Educação,0.06484,0.00518,0.17322
+sexo_arranjo,Homem | Outros,2022,dez_indicadores,Emprego e proteção,0.36294,0.00613,0.20507
+sexo_arranjo,Homem | Unipessoal,2022,dez_indicadores,Moradia,0.03807,0.00282,0.08598
+sexo_arranjo,Homem | Unipessoal,2022,dez_indicadores,Serviços básicos,0.12418,0.00778,0.23774
+sexo_arranjo,Homem | Unipessoal,2022,dez_indicadores,Padrão de vida,0.08469,0.01115,0.34042
+sexo_arranjo,Homem | Unipessoal,2022,dez_indicadores,Educação,0.12063,0.00574,0.17544
+sexo_arranjo,Homem | Unipessoal,2022,dez_indicadores,Emprego e proteção,0.14384,0.00525,0.16041
+sexo_arranjo,Mulher | Casal com filhos,2022,dez_indicadores,Moradia,0.02873,0.00342,0.04721
+sexo_arranjo,Mulher | Casal com filhos,2022,dez_indicadores,Serviços básicos,0.12337,0.01506,0.20794
+sexo_arranjo,Mulher | Casal com filhos,2022,dez_indicadores,Padrão de vida,0.22526,0.02977,0.41112
+sexo_arranjo,Mulher | Casal com filhos,2022,dez_indicadores,Educação,0.0633,0.00921,0.12721
+sexo_arranjo,Mulher | Casal com filhos,2022,dez_indicadores,Emprego e proteção,0.44622,0.01496,0.20652
+sexo_arranjo,Mulher | Casal sem filhos,2022,dez_indicadores,Moradia,0.02224,0.00151,0.05123
+sexo_arranjo,Mulher | Casal sem filhos,2022,dez_indicadores,Serviços básicos,0.10373,0.00657,0.22352
+sexo_arranjo,Mulher | Casal sem filhos,2022,dez_indicadores,Padrão de vida,0.07931,0.01064,0.36202
+sexo_arranjo,Mulher | Casal sem filhos,2022,dez_indicadores,Educação,0.06918,0.00463,0.15741
+sexo_arranjo,Mulher | Casal sem filhos,2022,dez_indicadores,Emprego e proteção,0.30629,0.00605,0.20581
+sexo_arranjo,Mulher | Monoparental,2022,dez_indicadores,Moradia,0.0253,0.00292,0.04568
+sexo_arranjo,Mulher | Monoparental,2022,dez_indicadores,Serviços básicos,0.10201,0.01129,0.17682
+sexo_arranjo,Mulher | Monoparental,2022,dez_indicadores,Padrão de vida,0.2284,0.02653,0.41546
+sexo_arranjo,Mulher | Monoparental,2022,dez_indicadores,Educação,0.07679,0.01012,0.15845
+sexo_arranjo,Mulher | Monoparental,2022,dez_indicadores,Emprego e proteção,0.41758,0.013,0.20358
+sexo_arranjo,Mulher | Outros,2022,dez_indicadores,Moradia,0.01721,0.00131,0.03651
+sexo_arranjo,Mulher | Outros,2022,dez_indicadores,Serviços básicos,0.08719,0.00646,0.18065
+sexo_arranjo,Mulher | Outros,2022,dez_indicadores,Padrão de vida,0.12395,0.01393,0.38962
+sexo_arranjo,Mulher | Outros,2022,dez_indicadores,Educação,0.0738,0.00667,0.18655
+sexo_arranjo,Mulher | Outros,2022,dez_indicadores,Emprego e proteção,0.38823,0.00739,0.20667
+sexo_arranjo,Mulher | Unipessoal,2022,dez_indicadores,Moradia,0.02274,0.00111,0.0621
+sexo_arranjo,Mulher | Unipessoal,2022,dez_indicadores,Serviços básicos,0.07698,0.00334,0.18745
+sexo_arranjo,Mulher | Unipessoal,2022,dez_indicadores,Padrão de vida,0.07532,0.0069,0.38696
+sexo_arranjo,Mulher | Unipessoal,2022,dez_indicadores,Educação,0.09705,0.00295,0.16577
+sexo_arranjo,Mulher | Unipessoal,2022,dez_indicadores,Emprego e proteção,0.16615,0.00352,0.19771
+sexo_arranjo,Homem | Casal com filhos,1970,oficial,Moradia,0.17558,0.03855,0.07112
+sexo_arranjo,Homem | Casal com filhos,1970,oficial,Serviços básicos,0.64494,0.14182,0.26161
+sexo_arranjo,Homem | Casal com filhos,1970,oficial,Padrão de vida,0.81763,0.17916,0.33049
+sexo_arranjo,Homem | Casal com filhos,1970,oficial,Educação,0.56901,0.12126,0.22368
+sexo_arranjo,Homem | Casal com filhos,1970,oficial,Emprego e proteção,0.63197,0.06131,0.11309
+sexo_arranjo,Homem | Casal sem filhos,1970,oficial,Moradia,0.15622,0.03371,0.07806
+sexo_arranjo,Homem | Casal sem filhos,1970,oficial,Serviços básicos,0.59821,0.12998,0.301
+sexo_arranjo,Homem | Casal sem filhos,1970,oficial,Padrão de vida,0.70461,0.15048,0.34845
+sexo_arranjo,Homem | Casal sem filhos,1970,oficial,Educação,0.34349,0.0688,0.15933
+sexo_arranjo,Homem | Casal sem filhos,1970,oficial,Emprego e proteção,0.5594,0.04887,0.11316
+sexo_arranjo,Homem | Monoparental,1970,oficial,Moradia,0.19773,0.04358,0.07859
+sexo_arranjo,Homem | Monoparental,1970,oficial,Serviços básicos,0.70829,0.15575,0.28086
+sexo_arranjo,Homem | Monoparental,1970,oficial,Padrão de vida,0.8308,0.18098,0.32636
+sexo_arranjo,Homem | Monoparental,1970,oficial,Educação,0.59427,0.12783,0.23052
+sexo_arranjo,Homem | Monoparental,1970,oficial,Emprego e proteção,0.47504,0.0464,0.08368
+sexo_arranjo,Homem | Outros,1970,oficial,Moradia,0.17529,0.03781,0.08658
+sexo_arranjo,Homem | Outros,1970,oficial,Serviços básicos,0.59737,0.12967,0.29696
+sexo_arranjo,Homem | Outros,1970,oficial,Padrão de vida,0.71263,0.14977,0.34298
+sexo_arranjo,Homem | Outros,1970,oficial,Educação,0.39444,0.08059,0.18455
+sexo_arranjo,Homem | Outros,1970,oficial,Emprego e proteção,0.43383,0.03883,0.08893
+sexo_arranjo,Homem | Unipessoal,1970,oficial,Moradia,0.24738,0.05212,0.13275
+sexo_arranjo,Homem | Unipessoal,1970,oficial,Serviços básicos,0.69243,0.14899,0.37949
+sexo_arranjo,Homem | Unipessoal,1970,oficial,Padrão de vida,0.64067,0.1298,0.33062
+sexo_arranjo,Homem | Unipessoal,1970,oficial,Educação,0.2876,0.05551,0.14139
+sexo_arranjo,Homem | Unipessoal,1970,oficial,Emprego e proteção,0.06902,0.00618,0.01574
+sexo_arranjo,Mulher | Casal com filhos,1970,oficial,Moradia,0.15245,0.03345,0.06372
+sexo_arranjo,Mulher | Casal com filhos,1970,oficial,Serviços básicos,0.58766,0.12916,0.24603
+sexo_arranjo,Mulher | Casal com filhos,1970,oficial,Padrão de vida,0.81646,0.17669,0.33657
+sexo_arranjo,Mulher | Casal com filhos,1970,oficial,Educação,0.59879,0.12798,0.24379
+sexo_arranjo,Mulher | Casal com filhos,1970,oficial,Emprego e proteção,0.60343,0.05769,0.1099
+sexo_arranjo,Mulher | Casal sem filhos,1970,oficial,Moradia,0.13439,0.02896,0.07172
+sexo_arranjo,Mulher | Casal sem filhos,1970,oficial,Serviços básicos,0.49636,0.10852,0.26878
+sexo_arranjo,Mulher | Casal sem filhos,1970,oficial,Padrão de vida,0.72424,0.15047,0.3727
+sexo_arranjo,Mulher | Casal sem filhos,1970,oficial,Educação,0.3447,0.07064,0.17496
+sexo_arranjo,Mulher | Casal sem filhos,1970,oficial,Emprego e proteção,0.52606,0.04515,0.11183
+sexo_arranjo,Mulher | Monoparental,1970,oficial,Moradia,0.1702,0.03747,0.0705
+sexo_arranjo,Mulher | Monoparental,1970,oficial,Serviços básicos,0.63887,0.14073,0.26479
+sexo_arranjo,Mulher | Monoparental,1970,oficial,Padrão de vida,0.84421,0.18335,0.34498
+sexo_arranjo,Mulher | Monoparental,1970,oficial,Educação,0.56225,0.1207,0.2271
+sexo_arranjo,Mulher | Monoparental,1970,oficial,Emprego e proteção,0.50632,0.04923,0.09263
+sexo_arranjo,Mulher | Outros,1970,oficial,Moradia,0.12931,0.02798,0.06658
+sexo_arranjo,Mulher | Outros,1970,oficial,Serviços básicos,0.52144,0.114,0.27122
+sexo_arranjo,Mulher | Outros,1970,oficial,Padrão de vida,0.75405,0.15845,0.37696
+sexo_arranjo,Mulher | Outros,1970,oficial,Educação,0.39612,0.08183,0.19467
+sexo_arranjo,Mulher | Outros,1970,oficial,Emprego e proteção,0.43854,0.03808,0.09058
+sexo_arranjo,Mulher | Unipessoal,1970,oficial,Moradia,0.1619,0.03477,0.08838
+sexo_arranjo,Mulher | Unipessoal,1970,oficial,Serviços básicos,0.58919,0.12832,0.32614
+sexo_arranjo,Mulher | Unipessoal,1970,oficial,Padrão de vida,0.74766,0.15486,0.39358
+sexo_arranjo,Mulher | Unipessoal,1970,oficial,Educação,0.28138,0.05394,0.1371
+sexo_arranjo,Mulher | Unipessoal,1970,oficial,Emprego e proteção,0.23827,0.02157,0.05481
 sexo_arranjo,Homem | Casal com filhos,1980,oficial,Moradia,0.11374,0.02389,0.06073
 sexo_arranjo,Homem | Casal com filhos,1980,oficial,Serviços básicos,0.44979,0.09432,0.23982
 sexo_arranjo,Homem | Casal com filhos,1980,oficial,Padrão de vida,0.57036,0.12396,0.31517
@@ -3089,6 +5639,56 @@ sexo_arranjo,Mulher | Unipessoal,2022,oficial,Serviços básicos,0.07698,0.00479
 sexo_arranjo,Mulher | Unipessoal,2022,oficial,Padrão de vida,0.07532,0.01403,0.39121
 sexo_arranjo,Mulher | Unipessoal,2022,oficial,Educação,0.09705,0.00451,0.12568
 sexo_arranjo,Mulher | Unipessoal,2022,oficial,Emprego e proteção,0.27154,0.01107,0.30866
+sexo_arranjo,Homem | Casal com filhos,1970,sem_energia_e_bens,Moradia,0.17558,0.03849,0.08684
+sexo_arranjo,Homem | Casal com filhos,1970,sem_energia_e_bens,Serviços básicos,0.46809,0.10203,0.23019
+sexo_arranjo,Homem | Casal com filhos,1970,sem_energia_e_bens,Padrão de vida,0.55839,0.1215,0.27413
+sexo_arranjo,Homem | Casal com filhos,1970,sem_energia_e_bens,Educação,0.56901,0.12065,0.27221
+sexo_arranjo,Homem | Casal com filhos,1970,sem_energia_e_bens,Emprego e proteção,0.63197,0.06056,0.13662
+sexo_arranjo,Homem | Casal sem filhos,1970,sem_energia_e_bens,Moradia,0.15622,0.03336,0.09965
+sexo_arranjo,Homem | Casal sem filhos,1970,sem_energia_e_bens,Serviços básicos,0.43348,0.09086,0.27141
+sexo_arranjo,Homem | Casal sem filhos,1970,sem_energia_e_bens,Padrão de vida,0.45286,0.0967,0.28884
+sexo_arranjo,Homem | Casal sem filhos,1970,sem_energia_e_bens,Educação,0.34349,0.06679,0.19951
+sexo_arranjo,Homem | Casal sem filhos,1970,sem_energia_e_bens,Emprego e proteção,0.5594,0.04707,0.1406
+sexo_arranjo,Homem | Monoparental,1970,sem_energia_e_bens,Moradia,0.19773,0.04337,0.09831
+sexo_arranjo,Homem | Monoparental,1970,sem_energia_e_bens,Serviços básicos,0.50409,0.10849,0.24595
+sexo_arranjo,Homem | Monoparental,1970,sem_energia_e_bens,Padrão de vida,0.54416,0.11793,0.26735
+sexo_arranjo,Homem | Monoparental,1970,sem_energia_e_bens,Educação,0.59427,0.12608,0.28583
+sexo_arranjo,Homem | Monoparental,1970,sem_energia_e_bens,Emprego e proteção,0.47504,0.04524,0.10255
+sexo_arranjo,Homem | Outros,1970,sem_energia_e_bens,Moradia,0.17529,0.03704,0.11126
+sexo_arranjo,Homem | Outros,1970,sem_energia_e_bens,Serviços básicos,0.4367,0.08896,0.26723
+sexo_arranjo,Homem | Outros,1970,sem_energia_e_bens,Padrão de vida,0.43998,0.09293,0.27916
+sexo_arranjo,Homem | Outros,1970,sem_energia_e_bens,Educação,0.39444,0.07693,0.23109
+sexo_arranjo,Homem | Outros,1970,sem_energia_e_bens,Emprego e proteção,0.43383,0.03704,0.11126
+sexo_arranjo,Homem | Unipessoal,1970,sem_energia_e_bens,Moradia,0.24738,0.04971,0.19028
+sexo_arranjo,Homem | Unipessoal,1970,sem_energia_e_bens,Serviços básicos,0.49719,0.08884,0.34007
+sexo_arranjo,Homem | Unipessoal,1970,sem_energia_e_bens,Padrão de vida,0.33636,0.07106,0.27199
+sexo_arranjo,Homem | Unipessoal,1970,sem_energia_e_bens,Educação,0.2876,0.04609,0.17641
+sexo_arranjo,Homem | Unipessoal,1970,sem_energia_e_bens,Emprego e proteção,0.06902,0.00555,0.02125
+sexo_arranjo,Mulher | Casal com filhos,1970,sem_energia_e_bens,Moradia,0.15245,0.03329,0.07755
+sexo_arranjo,Mulher | Casal com filhos,1970,sem_energia_e_bens,Serviços básicos,0.43349,0.09409,0.2192
+sexo_arranjo,Mulher | Casal com filhos,1970,sem_energia_e_bens,Padrão de vida,0.5569,0.11872,0.27658
+sexo_arranjo,Mulher | Casal com filhos,1970,sem_energia_e_bens,Educação,0.59879,0.12676,0.29531
+sexo_arranjo,Mulher | Casal com filhos,1970,sem_energia_e_bens,Emprego e proteção,0.60343,0.05638,0.13136
+sexo_arranjo,Mulher | Casal sem filhos,1970,sem_energia_e_bens,Moradia,0.13439,0.02859,0.09034
+sexo_arranjo,Mulher | Casal sem filhos,1970,sem_energia_e_bens,Serviços básicos,0.365,0.07822,0.24718
+sexo_arranjo,Mulher | Casal sem filhos,1970,sem_energia_e_bens,Padrão de vida,0.48242,0.09704,0.30666
+sexo_arranjo,Mulher | Casal sem filhos,1970,sem_energia_e_bens,Educação,0.3447,0.06886,0.2176
+sexo_arranjo,Mulher | Casal sem filhos,1970,sem_energia_e_bens,Emprego e proteção,0.52606,0.04374,0.13822
+sexo_arranjo,Mulher | Monoparental,1970,sem_energia_e_bens,Moradia,0.1702,0.03737,0.0874
+sexo_arranjo,Mulher | Monoparental,1970,sem_energia_e_bens,Serviços básicos,0.46591,0.10144,0.23725
+sexo_arranjo,Mulher | Monoparental,1970,sem_energia_e_bens,Padrão de vida,0.56716,0.12121,0.28351
+sexo_arranjo,Mulher | Monoparental,1970,sem_energia_e_bens,Educação,0.56225,0.11941,0.27928
+sexo_arranjo,Mulher | Monoparental,1970,sem_energia_e_bens,Emprego e proteção,0.50632,0.04813,0.11256
+sexo_arranjo,Mulher | Outros,1970,sem_energia_e_bens,Moradia,0.12931,0.02766,0.08448
+sexo_arranjo,Mulher | Outros,1970,sem_energia_e_bens,Serviços básicos,0.38444,0.082,0.25041
+sexo_arranjo,Mulher | Outros,1970,sem_energia_e_bens,Padrão de vida,0.5011,0.10169,0.31053
+sexo_arranjo,Mulher | Outros,1970,sem_energia_e_bens,Educação,0.39612,0.0799,0.24398
+sexo_arranjo,Mulher | Outros,1970,sem_energia_e_bens,Emprego e proteção,0.43854,0.03622,0.1106
+sexo_arranjo,Mulher | Unipessoal,1970,sem_energia_e_bens,Moradia,0.1619,0.03407,0.11816
+sexo_arranjo,Mulher | Unipessoal,1970,sem_energia_e_bens,Serviços básicos,0.427,0.08748,0.30341
+sexo_arranjo,Mulher | Unipessoal,1970,sem_energia_e_bens,Padrão de vida,0.47412,0.09636,0.33418
+sexo_arranjo,Mulher | Unipessoal,1970,sem_energia_e_bens,Educação,0.28138,0.04965,0.17221
+sexo_arranjo,Mulher | Unipessoal,1970,sem_energia_e_bens,Emprego e proteção,0.23827,0.02077,0.07204
 sexo_arranjo,Homem | Casal com filhos,1980,sem_energia_e_bens,Moradia,0.11374,0.02376,0.0719
 sexo_arranjo,Homem | Casal com filhos,1980,sem_energia_e_bens,Serviços básicos,0.34321,0.06988,0.21147
 sexo_arranjo,Homem | Casal com filhos,1980,sem_energia_e_bens,Padrão de vida,0.40442,0.08744,0.2646

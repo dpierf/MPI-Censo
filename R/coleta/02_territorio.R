@@ -73,6 +73,10 @@
   # Pelos seis primeiros dígitos do código, porque o Censo de 1980 não traz o último
   hoje <- tabela$rim[match(x[, fifelse(ano == 1980, code_muni, code_muni %/% 10L)], tabela$muni %/% 10L)]
   x[!is.na(hoje), rim := hoje[!is.na(hoje)]]
+  # 1970: o censobr já traz os códigos atuais, mesmo em Mato Grosso do Sul e no Tocantins, criados depois. Por
+  # isso vale a lista de 2010, que tem municípios a mais, e os códigos daquele ano que não existem mais
+  antigos <- um_ano(1970)[!code_muni %in% x[ano == 2010, code_muni] & !code_muni %/% 10L %in% (tabela$muni %/% 10L)]
+  x <- rbind(x, x[ano == 2010][, ano := 1970], antigos)
   # 2022: os municípios de 2010 e os criados depois
   novo <- x[ano == 2010][, ano := 2022]
   # A tabela traz também as lagoas e outros códigos sem moradores

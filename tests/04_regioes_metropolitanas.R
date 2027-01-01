@@ -30,7 +30,7 @@ x <- as.data.table(medias_rm(con)); setkey(x, ano, rm)
 testar('mesmas RMs e anos', identical(x[, paste(ano, rm)], g[, paste(ano, rm)]) && nrow(x) == 10 * length(ANOS))
 testar('H, A, MPI e amostra iguais aos refeitos', all(abs(as.matrix(x[, .(H, A, MPI)]) - as.matrix(g[, .(H, A, MPI)])) < 1e-9) && all(x$n == g$n))
 # Os demais foram criados depois, a partir de municípios que já estão na lista
-existiam <- c('1980' = 166, '1991' = 185, '2000' = 210, '2010' = 211, '2022' = 211)
+existiam <- c('1970' = 166, '1980' = 166, '1991' = 185, '2000' = 210, '2010' = 211, '2022' = 211)
 for (a in ANOS) testar(sprintf('%d: %d municípios encontrados', a, existiam[[as.character(a)]]), g[ano == a & rm == AGREGADO_RM, municipios] == existiam[[as.character(a)]])
 gravado <- as.data.table(arrow::read_parquet(file.path(PASTA_INDICE, 'mpi_rms.parquet')))
 testar('arquivo gravado está em dia', isTRUE(all.equal(gravado[order(ano, rm)]$MPI, x[order(ano, rm)]$MPI)))

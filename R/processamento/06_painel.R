@@ -102,7 +102,7 @@ gerar_painel <- function(con, pasta = PASTA_RESULTADOS, edicao = Sys.Date()) {
 
   # Explorar
   t <- .recortes(con); t <- t[!.ocultar(t)]; ind <- names(PESOS)
-  t[ano == 2022, c('d23', 'd32') := NA_real_]          # o Censo de 2022 não mede energia nem bens
+  for (a in anos) for (k in dicionario(a)$ausentes) t[ano == a, (k) := NA_real_]      # o que o Censo não mediu
   t[, texto := do.call(paste0, c(list(.base36(n / 100, 4)), lapply(c(paste0('H', names(CORTES)), paste0('M', names(CORTES))), function(k) .base36(1e5 * get(k) / w, 4)), lapply(ind, function(k) .base36(1000 * get(k) / w, 2))))]
   t[, chave := paste0(match(ano, anos) - 1, area, atributo, categoria)]
   explorar <- list(cortes = as.integer(names(CORTES)), indicadores = unname(Map(function(a, b) c(a, b), NOMES_INDICADORES[ind], NOMES_DIMENSOES[substr(ind, 1, 2)])),

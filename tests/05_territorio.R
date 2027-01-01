@@ -1,6 +1,6 @@
 # ==============================================================================
-# Refaz as tabelas de R/coleta/02_territorio.R em uma pasta temporária e compara com as de
-# config. Usa a internet. Diferença na série da PNAD só avisa: pode haver uma edição nova.
+# Refaz as tabelas de R/coleta/02_territorio.R e 03_series.R em uma pasta temporária e compara com as
+# de config. Usa a internet. Diferença nas séries só avisa: pode haver uma edição nova.
 #   Rscript tests/05_territorio.R
 # ==============================================================================
 
@@ -26,4 +26,9 @@ a <- ler('config', 'vizinhos_rim.csv'); testar(sprintf('regiões vizinhas: %d pa
 atualizar_pnad(nova)
 a <- ler('config', 'mpi_pnad.csv'); b <- ler(nova, 'mpi_pnad.csv')
 if (isTRUE(all.equal(a, b))) testar('série do MPI-PNAD', TRUE) else cat('  aviso   a série publicada do MPI-PNAD mudou: rode atualizar_pnad() se quiser usá-la\n')
+atualizar_series(nova)
+a <- ler('config', 'precos_1970_1979.csv'); b <- ler(nova, 'precos_1970_1979.csv')
+testar('preços de 1970 a 1979', nrow(a) == 113 && isTRUE(all.equal(a, b, tolerance = 1e-4)))
+a <- ler('config', 'pobreza_renda.csv'); b <- ler(nova, 'pobreza_renda.csv')
+if (isTRUE(all.equal(a, b))) testar('séries de pobreza de renda do Ipeadata', TRUE) else cat('  aviso   as séries de pobreza de renda do Ipeadata mudaram: rode atualizar_series() se quiser usá-las\n')
 if (FALHAS > 0) { cat(FALHAS, 'falha(s)\n'); quit(status = 1) }

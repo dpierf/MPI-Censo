@@ -1,4 +1,6 @@
 ano,base,arquivo,endereco,bytes,sha256,baixado_em
+1970,domicilios,1970_households_v1.0.0.parquet,https://github.com/ipea/censobr_prep_data/releases/download/v1.0.0/1970_households_v1.0.0.parquet,45118791,7bc9daf86ba00dee4419e32727b100dc9ca646580610f6b8755d930b2ad1023e,2027-01-01
+1970,pessoas,1970_population_v1.0.0.parquet,https://github.com/ipea/censobr_prep_data/releases/download/v1.0.0/1970_population_v1.0.0.parquet,340192215,745566eea0ba9750ca2c45c5dd39bf051324f7bd2f495fdc5f128c92ddba2259,2027-01-01
 1980,domicilios,1980_households_v1.0.0.parquet,https://github.com/ipea/censobr_prep_data/releases/download/v1.0.0/1980_households_v1.0.0.parquet,52753697,9af5ad62f79f100a70b1e2828d1d18593b13fdd92c7ac6bddab2d7ab21a2cff8,2026-12-30
 1980,pessoas,1980_population_v1.0.0.parquet,https://github.com/ipea/censobr_prep_data/releases/download/v1.0.0/1980_population_v1.0.0.parquet,557120322,0bb8cdf0001aa7e830933bb47ee29fe8fcb28392bfa1083c272788df51e89616,2026-12-30
 1991,domicilios,1991_households_v1.0.0.parquet,https://github.com/ipea/censobr_prep_data/releases/download/v1.0.0/1991_households_v1.0.0.parquet,96256181,41f821872da4d94fa3b3f60c7f808091cdafc27002ec2ab8f039f76b799b76a0,2026-12-30

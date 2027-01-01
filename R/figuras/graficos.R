@@ -33,6 +33,7 @@ FAIXAS    <- c('Não pobre', 'Vulnerável', 'Pobre', 'Extremamente pobre')
 CORES  <- c('#257de0', '#f47230', '#00b894', '#f2a600', '#ee7fac')
 AZUIS  <- c('#84b9f3', '#519ced', '#257de0', '#1b64be', '#0e3d7e')
 CINZA  <- '#a3a3a3'
+COR_ANOS <- c('#a3a3a3', AZUIS)        # 1970 em cinza: é aproximado
 FONTE  <- 'Fonte: Censos Demográficos, IBGE. Elaboração própria (MPI-Censo).'
 
 pct     <- function(casas = 0) function(x) ifelse(is.na(x), '', paste0(formatC(100 * x, format = 'f', digits = casas, decimal.mark = ','), '%'))
@@ -50,15 +51,21 @@ textos <- function(titulo, subtitulo = NULL, nota = NULL) labs(title = titulo, s
                                                               caption = paste(c(nota, FONTE), collapse = '\n'))
 # Eixo proporcional: o intervalo entre os Censos vai de 9 a 12 anos
 eixo_anos <- function(...) scale_x_continuous(breaks = ANOS, ...)
+# 1970 é aproximado: círculo vazio, ligado a 1980 por uma linha tracejada. Recebe a camada de dados do gráfico
+serie_anos <- function(largura = .8, tamanho = 2.2, ...) list(
+  geom_line(data = function(d) d[d$ano >= 1980, ], linewidth = largura, ...), geom_line(data = function(d) d[d$ano <= 1980, ], linewidth = largura, linetype = '22', ...),
+  geom_point(data = function(d) d[d$ano >= 1980, ], size = tamanho, ...), geom_point(data = function(d) d[d$ano < 1980, ], shape = 21, fill = 'white', size = tamanho, stroke = 1, ...))
+NOTA_1970 <- '1970 é aproximado: aquele Censo não perguntou sobre contribuição à previdência nem sobre telefone.'
 
 FIGURAS <- list()
 figura  <- function(nome, grafico, largura = 9, altura = 6) FIGURAS[[nome]] <<- list(grafico = grafico, largura = largura, altura = altura)
 
 # H, A e MPI lado a lado, no mesmo formato para todos os recortes
 tres_medidas <- function(rec, ordem, titulo, subtitulo, paleta = cores(ordem), nota = NULL) {
+  nota <- paste(c(nota, if (oficial[recorte == rec & ano == 1970, .N]) NOTA_1970), collapse = '\n')
   x <- melt(oficial[recorte == rec & grupo %in% ordem], id.vars = c('grupo', 'ano'), measure.vars = c('H', 'A', 'MPI'))
   x[, `:=`(grupo = factor(grupo, ordem), variable = factor(variable, c('H', 'A', 'MPI'), c('Domicílios pobres (H)', 'Intensidade (A)', 'Índice (MPI = H × A)')))]
-  ggplot(x, aes(ano, value, colour = grupo)) + geom_line(linewidth = .8) + geom_point(size = 2.2) +
+  ggplot(x, aes(ano, value, colour = grupo)) + serie_anos() +
     facet_wrap(~variable, scales = 'free_y') + scale_colour_manual(values = paleta) + expand_limits(y = 0) +
     scale_y_continuous(labels = pct(), expand = expansion(mult = c(0, .06))) + eixo_anos() +
     theme(axis.text.x = element_text(angle = 45, hjust = 1)) + textos(titulo, subtitulo, nota)
@@ -70,13 +77,13 @@ tres_medidas <- function(rec, ordem, titulo, subtitulo, paleta = cores(ordem), n
 x <- melt(oficial[recorte == 'brasil'], id.vars = 'ano', measure.vars = c('H', 'A', 'MPI'))
 x[, variable := factor(variable, c('H', 'A', 'MPI'), c('Domicílios pobres (H)', 'Intensidade (A)', 'Índice (MPI = H × A)'))]
 x[, rotulo := ifelse(variable == 'Índice (MPI = H × A)', decimal(3)(value), pct(1)(value))]
-figura('01_brasil', ggplot(x, aes(ano, value, colour = variable)) + geom_line(linewidth = 1) + geom_point(size = 2.8) +
+figura('01_brasil', ggplot(x, aes(ano, value, colour = variable)) + serie_anos(1, 2.8) +
   geom_text(aes(label = rotulo, vjust = fifelse(variable == 'Intensidade (A)' & ano <= 2000, 2, -1)), size = 3.4, show.legend = FALSE, colour = 'grey20') +
-  scale_colour_manual(values = cores(levels(x$variable))) + eixo_anos() + scale_y_continuous(labels = pct(), limits = c(0, .75), expand = c(0, 0)) +
-  textos('Pobreza multidimensional no Brasil', 'Corte de 25% das privações. No eixo, o MPI aparece multiplicado por 100'))
+  scale_colour_manual(values = cores(levels(x$variable))) + eixo_anos() + scale_y_continuous(labels = pct(), limits = c(0, .92), expand = c(0, 0)) +
+  textos('Pobreza multidimensional no Brasil', 'Corte de 25% das privações. No eixo, o MPI aparece multiplicado por 100', NOTA_1970))
 
 figura('02_regioes', tres_medidas('regiao', REGIOES, 'Pobreza multidimensional por região', '% dos domicílios (H), % das privações (A) e MPI × 100',
-  nota = 'Em 1980, o território do Tocantins, então em Goiás, já está no Norte.'), 11, 5.5)
+  nota = 'Estados de hoje em todos os anos: até 1980, o território do Tocantins, então em Goiás, já está no Norte.'), 11, 5.7)
 
 d <- ler('decomposicao')[recorte == 'brasil' & versao == 'oficial']
 d <- melt(d, id.vars = c('periodo', 'variacao_MPI'), measure.vars = c('efeito_H', 'efeito_A'))
@@ -85,8 +92,8 @@ figura('03_decomposicao', ggplot(d, aes(periodo, 100 * value, fill = variable)) 
   geom_text(aes(label = decimal(1)(100 * value)), position = position_stack(vjust = .5), size = 3.6, colour = 'grey10') +
   geom_text(data = unique(d[, .(periodo, variacao_MPI)]), aes(periodo, 100 * variacao_MPI, label = paste('total', decimal(1)(100 * variacao_MPI))), inherit.aes = FALSE, vjust = 1.6, fontface = 'bold', size = 3.6) +
   scale_fill_manual(values = cores(c('Menos domicílios pobres (H)', 'Pobres com menos privações (A)'))) + guides(fill = guide_legend(reverse = TRUE)) +
-  scale_y_continuous(labels = decimal(0), breaks = seq(0, -10, -2), expand = expansion(mult = c(.1, 0))) +
-  textos('Por que o MPI caiu', 'Variação do MPI × 100 entre os Censos, em pontos', 'A parte em que H e A mudam juntos é dividida ao meio entre os dois (Shapley).'))
+  scale_y_continuous(labels = decimal(0), breaks = seq(0, -14, -2), expand = expansion(mult = c(.1, 0))) +
+  textos('Por que o MPI caiu', 'Variação do MPI × 100 entre os Censos, em pontos', 'A parte em que H e A mudam juntos é dividida ao meio entre os dois (Shapley). 1970 é aproximado.'))
 
 
 # 3. MAPAS ---------------------------------------------------------------------
@@ -111,18 +118,18 @@ mapa <- function(formas, valores, titulo, subtitulo, nota, borda, limites = NULL
 }
 ufs <- contornos(mapas$uf)
 figura('04_mapa_uf', mapa(ufs, oficial[recorte == 'uf', .(id = grupo, ano, H)], 'Domicílios pobres por estado', '% dos domicílios com pelo menos 25% das privações',
-  'Em 1980, o território do Tocantins, então em Goiás, aparece separado.', .25), 11, 8.5)
+  'Estados de hoje em todos os anos. 1970 é aproximado.', .25), 11, 8.5)
 figura('05_mapa_regioes_imediatas', mapa(contornos(mapas$rim), ler('regioes_imediatas')[, .(id = as.character(rim), ano, H)], 'Domicílios pobres nas 510 regiões imediatas',
-  '% dos domicílios com pelo menos 25% das privações', 'Dez regiões não têm dado em 1980, e uma, em 1991.', .08, ufs), 11, 8.5)
+  '% dos domicílios com pelo menos 25% das privações', 'Sem dado: 19 regiões em 1970, 10 em 1980 e uma em 1991, quase todas porque seus municípios ainda não existiam. 1970 é aproximado.', .08, ufs), 11, 8.5)
 
 m <- oficial[recorte == 'rm']
 ordem <- m[ano == max(ANOS) & grupo != 'Nove RMs'][order(-H), grupo]
 figura('06_metropoles', ggplot(m[grupo != 'Nove RMs'][, grupo := factor(grupo, ordem)], aes(ano, H)) +
-  geom_line(data = m[grupo == 'Nove RMs', .(ano, H)], colour = CINZA, linewidth = .7) + geom_line(colour = CORES[1], linewidth = .9) + geom_point(colour = CORES[1], size = 2) +
+  geom_line(data = m[grupo == 'Nove RMs', .(ano, H)], colour = CINZA, linewidth = .7) + serie_anos(.9, 2, colour = CORES[1]) +
   geom_text(data = m[grupo != 'Nove RMs' & ano %in% range(ANOS)][m[grupo == 'Nove RMs'], on = 'ano', juntas := i.H][, grupo := factor(grupo, ordem)],
             aes(label = pct()(H), vjust = fifelse(H < juntas, 2, -1)), size = 3.2) +
-  facet_wrap(~grupo) + eixo_anos(expand = expansion(add = 3)) + scale_y_continuous(labels = pct(), limits = c(0, .85), expand = expansion(add = c(.04, 0))) +
-  textos('Domicílios pobres nas nove metrópoles', 'Em cinza, as nove juntas', 'RMs criadas em 1973 e 1974, com os municípios de 2022 em todos os anos.'), 10, 8)
+  facet_wrap(~grupo) + eixo_anos(expand = expansion(add = 3)) + scale_y_continuous(labels = pct(), limits = c(0, 1), expand = expansion(add = c(.04, 0))) +
+  textos('Domicílios pobres nas nove metrópoles', 'Em cinza, as nove juntas', 'RMs criadas em 1973 e 1974, com os municípios de 2022 em todos os anos. 1970 é aproximado.'), 10, 8)
 
 
 # 4. COMPOSIÇÃO DA POBREZA -----------------------------------------------------
@@ -132,17 +139,17 @@ b <- d[recorte == 'brasil' & versao == 'oficial']
 afetadas <- c('Serviços básicos', 'Padrão de vida')
 sem <- d[recorte == 'brasil' & versao == 'sem_energia_e_bens' & dimensao %in% afetadas & ano >= 2010]
 figura('07_dimensoes', ggplot(b, aes(ano, privacao_media, colour = dimensao)) +
-  geom_line(data = b[!(dimensao %in% afetadas & ano == 2022)], linewidth = .9) + geom_line(data = sem, linewidth = .9, linetype = '22') +
-  geom_point(size = 2.4) + geom_point(data = sem[ano == 2010], shape = 21, fill = 'white', size = 2.6, stroke = 1) +
-  facet_wrap(~dimensao) + scale_colour_manual(values = cores(DIMENSOES), guide = 'none') + eixo_anos() + scale_y_continuous(labels = pct(), limits = c(0, .7), expand = c(0, 0)) +
+  geom_line(data = b[ano >= 1980 & !(dimensao %in% afetadas & ano == 2022)], linewidth = .9) + geom_line(data = b[ano <= 1980], linewidth = .9, linetype = '22') + geom_line(data = sem, linewidth = .9, linetype = '22') +
+  geom_point(data = b[ano >= 1980], size = 2.4) + geom_point(data = b[ano == 1970], shape = 21, fill = 'white', size = 2.6, stroke = 1) + geom_point(data = sem[ano == 2010], shape = 21, fill = 'white', size = 2.6, stroke = 1) +
+  facet_wrap(~dimensao) + scale_colour_manual(values = cores(DIMENSOES), guide = 'none') + eixo_anos() + scale_y_continuous(labels = pct(), limits = c(0, .85), expand = c(0, 0)) +
   textos('Privação média em cada dimensão', '% do máximo possível, em todos os domicílios',
-         'Círculo vazio: 2010 sem energia e bens, que o Censo de 2022 não mediu. A comparação com 2022 é a da linha tracejada.'), 10, 6.5)
+         'Círculo vazio: 2010 sem energia e bens, que o Censo de 2022 não mediu. A comparação com 2022 é a da linha tracejada.\nEm 1970, falta a proteção social: em Emprego e proteção, a alta até 1980 não é real.'), 10, 6.8)
 
 c1 <- d[recorte %in% c('brasil', 'regiao') & versao == 'oficial'][, grupo := factor(grupo, c('Brasil', REGIOES))]
 figura('08_contribuicao', ggplot(c1, aes(factor(ano), parcela, fill = factor(dimensao, rev(DIMENSOES)))) + geom_col(width = .75, colour = 'white', linewidth = .4) +
   geom_text(aes(label = fifelse(parcela > .07, pct()(parcela), '')), position = position_stack(vjust = .5), size = 2.9, colour = 'grey10') +
   facet_wrap(~grupo) + scale_fill_manual(values = cores(DIMENSOES), breaks = DIMENSOES) + scale_y_continuous(labels = pct(), expand = c(0, 0)) +
-  textos('Contribuição de cada dimensão ao MPI', '% do índice', 'Em 2022, energia e bens não foram medidos: serviços básicos e padrão de vida ficam um pouco menores.'), 10, 7.5)
+  textos('Contribuição de cada dimensão ao MPI', '% do índice', 'Em 2022, energia e bens não foram medidos: serviços básicos e padrão de vida ficam um pouco menores. Em 1970, o mesmo vale para a proteção social.'), 10, 7.5)
 
 f <- ler('faixas')[esquema == '15-25-50'][, faixa := factor(faixa, FAIXAS)]
 COR_FAIXAS <- cores(FAIXAS, c('#dedede', AZUIS[c(1, 3, 5)]))
@@ -184,19 +191,19 @@ suavizar <- function(x) { k <- density(x$score, weights = x$parcela / sum(x$parc
 z <- score[recorte == 'brasil', suavizar(.SD), by = ano]
 figura('16_score', ggplot(z, aes(score, densidade, colour = factor(ano))) + geom_vline(xintercept = .25, colour = 'grey50', linewidth = .4) + geom_line(linewidth = 1) +
   annotate('text', x = .26, y = Inf, label = 'corte de 25%', hjust = 0, vjust = 1.5, size = 3.4, colour = 'grey40') +
-  scale_colour_manual(values = cores(ANOS, AZUIS)) + scale_x_continuous(labels = pct()) + scale_y_continuous(labels = NULL, expand = expansion(mult = c(0, .05))) +
-  textos('Distribuição das privações entre os domicílios', '% das privações que cada domicílio acumula. Curvas suavizadas, com a mesma área', 'Em 2022, sem energia e bens, o máximo possível é 85%.'))
+  scale_colour_manual(values = cores(ANOS, COR_ANOS)) + scale_x_continuous(labels = pct()) + scale_y_continuous(labels = NULL, expand = expansion(mult = c(0, .05))) +
+  textos('Distribuição das privações entre os domicílios', '% das privações que cada domicílio acumula. Curvas suavizadas, com a mesma área', 'Em 2022, sem energia e bens, o máximo possível é 85%. Em 1970, sem proteção social, 96%.'))
 
 k <- ler('cortes'); k[, oficial := k == 25]
-figura('17_cortes', ggplot(k, aes(ano, H, group = k, colour = oficial)) + geom_line(aes(linewidth = oficial)) +
+figura('17_cortes', ggplot(k, aes(ano, H, group = k, colour = oficial)) + geom_line(data = k[ano >= 1980], aes(linewidth = oficial)) + geom_line(data = k[ano <= 1980], aes(linewidth = oficial), linetype = '22') +
   geom_text(data = k[ano == min(ANOS)], aes(label = paste0(k, '%')), hjust = 1.3, size = 3.5) + scale_colour_manual(values = c('FALSE' = CINZA, 'TRUE' = CORES[1]), guide = 'none') +
-  scale_linewidth_manual(values = c('FALSE' = .6, 'TRUE' = 1.1), guide = 'none') + eixo_anos(expand = expansion(add = c(4, 1))) + scale_y_continuous(labels = pct(), limits = c(0, .9), expand = c(0, 0)) +
-  textos('E se o corte fosse outro?', '% de domicílios pobres conforme o mínimo de privações. Em azul, o corte oficial'))
+  scale_linewidth_manual(values = c('FALSE' = .6, 'TRUE' = 1.1), guide = 'none') + eixo_anos(expand = expansion(add = c(4, 1))) + scale_y_continuous(labels = pct(), limits = c(0, 1), expand = c(0, 0)) +
+  textos('E se o corte fosse outro?', '% de domicílios pobres conforme o mínimo de privações. Em azul, o corte oficial', NOTA_1970))
 
 # Curva mais alta = menos privação em qualquer corte
 acumulada <- function(x, cor, paleta, titulo, ...) ggplot(x, aes(score, acumulada, colour = .data[[cor]])) + geom_step(linewidth = .8) + scale_colour_manual(values = paleta) +
   scale_x_continuous(labels = pct()) + scale_y_continuous(labels = pct()) + textos(titulo, '% de domicílios com até tantas % das privações. Curva mais alta: menos pobreza em qualquer corte', ...)
-figura('18_dominancia', acumulada(score[recorte == 'brasil'][, ano := factor(ano)], 'ano', cores(ANOS, AZUIS), 'Privações acumuladas em cada Censo'))
+figura('18_dominancia', acumulada(score[recorte == 'brasil'][, ano := factor(ano)], 'ano', cores(ANOS, COR_ANOS), 'Privações acumuladas em cada Censo'))
 
 z <- score[recorte == 'regiao', suavizar(.SD), by = .(ano, grupo)][, grupo := factor(grupo, REGIOES)]
 figura('anexo_a_score_regioes', ggplot(z, aes(score, densidade, colour = grupo)) + geom_line(linewidth = .8) + facet_wrap(~ano) + scale_colour_manual(values = cores(REGIOES)) +
@@ -228,7 +235,7 @@ figura('19_modelo_quem_e_mais_pobre', ggplot(e, aes(ano, efeito, group = categor
   eixo_anos(expand = expansion(add = c(1, 7))) + scale_y_continuous(labels = function(x) decimal(0)(100 * x)) +
   theme(axis.text.x = element_text(angle = 45, hjust = 1)) +
   textos('Quem é mais pobre, com as demais características iguais', 'Diferença na % de domicílios pobres em relação à referência, em pontos percentuais',
-         'Referências: Sudeste, urbano, homem, branca e casal sem filhos. Faixa: intervalo de 95%. A renda não entra, porque faz parte do índice.'), 11, 10)
+         'Referências: Sudeste, urbano, homem, branca e casal sem filhos. Faixa: intervalo de 95%. A renda não entra, porque faz parte do índice.\nO Censo de 1970 não pergunta a cor, e o modelo daquele ano não a considera.'), 11, 10)
 
 o <- melt(ler('modelos_diferencas')[modelo == 'Ser pobre'], id.vars = c('ano', 'comparacao', 'diferenca'), measure.vars = c('composicao', 'nao_explicado'))
 o[, `:=`(comparacao = factor(comparacao, unique(comparacao)), variable = factor(variable, c('nao_explicado', 'composicao'), c('Entre domicílios parecidos', 'Características diferentes')))]
@@ -236,7 +243,7 @@ figura('20_diferencas_entre_grupos', ggplot(o, aes(factor(ano), 100 * value, fil
   geom_point(data = unique(o[, .(ano, comparacao, diferenca)]), aes(factor(ano), 100 * diferenca), inherit.aes = FALSE, size = 2.4) + facet_wrap(~comparacao, scales = 'free_y') +
   scale_fill_manual(values = cores(c('Entre domicílios parecidos', 'Características diferentes'))) + scale_y_continuous(labels = decimal(0)) +
   textos('De onde vem a diferença entre os grupos', 'Diferença na % de domicílios pobres, em pontos. Ponto preto: diferença total',
-         'Características: região, situação, sexo do responsável, cor e arranjo, menos a que define os grupos (Oaxaca-Blinder).'), 10, 7)
+         'Características: região, situação, sexo do responsável, cor e arranjo, menos a que define os grupos (Oaxaca-Blinder). Em 1970, sem cor.'), 10, 7)
 
 
 # 8. REGIÕES NO TEMPO E NO ESPAÇO ----------------------------------------------
@@ -248,14 +255,14 @@ q[, `:=`(queda = 100 * (shift(contribuicao) - contribuicao), periodo = paste0(sh
 q <- q[!is.na(queda)][, dimensao := factor(dimensao, rev(DIMENSOES))]
 figura('21_queda_por_dimensao', ggplot(q, aes(periodo, queda, fill = dimensao)) + geom_col(width = .65, colour = 'white') +
   geom_text(aes(label = fifelse(abs(queda) > .35, decimal(1)(queda), '')), position = position_stack(vjust = .5), size = 3.4, colour = 'grey10') +
-  scale_fill_manual(values = cores(DIMENSOES), breaks = DIMENSOES) + scale_y_continuous(labels = decimal(0), breaks = seq(0, 10, 2), expand = expansion(mult = c(.02, .05))) + geom_hline(yintercept = 0, colour = 'grey50', linewidth = .4) +
-  textos('O que mais contribuiu para a queda do MPI', 'Queda do MPI × 100 em cada dimensão, em pontos', 'De 2010 a 2022, sem energia e bens nos dois anos.'))
+  scale_fill_manual(values = cores(DIMENSOES), breaks = DIMENSOES) + scale_y_continuous(labels = decimal(0), breaks = seq(-2, 16, 2), expand = expansion(mult = c(.02, .05))) + geom_hline(yintercept = 0, colour = 'grey50', linewidth = .4) +
+  textos('O que mais contribuiu para a queda do MPI', 'Queda do MPI × 100 em cada dimensão, em pontos', 'De 2010 a 2022, sem energia e bens nos dois anos. 1970 não mede a proteção social: até 1980, a queda em Emprego e proteção deve ter sido maior que a mostrada.'))
 
 k <- ler('convergencia')[, `:=`(periodo = factor(gsub('-', '–', periodo), unique(gsub('-', '–', periodo))), modelo = factor(modelo, unique(modelo)))]
 figura('22_convergencia', ggplot(k, aes(periodo, beta, colour = modelo)) + geom_hline(yintercept = 0, colour = 'grey50', linewidth = .4) +
-  geom_pointrange(aes(ymin = ic_inferior, ymax = ic_superior), position = position_dodge(.5), linewidth = .8, size = .5) + scale_colour_manual(values = cores(levels(k$modelo))) + scale_y_continuous(labels = decimal(0)) +
+  geom_pointrange(aes(ymin = ic_inferior, ymax = ic_superior), position = position_dodge(.5), linewidth = .8, size = .5) + scale_colour_manual(values = cores(levels(k$modelo))) + scale_y_continuous(labels = decimal(0), breaks = seq(-4, 10, 2)) +
   textos('As regiões mais pobres se aproximam das demais?', 'Abaixo de zero: aproximação relativa. Acima: afastamento. Barras: intervalo de 95%',
-         'Variação anual do MPI (%) para cada 1% a mais de MPI no início do período, × 100. MPI sem energia e bens em todos os anos.'), 9.5, 6)
+         'Variação anual do MPI (%) para cada 1% a mais de MPI no início do período, × 100. MPI sem energia e bens em todos os anos; 1970 é aproximado.'), 9.5, 6)
 
 TIPOS <- c('Extrema', 'Crítica', 'Severa', 'Acentuada', 'Intermediária', 'Atenuada', 'Residual')
 COR_TIPOS <- c('#7d3df3', '#9b5896', '#ca2c23', '#eeb97b', '#9dddff', '#57a1ea', '#194292')
@@ -273,7 +280,7 @@ figura('23_grupos_de_regioes', ggplot(z, aes(x, y, group = id, subgroup = anel, 
 z <- ler('grupos_perfil')[, `:=`(tipo = factor(tipo, TIPOS), indicador = factor(indicador, rev(unique(indicador))))]
 figura('24_perfil_dos_grupos', ggplot(z, aes(tipo, indicador, fill = privados)) + geom_tile(colour = 'white', linewidth = .8) + geom_text(aes(label = pct()(privados), colour = privados > .45), size = 3.4) +
   scale_fill_gradient(low = '#eaf3fd', high = AZUIS[5], guide = 'none') + scale_colour_manual(values = c('FALSE' = 'grey10', 'TRUE' = 'white'), guide = 'none') + scale_x_discrete(position = 'top') + theme(panel.grid = element_blank()) +
-  textos('O que distingue cada tipo de região', '% dos domicílios com privação em cada indicador, com os cinco Censos juntos'), 9.5, 6.5)
+  textos('O que distingue cada tipo de região', '% dos domicílios com privação em cada indicador, com os seis Censos juntos. Proteção social começa em 1980'), 9.5, 6.5)
 
 # Degradê: quanto mais forte a cor, mais distante do acaso está o bloco de vizinhas
 z <- ler('concentracao')[, .(id = as.character(rim), ano, tipo, forca = fifelse(tipo %in% c('Pobreza alta', 'Pobreza baixa'), forca, NA_real_))]
@@ -288,10 +295,34 @@ figura('25_concentracao', ggplot(z, aes(x, y, group = id, subgroup = anel)) + ge
 p <- ler('componentes')[componente <= 3][, componente := factor(paste0(componente, 'º'), paste0(1:3, 'º'))]
 figura('anexo_e_componentes', ggplot(p, aes(ano, parcela, colour = componente)) + geom_hline(yintercept = 1 / 11, colour = 'grey50', linewidth = .4) + geom_line(linewidth = .9) + geom_point(size = 2.6) +
   geom_text(aes(label = pct()(parcela), vjust = fifelse(componente == '3º', 2, -1)), size = 3.4, colour = 'grey20', show.legend = FALSE) + scale_colour_manual(values = cores(levels(p$componente))) + eixo_anos() + scale_y_continuous(labels = pct(), limits = c(0, .36), expand = c(0, 0)) +
-  textos('As privações andam juntas?', '% da variação dos 11 indicadores resumida por cada um dos três primeiros componentes principais', 'Linha cinza: o que cada componente explicaria se as privações fossem independentes (9%).'))
+  textos('As privações andam juntas?', '% da variação dos 11 indicadores resumida por cada um dos três primeiros componentes principais', 'Linha cinza: o que cada componente explicaria se as privações fossem independentes (9%). Em 1970, sem proteção social, são 10 indicadores.'))
 
 
-# 9. GRAVAÇÃO ------------------------------------------------------------------
+# 9. SEIS CENSOS: RÉGUA COMUM, RENDA E ESCOLARIDADE ----------------------------
+
+z <- medidas[recorte == 'brasil' & versao %in% c('oficial', 'dez_indicadores')][, serie := factor(versao, c('oficial', 'dez_indicadores'), c('MPI medido', 'MPI ajustado'))]
+l <- dcast(ler('limites')[recorte == 'brasil'], ano ~ cenario == 'medido', value.var = 'MPI'); setnames(l, c('ano', 'maximo', 'medido'))
+figura('26_medido_e_ajustado', ggplot(z, aes(ano, MPI, colour = serie)) + geom_errorbar(data = l, aes(ano, ymin = medido, ymax = maximo), inherit.aes = FALSE, width = .9, colour = CORES[2]) + serie_anos(.9, 2.6) +
+  geom_text(aes(label = decimal(3)(MPI), vjust = fcase(serie == 'MPI ajustado', 2.2, ano == 1970, .2, ano == 2022, -2, default = -1.2), hjust = fifelse(ano == 1970 & serie == 'MPI medido', -.35, .5)), size = 3.3, colour = 'grey20', show.legend = FALSE) +
+  scale_colour_manual(values = cores(c('MPI medido', 'MPI ajustado'), CORES[2:1])) + eixo_anos() + scale_y_continuous(labels = decimal(1), limits = c(0, .6), expand = expansion(add = c(.03, 0))) +
+  textos('O índice com a mesma régua nos seis Censos', 'Ajustado: só os dez indicadores presentes em todos, sem energia, bens e proteção social',
+         'Hastes: em 1970, todos privados de proteção social; em 2022, privação de energia e de bens no dobro da de 2010.'))
+
+q <- fread('config/pobreza_renda.csv', encoding = 'UTF-8')[, .(ano, H = pobres / 100, serie = c(P0 = 'Renda, Censos', DISOC_PPY = 'Renda, PNAD (cesta de alimentos)', PNADS_PERCPOBRE830 = 'Renda, PNAD (US$ 8,30 por dia)')[codigo])]
+q <- rbind(oficial[recorte == 'brasil', .(ano, H, serie = 'MPI-Censo (H)')], q); SERIES <- c('MPI-Censo (H)', 'Renda, Censos', 'Renda, PNAD (cesta de alimentos)', 'Renda, PNAD (US$ 8,30 por dia)'); q[, serie := factor(serie, SERIES)]
+figura('27_renda', ggplot(q, aes(ano, H, colour = serie)) + geom_line(data = q[serie %in% SERIES[3:4]], linewidth = .9) + geom_point(data = q[serie %in% SERIES[1:2]], size = 3) +
+  geom_text(data = q[serie == SERIES[1]], aes(label = pct()(H)), vjust = -1.1, size = 3.4, colour = 'grey20') + scale_colour_manual(values = cores(SERIES, CORES[c(2, 3, 1, 4)])) + guides(colour = guide_legend(nrow = 2)) +
+  scale_x_continuous(breaks = seq(1970, 2020, 10)) + scale_y_continuous(labels = pct(), limits = c(0, 1), expand = c(0, 0)) +
+  textos('Pobreza multidimensional e pobreza de renda', '% de domicílios pobres no MPI-Censo e % de pessoas pobres pela renda',
+         'As linhas de pobreza são diferentes: compare as trajetórias, e não os níveis. Renda: séries P0, DISOC_PPY e PNADS_PERCPOBRE830, do Ipeadata.'))
+
+e <- melt(ler('escolaridade'), id.vars = c('ano', 'regra'), measure.vars = c('privados', 'H'))[, `:=`(variable = factor(variable, c('privados', 'H'), c('Privados em escolaridade', 'Domicílios pobres (H)')), regra = factor(paste('Regra', regra), paste('Regra', c('do índice', 'da época'))))]
+figura('28_escolaridade', ggplot(e, aes(ano, value, colour = regra)) + serie_anos(.9, 2.4) + facet_wrap(~variable) + scale_colour_manual(values = cores(levels(e$regra))) + eixo_anos() +
+  scale_y_continuous(labels = pct(), limits = c(0, 1), expand = c(0, 0)) +
+  textos('E se a escolaridade seguisse a lei de cada época?', '% dos domicílios', 'Regra da época: bastam 4 anos de estudo (5 em 2022) para quem nasceu até 1956, antes da Lei 5.692/1971. Ver METODOLOGIA.md.'), 10, 5.5)
+
+
+# 10. GRAVAÇÃO ------------------------------------------------------------------
 
 for (n in names(FIGURAS)) {
   i <- FIGURAS[[n]]

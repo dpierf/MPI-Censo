@@ -17,7 +17,7 @@ iguais <- function(a, b, tol = 1e-4) { a <- as.numeric(a); b <- as.numeric(b); l
 
 P <- ler_js('docs/dados.js'); M <- ler_js('docs/mapas.js')
 m <- ler('medidas')[versao == 'oficial']
-testar('os cinco censos', identical(as.numeric(P$anos), c(1980, 1991, 2000, 2010, 2022)))
+testar('os seis censos', identical(as.numeric(P$anos), c(1970, 1980, 1991, 2000, 2010, 2022)))
 br <- m[recorte == 'brasil'][order(ano)]
 testar('H, A e MPI do Brasil', iguais(P$H, br$H) && iguais(P$A, br$A) && iguais(P$MPI, br$MPI))
 for (r in c('regiao', 'uf', 'rm', 'situacao', 'cor', 'sexo', 'arranjo', 'sexo_arranjo')) {
@@ -26,12 +26,16 @@ for (r in c('regiao', 'uf', 'rm', 'situacao', 'cor', 'sexo', 'arranjo', 'sexo_ar
            all(vapply(names(P[[r]]), function(g) iguais(P[[r]][[g]], x[grupo == g][match(P$anos, ano), H]), TRUE)))
 }
 i <- ler('indicadores')[recorte == 'brasil']
-testar('13 indicadores, com energia e bens vazios em 2022', length(P$indicadores) == 13 && all(vapply(names(P$indicadores), function(g) iguais(P$indicadores[[g]], i[indicador == g][match(P$anos, ano), privados]), TRUE)))
+testar('13 indicadores, com os não medidos vazios', length(P$indicadores) == 13 && all(vapply(names(P$indicadores), function(g) iguais(P$indicadores[[g]], i[indicador == g][match(P$anos, ano), privados]), TRUE)))
 f <- ler('faixas')[esquema == '15-25-50']
 testar('faixas de pobreza', all(vapply(names(P$faixas), function(g) iguais(P$faixas[[g]], f[faixa == g][match(P$anos, ano), parcela]), TRUE)))
 testar('2010 sem energia e bens', iguais(P$H10_sem, ler('medidas')[recorte == 'brasil' & versao == 'sem_energia_e_bens' & ano == 2010, H]))
+z <- ler('medidas')[recorte == 'brasil' & versao == 'dez_indicadores'][order(ano)]; testar('MPI ajustado, com os dez indicadores comuns', iguais(P$dez$H, z$H) && iguais(P$dez$MPI, z$MPI))
+z <- ler('limites'); testar('limites de 1970 e 2022', setequal(names(P$limites), z$grupo) && all(vapply(names(P$limites), function(g) all(vapply(c('H1970', 'MPI1970', 'H2022', 'MPI2022'), function(k) iguais(P$limites[[g]][[k]], z[grupo == g & ano == as.numeric(sub('^[A-Z]+', '', k))][order(cenario != 'medido')][[sub('[0-9]+$', '', k)]]), TRUE)), TRUE)))
+z <- ler('escolaridade'); testar('escolaridade pela lei da época', iguais(P$escolaridade$indice$H, z[regra == 'do índice'][order(ano), H]) && iguais(P$escolaridade$epoca$H, z[regra == 'da época'][order(ano), H]) && iguais(P$escolaridade$epoca$privados, z[regra == 'da época'][order(ano), privados]))
+z <- fread('config/pobreza_renda.csv', encoding = 'UTF-8'); testar('pobreza de renda', setequal(names(P$renda), z$codigo) && all(vapply(names(P$renda), function(k) iguais(P$renda[[k]]$pobres, z[codigo == k, pobres] / 100), TRUE)))
 r <- ler('regioes_imediatas')
-v <- vapply(names(P$rim), function(g) { x <- r[rim == as.integer(g)]; p <- P$rim[[g]]; p[[1]] == x$nome[1] && p[[2]] == x$uf[1] && iguais(unlist(lapply(p[3:7], function(z) if (is.null(z)) NA else z)), x$H[match(P$anos, x$ano)], 6e-4) }, TRUE)
+v <- vapply(names(P$rim), function(g) { x <- r[rim == as.integer(g)]; p <- P$rim[[g]]; p[[1]] == x$nome[1] && p[[2]] == x$uf[1] && iguais(unlist(lapply(p[3:8], function(z) if (is.null(z)) NA else z)), x$H[match(P$anos, x$ano)], 6e-4) }, TRUE)
 testar(sprintf('regiões imediatas: %d', length(v)), length(v) == 510 && all(v))
 testar('mapa com as mesmas 510 regiões e 27 UFs', setequal(names(M$rim), names(P$rim)) && setequal(names(M$uf), names(P$uf)) && setequal(names(M$uf_leve), names(P$uf)) && all(nzchar(unlist(M[c('rim', 'uf', 'uf_leve')]))))
 

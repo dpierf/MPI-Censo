@@ -24,8 +24,8 @@ for (a in anos) {
   cat('Censo', a, '\n')
   # A parte de 2022 também não sai da pasta controlada
   pasta <- file.path(if (a == 2022) originais[2] else tempdir(), paste0('parte_', a)); dir.create(pasta, showWarnings = FALSE)
-  # Um em cada 50 domicílios
-  parte <- function(tipo) DBI::dbGetQuery(con, sprintf('SELECT * REPLACE (V0300::BIGINT AS V0300) FROM %s WHERE V0300::BIGINT %% 50 = 7', .fonte(tipo, a)))
+  # Um em cada 50 domicílios. Em 1970 os números não são seguidos, e a conta é feita sobre o código embaralhado
+  parte <- function(tipo) DBI::dbGetQuery(con, sprintf('SELECT * REPLACE (V0300::BIGINT AS V0300) FROM %s WHERE %s %% 50 = 7', .fonte(tipo, a), if (a == 1970) 'hash(V0300::BIGINT)' else 'V0300::BIGINT'))
   PASTA_BRUTOS <- originais[1]; PASTA_CONTROLADA <- originais[2]
   d <- parte('dom'); p <- parte('pes')
   gravar <- function(d, p) { arrow::write_parquet(d, file.path(pasta, basename(arquivo_bruto('dom', a)))); arrow::write_parquet(p, file.path(pasta, basename(arquivo_bruto('pes', a)))) }
@@ -39,6 +39,10 @@ for (a in anos) {
   D <- dn[match(x$V0300, dn$V0300), ]
 
   g <- switch(as.character(a),
+    # Sem telefone, são três bens. Proteção social tem de sair vazia
+    '1970' = with(D, { ur <- V004 <= 1; list(
+      d11 = !em(V008, 0), d12 = is.na(V020) | V020 == 0 | numb_residents >= 3 * V020, d13 = !em(V009, 1:3), d23 = !em(V014, 1),
+      d21 = !(em(V012, 1:2) | (!ur & em(V012, 3))), d22 = !em(V013, 1:2), bens = em(V017, 1) + em(V019, 1) + em(V018, 1)) }),
     '1980' = with(D, { ur <- V198 <= 3; list(
       d11 = !(em(V203, c(2, 4)) & em(V205, 1:5)), d13 = !em(V209, c(1, 3, 5)), d23 = !em(V217, 0:4),
       d21 = !(em(V206, c(1, 6)) | (!ur & em(V206, 3))), d22 = !(em(V207, c(2, 4)) & em(V208, 1)),
@@ -64,6 +68,16 @@ for (a in anos) {
   # Moradores: anos de estudo concluídos, emprego, previdência e papel no domicílio
   s <- function(v) ifelse(em(v, 1:8), v, NA)
   m <- switch(as.character(a),
+    '1970' = with(pn, {
+      serie <- ifelse(em(V037, 2:5), V037 - 1, NA)                       # 2 = concluiu a 1ª série, ..., 5 = a 4ª
+      e <- fcase(is.na(V038) | V038 == 5, 0, em(V038, 2) & em(V037, 8), NA_real_,
+                 em(V038, 1), fcase(!is.na(serie), serie, em(V037, 6:7), 4, default = 0), em(V038, 2), fcase(!is.na(serie), 4 + serie, em(V037, 6:7), 8, default = 4),
+                 em(V038, 3), fcase(em(V037, 7), 11, !is.na(serie), pmin(8 + serie, 11), default = 8), em(V038, 4), 11, default = NA_real_)
+      curso <- fcase(em(V039, 10:29), 4, em(V039, 30:49), 8, em(V039, 50:69), 11, em(V039, 70:97), 15, default = NA_real_)
+      secundaria <- em(V006, 3:4); externo <- em(V025, 7:8)
+      data.table(id = V0300, idade = fcase(em(V026, 3:4), as.numeric(V027), em(V026, 1:2), 0, default = NA_real_), estudo = pmax(e, curso, na.rm = TRUE),
+                 sem = !em(V043, 7) | em(V047, 4:5) | em(V046, 6), fora = !em(V036, 1), prot = FALSE, vale = TRUE,
+                 conj = em(V025, 2) & !secundaria, filho = em(V025, 3) & !secundaria, outro = !externo & (secundaria | em(V025, c(0, 4:6, 9)))) }),
     '1980' = with(pn, {
       e <- rep(NA_real_, length(V606)); feito <- rep(FALSE, length(V606))
       por <- function(quem, valor) { q <- quem & !feito; e[q] <<- valor[q]; feito[q] <<- TRUE }
@@ -101,20 +115,21 @@ for (a in anos) {
                 tipo = if (any(conj) || any(filho)) paste0(if (any(conj)) 'S' else 'N', if (any(filho)) 'S' else 'N') else if (any(outro)) 'OU' else 'NN'), by = id]
   casa <- casa[match(x$V0300, id)]
   for (i in c('d42', 'd43', 'd51', 'd52')) g[[i]] <- casa[[i]]
-  if (a == 2022) g$d41 <- m[, .(d41 = any(fora & idade %in% 6:17)), by = id][match(x$V0300, id), d41]
+  if (a == 1970) g$d52 <- rep(NA_integer_, nrow(x))
+  if (a %in% c(1970, 2022)) g$d41 <- m[, .(d41 = any(fora & idade %in% 6:17)), by = id][match(x$V0300, id), d41]
   testar(paste('domicílios:', nrow(x)), nrow(x) > 50000 && nrow(x) == nrow(d))
   for (i in setdiff(names(g), 'bens')) testar(i, identical(as.integer(g[[i]]), x[[i]]))
   # Renda por pessoa, sem pensionistas, empregados domésticos e parentes deles
-  papel  <- switch(as.character(a), '1980' = em(pn$V503, 7:9), '1991' = em(pn$V0302, 14:16), '2000' = em(pn$V0402, 9:11), '2010' = em(pn$V0502, 17:19), '2022' = em(pn$P0170, 17:19))
+  papel  <- switch(as.character(a), '1970' = em(pn$V025, 7:8), '1980' = em(pn$V503, 7:9), '1991' = em(pn$V0302, 14:16), '2000' = em(pn$V0402, 9:11), '2010' = em(pn$V0502, 17:19), '2022' = em(pn$P0170, 17:19))
   gente  <- data.table(id = pn$V0300, dentro = !papel)[, .(n = sum(dentro)), by = id]
-  total  <- switch(as.character(a), '1980' = D$V002M, '1991' = ifelse(D$V2012 < 999999998, D$V2012, NA),
+  total  <- switch(as.character(a), '1970' = D$hh_income, '1980' = D$V002M, '1991' = ifelse(D$V2012 < 999999998, D$V2012, NA),
                    '2000' = ifelse(D$V7616 < 999998, D$V7616, NA), '2010' = ifelse(D$V6529 < 9999998, D$V6529, NA), '2022' = D$D0350)
   testar('renda por pessoa', isTRUE(all.equal(total / gente$n[match(x$V0300, gente$id)], x$rpc)))
   testar('abaixo da linha', identical(as.integer(x$rpc * fator_real(a) < 403.8856), x$d31))
   testar('arranjo', identical(casa$tipo, x$arranjo2))
   testar('número de bens', if (a == 2022) all(is.na(x$n_bens)) else all(g$bens == x$n_bens))
-  pontos <- as.matrix(x[names(PESOS)]); if (a == 2022) pontos[, c('d23', 'd32')] <- 0   # não contam, e os pesos não mudam
-  testar('score', all(abs(x$score - pontos %*% PESOS / 27) < 1e-12, na.rm = TRUE) && (a != 2022 || !anyNA(x$score)))
+  pontos <- as.matrix(x[names(PESOS)]); if (a == 2022) pontos[, c('d23', 'd32')] <- 0; if (a == 1970) pontos[, 'd52'] <- 0   # não contam, e os pesos não mudam
+  testar('score', all(abs(x$score - pontos %*% PESOS / 27) < 1e-12, na.rm = TRUE) && (!a %in% c(1970, 2022) || !anyNA(x$score)))
 
   # Só as variáveis de código; as de dois dígitos ganham o zero à esquerda
   texto <- function(t, codigos) {

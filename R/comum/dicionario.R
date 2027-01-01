@@ -13,7 +13,7 @@
 
 dicionario <- function(ano) {
   switch(as.character(ano),
-         '1980' = .dic_1980(), '1991' = .dic_1991(), '2000' = .dic_2000(), '2010' = .dic_2010(), '2022' = .dic_2022(),
+         '1970' = .dic_1970(), '1980' = .dic_1980(), '1991' = .dic_1991(), '2000' = .dic_2000(), '2010' = .dic_2010(), '2022' = .dic_2022(),
          stop('Censo sem dicionário: ', ano, call. = FALSE))
 }
 
@@ -28,6 +28,53 @@ dicionario <- function(ano) {
 .abaixo_do_minimo <- function(estudo, idade, idosos = 4, demais = 8) {
   sprintf('(%s) < CASE WHEN %s >= 60 THEN %d ELSE %d END', estudo, idade, as.integer(idosos), as.integer(demais))
 }
+
+
+# 1970 -------------------------------------------------------------------------
+# V037 = última série concluída (2 = 1ª, 3 = 2ª, ...; 7 = admissão ou vestibular; 8 = artigo 99, o supletivo da
+# época), V038 = grau dessa série, V039 = curso concluído. NULL só no supletivo ginasial, que não informa a série
+.estudo_1970 <- "greatest(CASE
+  WHEN V038 IS NULL OR V038 = 5 THEN 0 WHEN V038 = 2 AND V037 = 8 THEN NULL
+  WHEN V038 = 1 THEN CASE WHEN V037 BETWEEN 1 AND 5 THEN V037 - 1 WHEN V037 IN (6, 7) THEN 4 ELSE 0 END      -- primário
+  WHEN V038 = 2 THEN CASE WHEN V037 BETWEEN 2 AND 5 THEN 3 + V037 WHEN V037 IN (6, 7) THEN 8 ELSE 4 END      -- ginasial
+  WHEN V038 = 3 THEN CASE WHEN V037 = 7 THEN 11 WHEN V037 BETWEEN 2 AND 5 THEN least(7 + V037, 11) ELSE 8 END -- colegial
+  WHEN V038 = 4 THEN 11 END,                                                                                 -- superior
+  CASE WHEN V039 BETWEEN 10 AND 29 THEN 4 WHEN V039 BETWEEN 30 AND 49 THEN 8 WHEN V039 BETWEEN 50 AND 69 THEN 11 WHEN V039 BETWEEN 70 AND 97 THEN 15 END)" |>
+  gsub(pattern = ' *--[^\n]*', replacement = '')
+.idade_1970 <- 'CASE WHEN V026 IN (3, 4) THEN V027 WHEN V026 IN (1, 2) THEN 0 END'      # V026: idade em anos (3, 4) ou em meses (1, 2)
+
+.dic_1970 <- function() list(
+  colunas = list(
+    dom = c('id_household', 'V007', 'code_muni', 'weight_household', 'V004', 'V008', 'V009', 'V012', 'V013', 'V014', 'V016', 'V017', 'V018',
+            'V019', 'V020', 'numb_residents', 'hh_income'),
+    pes = c('id_household', 'V006', 'V023', 'V024', 'V025', 'V026', 'V027', 'V036', 'V037', 'V038', 'V039', 'V043', 'V046', 'V047')),
+  codigos = list(
+    dom = list(V007 = 0, V004 = 0:2, V008 = 0:2, V009 = 0:5, V012 = 0:5, V013 = 0:5, V014 = 0:2, V017 = 0:2, V018 = 0:2, V019 = 0:2),
+    pes = list(V006 = 0:4, V023 = 0:1, V025 = 0:9, V026 = 0:4, V036 = 0:2, V037 = 0:9, V038 = 0:5, V043 = 0:7, V046 = 0:6, V047 = 0:5)),
+  # Não pergunta sobre contribuição à previdência. Aposentado (V043 = 2) existe, mas só como situação principal
+  ausentes = 'd52',
+  dom = c(
+    code_muni = 'code_muni', peso = 'weight_household', area = 'NULL::VARCHAR',   # sem área de ponderação
+    urbano = "CASE WHEN V004 <= '1' THEN 1 ELSE 2 END", local = 'V004',
+    precario = "V008 <> '0'",                                         # sem paredes nem cobertura: domicílio rústico ou improvisado
+    pessoas_comodo = 'numb_residents / nullif(V020, 0)',
+    posse_segura = "V009 IN ('1', '2', '3')",
+    agua = "CASE WHEN V012 IN ('1', '2') THEN 1 WHEN V012 = '3' THEN 2 WHEN V012 = '4' THEN 3 ELSE 4 END",
+    esgoto = "CASE V013 WHEN '1' THEN 1 WHEN '2' THEN 2 WHEN '3' THEN 3 ELSE 4 END",
+    banheiro_exclusivo = 'true',                                      # não pergunta sobre uso compartilhado
+    luz = "V014 = '1'",
+    renda_domicilio = 'hh_income', moradores = 'numb_residents',      # já sem pensionistas e empregados domésticos, e sem visitantes
+    geladeira = "V017 = '1'", locomocao = "V019 = '1'", telefone = 'false', televisao = "V018 = '1'"),   # não pergunta sobre telefone
+  pes = c(
+    # V025 é o papel na família. Quem é de família secundária (V006 = 3, 4) conta como outro morador
+    posicao = "CASE WHEN V025 IN (7, 8) THEN 'externo' WHEN V006 IN (3, 4) THEN 'outro' WHEN V025 = 1 THEN 'responsavel'
+               WHEN V025 = 2 THEN 'conjuge' WHEN V025 = 3 THEN 'filho' ELSE 'outro' END",
+    idade = .idade_1970, sexo = 'V023 + 1', raca = 'NULL::INT',       # não pergunta cor ou raça
+    frequenta = 'V036 = 1',
+    estudo = .estudo_1970, baixa_escolaridade = .abaixo_do_minimo(.estudo_1970, .idade_1970),
+    sem_trabalho = 'V043 IS NULL OR V043 <> 7 OR V047 IN (4, 5)', sem_remuneracao = 'V046 = 6',   # ocupação habitual
+    protegido = 'NULL::BOOLEAN')
+)
 
 
 # 1980 -------------------------------------------------------------------------
